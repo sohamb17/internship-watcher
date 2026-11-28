@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-11-28 19:31 UTC · 0 new listings_
+_Updated 2026-11-28 20:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **BetaNXT** | Intern - Cloud &Technology Infrastructure | Cary, NC | speedyapply | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270) |
 
 ## Watched company portals
 
