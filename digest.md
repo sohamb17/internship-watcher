@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-11-29 22:31 UTC · 0 new listings_
+_Updated 2026-11-29 23:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **BarkReply** | Software Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0c9499ab74e9fc7aef188b?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
