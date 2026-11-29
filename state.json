@@ -498,22 +498,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20786,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20786
 },
-"held": [
-{
-"company": "Bobcat Company",
-"degrees": [],
-"dk": "bobcat|embedded engineer experience software",
-"found": 20786,
-"loc": "Bismarck, ND, United States",
-"more": null,
-"night": true,
-"posted": 20786,
-"role": "Embedded Software Engineer Student Experience - Summer 2027",
-"sk": "jobright:6af8613a4ddfc50167b978bd",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6af8613a4ddfc50167b978bd?utm_campaign=1079&utm_source=git"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
