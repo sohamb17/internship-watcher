@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-29 01:01 UTC · 1 new listing_
+_Updated 2026-11-29 01:31 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **AMETEK** | Atlanta Engineering Intern GA 30339 | Atlanta, US | zapplyjobs | [apply](https://zapply.jobs/l/d/successfactors-ametek-1435733800?s=gh-internships-2027) |
+Nothing new this run.
 
 ## Watched company portals
 
