@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-29 14:01 UTC · 1 new listing_
+_Updated 2026-11-29 14:31 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Bobcat Company** | Embedded Software Engineer Student Experience - Summer 2027 | Bismarck, ND, United States | Jobright | [apply](https://jobright.ai/jobs/info/6af8613a4ddfc50167b978bd?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
