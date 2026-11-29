@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-29 02:01 UTC · 1 new listing_
+_Updated 2026-11-29 02:31 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Soch, Inc** | Angular Developer - Intern | Richmond, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0b73f435efce80a22a325b?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
