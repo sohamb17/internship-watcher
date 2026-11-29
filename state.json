@@ -498,7 +498,22 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20786,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20786
 },
-"held": [],
+"held": [
+{
+"company": "Bobcat Company",
+"degrees": [],
+"dk": "bobcat|embedded engineer experience software",
+"found": 20786,
+"loc": "Bismarck, ND, United States",
+"more": null,
+"night": true,
+"posted": 20786,
+"role": "Embedded Software Engineer Student Experience - Summer 2027",
+"sk": "jobright:6af8613a4ddfc50167b978bd",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6af8613a4ddfc50167b978bd?utm_campaign=1079&utm_source=git"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -1651,6 +1666,7 @@
 "bny|developer engineering": 20786,
 "bny|developer engineering software": 20786,
 "bobcat|corp details doosan embedded engineer experience job software": 20763,
+"bobcat|embedded engineer experience software": 20786,
 "bobyard|computer engineer research vision": 20786,
 "boehringeringelheim|2 advanced ai applications it roles": 20774,
 "bollbranch|ai automation qa": 20783,
@@ -2376,12 +2392,12 @@
 "cme|engineering fellowship software": 20776,
 "cmsenergy|data development learning visualization": 20773,
 "cnainsurance|engineering software technology": 20786,
-"cnh|1 embedded engineer software": 20766,
+"cnh|1 embedded engineer software": 20786,
 "cnh|1 engineer software": 20775,
 "cnh|analytics business crm it salesforce": 20769,
 "cnh|embedded engineer software": 20785,
 "cnh|engineer python software": 20769,
-"cnh|engineer software": 20785,
+"cnh|engineer software": 20786,
 "cnh|engineer software test": 20769,
 "cnh|engineer test": 20763,
 "cnh|firmware software": 20783,
@@ -13719,6 +13735,7 @@
 "jobright:6af82c2b35427cce9bb2bf51": 20772,
 "jobright:6af82c6442ae65e2c8f3b4f8": 20786,
 "jobright:6af82d3f42ae65e2c8f3b57e": 20783,
+"jobright:6af8613a4ddfc50167b978bd": 20786,
 "jobright:6af8620dcb5a5d4a77fcbc32": 20773,
 "jobright:6af8621186a9b19681af9861": 20772,
 "jobright:6af862f134e2d29dcb754e7f": 20771,
@@ -14278,7 +14295,9 @@
 "jobright:6b0ae5df5f0c27a3a3cef3c1": 20786,
 "jobright:6b0b29cc0dcf7f64923b819e": 20786,
 "jobright:6b0b32932baa9fb07ea4ae47": 20786,
-"jobright:6b0b73f435efce80a22a325b": 20786
+"jobright:6b0b73f435efce80a22a325b": 20786,
+"jobright:6b0bece82baa9fb07ea4bce1": 20786,
+"jobright:6b0becefab74e9fc7aef0b4e": 20786
 },
 "nointernship": {
 "nointernship:50673": 20760,
