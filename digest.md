@@ -1,17 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 19:31 UTC · 6 new listings_
+_Updated 2026-11-30 20:02 UTC · 8 new listings_
 
-## New listings (6) — newest first
+## New listings (8) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Activision Blizzard** | Site Reliability Engineering Intern | Irvine, CA | vanshb03 | [apply](https://go.vansh.nyc/1My) |
-| today | **Arkbluecross** | Federal Employee Program Developer Intern | Little Rock, AR | vanshb03 | [apply](https://go.vansh.nyc/1Mx) |
-| today | **Blacksmith** | Software Engineering Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0db47439539c788e6db24b?utm_campaign=1079&utm_source=git) |
-| today | **General Motors** | 2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled... | Warren, Michigan, United States... | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621733?s=gh-internships-2027) |
-| today | **Investment Company Institute** | Software Development & CRM Engineering Intern Summer 2027 | Washington, DC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dadc0621caf01dbd9d558?utm_campaign=1079&utm_source=git) |
-| today | **Texas Instruments** | Systems Engineering Intern - Edge AI | Dallas, TX, United States | zapplyjobs | [apply](https://zapply.jobs/l/d/oracle-texas-instruments-25016332?s=gh-internships-2027) |
+| today | **CACI** | Software Development/Engineer Intern - Summer 2027 | Remote | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-caci-external-332894?s=gh-internships-2027) |
+| today | **Caterpillar** | 2027 Summer Intern - Information Technology | Nashville, Tennessee | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000387802?s=gh-internships-2027) |
+| today | **Dairyland Power Cooperative** | Software Engineering Intern | La Crosse, WI | vanshb03 | [apply](https://go.vansh.nyc/1MA) |
+| today | **Signet Jewelers** | AWS Developer Intern | Akron, OH | vanshb03 | [apply](https://go.vansh.nyc/1MD) |
+| today | **Signet Jewelers** | Developer Intern | Akron, OH | vanshb03 | [apply](https://go.vansh.nyc/1ME) |
+| today | **Signet Jewelers** | Information Security Intern | Akron, OH | vanshb03 | [apply](https://go.vansh.nyc/1MF) |
+| today | **Texas Instruments** | Product/Test Engineering Intern | Dallas, TX, United States | zapplyjobs | [apply](https://zapply.jobs/l/d/oracle-texas-instruments-25019774?s=gh-internships-2027) |
+| today | **Visa** | Systems Engineer Intern - Summer 2027, Austin, TX | Austin, TX | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-visa-visa-REF091124W?s=gh-internships-2027) |
 
 ## Watched company portals
 
