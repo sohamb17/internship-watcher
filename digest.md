@@ -1,19 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 20:02 UTC · 8 new listings_
+_Updated 2026-11-30 20:31 UTC · 3 new listings_
 
-## New listings (8) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CACI** | Software Development/Engineer Intern - Summer 2027 | Remote | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-caci-external-332894?s=gh-internships-2027) |
-| today | **Caterpillar** | 2027 Summer Intern - Information Technology | Nashville, Tennessee | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000387802?s=gh-internships-2027) |
-| today | **Dairyland Power Cooperative** | Software Engineering Intern | La Crosse, WI | vanshb03 | [apply](https://go.vansh.nyc/1MA) |
-| today | **Signet Jewelers** | AWS Developer Intern | Akron, OH | vanshb03 | [apply](https://go.vansh.nyc/1MD) |
-| today | **Signet Jewelers** | Developer Intern | Akron, OH | vanshb03 | [apply](https://go.vansh.nyc/1ME) |
-| today | **Signet Jewelers** | Information Security Intern | Akron, OH | vanshb03 | [apply](https://go.vansh.nyc/1MF) |
-| today | **Texas Instruments** | Product/Test Engineering Intern | Dallas, TX, United States | zapplyjobs | [apply](https://zapply.jobs/l/d/oracle-texas-instruments-25019774?s=gh-internships-2027) |
-| today | **Visa** | Systems Engineer Intern - Summer 2027, Austin, TX | Austin, TX | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-visa-visa-REF091124W?s=gh-internships-2027) |
+| today | **Guarantee Trust Life Insurance Company** | Application Development Intern | Glenview, Illinois, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b0dc70f621caf01dbd9e595?utm_campaign=1079&utm_source=git) |
+| today | **Mariner Finance** | .NET Developer Intern | Nottingham, Maryland, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dc6a939539c788e6dbdeb?utm_campaign=1079&utm_source=git) |
+| today | **Stand** | Applied Science Software Engineering Intern, Summer 2027 | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dbe114ecd54c2a7eca624?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
