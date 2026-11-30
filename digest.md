@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 05:31 UTC · 1 new listing_
+_Updated 2026-11-30 06:01 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **The Travelers Companies** | Data Science Leadership Development Program (DSLDP) Intern | CT Hartford | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-travelers-external-R-53886?s=gh-internships-2027) |
+Nothing new this run.
 
 ## Watched company portals
 
