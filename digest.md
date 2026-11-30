@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 00:29 UTC · 1 new listing_
+_Updated 2026-11-30 00:31 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Meta** | Research Scientist Intern - PyTorch On-Device - PhD | Menlo Park, CA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1446699654285629) |
+Nothing new this run.
 
 ## Watched company portals
 
