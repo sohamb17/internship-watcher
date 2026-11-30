@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 21:01 UTC · 2 new listings_
+_Updated 2026-11-30 21:31 UTC · 5 new listings_
 
-## New listings (2) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AbbVie** | 2027 Tissue Materials Science Intern | Irvine, CA, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017139457) |
-| — | **National Information Solutions Cooperative** | Intern - Technical Application Analyst (Financials Software, SQL) | Mandan, ND | Company portals | [apply](https://job-boards.greenhouse.io/nisc/jobs/8430969) |
+| today | **Agile5 Technologies, Inc.** | Software Development Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dcb35621caf01dbd9e89b?utm_campaign=1079&utm_source=git) |
+| today | **Lettuce Entertain You Restaurants** | Lettuce Corporate Summer 2027 Internship - Information Technology | Chicago, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dcb022899ca384738a3e4?utm_campaign=1079&utm_source=git) |
+| today | **Thornton Tomasetti** | AI & Computer Vision Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1MI) |
+| today | **Yazaki North America** | Intern, General Engineer, Core ENG | Canton, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dcf52621caf01dbd9ea22?utm_campaign=1079&utm_source=git) |
+| today | **Yazaki North America** | Intern, Software Engineer, EI Software | Canton, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dcf7d621caf01dbd9ea4f?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
