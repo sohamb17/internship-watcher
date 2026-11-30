@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 15:01 UTC · 1 new listing_
+_Updated 2026-11-30 15:31 UTC · 2 new listings_
 
-## New listings (1) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Capital One** | Current PhD - Data Science Internship - Summer 2027 | McLean, VA | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244287?s=gh-internships-2027) |
+| today | **Arch Capital Group** | Security Operations Intern | Greensboro, NC United States of... | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-archgroup-careers-R26_1016?s=gh-internships-2027) |
+| today | **RTX** | Software Development Intern (Summer 2027) | MA-TEWKSBURY-TB3 | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01890492?s=gh-internships-2027) |
 
 ## Watched company portals
 
