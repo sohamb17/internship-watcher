@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 07:31 UTC · 0 new listings_
+_Updated 2026-11-30 08:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Travelers** | Data Science Leadership Development Program Intern<br>Master's/PhD | Hartford, CT / St Paul, MN | SimplifyJobs | [apply](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) |
 
 ## Watched company portals
 

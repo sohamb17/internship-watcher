@@ -498,7 +498,25 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20786,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20787
 },
-"held": [],
+"held": [
+{
+"company": "Travelers",
+"degrees": [
+"Master's",
+"PhD"
+],
+"dk": "travelers|data development leadership science",
+"found": 20787,
+"loc": "Hartford, CT / St Paul, MN",
+"more": null,
+"night": true,
+"posted": 20787,
+"role": "Data Science Leadership Development Program Intern",
+"sk": "37d341cc-fdae-4247-9560-7bcd7e6f2e54",
+"src": "simplify",
+"url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -8363,6 +8381,7 @@
 "transunion|analytics data science": 20787,
 "trata|research scientist": 20787,
 "travelers|analytics bi business insights ldp": 20787,
+"travelers|data development leadership science": 20787,
 "trccompanies|engineer software": 20759,
 "trccompanies|gis": 20787,
 "trccompanies|safety": 20787,
@@ -15383,6 +15402,7 @@
 "1766b9ad-6231-4035-b13d-f0f5bf630fbe": 20780,
 "1795d6df-fcca-45dc-836d-41a82dc36894": 20787,
 "17a13553-3723-4841-bb49-b6cbc0c78591": 20787,
+"182b6b08-02f6-4e5d-9d04-66cff81a01f5": 20787,
 "183e5059-a65a-4031-89cb-16f14f42f6f0": 20787,
 "18803ec8-f589-4545-bb91-2d5378346d55": 20776,
 "189fbcde-4caf-4f27-b97f-81d43dabec99": 20787,
@@ -15811,6 +15831,7 @@
 "3776b303-0849-4822-8f8b-efd9d1b813dc": 20783,
 "379d14c1-45c0-457b-8346-c24ef16b6d2e": 20787,
 "37c49cf0-32b3-401f-a00e-3f878679c268": 20787,
+"37d341cc-fdae-4247-9560-7bcd7e6f2e54": 20787,
 "37fdec6d-3460-4884-9a67-c3563730d3cf": 20787,
 "380d6f38-7127-4d0c-a076-883abe2a4254": 20787,
 "3812edba-598b-4522-8c4e-fa2062c6f911": 20776,
