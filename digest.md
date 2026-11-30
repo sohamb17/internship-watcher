@@ -1,17 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 18:31 UTC · 6 new listings_
+_Updated 2026-11-30 19:01 UTC · 1 new listing_
 
-## New listings (6) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Waymo** | 2027 Summer Intern, PhD, Generative Sensor Simulation | Mountain View, California,... | zapplyjobs | [apply](https://zapply.jobs/l/d/greenhouse-waymo-8414710?s=gh-internships-2027) |
-| today | **Waymo** | 2027 Summer Intern, PhD, Research, Multimodal LLM | Mountain View, CA, USA | zapplyjobs | [apply](https://zapply.jobs/l/d/greenhouse-waymo-8418200?s=gh-internships-2027) |
-| today | **Cisco** | Data Engineer I Intern | Research Triangle Park, NC | vanshb03 | [apply](https://go.vansh.nyc/1Mm) |
-| today | **Garmin** | Embedded Software Engineer Intern, Audio Products | Portland, OR | vanshb03 | [apply](https://go.vansh.nyc/1Mo) |
-| today | **Keysight Technologies** | R&D Software Engineer Intern, AI Developer Tooling | Colorado Springs, CO | vanshb03 | [apply](https://go.vansh.nyc/1Mp) |
-| — | **Gusto** | Software Engineer Internship (Summer 2027) | New York, NY - Hybrid; San Francisco, CA - Hybrid (+1 more) | Company portals | [apply](https://job-boards.greenhouse.io/gusto/jobs/8415853) |
+| today | **ABB** | IS Common Infrastructure Intern- Summer 2027 | USA, NC, Cary | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00047125?s=gh-internships-2027) |
 
 ## Watched company portals
 
