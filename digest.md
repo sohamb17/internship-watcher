@@ -1,12 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 19:01 UTC · 1 new listing_
+_Updated 2026-11-30 19:31 UTC · 6 new listings_
 
-## New listings (1) — newest first
+## New listings (6) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ABB** | IS Common Infrastructure Intern- Summer 2027 | USA, NC, Cary | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00047125?s=gh-internships-2027) |
+| today | **Activision Blizzard** | Site Reliability Engineering Intern | Irvine, CA | vanshb03 | [apply](https://go.vansh.nyc/1My) |
+| today | **Arkbluecross** | Federal Employee Program Developer Intern | Little Rock, AR | vanshb03 | [apply](https://go.vansh.nyc/1Mx) |
+| today | **Blacksmith** | Software Engineering Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0db47439539c788e6db24b?utm_campaign=1079&utm_source=git) |
+| today | **General Motors** | 2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled... | Warren, Michigan, United States... | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621733?s=gh-internships-2027) |
+| today | **Investment Company Institute** | Software Development & CRM Engineering Intern Summer 2027 | Washington, DC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dadc0621caf01dbd9d558?utm_campaign=1079&utm_source=git) |
+| today | **Texas Instruments** | Systems Engineering Intern - Edge AI | Dallas, TX, United States | zapplyjobs | [apply](https://zapply.jobs/l/d/oracle-texas-instruments-25016332?s=gh-internships-2027) |
 
 ## Watched company portals
 
