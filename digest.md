@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 22:02 UTC · 3 new listings_
+_Updated 2026-11-30 22:31 UTC · 2 new listings_
 
-## New listings (3) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship: AI & Computational Science– Virtual Source | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship%3A+AI+%26+Computational+Science%E2%80%93+Virtual+Source%22+00359008) |
-| today | **Honeywell** | Intern Bachelors Software Engineer | Des Moines, IA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Intern+Bachelors+Software+Engineer%22+158336) |
-| today | **MITRE** | Economic Research & Data Analytics Intern | Bedford, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=MITRE+%22Economic+Research+%26+Data+Analytics+Intern%22+R118139) |
+| today | **Cybernetic Labs** | Software Engineer, Intern | San Francisco | Company portals | [apply](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1) |
+| today | **Member Solutions** | Software Engineer - Intern | Remote - USA | zapplyjobs | [apply](https://www.google.com/search?q=Member+Solutions+%22Software+Engineer+-+Intern%22+R55584) |
 
 ## Watched company portals
 
