@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 14:31 UTC · 1 new listing_
+_Updated 2026-11-30 15:01 UTC · 1 new listing_
 
 ## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Capital One** | Current Master's - Data Science Internship - Summer 2027 | McLean, VA | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244285?s=gh-internships-2027) |
+| today | **Capital One** | Current PhD - Data Science Internship - Summer 2027 | McLean, VA | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244287?s=gh-internships-2027) |
 
 ## Watched company portals
 
