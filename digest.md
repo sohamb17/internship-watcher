@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 17:31 UTC · 0 new listings_
+_Updated 2026-11-30 18:01 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Cisco** | Data Engineer I (Intern) - United States | RTP, North Carolina, US | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030131?s=gh-internships-2027) |
+| today | **Nissan** | Research Intern - Summer 2027 - Santa Clara, CA | Santa Clara, California -... | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-alliance-nissanjobs-R00214272?s=gh-internships-2027) |
+| today | **Toyota Research Institute** | Robotics Intern, Mobile Manipulation | Los Altos, CA | Company portals | [apply](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72) |
+| today | **Trimble** | Firmware Engineering Intern | OH, Dayton | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-trimble-trimblecareers-R58163?s=gh-internships-2027) |
 
 ## Watched company portals
 
