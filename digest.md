@@ -1,22 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 16:31 UTC · 11 new listings_
+_Updated 2026-11-30 17:02 UTC · 3 new listings_
 
-## New listings (11) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bank of Montreal** | Regulatory Data Analyst Co-op Intern | Chicago, IL | SimplifyJobs | [apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
-| today | **Bosch** | Creative Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000164346496) |
-| today | **Bosch** | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) |
-| today | **Bosch** | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000164350259) |
-| today | **Conning** | Investment Data Analyst Intern | Hartford, CT | SimplifyJobs | [apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
-| today | **NJM Insurance Group** | IT Workday Technical Intern | Trenton, NJ | vanshb03 | [apply](https://go.vansh.nyc/1Mh) |
-| today | **RTX** | Software Developer Intern | Tewksbury, MA | SimplifyJobs | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492) |
-| today | **S&T Bank** | Analytics Intern - Commercial Banking | United States | SimplifyJobs | [apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
-| today | **S&T Bank** | Analytics Intern - Consumer Banking | United States | SimplifyJobs | [apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
-| 133d ago | **Capital One** | Master's Data Science Internship<br>Master's/MBA | Cambridge, MA / SF / San Jose, CA / Plano, TX / McLean, VA / | SimplifyJobs | [apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1) |
-| — | **SCOR** | Data Science Intern | Charlotte, North Carolina, United States | zshah101 | [apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5393) |
+| today | **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL, US | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-caci-external-335455?s=gh-internships-2027) |
+| today | **Cantor Fitzgerald** | Cantor 2027 US Technology Summer Internship Program – Development | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0d935ec5b0bc482623c797?utm_campaign=1079&utm_source=git) |
+| today | **Sallie Mae** | Analytics Intern | Newark, DE (+1 more) | SimplifyJobs | [apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738) |
 
 ## Watched company portals
 
