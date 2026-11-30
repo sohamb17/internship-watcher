@@ -1,14 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 13:31 UTC · 4 new listings_
+_Updated 2026-11-30 14:01 UTC · 6 new listings_
 
-## New listings (4) — newest first
+## New listings (6) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **BrilliaCore** | Programmer Analyst Intern | Waller County, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0d6baf2899ca38473876de?utm_campaign=1079&utm_source=git) |
 | today | **Live Nation** | Strategy and Analytics Intern | Beverly Hills, CA, USA | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94525?s=gh-internships-2027) |
 | today | **Nucor** | Software Engineer Intern | Rock Hill, SC (+1 more) | SimplifyJobs | [apply](https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors) |
 | today | **Travelers** | Data Science Leadership Development Program Intern<br>Master's/PhD | Hartford, CT / St Paul, MN | SimplifyJobs | [apply](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) |
+| today | **Unlok** | Software Engineering Intern (AI & FinTech) | Chicago, IL, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b0d64344ecd54c2a7ec7e74?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Windpop, LLC** | Software Dev Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0d11b373801517ffcc3c0f?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
