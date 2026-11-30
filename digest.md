@@ -1,16 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 21:31 UTC · 5 new listings_
+_Updated 2026-11-30 22:02 UTC · 3 new listings_
 
-## New listings (5) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Agile5 Technologies, Inc.** | Software Development Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dcb35621caf01dbd9e89b?utm_campaign=1079&utm_source=git) |
-| today | **Lettuce Entertain You Restaurants** | Lettuce Corporate Summer 2027 Internship - Information Technology | Chicago, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dcb022899ca384738a3e4?utm_campaign=1079&utm_source=git) |
-| today | **Thornton Tomasetti** | AI & Computer Vision Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1MI) |
-| today | **Yazaki North America** | Intern, General Engineer, Core ENG | Canton, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dcf52621caf01dbd9ea22?utm_campaign=1079&utm_source=git) |
-| today | **Yazaki North America** | Intern, Software Engineer, EI Software | Canton, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dcf7d621caf01dbd9ea4f?utm_campaign=1079&utm_source=git) |
+| today | **ASML** | Internship: AI & Computational Science– Virtual Source | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship%3A+AI+%26+Computational+Science%E2%80%93+Virtual+Source%22+00359008) |
+| today | **Honeywell** | Intern Bachelors Software Engineer | Des Moines, IA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Intern+Bachelors+Software+Engineer%22+158336) |
+| today | **MITRE** | Economic Research & Data Analytics Intern | Bedford, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=MITRE+%22Economic+Research+%26+Data+Analytics+Intern%22+R118139) |
 
 ## Watched company portals
 
