@@ -480,8 +480,23 @@ _NOT_INTERN = re.compile(
     r"\bfor (current|recent|former|returning)\b[^)]*\binterns?\b", re.I)
 
 
+# PhD-only roles. A title naming PhD but also Master's/MS/graduate
+# ("Master's/PhD", "MS or PhD", "Graduate or PhD") is open to a Master's
+# student and kept; "- PhD", "2027 Start (PhD)", "Doctorate" are dropped.
+EXCLUDE_PHD = os.environ.get("EXCLUDE_PHD", "1") != "0"
+_PHD = re.compile(r"\bph\.?\s?d\b|\bdoctora(te|l)\b", re.I)
+_MASTERS = re.compile(r"\bmaster'?s?\b|\bmasters\b|\bm\.?s\.?(c)?\b(?!\s*office)|"
+                      r"\bgraduate\b|\bgrad\b|\bbachelor|\bundergrad|\bb\.?s\b", re.I)
+
+
+def phd_only(title):
+    return bool(_PHD.search(title)) and not _MASTERS.search(title)
+
+
 def tech(title):
     if _NOT_INTERN.search(title):
+        return False
+    if EXCLUDE_PHD and phd_only(title):
         return False
     if _STRONG_TECH.search(title):
         return True
@@ -839,6 +854,90 @@ def source_zapply(_boards):
         out.append(_row("zapply", _text(c[0]), _text(c[1]), _text(c[2]),
                         links[-1][1], _age_text(c[3]), None))
     return _finish("zapply", len(raw), out, 100)
+
+
+# zapply's own links (zapply.jobs/l/d/<slug>) sit behind a bot check and
+# often land on its home page, but the slug names the real posting:
+# "greenhouse-gusto-8415853", "workday-wexinc-wexinc-R22545". New zapply rows
+# are rewritten to the employer's page before they are sent; one the slug
+# can't resolve gets a search for its company, title and requisition id.
+_ZAPPLY_SLUG = re.compile(r"zapply\.jobs/l/d/([^?#/]+)")
+_UUID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+_ZAPPLY_DIRECT = [
+    (re.compile(r"^greenhouse-(.+)-(\d+)$"),
+     "https://job-boards.greenhouse.io/{0}/jobs/{1}"),
+    (re.compile(rf"^lever-(.+)-({_UUID})$"), "https://jobs.lever.co/{0}/{1}"),
+    (re.compile(rf"^ashby-(.+)-({_UUID})$"), "https://jobs.ashbyhq.com/{0}/{1}"),
+    (re.compile(rf"^rippling-(.+)-({_UUID})$"),
+     "https://ats.rippling.com/{0}/jobs/{1}"),
+    (re.compile(r"^sr-(.+)-(\d+)$"), "https://jobs.smartrecruiters.com/{0}/{1}"),
+]
+_WD_HOSTS = ("wd1", "wd5", "wd3", "wd12", "wd10", "wd501")
+
+
+def _zapply_workday(rest, boards):
+    """'wexinc-wexinc-R22545' -> the posting's myworkdayjobs.com URL, via the
+    tenant's search API. Tenant and site come from boards.json when watched
+    (the slug loses the site's case); otherwise the slug's own spelling is
+    tried on the common hosts."""
+    tenant, _, tail = rest.partition("-")
+    site_guess, _, req = tail.rpartition("-")
+    if not (tenant and req):
+        return None
+    tries = []
+    for spec in ((boards or {}).get("workday") or {}):
+        try:
+            t, host, site = _wd_parse(spec)
+        except ValueError:
+            continue
+        if t == tenant.lower() and \
+                site.lower().replace("_", "-") == site_guess.lower():
+            tries.append((host, site))
+    if not tries and site_guess:
+        tries = [(h, v) for h in _WD_HOSTS
+                 for v in dict.fromkeys([site_guess, site_guess.replace("-", "_")])]
+    for host, site in tries[:8]:
+        api = (f"https://{tenant}.{host}.myworkdayjobs.com"
+               f"/wday/cxs/{tenant}/{site}/jobs")
+        try:
+            d = _wd_post(host, api, {"appliedFacets": {}, "limit": 5,
+                                     "offset": 0, "searchText": req})
+        except Exception:                           # noqa: BLE001
+            continue
+        for j in d.get("jobPostings") or []:
+            path = j.get("externalPath") or ""
+            if path.endswith("_" + req) or req in (j.get("bulletFields") or []):
+                return (f"https://{tenant}.{host}.myworkdayjobs.com"
+                        f"/en-US/{site}{path}")
+    return None
+
+
+def resolve_zapply(r, boards):
+    """Point a zapply row's link at the employer's posting (in place)."""
+    m = _ZAPPLY_SLUG.search(r.get("url") or "")
+    if not m:
+        return r
+    slug = urllib.parse.unquote(m.group(1))
+    url = None
+    for rx, fmt in _ZAPPLY_DIRECT:
+        g = rx.match(slug)
+        if g:
+            url = fmt.format(*g.groups())
+            break
+    if url is None and slug.startswith("workday-"):
+        try:
+            url = _zapply_workday(slug[len("workday-"):], boards)
+        except Exception:                           # noqa: BLE001
+            url = None
+    if url is None:
+        req = slug.rsplit("-", 1)[-1]
+        q = f'{r.get("company") or ""} "{r.get("role") or ""}"'
+        if re.search(r"\d", req) and len(req) <= 20 \
+                and not re.search(_UUID + "$", slug):
+            q += f" {req}"
+        url = "https://www.google.com/search?q=" + urllib.parse.quote_plus(q)
+    r["url"] = r["link"] = url
+    return r
 
 
 _JOBRIGHT_ID = re.compile(r"/jobs/info/([0-9a-f]+)")
@@ -1637,7 +1736,11 @@ def main():
     rows_by_source, failures = {}, []
     for name in active:
         try:
-            rows_by_source[name] = SOURCES[name](boards)
+            rows = SOURCES[name](boards)
+            # Every source, including the curated ones that skip tech().
+            if EXCLUDE_PHD:
+                rows = [r for r in rows if not phd_only(r.get("role") or "")]
+            rows_by_source[name] = rows
         except Exception as e:                       # noqa: BLE001
             print(f"[{name}] FAILED, keeping previous state: "
                   f"{type(e).__name__}: {e}", file=sys.stderr)
@@ -1711,6 +1814,9 @@ def main():
     # Everything not yet pushed: listings held from earlier runs (quiet hours,
     # or a failed push) plus this run's. Held rows older than HELD_MAX_DAYS
     # are dropped so a broken topic can't grow the queue forever.
+    for name, r in added:
+        if name == "zapply":
+            resolve_zapply(r, boards)
     held = [h for h in st.held
             if st.now - (h.get("found") or st.now) <= HELD_MAX_DAYS]
     pending = held + [hold_record(name, r, st.now) for name, r in added]

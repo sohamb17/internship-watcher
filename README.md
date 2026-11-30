@@ -13,7 +13,7 @@ dependencies, runs free on GitHub Actions.
 | `vansh` | [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) — Simplify's `listings.json` schema without `category`, so titles are filtered | none |
 | `speedy` | [speedyapply/2027-SWE-College-Jobs](https://github.com/speedyapply/2027-SWE-College-Jobs) — USA internship section only | none |
 | `zshah` | [zshah101/Automated-List-…-Tech-Internships](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships) `data/jobs.json` — has `is_open`, `category` and `sponsorship`; citizens-only and no-sponsorship roles dropped | none |
-| `zapply` | [zapplyjobs/Internships-2027](https://github.com/zapplyjobs/Internships-2027) | none |
+| `zapply` | [zapplyjobs/Internships-2027](https://github.com/zapplyjobs/Internships-2027) — its `zapply.jobs/l/d/…` links often land on zapply's home page, so new rows are relinked to the employer's posting (Greenhouse, Lever, Ashby, SmartRecruiters, Rippling, Workday); anything else gets a Google search for company + title + requisition id | none |
 | `sndsh` | [sndsh404/summer-2027-internships](https://github.com/sndsh404/summer-2027-internships) — hand-curated; 🔒 / 🛂 / 🇺🇸 rows dropped | none |
 | `jobright` | [jobright-ai/2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — named 2026 but a live rolling list carrying 2027 roles | none |
 | `nointernship` | [nointernship.com/internships](https://www.nointernship.com/internships) — the 25 newest listings from the page's schema.org `ItemList`, joined to each card's location and apply link | none |
@@ -130,6 +130,7 @@ the end of a dated range ("Sept 2026 - May 2027" starts in Fall 2026).
 | `SEASONS` | `Summer 2027,Fall 2027` | Terms to accept; listings that name no term are kept |
 | `MAX_AGE_DAYS` | unset | Drop listings posted more than N days ago |
 | `EXCLUDE_ACADEMIC` | `1` | `0` keeps university employers |
+| `EXCLUDE_PHD` | `1` | Drop PhD-only titles ("- PhD", "2027 Start (PhD)", "Doctorate"); titles that also name Master's/MS/graduate are kept. `0` keeps them |
 | `WD_PAGES` | `10` | Workday pages (×20 jobs) polled per company per run |
 | `WD_QUERY` | `intern` | Workday server-side search term |
 | `SR_MAX` | `600` | Max SmartRecruiters postings paged per company |
