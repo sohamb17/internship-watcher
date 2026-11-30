@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 20:31 UTC · 3 new listings_
+_Updated 2026-11-30 21:01 UTC · 2 new listings_
 
-## New listings (3) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Guarantee Trust Life Insurance Company** | Application Development Intern | Glenview, Illinois, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b0dc70f621caf01dbd9e595?utm_campaign=1079&utm_source=git) |
-| today | **Mariner Finance** | .NET Developer Intern | Nottingham, Maryland, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dc6a939539c788e6dbdeb?utm_campaign=1079&utm_source=git) |
-| today | **Stand** | Applied Science Software Engineering Intern, Summer 2027 | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dbe114ecd54c2a7eca624?utm_campaign=1079&utm_source=git) |
+| today | **AbbVie** | 2027 Tissue Materials Science Intern | Irvine, CA, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017139457) |
+| — | **National Information Solutions Cooperative** | Intern - Technical Application Analyst (Financials Software, SQL) | Mandan, ND | Company portals | [apply](https://job-boards.greenhouse.io/nisc/jobs/8430969) |
 
 ## Watched company portals
 
