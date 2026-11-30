@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 04:01 UTC · 2 new listings_
+_Updated 2026-11-30 04:31 UTC · 0 new listings_
 
-## New listings (2) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 4d ago | **Crowe** | AI Functional Intern | Chicago IL USA | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71008?s=gh-internships-2027) |
-| — | **Sandia National Laboratories** | Undergraduate Cyber Security Initiatives Intern | Albuquerque | nointernship.com | [apply](https://go.vansh.nyc/1M9?s=y) |
+Nothing new this run.
 
 ## Watched company portals
 
