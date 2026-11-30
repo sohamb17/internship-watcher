@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 01:31 UTC · 1 new listing_
+_Updated 2026-11-30 02:02 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Micron Technology** | Intern - Product Development AI | Boise, ID - Main Site (+1 more) | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-micron-external-JR116871?s=gh-internships-2027) |
+Nothing new this run.
 
 ## Watched company portals
 
