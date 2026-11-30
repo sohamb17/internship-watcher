@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 15:31 UTC · 2 new listings_
+_Updated 2026-11-30 16:01 UTC · 3 new listings_
 
-## New listings (2) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Arch Capital Group** | Security Operations Intern | Greensboro, NC United States of... | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-archgroup-careers-R26_1016?s=gh-internships-2027) |
-| today | **RTX** | Software Development Intern (Summer 2027) | MA-TEWKSBURY-TB3 | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01890492?s=gh-internships-2027) |
+| today | **Johns Hopkins Applied Physics Laboratory** | Engineer/Analyst Intern - ISRT and BMC2 Applications | Laurel, MD (+1 more) | SimplifyJobs | [apply](https://careers.jhuapl.edu/jobs/60678?icims=1&lang=en-us) |
+| today | **Rochester Regional Health** | Web Applications Co-op | Rochester, NY / Remote in USA | SimplifyJobs | [apply](https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333) |
+| today | **Visa** | Data Science Intern | DE - Frankfurt, Germany | Company portals | [apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers/job/DE---Frankfurt-Germany/Data-Science-Intern_REF086103W) |
 
 ## Watched company portals
 
