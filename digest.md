@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 17:02 UTC · 3 new listings_
+_Updated 2026-11-30 17:31 UTC · 0 new listings_
 
-## New listings (3) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **CACI** | RF Systems Engineering Intern - Summer 2027 | Sarasota, FL, US | zapplyjobs | [apply](https://zapply.jobs/l/d/workday-caci-external-335455?s=gh-internships-2027) |
-| today | **Cantor Fitzgerald** | Cantor 2027 US Technology Summer Internship Program – Development | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0d935ec5b0bc482623c797?utm_campaign=1079&utm_source=git) |
-| today | **Sallie Mae** | Analytics Intern | Newark, DE (+1 more) | SimplifyJobs | [apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738) |
+Nothing new this run.
 
 ## Watched company portals
 
