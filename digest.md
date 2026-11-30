@@ -1,17 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 23:02 UTC · 6 new listings_
+_Updated 2026-11-30 23:31 UTC · 0 new listings_
 
-## New listings (6) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **NVIDIA** | Hardware Applications Engineering Intern, Physical AI – Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://www.google.com/search?q=NVIDIA+%22Hardware+Applications+Engineering+Intern%2C+Physical+AI+%E2%80%93+Summer+2027%22+JR2029120) |
-| today | **Aerospace Corporation** | 2027 Data Engineer Grad Intern | Colorado Springs, CO | zapplyjobs | [apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Data+Engineer+Grad+Intern%22+R017343) |
-| today | **Jabil** | Product Verification Test Engineering Intern | St. Petersburg/Tampa, FL | zapplyjobs | [apply](https://www.google.com/search?q=Jabil+%22Product+Verification+Test+Engineering+Intern%22+J2473081) |
-| today | **Marketeq Digital Solutions** | Software QA Internship  (U.S.A Only) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0dd99e4ecd54c2a7ecb699?utm_campaign=1079&utm_source=git) |
-| today | **NISC** | Intern - Technical Application Analyst (Financials Software, SQL) | Mandan, ND, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0de45a39539c788e6dd396?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Ambarella Inc** | Software Architecture Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6a9050fb0bd89e205d249947?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
