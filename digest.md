@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 17:01 UTC · 2 new listings_
+_Updated 2026-12-01 17:31 UTC · 4 new listings_
 
-## New listings (2) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Federal Home Loan Bank of Indianapolis** | Analytics Engineer Intern | Indianapolis, IN | vanshb03 | [apply](https://go.vansh.nyc/1NE) |
-| today | **Genworth** | Software Engineering Intern | Raleigh, NC | vanshb03 | [apply](https://go.vansh.nyc/1NF) |
+| today | **Micron Technology** | Intern - ASIC Validation | Minneapolis, MN | zapplyjobs | [apply](https://www.google.com/search?q=Micron+Technology+%22Intern+-+ASIC+Validation%22+JR111823) |
+| today | **RTX** | FPGA/ASIC Engineer Intern (Summer 2027) | IA-CEDAR RAPIDS | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22FPGA%2FASIC+Engineer+Intern+%28Summer+2027%29%22+01892077) |
+| — | **Robinhood** | Financial Analyst Intern (Summer 2027) | New York, NY | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) |
+| — | **Snorkel AI** | Research Internship —  Frontier Benchmarks & Environments | San Francisco, CA (Hybrid) | Company portals | [apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004) |
 
 ## Watched company portals
 
