@@ -1,15 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 11:31 UTC · 7 new listings_
+_Updated 2026-12-01 12:01 UTC · 10 new listings_
 
-## New listings (7) — newest first
+## New listings (10) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Microsoft** | UX Engineer Intern | Redmond, WA | SimplifyJobs | [apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
 | today | **GoFundMe** | Decision Science Intern<br>Master's/PhD | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | today | **iHeartMedia** | Sales Research Insights Intern | NYC | SimplifyJobs | [apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3) |
 | 1d ago | **Certa.ai** | Frontend Engineer - Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b07d4120bb3d71a62318fd5?utm_campaign=1079&utm_source=git) |
 | 1d ago | **RaceTrac** | Software Developer Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
+| 7d ago | **Shield AI** | 2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377 | Seattle, WA, US | zapplyjobs | [apply](https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7) |
+| 18d ago | **PhysicsX** | Data Science Intern<br>Master's/PhD | NYC | SimplifyJobs | [apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101) |
 | — | **Robinhood** | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
 | — | **Robinhood** | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
 | — | **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA (+1 more) | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
