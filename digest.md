@@ -1,13 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 19:01 UTC · 2 new listings_
+_Updated 2026-12-01 19:32 UTC · 8 new listings_
 
-## New listings (2) — newest first
+## New listings (8) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Crane Co.** | Data Analytics Intern, IT Programs | Lynnwood, WA | vanshb03 | [apply](https://go.vansh.nyc/1NJ) |
-| today | **Oceaneering** | Software Engineering Intern | Hanover, MD | vanshb03 | [apply](https://go.vansh.nyc/1NK) |
+| today | **ASML** | Firmware Engineer Intern | San Jose, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/1NN) |
+| today | **Formlabs** | Technology Operations Intern (Summer 2027) | Somerville, MA | zapplyjobs | [apply](https://job-boards.greenhouse.io/formlabs/jobs/8434614) |
+| today | **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290758007) |
+| today | **RaceTrac** | Enterprise Analytics Intern | Atlanta, GA | vanshb03 | [apply](https://go.vansh.nyc/1NO) |
+| today | **Rodriguez Services** | Full-Stack Software Engineer Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1NM) |
+| today | **Trane Technologies** | Business Systems Analyst Internship | La Crosse, Wisconsin | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%22Business+Systems+Analyst+Internship%22+13688) |
+| today | **Zipline** | Embedded Software Engineering Intern (Summer 2027) | South San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f05997e6652edfa94df48?utm_campaign=1079&utm_source=git) |
+| — | **Parsons** | Computer Vision/Robotics Intern | CO, Westminster, R187402 | zapplyjobs | [apply](https://www.google.com/search?q=Parsons+%22Computer+Vision%2FRobotics+Intern%22+R187402) |
 
 ## Watched company portals
 
