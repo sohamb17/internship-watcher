@@ -1,18 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 21:32 UTC · 7 new listings_
+_Updated 2026-12-01 22:01 UTC · 0 new listings_
 
-## New listings (7) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Crane Co.** | Engineering Intern - Part Time-2 | Bolingbrook, Illinois | zapplyjobs | [apply](https://www.google.com/search?q=Crane+Co.+%22Engineering+Intern+-+Part+Time-2%22+JR103016) |
-| today | **Formlabs** | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | zapplyjobs | [apply](https://job-boards.greenhouse.io/formlabs/jobs/8434896) |
-| today | **KeyBank** | 2027 Summer Research & Insights Internship - Cleveland, OH | Brooklyn, OH | zapplyjobs | [apply](https://www.google.com/search?q=KeyBank+%222027+Summer+Research+%26+Insights+Internship+-+Cleveland%2C+OH%22+42822) |
-| today | **RaceTrac** | Data Science Intern | Atlanta, GA | vanshb03 | [apply](https://go.vansh.nyc/1NW) |
-| today | **RaceTrac** | Fuels and Energy Data and AI Intern | Atlanta, GA | vanshb03 | [apply](https://go.vansh.nyc/1NV) |
-| today | **State of Wisconsin Investment Board** | Data Scientist Intern | Madison, WI | vanshb03 | [apply](https://go.vansh.nyc/1NX) |
-| 1d ago | **Netflix** | Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027 | Los Gatos, California | zapplyjobs | [apply](https://www.google.com/search?q=Netflix+%22Machine+Learning%2FAI+Engineer+Intern+%28Master%27s+or+PhD%29%2C+Summer+2027%22+790319819644) |
+Nothing new this run.
 
 ## Watched company portals
 
