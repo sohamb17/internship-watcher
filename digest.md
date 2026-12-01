@@ -1,15 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 15:31 UTC · 4 new listings_
+_Updated 2026-12-01 16:03 UTC · 4 new listings_
 
 ## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Microsoft** | Applied Scientist: Internship Opportunities, Turing | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Applied+Scientist%3A+Internship+Opportunities%2C+Turing%22+200064446) |
-| today | **Bandwidth Inc.** | Data Platform Engineer Intern | Raleigh, NC | vanshb03 | [apply](https://go.vansh.nyc/1Nx) |
-| today | **Curtiss-Wright** | Systems Engineering Intern | ID-Idaho Falls | zapplyjobs | [apply](https://curtisswright.wd1.myworkdayjobs.com/en-US/cw_external_career_site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR13571) |
-| today | **Eversource Energy** | IT Security Intern, Artificial Intelligence | Westwood, MA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/1Ny) |
+| today | **State Street** | Enterprise Risk Management Intern, Centralized Modeling, Analytics and Operations | Boston, MA | vanshb03 | [apply](https://go.vansh.nyc/1NA) |
+| today | **Thrivent** | IT Application Engineer Intern, Investments - Summer 2027 | Minneapolis, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6abb6e148d6cbd13c60f06e1?utm_campaign=1079&utm_source=git) |
+| today | **Wayve** | Intern | Sunnyvale, CA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) |
+| — | **SharkNinja** | Applied AI & Analytics Intern | Needham, MA, United States (+1 more) | Company portals | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) |
 
 ## Watched company portals
 
