@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 08:31 UTC · 8 new listings_
+_Updated 2026-12-01 09:01 UTC · 11 new listings_
 
-## New listings (8) — newest first
+## New listings (11) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Microsoft** | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Software+Engineer%3A+AI%2FML+%26+LLM+Intern+Opportunities+for+University+Students%2C+Redmond%22+200042197) |
+| today | **Microsoft** | Software Engineer: Cloud & Distributed Backend Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Software+Engineer%3A+Cloud+%26+Distributed+Backend+Intern+Opportunities+for+University+Students%2C+Redmond%22+200042196) |
+| today | **Microsoft** | Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students, | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Software+Engineer%3A+Fullstack+Product+%28Web+%2B+Services%29++Intern+Opportunities+for+University+Students%2C%22+200042195) |
+| today | **Microsoft** | UX Engineer: Intern Opportunities for University Students | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22UX+Engineer%3A+Intern+Opportunities+for+University+Students%22+200068432) |
+| today | **Microsoft** | UX Research: Intern Opportunities for University Students | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22UX+Research%3A+Intern+Opportunities+for+University+Students%22+200068431) |
 | today | **GoFundMe** | Decision Science Intern<br>Master's/PhD | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | today | **iHeartMedia** | Sales Research Insights Intern | NYC | SimplifyJobs | [apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3) |
 | 1d ago | **Certa.ai** | Frontend Engineer - Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b07d4120bb3d71a62318fd5?utm_campaign=1079&utm_source=git) |
