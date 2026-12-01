@@ -1,18 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 22:52 UTC · 7 new listings_
+_Updated 2026-12-01 23:01 UTC · 0 new listings_
 
-## New listings (7) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Centene Corporation** | Undergraduate AI Security & Security Architecture Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O8) |
-| today | **Centene Corporation** | Undergraduate Data Analyst Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O9) |
-| today | **Centene Corporation** | Undergraduate Firewall Security Engineer Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O7) |
-| today | **T-Mobile** | Summer 2027 AI Platform Engineering Internship | Atlanta Georgia | zapplyjobs | [apply](https://www.google.com/search?q=T-Mobile+%22Summer+2027+AI+Platform+Engineering+Internship%22+REQ383829) |
-| today | **The Walt Disney Company** | Software Engineering Intern, Summer 2027 Disney Experiences Orlando,  Florida / Glendale,  California Dec. 01, 2026 | Orlando, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f2fdaf9455b0083abf8ca?utm_campaign=1079&utm_source=git) |
-| today | **WG Business Enterprises, LLC** | WordPress Front-End Web Development & Graphic Design Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f299731395938f8c3e407?utm_campaign=1079&utm_source=git) |
-| — | **OpenSesame** | AI Internship - Summer 2027 | Remote | Company portals | [apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) |
+Nothing new this run.
 
 ## Watched company portals
 
