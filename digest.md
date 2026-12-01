@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 18:02 UTC · 2 new listings_
+_Updated 2026-12-01 18:32 UTC · 5 new listings_
 
-## New listings (2) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **KLA** | Research Scientist Intern | Milpitas, CA | zapplyjobs | [apply](https://www.google.com/search?q=KLA+%22Research+Scientist+Intern%22+2643516) |
-| today | **Marvell** | Reliability Intern, BS - Summer 2027 | Santa Clara, CA | zapplyjobs | [apply](https://www.google.com/search?q=Marvell+%22Reliability+Intern%2C+BS+-+Summer+2027%22+2604001) |
+| today | **CIBC** | 2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston | Boston, MA | zapplyjobs | [apply](https://www.google.com/search?q=CIBC+%222027+Summer+Intern++Private+Wealth+Management++Multi-Manager+Investment+Platform+%28MMIP%29++Boston%22+2620143) |
+| today | **Tokio Marine North America Services** | Information Technology Internship- Summer, Full-Time / Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0ef2687e6652edfa94d239?utm_campaign=1079&utm_source=git) |
+| today | **WG Business Enterprises, LLC** | Front-End Web Development & Graphic Design Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0eea43b92357529f91edda?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Enact Mortgage Insurance** | Software Engineering Intern | Raleigh, NC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0ef91cbfbd3c7230fb4f7f?utm_campaign=1079&utm_source=git) |
+| 1d ago | **First Insurance Company of Hawaii** | Information Technology Internship- Summer, Full-Time / Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0ef4179494bbeafd9aed57?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
