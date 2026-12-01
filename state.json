@@ -498,159 +498,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20788,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20788
 },
-"held": [
-{
-"company": "iHeartMedia",
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"dk": "iheartmedia|insights research sales",
-"found": 20788,
-"loc": "NYC",
-"more": null,
-"night": true,
-"posted": 20788,
-"role": "Sales Research Insights Intern",
-"sk": "78a35ded-3ce4-4799-b09c-79fef31c42f9",
-"src": "simplify",
-"url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3"
-},
-{
-"company": "GoFundMe",
-"degrees": [
-"Master's",
-"PhD"
-],
-"dk": "gofundme|decision science",
-"found": 20788,
-"loc": "SF",
-"more": null,
-"night": true,
-"posted": 20788,
-"role": "Decision Science Intern",
-"sk": "26e14830-f390-43cd-894d-74a7084619f0",
-"src": "simplify",
-"url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488"
-},
-{
-"company": "Certa.ai",
-"degrees": [],
-"dk": "certaai|engineer frontend",
-"found": 20788,
-"loc": "United States",
-"more": null,
-"night": true,
-"posted": 20787,
-"role": "Frontend Engineer - Internship",
-"sk": "jobright:6b07d4120bb3d71a62318fd5",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b07d4120bb3d71a62318fd5?utm_campaign=1079&utm_source=git"
-},
-{
-"company": "RaceTrac",
-"degrees": [
-"Bachelor's"
-],
-"dk": "racetrac|developer software",
-"found": 20788,
-"loc": "Atlanta, GA",
-"more": null,
-"night": true,
-"posted": 20787,
-"role": "Software Developer Intern",
-"sk": "003e50e1-99c5-4dd0-abb1-52f05c2f640a",
-"src": "simplify",
-"url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044"
-},
-{
-"company": "Robinhood",
-"degrees": [],
-"dk": "robinhood|corporate systems",
-"found": 20788,
-"loc": "Menlo Park, CA",
-"more": null,
-"night": true,
-"posted": null,
-"role": "Corporate Systems Intern (Summer 2027)",
-"sk": "greenhouse:robinhood:8383411",
-"src": "ats",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411"
-},
-{
-"company": "Robinhood",
-"degrees": [],
-"dk": "robinhood|enterprise security",
-"found": 20788,
-"loc": "Menlo Park, CA",
-"more": null,
-"night": true,
-"posted": null,
-"role": "Enterprise Security Intern (Summer 2027)",
-"sk": "greenhouse:robinhood:8383312",
-"src": "ats",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
-},
-{
-"company": "Robinhood",
-"degrees": [],
-"dk": "robinhood|engineering ios software",
-"found": 20788,
-"loc": "Menlo Park, CA",
-"more": 1,
-"night": true,
-"posted": null,
-"role": "Software Engineering Intern, iOS (Summer 2027)",
-"sk": "greenhouse:robinhood:8417735",
-"src": "ats",
-"url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
-},
-{
-"company": "PhysicsX",
-"degrees": [
-"Master's",
-"PhD"
-],
-"dk": "physicsx|data science",
-"found": 20788,
-"loc": "NYC",
-"more": null,
-"night": true,
-"posted": 20770,
-"role": "Data Science Intern",
-"sk": "0d0fdb69-72bc-4bfc-bbc6-450f5d8ce54f",
-"src": "simplify",
-"url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101"
-},
-{
-"company": "Shield AI",
-"degrees": [],
-"dk": "shieldai|6377 6460 6466 engineering june",
-"found": 20788,
-"loc": "Seattle, WA, US",
-"more": null,
-"night": true,
-"posted": 20781,
-"role": "2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377",
-"sk": "https://zapply.jobs/l/d/ashby-shield-87aa1797-09c6-4d1b-84ec-f07e3eb959d7",
-"src": "zapply",
-"url": "https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7"
-},
-{
-"company": "Daycos",
-"degrees": [],
-"dk": "daycos|engineer software",
-"found": 20788,
-"loc": "Norfolk, NE",
-"more": 1,
-"night": true,
-"posted": 20788,
-"role": "Software Engineer Intern",
-"sk": "8d5cd9b7-9ae8-4461-836a-5ce3ca456fbc",
-"src": "simplify",
-"url": "https://daycos.bamboohr.com/careers/32/"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -1407,7 +1255,7 @@
 "asml|engineer in mod software test": 20788,
 "asml|engineer in platform software test": 20788,
 "asml|engineer mechanical": 20759,
-"asml|engineer mechatronics": 20787,
+"asml|engineer mechatronics": 20788,
 "asml|engineer optical": 20787,
 "asml|engineer software": 20788,
 "asml|engineering mechanical research": 20759,
@@ -24162,6 +24010,7 @@
 "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358112": 20780,
 "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358146": 20775,
 "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358223": 20774,
+"https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358240": 20788,
 "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358248": 20782,
 "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358468": 20782,
 "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358475": 20788,
