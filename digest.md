@@ -1,8 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 22:01 UTC · 0 new listings_
+_Updated 2026-12-01 22:33 UTC · 6 new listings_
 
-Nothing new this run.
+## New listings (6) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Centene Corporation** | Undergraduate Security Engineering Intern, AI & Automation | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O4) |
+| today | **Centene Corporation** | Undergraduate Software Engineer Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O3) |
+| today | **Clarios** | Engineering Intern - Red Oak, IA (Summer 2027) | IA | zapplyjobs | [apply](https://www.google.com/search?q=Clarios+%22Engineering+Intern+-+Red+Oak%2C+IA+%28Summer+2027%29%22+WD51516) |
+| today | **Motorola Solutions** | SOC Analyst Intern (2027 Internship Program) | San Antonio, TX | zapplyjobs | [apply](https://www.google.com/search?q=Motorola+Solutions+%22SOC+Analyst+Intern+%282027+Internship+Program%29%22+R70855) |
+| today | **Northrop Grumman** | 2027 Engineering Intern - Radford VA | United States-Virginia-Radford | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Engineering+Intern+-+Radford+VA%22+R10262600) |
+| today | **Proofpoint** | Software Engineer Intern | Pittsburgh, PA | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22Software+Engineer+Intern%22+R15069) |
 
 ## Watched company portals
 
