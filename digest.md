@@ -1,16 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 02:31 UTC · 5 new listings_
+_Updated 2026-12-01 02:38 UTC · 1 new listing_
 
-## New listings (5) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Blue Cross and Blue Shield of Kansas** | Cyber Security Intern | Topeka, KS | vanshb03 | [apply](https://go.vansh.nyc/1Ne) |
-| today | **Blue Cross and Blue Shield of Kansas** | Cyber Security/IAM Intern | Topeka, KS | vanshb03 | [apply](https://go.vansh.nyc/1Nd) |
-| today | **Uber Freight** | Software Engineer Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/1Nb) |
-| 1d ago | **Idaho National Laboratory** | Digital Twin Development Intern | Idaho Falls, ID | vanshb03 | [apply](https://go.vansh.nyc/1Nf) |
-| 5d ago | **General Atomics** | Intern -  Aerospace Systems Engineering | Huntsville, Alabama | zapplyjobs | [apply](https://www.google.com/search?q=General+Atomics+%22Intern+-++Aerospace+Systems+Engineering%22+5238053) |
+| today | **Fortive** | Service Engineer Intern | Everett, WA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Fortive+%22Service+Engineer+Intern%22+11064) |
 
 ## Watched company portals
 
