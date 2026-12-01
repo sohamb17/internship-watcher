@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 03:31 UTC · 2 new listings_
+_Updated 2026-12-01 04:01 UTC · 1 new listing_
 
-## New listings (2) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ByteDance** | Software Engineer Intern, CIS | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/1Nj) |
-| 1d ago | **Tektronix** | Software Platform Engineering Intern (Summer 2027) | Beaverton, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0e1c4ff91499900ee5c5a5?utm_campaign=1079&utm_source=git) |
+| today | **Meta** | Research Scientist Intern - Multimodal Agentic Post-Training | Menlo Park, CA / NYC | SimplifyJobs | [apply](https://www.metacareers.com/jobs/4748097332169551) |
 
 ## Watched company portals
 
