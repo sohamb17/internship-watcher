@@ -1,15 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 16:03 UTC · 4 new listings_
+_Updated 2026-12-01 16:32 UTC · 5 new listings_
 
-## New listings (4) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **State Street** | Enterprise Risk Management Intern, Centralized Modeling, Analytics and Operations | Boston, MA | vanshb03 | [apply](https://go.vansh.nyc/1NA) |
-| today | **Thrivent** | IT Application Engineer Intern, Investments - Summer 2027 | Minneapolis, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6abb6e148d6cbd13c60f06e1?utm_campaign=1079&utm_source=git) |
-| today | **Wayve** | Intern | Sunnyvale, CA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true) |
-| — | **SharkNinja** | Applied AI & Analytics Intern | Needham, MA, United States (+1 more) | Company portals | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) |
+| today | **BlackRock** | CUNY Sophomore Intern - Technology - Data Analytics & Modeling | NYC | SimplifyJobs | [apply](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344) |
+| today | **QTS** | Software Engineering & DevOps Intern | Ashburn, VA | SimplifyJobs | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) |
+| today | **Thornton Tomasetti** | Bridge Engineer Intern | New York, NY, USA | zapplyjobs | [apply](https://www.google.com/search?q=Thornton+Tomasetti+%22Bridge+Engineer+Intern%22+R7468) |
+| today | **Tokio Marine North America Services** | Information Technology Intern | Bala Cynwyd, PA (+1 more) | SimplifyJobs | [apply](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209) |
+| today | **Verizon Communications** | Marketing Technology Engineering Intern | Basking Ridge, Bernards, NJ | SimplifyJobs | [apply](https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284) |
 
 ## Watched company portals
 
