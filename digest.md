@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 20:32 UTC · 3 new listings_
+_Updated 2026-12-01 21:02 UTC · 2 new listings_
 
-## New listings (3) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Globus Medical** | Project Engineer Co-Op | Audubon, PA | zapplyjobs | [apply](https://www.google.com/search?q=Globus+Medical+%22Project+Engineer+Co-Op%22+JR108098) |
-| today | **Moloco** | Software Engineer Intern | Menlo Park, CA / Seattle, WA | vanshb03 | [apply](https://go.vansh.nyc/1NT) |
-| today | **Texas Instruments** | Machine Learning Research Engineering Intern - Kilby Labs | Dallas, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Texas+Instruments+%22Machine+Learning+Research+Engineering+Intern+-+Kilby+Labs%22+25020328) |
+| today | **Intuitive Surgical** | Product Analytics & Data Science Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000164650119) |
+| today | **The Hartford** | Intern, Model & AI Risk Management | Hartford, CT | zapplyjobs | [apply](https://www.google.com/search?q=The+Hartford+%22Intern%2C+Model+%26+AI+Risk+Management%22+R2627969) |
 
 ## Watched company portals
 
