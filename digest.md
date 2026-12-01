@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 07:31 UTC · 0 new listings_
+_Updated 2026-12-01 08:01 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **GoFundMe** | Decision Science Intern<br>Master's/PhD | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
+| today | **iHeartMedia** | Sales Research Insights Intern | NYC | SimplifyJobs | [apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3) |
+| 1d ago | **Certa.ai** | Frontend Engineer - Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b07d4120bb3d71a62318fd5?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
