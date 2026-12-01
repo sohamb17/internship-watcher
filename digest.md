@@ -1,8 +1,23 @@
 # Internship watcher — latest
 
-_Updated 2026-11-30 23:31 UTC · 0 new listings_
+_Updated 2026-12-01 00:01 UTC · 12 new listings_
 
-Nothing new this run.
+## New listings (12) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Amazon** | Software Developer Engineer Intern | San Jose, CA / San José Province, San José, Costa Rica | SimplifyJobs | [apply](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) |
+| today | **BCM One** | AI Automation Intern | Grand Rapids, MI / Alpharetta, GA / Blue Bell, PA / Herndon, | SimplifyJobs | [apply](https://bcmone.bamboohr.com/careers/628/) |
+| today | **Emergent Holdings** | Patient Experience Intern | Detroit, MI | SimplifyJobs | [apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
+| today | **Keysight Technologies** | Applied AI Intern - RAG & Agents | Santa Rosa, CA (+1 more) | SimplifyJobs | [apply](https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us) |
+| today | **Keysight Technologies** | Signal Monitoring & Signal Intelligence Intern | Santa Rosa, CA | SimplifyJobs | [apply](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) |
+| today | **Paccar** | Advanced Controls Automated Vehicle Diagnostics Intern 1 | Mount Vernon, WA | SimplifyJobs | [apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors) |
+| today | **Ralliant** | Software Platform Engineer Intern | Beaverton, OR (+1 more) | SimplifyJobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) |
+| today | **Staples** | Supply Chain Data & AI Intern<br>Master's | Framingham, MA | SimplifyJobs | [apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704) |
+| 1d ago | **CIBC** | Software Engineer Intern | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135) |
+| 1d ago | **Nightwing Intelligence Solutions** | Cyber Engineer Intern | Sterling, VA | SimplifyJobs | [apply](https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294) |
+| 1d ago | **RaceTrac** | Payment Analytics Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) |
+| 55d ago | **Associated Bank** | Business Data Reporting Analyst Intern | Milwaukee, WI | SimplifyJobs | [apply](https://associatedbank.wd1.myworkdayjobs.com/en-US/external_careers/job/Milwaukee-111-Kilbourn/XMLNAME-2027-Corporate-Intern---Business-Data-Reporting-Analyst_JR106570) |
 
 ## Watched company portals
 
