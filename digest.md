@@ -1,23 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 00:31 UTC · 12 new listings_
+_Updated 2026-12-01 01:01 UTC · 6 new listings_
 
-## New listings (12) — newest first
+## New listings (6) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **PatientPoint** | Data Governance Engineer Intern | Cincinnati, OH | SimplifyJobs | [apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
-| today | **Solidigm** | AI Software Engineer Intern | San Jose, CA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/solidigm/744000164417609) |
-| today | **SPLC** | Development Intern - Systems & Data Integrity | Atlanta, GA / Montgomery, AL | SimplifyJobs | [apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) |
-| 1d ago | **Arkansas Blue Cross** | Health Economics Intern | Arkansas | SimplifyJobs | [apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Northwest-Arkansas-Corporate-Building/Health-Economics-Intern_R0013898) |
-| 1d ago | **Coco Robotics** | ML Engineer Intern | LA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a/application?embed=true) |
-| 1d ago | **Intermountain Healthcare** | Summer Data Analyst Intern<br>Master's | Murray, UT | SimplifyJobs | [apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445) |
-| 1d ago | **Jonas Software** | Software Engineer Intern | Remote in USA | SimplifyJobs | [apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584) |
-| 1d ago | **KLA** | Engineering AI Analytics for Robotics Intern | Milpitas, CA | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) |
-| 1d ago | **Signet Jewelers** | Business Analyst Intern | Akron, OH | SimplifyJobs | [apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702) |
-| 1d ago | **Stand Insurance** | Applied Science Software Engineer Intern | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true) |
-| 1d ago | **The Aerospace Corporation** | Data Engineer Intern<br>Master's | Colorado Springs, CO | SimplifyJobs | [apply](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) |
-| 74d ago | **Thrivent** | Associate Software Engineer Intern | Minnesota | SimplifyJobs | [apply](https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334) |
+| today | **KLA** | Software Quality Engineering Intern | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2) |
+| today | **MarshBerry** | Data Analyst Intern | Beachwood, OH | SimplifyJobs | [apply](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) |
+| 1d ago | **Bank of Montreal** | Global Markets Technical Analyst Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1N1) |
+| 5d ago | **Zynga** | Ad Research & Measurement Intern | San Mateo, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004) |
+| 5d ago | **Zynga** | Yield Analyst Intern | San Mateo, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255459004) |
+| 6d ago | **Commence** | Health Data Analyst Intern | Remote in USA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690996) |
 
 ## Watched company portals
 
