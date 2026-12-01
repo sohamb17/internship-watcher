@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 20:01 UTC · 4 new listings_
+_Updated 2026-12-01 20:32 UTC · 3 new listings_
 
-## New listings (4) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Microsoft** | Research Intern - Mind Gliders | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Mind+Gliders%22+200069365) |
-| today | **Moloco** | Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United... | zapplyjobs | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
-| today | **Moloco** | Software Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United... | zapplyjobs | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
-| — | **Anduril** | 2027 Optical Engineer Intern | Boulder, Colorado, United States; Waltham, Massachusetts, Un | Company portals | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
+| today | **Globus Medical** | Project Engineer Co-Op | Audubon, PA | zapplyjobs | [apply](https://www.google.com/search?q=Globus+Medical+%22Project+Engineer+Co-Op%22+JR108098) |
+| today | **Moloco** | Software Engineer Intern | Menlo Park, CA / Seattle, WA | vanshb03 | [apply](https://go.vansh.nyc/1NT) |
+| today | **Texas Instruments** | Machine Learning Research Engineering Intern - Kilby Labs | Dallas, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Texas+Instruments+%22Machine+Learning+Research+Engineering+Intern+-+Kilby+Labs%22+25020328) |
 
 ## Watched company portals
 
