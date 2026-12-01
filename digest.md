@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 02:38 UTC · 1 new listing_
+_Updated 2026-12-01 03:01 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Fortive** | Service Engineer Intern | Everett, WA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Fortive+%22Service+Engineer+Intern%22+11064) |
+Nothing new this run.
 
 ## Watched company portals
 
