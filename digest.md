@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 12:01 UTC · 10 new listings_
+_Updated 2026-12-01 12:31 UTC · 10 new listings_
 
 ## New listings (10) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Microsoft** | UX Engineer Intern | Redmond, WA | SimplifyJobs | [apply](https://apply.careers.microsoft.com/careers/job/1970393557078228) |
+| today | **Daycos** | Software Engineer Intern | Norfolk, NE (+1 more) | SimplifyJobs | [apply](https://daycos.bamboohr.com/careers/32/) |
 | today | **GoFundMe** | Decision Science Intern<br>Master's/PhD | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | today | **iHeartMedia** | Sales Research Insights Intern | NYC | SimplifyJobs | [apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3) |
 | 1d ago | **Certa.ai** | Frontend Engineer - Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b07d4120bb3d71a62318fd5?utm_campaign=1079&utm_source=git) |
