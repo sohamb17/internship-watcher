@@ -1,23 +1,23 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 00:01 UTC · 12 new listings_
+_Updated 2026-12-01 00:31 UTC · 12 new listings_
 
 ## New listings (12) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Amazon** | Software Developer Engineer Intern | San Jose, CA / San José Province, San José, Costa Rica | SimplifyJobs | [apply](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) |
-| today | **BCM One** | AI Automation Intern | Grand Rapids, MI / Alpharetta, GA / Blue Bell, PA / Herndon, | SimplifyJobs | [apply](https://bcmone.bamboohr.com/careers/628/) |
-| today | **Emergent Holdings** | Patient Experience Intern | Detroit, MI | SimplifyJobs | [apply](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065) |
-| today | **Keysight Technologies** | Applied AI Intern - RAG & Agents | Santa Rosa, CA (+1 more) | SimplifyJobs | [apply](https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us) |
-| today | **Keysight Technologies** | Signal Monitoring & Signal Intelligence Intern | Santa Rosa, CA | SimplifyJobs | [apply](https://jobs.keysight.com/jobs/59379?icims=1&lang=en-us) |
-| today | **Paccar** | Advanced Controls Automated Vehicle Diagnostics Intern 1 | Mount Vernon, WA | SimplifyJobs | [apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/?ats=successfactors) |
-| today | **Ralliant** | Software Platform Engineer Intern | Beaverton, OR (+1 more) | SimplifyJobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) |
-| today | **Staples** | Supply Chain Data & AI Intern<br>Master's | Framingham, MA | SimplifyJobs | [apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704) |
-| 1d ago | **CIBC** | Software Engineer Intern | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135) |
-| 1d ago | **Nightwing Intelligence Solutions** | Cyber Engineer Intern | Sterling, VA | SimplifyJobs | [apply](https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294) |
-| 1d ago | **RaceTrac** | Payment Analytics Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) |
-| 55d ago | **Associated Bank** | Business Data Reporting Analyst Intern | Milwaukee, WI | SimplifyJobs | [apply](https://associatedbank.wd1.myworkdayjobs.com/en-US/external_careers/job/Milwaukee-111-Kilbourn/XMLNAME-2027-Corporate-Intern---Business-Data-Reporting-Analyst_JR106570) |
+| today | **PatientPoint** | Data Governance Engineer Intern | Cincinnati, OH | SimplifyJobs | [apply](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) |
+| today | **Solidigm** | AI Software Engineer Intern | San Jose, CA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/solidigm/744000164417609) |
+| today | **SPLC** | Development Intern - Systems & Data Integrity | Atlanta, GA / Montgomery, AL | SimplifyJobs | [apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) |
+| 1d ago | **Arkansas Blue Cross** | Health Economics Intern | Arkansas | SimplifyJobs | [apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Northwest-Arkansas-Corporate-Building/Health-Economics-Intern_R0013898) |
+| 1d ago | **Coco Robotics** | ML Engineer Intern | LA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a/application?embed=true) |
+| 1d ago | **Intermountain Healthcare** | Summer Data Analyst Intern<br>Master's | Murray, UT | SimplifyJobs | [apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445) |
+| 1d ago | **Jonas Software** | Software Engineer Intern | Remote in USA | SimplifyJobs | [apply](https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584) |
+| 1d ago | **KLA** | Engineering AI Analytics for Robotics Intern | Milpitas, CA | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) |
+| 1d ago | **Signet Jewelers** | Business Analyst Intern | Akron, OH | SimplifyJobs | [apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702) |
+| 1d ago | **Stand Insurance** | Applied Science Software Engineer Intern | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true) |
+| 1d ago | **The Aerospace Corporation** | Data Engineer Intern<br>Master's | Colorado Springs, CO | SimplifyJobs | [apply](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) |
+| 74d ago | **Thrivent** | Associate Software Engineer Intern | Minnesota | SimplifyJobs | [apply](https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334) |
 
 ## Watched company portals
 
