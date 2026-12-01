@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 14:31 UTC · 1 new listing_
+_Updated 2026-12-01 15:03 UTC · 2 new listings_
 
-## New listings (1) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **State Street** | State Street Enterprise Risk Management - Centralized Modeling, Analytics and Operations -... | Boston, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=State+Street+%22State+Street+Enterprise+Risk+Management+-+Centralized+Modeling%2C+Analytics+and+Operations+-...%22+801735) |
+| today | **Amentum** | DOD SkillBridge Intern - Software Engineering | TX-Houston | zapplyjobs | [apply](https://www.google.com/search?q=Amentum+%22DOD+SkillBridge+Intern+-+Software+Engineering%22+R0176161) |
+| today | **CVS Health** | Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate) | IL - Northbrook | zapplyjobs | [apply](https://www.google.com/search?q=CVS+Health+%22Analytics+Consulting+Services+Corporate+Internship+%E2%80%93+Summer+2027+%28Undergraduate%29%22+R1110959) |
 
 ## Watched company portals
 
