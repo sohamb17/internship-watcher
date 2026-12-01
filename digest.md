@@ -1,19 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 19:32 UTC · 8 new listings_
+_Updated 2026-12-01 20:01 UTC · 4 new listings_
 
-## New listings (8) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Firmware Engineer Intern | San Jose, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/1NN) |
-| today | **Formlabs** | Technology Operations Intern (Summer 2027) | Somerville, MA | zapplyjobs | [apply](https://job-boards.greenhouse.io/formlabs/jobs/8434614) |
-| today | **Lucid Motors** | Intern, IT Infrastructure, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290758007) |
-| today | **RaceTrac** | Enterprise Analytics Intern | Atlanta, GA | vanshb03 | [apply](https://go.vansh.nyc/1NO) |
-| today | **Rodriguez Services** | Full-Stack Software Engineer Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1NM) |
-| today | **Trane Technologies** | Business Systems Analyst Internship | La Crosse, Wisconsin | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%22Business+Systems+Analyst+Internship%22+13688) |
-| today | **Zipline** | Embedded Software Engineering Intern (Summer 2027) | South San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f05997e6652edfa94df48?utm_campaign=1079&utm_source=git) |
-| — | **Parsons** | Computer Vision/Robotics Intern | CO, Westminster, R187402 | zapplyjobs | [apply](https://www.google.com/search?q=Parsons+%22Computer+Vision%2FRobotics+Intern%22+R187402) |
+| today | **Microsoft** | Research Intern - Mind Gliders | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Mind+Gliders%22+200069365) |
+| today | **Moloco** | Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United... | zapplyjobs | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
+| today | **Moloco** | Software Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United... | zapplyjobs | [apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
+| — | **Anduril** | 2027 Optical Engineer Intern | Boulder, Colorado, United States; Waltham, Massachusetts, Un | Company portals | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
 
 ## Watched company portals
 
