@@ -1,17 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 01:01 UTC · 6 new listings_
+_Updated 2026-12-01 01:31 UTC · 1 new listing_
 
-## New listings (6) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **KLA** | Software Quality Engineering Intern | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2) |
-| today | **MarshBerry** | Data Analyst Intern | Beachwood, OH | SimplifyJobs | [apply](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) |
-| 1d ago | **Bank of Montreal** | Global Markets Technical Analyst Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1N1) |
-| 5d ago | **Zynga** | Ad Research & Measurement Intern | San Mateo, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004) |
-| 5d ago | **Zynga** | Yield Analyst Intern | San Mateo, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255459004) |
-| 6d ago | **Commence** | Health Data Analyst Intern | Remote in USA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690996) |
+| — | **Snorkel AI** | Research Internship — Open Benchmarks Red Team | San Francisco, CA (Hybrid) | Company portals | [apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004) |
 
 ## Watched company portals
 
