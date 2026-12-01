@@ -1,16 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 18:32 UTC · 5 new listings_
+_Updated 2026-12-01 19:01 UTC · 2 new listings_
 
-## New listings (5) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CIBC** | 2027 Summer Intern  Private Wealth Management  Multi-Manager Investment Platform (MMIP)  Boston | Boston, MA | zapplyjobs | [apply](https://www.google.com/search?q=CIBC+%222027+Summer+Intern++Private+Wealth+Management++Multi-Manager+Investment+Platform+%28MMIP%29++Boston%22+2620143) |
-| today | **Tokio Marine North America Services** | Information Technology Internship- Summer, Full-Time / Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0ef2687e6652edfa94d239?utm_campaign=1079&utm_source=git) |
-| today | **WG Business Enterprises, LLC** | Front-End Web Development & Graphic Design Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0eea43b92357529f91edda?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Enact Mortgage Insurance** | Software Engineering Intern | Raleigh, NC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0ef91cbfbd3c7230fb4f7f?utm_campaign=1079&utm_source=git) |
-| 1d ago | **First Insurance Company of Hawaii** | Information Technology Internship- Summer, Full-Time / Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0ef4179494bbeafd9aed57?utm_campaign=1079&utm_source=git) |
+| today | **Crane Co.** | Data Analytics Intern, IT Programs | Lynnwood, WA | vanshb03 | [apply](https://go.vansh.nyc/1NJ) |
+| today | **Oceaneering** | Software Engineering Intern | Hanover, MD | vanshb03 | [apply](https://go.vansh.nyc/1NK) |
 
 ## Watched company portals
 
