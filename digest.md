@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 05:01 UTC · 0 new listings_
+_Updated 2026-12-01 05:31 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **RaceTrac** | Software Development Intern | Atlanta, GA | vanshb03 | [apply](https://go.vansh.nyc/1Nl) |
 
 ## Watched company portals
 
