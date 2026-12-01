@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 15:03 UTC · 2 new listings_
+_Updated 2026-12-01 15:31 UTC · 4 new listings_
 
-## New listings (2) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Amentum** | DOD SkillBridge Intern - Software Engineering | TX-Houston | zapplyjobs | [apply](https://www.google.com/search?q=Amentum+%22DOD+SkillBridge+Intern+-+Software+Engineering%22+R0176161) |
-| today | **CVS Health** | Analytics Consulting Services Corporate Internship – Summer 2027 (Undergraduate) | IL - Northbrook | zapplyjobs | [apply](https://www.google.com/search?q=CVS+Health+%22Analytics+Consulting+Services+Corporate+Internship+%E2%80%93+Summer+2027+%28Undergraduate%29%22+R1110959) |
+| today | **Microsoft** | Applied Scientist: Internship Opportunities, Turing | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Applied+Scientist%3A+Internship+Opportunities%2C+Turing%22+200064446) |
+| today | **Bandwidth Inc.** | Data Platform Engineer Intern | Raleigh, NC | vanshb03 | [apply](https://go.vansh.nyc/1Nx) |
+| today | **Curtiss-Wright** | Systems Engineering Intern | ID-Idaho Falls | zapplyjobs | [apply](https://curtisswright.wd1.myworkdayjobs.com/en-US/cw_external_career_site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR13571) |
+| today | **Eversource Energy** | IT Security Intern, Artificial Intelligence | Westwood, MA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/1Ny) |
 
 ## Watched company portals
 
