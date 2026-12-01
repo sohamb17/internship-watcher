@@ -1,12 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 04:01 UTC · 1 new listing_
+_Updated 2026-12-01 04:31 UTC · 6 new listings_
 
-## New listings (1) — newest first
+## New listings (6) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Meta** | Research Scientist Intern - Multimodal Agentic Post-Training | Menlo Park, CA / NYC | SimplifyJobs | [apply](https://www.metacareers.com/jobs/4748097332169551) |
+| today | **NREL** | Undergraduate / Graduate (Spring / Summer) Intern - Cyber Security Research – 5G | Golden, CO | zapplyjobs | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555) |
+| 1d ago | **Legalyti** | AI & Software Engineering Intern | Pleasanton, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0d46c04ecd54c2a7ec7a70?utm_campaign=1079&utm_source=git) |
+| — | **ASML** | AI & Computational Science Intern | San Diego | nointernship.com | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008) |
+| — | **Paccar** | Electrical Validation Engineering Intern | Mount Vernon | nointernship.com | [apply](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Electrical-Validation-Engineer-WA-98273-9671/1461904033/) |
+| — | **Shield AI** | Component Engineer Co-op | Seattle | nointernship.com | [apply](https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application?embed=true) |
+| — | **Voya Financial** | Summer Student Intern - Risk Analytics and Reporting | Atlanta | nointernship.com | [apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Risk-Analytics-and-Reporting_JR0033364) |
 
 ## Watched company portals
 
