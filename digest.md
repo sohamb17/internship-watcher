@@ -1,17 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 22:33 UTC · 6 new listings_
+_Updated 2026-12-01 22:52 UTC · 7 new listings_
 
-## New listings (6) — newest first
+## New listings (7) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Centene Corporation** | Undergraduate Security Engineering Intern, AI & Automation | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O4) |
-| today | **Centene Corporation** | Undergraduate Software Engineer Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O3) |
-| today | **Clarios** | Engineering Intern - Red Oak, IA (Summer 2027) | IA | zapplyjobs | [apply](https://www.google.com/search?q=Clarios+%22Engineering+Intern+-+Red+Oak%2C+IA+%28Summer+2027%29%22+WD51516) |
-| today | **Motorola Solutions** | SOC Analyst Intern (2027 Internship Program) | San Antonio, TX | zapplyjobs | [apply](https://www.google.com/search?q=Motorola+Solutions+%22SOC+Analyst+Intern+%282027+Internship+Program%29%22+R70855) |
-| today | **Northrop Grumman** | 2027 Engineering Intern - Radford VA | United States-Virginia-Radford | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Engineering+Intern+-+Radford+VA%22+R10262600) |
-| today | **Proofpoint** | Software Engineer Intern | Pittsburgh, PA | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22Software+Engineer+Intern%22+R15069) |
+| today | **Centene Corporation** | Undergraduate AI Security & Security Architecture Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O8) |
+| today | **Centene Corporation** | Undergraduate Data Analyst Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O9) |
+| today | **Centene Corporation** | Undergraduate Firewall Security Engineer Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1O7) |
+| today | **T-Mobile** | Summer 2027 AI Platform Engineering Internship | Atlanta Georgia | zapplyjobs | [apply](https://www.google.com/search?q=T-Mobile+%22Summer+2027+AI+Platform+Engineering+Internship%22+REQ383829) |
+| today | **The Walt Disney Company** | Software Engineering Intern, Summer 2027 Disney Experiences Orlando,  Florida / Glendale,  California Dec. 01, 2026 | Orlando, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f2fdaf9455b0083abf8ca?utm_campaign=1079&utm_source=git) |
+| today | **WG Business Enterprises, LLC** | WordPress Front-End Web Development & Graphic Design Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f299731395938f8c3e407?utm_campaign=1079&utm_source=git) |
+| — | **OpenSesame** | AI Internship - Summer 2027 | Remote | Company portals | [apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) |
 
 ## Watched company portals
 
