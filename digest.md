@@ -1,14 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 08:01 UTC · 3 new listings_
+_Updated 2026-12-01 08:31 UTC · 8 new listings_
 
-## New listings (3) — newest first
+## New listings (8) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Microsoft** | Software Engineer: AI/ML & LLM Intern Opportunities for University Students, Redmond | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Software+Engineer%3A+AI%2FML+%26+LLM+Intern+Opportunities+for+University+Students%2C+Redmond%22+200042197) |
 | today | **GoFundMe** | Decision Science Intern<br>Master's/PhD | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
 | today | **iHeartMedia** | Sales Research Insights Intern | NYC | SimplifyJobs | [apply](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3) |
 | 1d ago | **Certa.ai** | Frontend Engineer - Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b07d4120bb3d71a62318fd5?utm_campaign=1079&utm_source=git) |
+| 1d ago | **RaceTrac** | Software Developer Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) |
+| — | **Robinhood** | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
+| — | **Robinhood** | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) |
+| — | **Robinhood** | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA (+1 more) | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 
 ## Watched company portals
 
