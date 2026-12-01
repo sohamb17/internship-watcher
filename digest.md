@@ -1,12 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 01:31 UTC · 1 new listing_
+_Updated 2026-12-01 02:01 UTC · 5 new listings_
 
-## New listings (1) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| — | **Snorkel AI** | Research Internship — Open Benchmarks Red Team | San Francisco, CA (Hybrid) | Company portals | [apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004) |
+| 1d ago | **ABB** | Application Engineering Intern - Summer 2027 | Alpharetta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0de8434ecd54c2a7ecc18c?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Raytheon** | Software Development Intern - Summer 2027 | Tewksbury, MA | speedyapply | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492) |
+| 1d ago | **Tesphase** | Software Engineer Intern | San Francisco Bay Area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0e0f454ecd54c2a7ecd4d1?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Yazaki North America** | Intern, Computer Science Engineer, Ford Business Unit | Canton, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0e15242899ca384738cd1d?utm_campaign=1079&utm_source=git) |
+| — | **Snorkel AI** | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | Company portals | [apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004) |
 
 ## Watched company portals
 
