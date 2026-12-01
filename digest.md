@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-01 06:01 UTC · 2 new listings_
+_Updated 2026-12-01 06:31 UTC · 0 new listings_
 
-## New listings (2) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **NVIDIA** | Business Operations Innovation Intern, Software and Services Operations – 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794) |
-| today | **NVIDIA** | Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://www.google.com/search?q=NVIDIA+%22Developer+Relationship+Management+Intern%2C+NVIDIA+DRIVE+Automotive+%E2%80%93+Summer+2027%22+JR2029332) |
+Nothing new this run.
 
 ## Watched company portals
 
