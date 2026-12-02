@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 02:01 UTC · 0 new listings_
+_Updated 2026-12-02 02:31 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **Amazon** | Quality Assurance Engineer, Summer US 2027 | Sunnyvale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f62441878ab7c82035549?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Ralliant** | Applications Engineering Intern (Summer 2027) | Beaverton, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f5e30e67c242f779412ce?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
