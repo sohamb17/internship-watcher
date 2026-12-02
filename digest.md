@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 23:01 UTC · 1 new listing_
+_Updated 2026-12-02 23:31 UTC · 4 new listings_
 
-## New listings (1) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Rivian** | Software Engineering Intern - Applications (May/June - December 2027) | Irvine, California | Company portals | [apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) |
+| today | **GROB Systems, Inc** | IT Programmer Intern | Bluffton, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1071df9889c8801051a2d6?utm_campaign=1079&utm_source=git) |
+| today | **ICF** | 2027 Summer Intern, Energy Engineer (Southern California) | Los Angeles, CA | zapplyjobs | [apply](https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Los-Angeles-CA/XMLNAME-2027-Summer-Intern--Energy-Engineer--Southern-California-_R2603583) |
+| today | **Podium** | Software Engineering Intern | Lehi, Utah | zapplyjobs | [apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
+| 1d ago | **Ameren** | Application Development Co-Op | St. Louis, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b10685c311724ec505f93b4?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
