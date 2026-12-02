@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 21:45 UTC · 1 new listing_
+_Updated 2026-12-02 22:02 UTC · 2 new listings_
 
-## New listings (1) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Rivian** | Data Engineering Intern - AI & Analytics (May/June - December 2027) | Palo Alto, California | Company portals | [apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) |
+| today | **Bloomberg Industry Group** | Engineering Intern - AI Enablement | Arlington, VA | zapplyjobs | [apply](https://www.google.com/search?q=Bloomberg+Industry+Group+%22Engineering+Intern+-+AI+Enablement%22+145846) |
+| today | **RTX** | Engineering Intern Summer 2027 – Agile Software Development - Onsite | CT-EAST HARTFORD-ETC | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22Engineering+Intern+Summer+2027+%E2%80%93+Agile+Software+Development+-+Onsite%22+01885359) |
 
 ## Watched company portals
 
