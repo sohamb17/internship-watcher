@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 12:01 UTC · 17 new listings_
+_Updated 2026-12-02 12:31 UTC · 18 new listings_
 
-## New listings (17) — newest first
+## New listings (18) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@ _Updated 2026-12-02 12:01 UTC · 17 new listings_
 | today | **Hunton Group** | Building Automation System Graphics Engineer Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/1Pd) |
 | today | **Intel** | Ocotillo Technology Fabrication Process Engineering (Undergraduate - Intern) | US, Arizona, Phoenix | zapplyjobs | [apply](https://www.google.com/search?q=Intel+%22Ocotillo+Technology+Fabrication+Process+Engineering+%28Undergraduate+-+Intern%29%22+JR0286506) |
 | today | **Lockheed Martin** | Applications Engineer - Intern | Marietta, GA | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Applications+Engineer+-+Intern%22+996478059724) |
+| today | **SkipQ** | Internship-Full Stack Engineer | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0fee7b6aaa284d4e1fe05d?utm_campaign=1079&utm_source=git) |
 | today | **TRC Companies** | Data Science Intern | Exton, PA | vanshb03 | [apply](https://go.vansh.nyc/1P1) |
 | today | **Verition Group** | Technology Intern | Chicago, CT | vanshb03 | [apply](https://go.vansh.nyc/1OY) |
 | today | **Vibrantz Technologies** | Business Intelligence Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/1Pb) |
