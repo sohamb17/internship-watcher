@@ -1,11 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 10:31 UTC · 13 new listings_
+_Updated 2026-12-02 11:01 UTC · 17 new listings_
 
-## New listings (13) — newest first
+## New listings (17) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Anyware Robotics** | Robotics Infrastructure Software Intern | Fremont, CA | speedyapply | [apply](https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-dc52724f-b401-447c-90ba-07c04b433bde) |
 | today | **Calico Labs** | Machine Learning and Genomics Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967953002) |
 | today | **Calico Labs** | Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967959002) |
 | today | **Calico Labs** | Machine Learning for Molecule Design Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967962002) |
@@ -19,6 +20,9 @@ _Updated 2026-12-02 10:31 UTC · 13 new listings_
 | today | **Verition Group** | Technology Intern | Chicago, CT | vanshb03 | [apply](https://go.vansh.nyc/1OY) |
 | today | **Vibrantz Technologies** | Business Intelligence Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/1Pb) |
 | 1d ago | **Applied Materials** | 2027 Summer - Quantum Technology Engineer Intern | Santa Clara,CA | zapplyjobs | [apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) |
+| 1d ago | **Enact** | Software Engineering Intern | Raleigh, NC | speedyapply | [apply](https://gnw.wd1.myworkdayjobs.com/en-US/enact_mi/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367) |
+| 1d ago | **QTS Data Centers** | Summer 2027 Internship: Software Engineering & DevOps | Ashburn, VA | speedyapply | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) |
+| 2d ago | **Arkansas Blue Cross** | Federal Employee Program Developer Intern | Little Rock, AR | speedyapply | [apply](https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890) |
 
 ## Watched company portals
 
