@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 14:32 UTC · 2 new listings_
+_Updated 2026-12-02 15:01 UTC · 2 new listings_
 
 ## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Flexion Robotics** | Research Intern - World Representations<br>Master's/PhD | SF / Zürich, Switzerland | SimplifyJobs | [apply](https://apply.workable.com/flexion-robotics/j/41D551E5FD/apply) |
-| today | **Nidec** | Test Engineer Co-Op | North America/USA/Missouri/St.... | zapplyjobs | [apply](https://www.google.com/search?q=Nidec+%22Test+Engineer+Co-Op%22+R0018589) |
+| today | **AECOM** | Highway Engineering Intern | Roanoke, VA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000164809729) |
+| today | **Nokia** | Engineering Support Co-op | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Engineering+Support+Co-op%22+42004) |
 
 ## Watched company portals
 
