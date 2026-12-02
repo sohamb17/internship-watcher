@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 20:31 UTC · 0 new listings_
+_Updated 2026-12-02 21:01 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Boston Properties** | IT Data Services Co-Op | Boston, MA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Boston+Properties+%22IT+Data+Services+Co-Op%22+26192) |
+| today | **Northrop Grumman** | 2027 Software Engineering Intern - Chandler AZ | United States-Arizona-Chandler | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1) |
 
 ## Watched company portals
 
