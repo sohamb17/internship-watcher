@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 07:01 UTC · 0 new listings_
+_Updated 2026-12-02 07:31 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Calpion/Plutus Health** | AI Engineering Intern, Python & Agentic AI | Dallas, TX | vanshb03 | [apply](https://go.vansh.nyc/1OS) |
+| today | **Esri** | Software Development Intern | Redlands, CA | vanshb03 | [apply](https://go.vansh.nyc/1OW) |
+| today | **Hook Music** | AI Music Research Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1OQ) |
+| today | **TRC Companies** | Data Science Intern | Exton, PA | vanshb03 | [apply](https://go.vansh.nyc/1P1) |
+| today | **Verition Group** | Technology Intern | Chicago, CT | vanshb03 | [apply](https://go.vansh.nyc/1OY) |
 
 ## Watched company portals
 
