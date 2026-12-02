@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 15:31 UTC · 2 new listings_
+_Updated 2026-12-02 16:01 UTC · 2 new listings_
 
 ## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Littelfuse** | Testing Engineering Intern | Shanghai, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1009d4311724ec505f5b39?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Hikma Pharmaceuticals** | Intern - Software Engineer, IT Manufacturing Ops | Columbus, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b10142c0e58d1ef57a3f0ef?utm_campaign=1079&utm_source=git) |
+| today | **First PREMIER Bank** | Software Development Intern | Sioux Falls, SD (+1 more) | SimplifyJobs | [apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) |
+| 111d ago | **TMEIC Corporation Americas** | Applications Intern - AI and Machine Learning | Roanoke, VA | SimplifyJobs | [apply](https://apply.workable.com/tmeic-corporation-americas/j/6FDBF2FD32/apply) |
 
 ## Watched company portals
 
