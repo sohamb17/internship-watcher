@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 22:02 UTC · 2 new listings_
+_Updated 2026-12-02 22:31 UTC · 0 new listings_
 
-## New listings (2) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Bloomberg Industry Group** | Engineering Intern - AI Enablement | Arlington, VA | zapplyjobs | [apply](https://www.google.com/search?q=Bloomberg+Industry+Group+%22Engineering+Intern+-+AI+Enablement%22+145846) |
-| today | **RTX** | Engineering Intern Summer 2027 – Agile Software Development - Onsite | CT-EAST HARTFORD-ETC | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22Engineering+Intern+Summer+2027+%E2%80%93+Agile+Software+Development+-+Onsite%22+01885359) |
+Nothing new this run.
 
 ## Watched company portals
 
