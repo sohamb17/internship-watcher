@@ -1,39 +1,37 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 00:02 UTC · 28 new listings_
+_Updated 2026-12-02 00:36 UTC · 26 new listings_
 
-## New listings (28) — newest first
+## New listings (26) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Direct Agents** | AI Development Intern | NYC (+1 more) | SimplifyJobs | [apply](https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern) |
-| today | **Jabil** | Systems Engineering Intern | St. Petersburg/Tampa, FL | zapplyjobs | [apply](https://www.google.com/search?q=Jabil+%22Systems+Engineering+Intern%22+J2472022) |
-| today | **Lockheed Martin** | Information System Security Officer- Intern | Liverpool, NY | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Information+System+Security+Officer-+Intern%22+996478092398) |
-| today | **Lockheed Martin** | Systems Engineer (Design) - Intern | Moorestown, NJ | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Systems+Engineer+%28Design%29+-+Intern%22+996478247197) |
-| today | **Lockheed Martin** | Systems Engineer (Integration & Test) - Intern | Moorestown, NJ | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Systems+Engineer+%28Integration+%26+Test%29+-+Intern%22+996478257280) |
-| today | **Lockheed Martin** | Systems Engineer (Modeling & Simulation) - Intern | Moorestown, NJ | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Systems+Engineer+%28Modeling+%26+Simulation%29+-+Intern%22+996478257710) |
-| today | **Proofpoint** | Software Engineering Intern, Agentic Security | Sunnyvale, CA | vanshb03 | [apply](https://go.vansh.nyc/1On) |
-| today | **Shamrock Foods Company** | Data Analytics Engineer Intern | Phoenix, AZ (+1 more) | SimplifyJobs | [apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
-| today | **Shamrock Foods Company** | Produce Analytics Intern | Phoenix, AZ | SimplifyJobs | [apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea) |
-| today | **Shamrock Foods Company** | Sales Analytics Intern | Phoenix, AZ | SimplifyJobs | [apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) |
-| today | **Solidigm** | Competitive Intelligence Undergraduate Intern | Rancho Cordova, CA | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/Solidigm/744000164654760) |
-| today | **W.W. Grainger** | Applied Machine Learning Intern - Applied Machine Learning | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors) |
-| today | **W.W. Grainger** | Data Science Intern | Lake Forest, IL (+1 more) | SimplifyJobs | [apply](https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors) |
-| today | **Waste Management** | Data Science Intern | Franklin, TN | SimplifyJobs | [apply](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356471) |
-| 1d ago | **ASML** | Virtual Training Simulation Engineering Intern - Virtual Training Development | San Diego, CA | SimplifyJobs | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208) |
-| 1d ago | **By Light Professional IT Services** | AI Intern | Orlando, FL (+2 more) | SimplifyJobs | [apply](https://jobs-vincir.icims.com/jobs/11365/job?mobile=true&needsRedirect=false) |
-| 1d ago | **Centene** | Community Impact Data & Reporting Intern | Remote in USA | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Intern--Undergraduate---Summer-_1674027) |
-| 1d ago | **Centene** | Machine Learning Engineer Intern | Missouri | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Machine-Learning-Engineer-Intern--Graduate-_1667724) |
-| 1d ago | **Centene** | Pharmacy Services Data Analytics Intern | Missouri (+1 more) | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Undergraduate-Summer-Intern_1667798) |
-| 1d ago | **Lettuce Entertain You** | Lettuce Corporate Intern - Marketing Analytics | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://careers-leye.icims.com/jobs/3562/job?mobile=true&needsRedirect=false) |
-| 1d ago | **Lockheed Martin** | Research Engineer Intern | Palo Alto, CA | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Research+Engineer+Intern%22+996478246927) |
-| 1d ago | **PricewaterhouseCoopers (PwC)** | State and Local Tax Intern - Salt - Data Engineering | Houston, TX / Washington, DC / Dallas, TX / Rosemont, IL / C | SimplifyJobs | [apply](https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD) |
-| 1d ago | **Ralliant** | Software Architecture Intern | Beaverton, OR (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/1Om) |
-| 1d ago | **Sundt** | Support Group Intern, Data Engineering | Tempe, AZ | vanshb03 | [apply](https://go.vansh.nyc/1Ol) |
-| 2d ago | **Seagate Technology** | Intern - Advanced Signal Processing and Embedded Engineer | Shakopee, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f3602f9455b0083abff0a?utm_campaign=1079&utm_source=git) |
-| 2d ago | **Simons Foundation** | Software Engineer Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f42d0e67c242f7794012f?utm_campaign=1079&utm_source=git) |
-| 76d ago | **Simpson Strong-Tie** | Continuous Improvement Intern | West Chicago, IL | SimplifyJobs | [apply](https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/West-Chicago-IL/Continuous-Improvement---Intern_R8054) |
-| 77d ago | **Live Oak Bank** | Architecture/Engineering Intern | Wilmington, NC (+1 more) | SimplifyJobs | [apply](https://liveoakbancshares.wd1.myworkdayjobs.com/en-US/Live_Oak/job/Wilmington-NC/Summer-2027-Intern--Architecture-Engineering_R-002630) |
+| today | **Meta** | Research Scientist Intern - Applied Perception Science | Redmond, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1416472113892601) |
+| today | **Netflix** | Machine Learning Engineer Intern<br>Master's/PhD | LA / Los Gatos, CA / NYC | SimplifyJobs | [apply](https://explore.jobs.netflix.net/careers/job/790319819644) |
+| today | **ASML** | Internship - Virtual Training Development | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Virtual+Training+Development%22+00359208) |
+| today | **ASML** | Internship-Operational Efficiency Engineer | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship-Operational+Efficiency+Engineer%22+00358669) |
+| today | **Intuitive Surgical** | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000164668000) |
+| today | **Intuitive Surgical** | Data Science & Analytics Engineering Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000164668224) |
+| today | **Intuitive Surgical** | Embedded Software Engineering Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) |
+| today | **Intuitive Surgical** | Software Engineering Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000164668929) |
+| today | **Micron Technology** | Intern - Mask Technology | Boise, ID - Main Site | zapplyjobs | [apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347) |
+| today | **Northrop Grumman** | 2027 Information Systems Analyst Intern - Huntsville AL | United States-Alabama-Huntsville | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Information+Systems+Analyst+Intern+-+Huntsville+AL%22+R10262630) |
+| today | **Northrop Grumman** | 2027 Network Engineer Intern - Melbourne FL | United States-Florida-Melbourne | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Network+Engineer+Intern+-+Melbourne+FL%22+R10262633) |
+| today | **NOV** | Engineering Intern - Oil & Gas Industry | Midland, TX / Odessa, TX | SimplifyJobs | [apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917) |
+| today | **Ralliant** | Marketing Analyst Intern | Beaverton, OR | SimplifyJobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) |
+| today | **Sundt** | Data Engineering Intern | Tempe, AZ | SimplifyJobs | [apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12007) |
+| today | **Tensordyne** | System Software / Embedded Intern | Sunnyvale, CA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/tensordyne/jobs/8967812002) |
+| 1d ago | **Breeze Airways** | Data Science Intern | Cottonwood Heights, UT (+1 more) | SimplifyJobs | [apply](https://flybreeze.wd503.myworkdayjobs.com/breeze_airways/job/Cottonwood-Heights-UT-Corporate-Headquarters/Data-Science-Intern_JR100483) |
+| 1d ago | **Leidos** | Aviation Software Engineer Intern | Huntsville, AL | SimplifyJobs | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1) |
+| 1d ago | **RaceTrac** | Compliance Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) |
+| 1d ago | **RaceTrac** | Retail Technologies Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Retail-Technologies-Intern_R10021046) |
+| 1d ago | **S&P Global** | Summer Intern - Index Design | Dallas, TX | SimplifyJobs | [apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2) |
+| 1d ago | **Sanofi** | Manufacturing Science and Technology Intern | Swiftwater, PA | SimplifyJobs | [apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1) |
+| 1d ago | **Sanofi** | Smart Factory Intern | Swiftwater, PA | SimplifyJobs | [apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Smart-Factory-Swiftwater-PA_R2866242) |
+| 1d ago | **Somnigroup** | Market Analytics Intern | Lexington, KY | SimplifyJobs | [apply](https://tempurpedic.wd108.myworkdayjobs.com/Tempur-Sealy-Careers/job/Lexington-KY/Market-Analytics-Intern_JR102549) |
+| 26d ago | **Shield AI** | Perception Software Engineering Intern - Hardware Test - Software Engineering | Seattle, WA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true) |
+| — | **Samsung** | Intern, AI Storage Systems Engineering | San Jose, California, United States | Company portals | [apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) |
+| — | **Snorkel AI** | Research Internship — RL | San Francisco, CA (Hybrid) | Company portals | [apply](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004) |
 
 ## Watched company portals
 
