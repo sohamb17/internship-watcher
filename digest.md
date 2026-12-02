@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 17:01 UTC · 2 new listings_
+_Updated 2026-12-02 17:32 UTC · 2 new listings_
 
 ## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AbbVie** | 2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications | North Chicago, IL, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017189496) |
-| today | **Bosch** | AI Research Intern | Pittsburgh, PA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) |
+| today | **Northrop Grumman** | 2027 Cyber Systems Engineer Intern-Tampa FL | United States-Florida-Tampa | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Cyber+Systems+Engineer+Intern-Tampa+FL%22+R10249196) |
+| today | **Sierra Nevada Corporation** | Financial Planning Analyst Intern | Sparks, NV | zapplyjobs | [apply](https://www.google.com/search?q=Sierra+Nevada+Corporation+%22Financial+Planning+Analyst+Intern%22+R0031493) |
 
 ## Watched company portals
 
