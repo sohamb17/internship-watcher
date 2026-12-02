@@ -568,6 +568,20 @@
 "sk": "e721392c-1166-4b90-9ca7-799bd0c5f8c5",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1P1"
+},
+{
+"company": "Intel",
+"degrees": [],
+"dk": "intel|engineering fabrication ocotillo process technology",
+"found": 20789,
+"loc": "US, Arizona, Phoenix",
+"more": null,
+"night": true,
+"posted": 20789,
+"role": "Ocotillo Technology Fabrication Process Engineering (Undergraduate - Intern)",
+"sk": "https://zapply.jobs/l/d/workday-intel-external-JR0286506",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Intel+%22Ocotillo+Technology+Fabrication+Process+Engineering+%28Undergraduate+-+Intern%29%22+JR0286506"
 }
 ],
 "roles": {
@@ -4467,6 +4481,7 @@
 "intel|engineer phd research system technology": 20773,
 "intel|engineer software": 20770,
 "intel|engineering etch module phd wet": 20773,
+"intel|engineering fabrication ocotillo process technology": 20789,
 "intel|engineering films module phd thin": 20773,
 "intel|engineering hardware platform systems": 20770,
 "intel|engineering hardware silicon": 20770,
@@ -12956,6 +12971,7 @@
 "jobright:6aa802d4930bff471a2a49d6": 20775,
 "jobright:6aa805a02ed333b4ea5ccb47": 20776,
 "jobright:6aa81b3f654b2a9424cfa96c": 20781,
+"jobright:6aa81e26654b2a9424cfab18": 20789,
 "jobright:6aa8275a82e82a31997c42f0": 20779,
 "jobright:6aa8278582e82a31997c4305": 20776,
 "jobright:6aa83600654b2a9424cfb529": 20782,
@@ -14859,6 +14875,7 @@
 "jobright:6b0f49b8f9455b0083ac0afe": 20789,
 "jobright:6b0f4a53adb1c9c7ace6be08": 20789,
 "jobright:6b0f4fe01878ab7c82034c96": 20789,
+"jobright:6b0f501ff9455b0083ac1084": 20789,
 "jobright:6b0f52c03537ca63765f69df": 20789,
 "jobright:6b0f5e30e67c242f779412ce": 20789,
 "jobright:6b0f62441878ab7c82035549": 20789,
@@ -14873,7 +14890,8 @@
 "jobright:6b0f786ea4a88ed18814c9fe": 20789,
 "jobright:6b0f78734b9d4901f11d4a70": 20789,
 "jobright:6b0f91c54b9d4901f11d59c5": 20789,
-"jobright:6b0f922d30338aab090ac50e": 20789
+"jobright:6b0f922d30338aab090ac50e": 20789,
+"jobright:6b0faec230338aab090acadf": 20789
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -25029,6 +25047,7 @@
 "https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603312": 20789,
 "https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603382": 20772,
 "https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603518": 20776,
+"https://zapply.jobs/l/d/workday-intel-external-JR0286506": 20789,
 "https://zapply.jobs/l/d/workday-intel-external-JR0286730": 20760,
 "https://zapply.jobs/l/d/workday-intel-external-JR0286876": 20781,
 "https://zapply.jobs/l/d/workday-intel-external-JR0287022": 20777,

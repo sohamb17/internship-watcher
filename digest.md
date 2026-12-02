@@ -1,14 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 07:31 UTC · 5 new listings_
+_Updated 2026-12-02 08:01 UTC · 6 new listings_
 
-## New listings (5) — newest first
+## New listings (6) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Calpion/Plutus Health** | AI Engineering Intern, Python & Agentic AI | Dallas, TX | vanshb03 | [apply](https://go.vansh.nyc/1OS) |
 | today | **Esri** | Software Development Intern | Redlands, CA | vanshb03 | [apply](https://go.vansh.nyc/1OW) |
 | today | **Hook Music** | AI Music Research Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1OQ) |
+| today | **Intel** | Ocotillo Technology Fabrication Process Engineering (Undergraduate - Intern) | US, Arizona, Phoenix | zapplyjobs | [apply](https://www.google.com/search?q=Intel+%22Ocotillo+Technology+Fabrication+Process+Engineering+%28Undergraduate+-+Intern%29%22+JR0286506) |
 | today | **TRC Companies** | Data Science Intern | Exton, PA | vanshb03 | [apply](https://go.vansh.nyc/1P1) |
 | today | **Verition Group** | Technology Intern | Chicago, CT | vanshb03 | [apply](https://go.vansh.nyc/1OY) |
 
