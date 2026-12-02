@@ -1,13 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 16:01 UTC · 2 new listings_
+_Updated 2026-12-02 16:32 UTC · 6 new listings_
 
-## New listings (2) — newest first
+## New listings (6) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **First PREMIER Bank** | Software Development Intern | Sioux Falls, SD (+1 more) | SimplifyJobs | [apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) |
-| 111d ago | **TMEIC Corporation Americas** | Applications Intern - AI and Machine Learning | Roanoke, VA | SimplifyJobs | [apply](https://apply.workable.com/tmeic-corporation-americas/j/6FDBF2FD32/apply) |
+| today | **Emerson Electric** | Hardware Engineering Intern - Digital | Austin, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Emerson+Electric+%22Hardware+Engineering+Intern+-+Digital%22+26008993) |
+| today | **Ericsson** | Software Engineering Intern | Plano, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b100d2d6aaa284d4e1fe68d?utm_campaign=1079&utm_source=git) |
+| today | **General Dynamics Mission Systems** | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC / Chantilly, VA / Pittsfield, MA / Scottsda | SimplifyJobs | [apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) |
+| today | **Microchip Technology** | Intern-Engineering (HPS) | AZ - Chandler | zapplyjobs | [apply](https://www.google.com/search?q=Microchip+Technology+%22Intern-Engineering+%28HPS%29%22+26) |
+| today | **RaceTrac** | Operation Data and Analytics Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) |
+| 76d ago | **Avis Budget Group** | Data Analytics Intern | Parsippany-Troy Hills, NJ | SimplifyJobs | [apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---Data-Analytics-Intern-Summer-2027_R0190389) |
 
 ## Watched company portals
 
