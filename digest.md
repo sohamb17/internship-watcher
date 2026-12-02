@@ -1,17 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 01:01 UTC · 6 new listings_
+_Updated 2026-12-02 01:31 UTC · 2 new listings_
 
-## New listings (6) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Microsoft** | Research Intern - AI-Assisted Hardware Design and Security | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+AI-Assisted+Hardware+Design+and+Security%22+200069517) |
-| today | **Microsoft** | Research Intern - Crypto Agility for Hardware Root of Trust | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Crypto+Agility+for+Hardware+Root+of+Trust%22+200069521) |
-| 1d ago | **Digital Factory, Inc.** | iOS Developer - Internship | Chicago, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f46cc3537ca63765f5fe3?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Grand Canyon Education** | K12 Educational Development Intern - Data Analytics Student Worker | Phoenix, AZ | SimplifyJobs | [apply](https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1) |
-| 1d ago | **Samsung Research America (SRA)** | 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication | Plano, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f4a53adb1c9c7ace6be08?utm_campaign=1079&utm_source=git) |
-| 26d ago | **PPL** | AI Governance & Automation Intern | Louisville, KY / Providence, RI / Allentown, PA (+1 more) | SimplifyJobs | [apply](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) |
+| today | **Rivian** | FPGA Design Intern | Champaign, IL | vanshb03 | [apply](https://go.vansh.nyc/1OF) |
+| today | **Disney** | Software Engineering Intern | Orlando, FL / Glendale, CA | vanshb03 | [apply](https://go.vansh.nyc/1OE) |
 
 ## Watched company portals
 
