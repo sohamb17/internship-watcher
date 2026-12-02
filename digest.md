@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 19:31 UTC · 1 new listing_
+_Updated 2026-12-02 20:01 UTC · 3 new listings_
 
-## New listings (1) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Veolia Environnement SA** | Field Engineering Intern | Warren, PA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164865035) |
+| today | **AbbVie** | 2027 AIMS Biologics Analytical Research & Development Intern | North Chicago, IL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017196804) |
+| today | **Farm Bureau Financial Services** | Information Technology (Data Management) Intern – Summer 2027 | West Des Moines, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b105e3a2359c0f0a54eb093?utm_campaign=1079&utm_source=git) |
+| today | **Teradyne** | Software Engineering Intern, Summer 2027, (Teradyne, Tualatin, OR) | Tualatin, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b105da26aaa284d4e2016c1?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
