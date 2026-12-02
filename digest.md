@@ -1,31 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 14:01 UTC · 20 new listings_
+_Updated 2026-12-02 14:32 UTC · 2 new listings_
 
-## New listings (20) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Anyware Robotics** | Robotics Infrastructure Software Intern | Fremont, CA | speedyapply | [apply](https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-dc52724f-b401-447c-90ba-07c04b433bde) |
-| today | **Calico Labs** | Machine Learning and Genomics Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967953002) |
-| today | **Calico Labs** | Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967959002) |
-| today | **Calico Labs** | Machine Learning for Molecule Design Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967962002) |
-| today | **Calpion/Plutus Health** | AI Engineering Intern, Python & Agentic AI | Dallas, TX | vanshb03 | [apply](https://go.vansh.nyc/1OS) |
-| today | **Eli Lilly and Company** | Customer Insights & Analytics Data Engineering Intern | Indianapolis, IN | vanshb03 | [apply](https://go.vansh.nyc/1Pg) |
-| today | **Esri** | Software Development Intern | Redlands, CA | vanshb03 | [apply](https://go.vansh.nyc/1OW) |
-| today | **Hook Music** | AI Music Research Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1OQ) |
-| today | **Hunton Group** | Building Automation System Graphics Engineer Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/1Pd) |
-| today | **Intel** | Ocotillo Technology Fabrication Process Engineering (Undergraduate - Intern) | US, Arizona, Phoenix | zapplyjobs | [apply](https://www.google.com/search?q=Intel+%22Ocotillo+Technology+Fabrication+Process+Engineering+%28Undergraduate+-+Intern%29%22+JR0286506) |
-| today | **Lockheed Martin** | Applications Engineer - Intern | Marietta, GA | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Applications+Engineer+-+Intern%22+996478059724) |
-| today | **SkipQ** | Internship-Full Stack Engineer | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0fee7b6aaa284d4e1fe05d?utm_campaign=1079&utm_source=git) |
-| today | **TRC Companies** | Data Science Intern | Exton, PA | vanshb03 | [apply](https://go.vansh.nyc/1P1) |
-| today | **Verition Group** | Technology Intern | Chicago, CT | vanshb03 | [apply](https://go.vansh.nyc/1OY) |
-| today | **Vibrantz Technologies** | Business Intelligence Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/1Pb) |
-| 1d ago | **Applied Materials** | 2027 Summer - Quantum Technology Engineer Intern | Santa Clara,CA | zapplyjobs | [apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) |
-| 1d ago | **Enact** | Software Engineering Intern | Raleigh, NC | speedyapply | [apply](https://gnw.wd1.myworkdayjobs.com/en-US/enact_mi/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367) |
-| 1d ago | **QTS Data Centers** | Summer 2027 Internship: Software Engineering & DevOps | Ashburn, VA | speedyapply | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) |
-| 2d ago | **AMETEK** | Houston AI & Analytics Intern TX 77064 | Houston, US | zapplyjobs | [apply](https://www.google.com/search?q=AMETEK+%22Houston+AI+%26+Analytics+Intern+TX+77064%22+1454377600) |
-| 2d ago | **Arkansas Blue Cross** | Federal Employee Program Developer Intern | Little Rock, AR | speedyapply | [apply](https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890) |
+| today | **Flexion Robotics** | Research Intern - World Representations<br>Master's/PhD | SF / Zürich, Switzerland | SimplifyJobs | [apply](https://apply.workable.com/flexion-robotics/j/41D551E5FD/apply) |
+| today | **Nidec** | Test Engineer Co-Op | North America/USA/Missouri/St.... | zapplyjobs | [apply](https://www.google.com/search?q=Nidec+%22Test+Engineer+Co-Op%22+R0018589) |
 
 ## Watched company portals
 
