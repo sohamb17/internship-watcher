@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 21:39 UTC · 3 new listings_
+_Updated 2026-12-02 21:45 UTC · 1 new listing_
 
-## New listings (3) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship - Experimental Physics & Measurement Development, Droplet Generator | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Experimental+Physics+%26+Measurement+Development%2C+Droplet+Generator%22+00358235) |
-| today | **Moog** | Intern, IT Computer Science - Data Analytics | Buffalo, NY | zapplyjobs | [apply](https://www.google.com/search?q=Moog+%22Intern%2C+IT+Computer+Science+-+Data+Analytics%22+21766) |
-| today | **Motorola Solutions** | Cyber Security - 2027 Summer Internship (Chicago Hybrid) | Chicago, IL, More... | zapplyjobs | [apply](https://www.google.com/search?q=Motorola+Solutions+%22Cyber+Security+-+2027+Summer+Internship+%28Chicago+Hybrid%29%22+R71344) |
+| today | **Rivian** | Data Engineering Intern - AI & Analytics (May/June - December 2027) | Palo Alto, California | Company portals | [apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) |
 
 ## Watched company portals
 
