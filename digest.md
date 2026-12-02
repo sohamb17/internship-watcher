@@ -1,17 +1,22 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 08:31 UTC · 6 new listings_
+_Updated 2026-12-02 09:02 UTC · 11 new listings_
 
-## New listings (6) — newest first
+## New listings (11) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Calico Labs** | Machine Learning and Genomics Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967953002) |
+| today | **Calico Labs** | Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967959002) |
+| today | **Calico Labs** | Machine Learning for Molecule Design Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967962002) |
 | today | **Calpion/Plutus Health** | AI Engineering Intern, Python & Agentic AI | Dallas, TX | vanshb03 | [apply](https://go.vansh.nyc/1OS) |
 | today | **Esri** | Software Development Intern | Redlands, CA | vanshb03 | [apply](https://go.vansh.nyc/1OW) |
 | today | **Hook Music** | AI Music Research Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1OQ) |
 | today | **Intel** | Ocotillo Technology Fabrication Process Engineering (Undergraduate - Intern) | US, Arizona, Phoenix | zapplyjobs | [apply](https://www.google.com/search?q=Intel+%22Ocotillo+Technology+Fabrication+Process+Engineering+%28Undergraduate+-+Intern%29%22+JR0286506) |
+| today | **Lockheed Martin** | Applications Engineer - Intern | Marietta, GA | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Applications+Engineer+-+Intern%22+996478059724) |
 | today | **TRC Companies** | Data Science Intern | Exton, PA | vanshb03 | [apply](https://go.vansh.nyc/1P1) |
 | today | **Verition Group** | Technology Intern | Chicago, CT | vanshb03 | [apply](https://go.vansh.nyc/1OY) |
+| 1d ago | **Applied Materials** | 2027 Summer - Quantum Technology Engineer Intern | Santa Clara,CA | zapplyjobs | [apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) |
 
 ## Watched company portals
 
