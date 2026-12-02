@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 22:31 UTC · 0 new listings_
+_Updated 2026-12-02 23:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Rivian** | Software Engineering Intern - Applications (May/June - December 2027) | Irvine, California | Company portals | [apply](https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4) |
 
 ## Watched company portals
 
