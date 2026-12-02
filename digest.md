@@ -1,19 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 03:31 UTC · 8 new listings_
+_Updated 2026-12-02 04:01 UTC · 0 new listings_
 
-## New listings (8) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **TikTok USDS Joint Venture** | Software Engineer - Graduate (CIS) - 2027 Start | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f765630338aab090ab488?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Constellation Brands** | Data Governance Intern | Rochester, NY / Chicago, IL | SimplifyJobs | [apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818) |
-| 1d ago | **Esri** | ArcGIS Product Engineering Internship | Redlands, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f786630338aab090ab59b?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Esri** | Software Development Engineer Internship - St. Louis, MO | St. Louis, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f7853a82a4233599bb40b?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Tektronix** | Applications Engineering Intern (Summer 2027) | Beaverton, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f786ea4a88ed18814c9fe?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Tektronix** | Software Architecture Intern (Summer 2027) | Beaverton, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0f78734b9d4901f11d4a70?utm_campaign=1079&utm_source=git) |
-| 2d ago | **Schneider Electric** | Digital Security Intern | Boston, MA | vanshb03 | [apply](https://go.vansh.nyc/1OI) |
-| — | **Tesla** | Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software | Palo Alto, Houston, Fremont, Austin, Reno | nointernship.com | [apply](https://www.tesla.com/careers/search/job/291706) |
+Nothing new this run.
 
 ## Watched company portals
 
