@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 13:02 UTC · 19 new listings_
+_Updated 2026-12-02 13:31 UTC · 20 new listings_
 
-## New listings (19) — newest first
+## New listings (20) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@ _Updated 2026-12-02 13:02 UTC · 19 new listings_
 | today | **Calico Labs** | Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967959002) |
 | today | **Calico Labs** | Machine Learning for Molecule Design Intern<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://www.calicolabs.com/careers/?gh_jid=8967962002) |
 | today | **Calpion/Plutus Health** | AI Engineering Intern, Python & Agentic AI | Dallas, TX | vanshb03 | [apply](https://go.vansh.nyc/1OS) |
+| today | **Eli Lilly and Company** | Customer Insights & Analytics Data Engineering Intern | Indianapolis, IN | vanshb03 | [apply](https://go.vansh.nyc/1Pg) |
 | today | **Esri** | Software Development Intern | Redlands, CA | vanshb03 | [apply](https://go.vansh.nyc/1OW) |
 | today | **Hook Music** | AI Music Research Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1OQ) |
 | today | **Hunton Group** | Building Automation System Graphics Engineer Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/1Pd) |

@@ -773,6 +773,20 @@
 "sk": "https://zapply.jobs/l/d/successfactors-ametek-1454377600",
 "src": "zapply",
 "url": "https://www.google.com/search?q=AMETEK+%22Houston+AI+%26+Analytics+Intern+TX+77064%22+1454377600"
+},
+{
+"company": "Eli Lilly and Company",
+"degrees": [],
+"dk": "elilillyand|analytics customer data engineering insights",
+"found": 20789,
+"loc": "Indianapolis, IN",
+"more": null,
+"night": true,
+"posted": 20789,
+"role": "Customer Insights & Analytics Data Engineering Intern",
+"sk": "5460bc2a-41a1-42e7-8fed-db398827c948",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1Pg"
 }
 ],
 "roles": {
@@ -3277,7 +3291,8 @@
 "elevatedwebdesign|engineering product software": 20766,
 "elevatedwebdesign|engineering python software": 20773,
 "elevatedwebdesign|engineering react software": 20776,
-"elilillyand|technology": 20761,
+"elilillyand|analytics customer data engineering insights": 20789,
+"elilillyand|technology": 20789,
 "elire|ai consulting data enterprise graphs knowledge science": 20774,
 "elire|ai developer multiple software teams": 20774,
 "elkvalleyresources|administration business excellence maintenance": 20759,
@@ -21675,6 +21690,7 @@
 "27cb57f7-ddf9-4ee4-89a0-b6e18777839a": 20772,
 "27cdff11-8ec9-4c5c-9919-a4c6c5585824": 20789,
 "27d01d17-8aa6-430d-aac4-b97541736fdd": 20789,
+"27d19bbe-4cb0-493a-ac26-6adb906c5f67": 20789,
 "27dc72d2-b44d-419b-88b9-4a8437813049": 20789,
 "2805c17f-f7e7-42b9-8c9d-bf818c81e7cc": 20789,
 "2829b424-7176-4f4c-af90-3a1f330a7902": 20759,
@@ -22143,6 +22159,7 @@
 "54376d3f-38d8-4e92-8099-42e0a075f603": 20767,
 "545036a7-5741-4ae1-bda9-b1c2d6cadec8": 20788,
 "545c4231-5cb7-42c4-8525-03cc98ed8c09": 20789,
+"5460bc2a-41a1-42e7-8fed-db398827c948": 20789,
 "546c4a60-2ac8-438f-ab80-a1426327fd62": 20789,
 "5490c13c-f344-49ca-958b-be3baea6a3f6": 20789,
 "54db2fea-1ec6-4b2f-be41-2f2d0cbd623f": 20789,
