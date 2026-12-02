@@ -759,6 +759,20 @@
 "sk": "jobright:6b0fee7b6aaa284d4e1fe05d",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b0fee7b6aaa284d4e1fe05d?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "AMETEK",
+"degrees": [],
+"dk": "ametek|77064 ai analytics houston tx",
+"found": 20789,
+"loc": "Houston, US",
+"more": null,
+"night": true,
+"posted": 20787,
+"role": "Houston AI & Analytics Intern TX 77064",
+"sk": "https://zapply.jobs/l/d/successfactors-ametek-1454377600",
+"src": "zapply",
+"url": "https://www.google.com/search?q=AMETEK+%22Houston+AI+%26+Analytics+Intern+TX+77064%22+1454377600"
 }
 ],
 "roles": {
@@ -1197,6 +1211,7 @@
 "americofinanciallifeandannuity|artificial intelligence": 20789,
 "americofinanciallifeandannuity|development software": 20789,
 "ametek|30339 atlanta engineering ga": 20787,
+"ametek|77064 ai analytics houston tx": 20789,
 "ametek|ametek details developer inc job junior python": 20785,
 "ametek|developer junior python": 20762,
 "amgen|": 20789,
@@ -24616,6 +24631,7 @@
 "https://zapply.jobs/l/d/sr-solidigm-744000161579529": 20782,
 "https://zapply.jobs/l/d/sr-solidigm-744000164417609": 20789,
 "https://zapply.jobs/l/d/successfactors-ametek-1435733800": 20787,
+"https://zapply.jobs/l/d/successfactors-ametek-1454377600": 20789,
 "https://zapply.jobs/l/d/workable-amax-1-19B39953E1": 20775,
 "https://zapply.jobs/l/d/workable-thorlabs-29476312A1": 20775,
 "https://zapply.jobs/l/d/workable-thorlabs-FBC565F7AF": 20775,

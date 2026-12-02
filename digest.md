@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 12:31 UTC · 18 new listings_
+_Updated 2026-12-02 13:02 UTC · 19 new listings_
 
-## New listings (18) — newest first
+## New listings (19) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@ _Updated 2026-12-02 12:31 UTC · 18 new listings_
 | 1d ago | **Applied Materials** | 2027 Summer - Quantum Technology Engineer Intern | Santa Clara,CA | zapplyjobs | [apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036) |
 | 1d ago | **Enact** | Software Engineering Intern | Raleigh, NC | speedyapply | [apply](https://gnw.wd1.myworkdayjobs.com/en-US/enact_mi/job/Raleigh-North-Carolina/Software-Engineering-Intern_REQ-260367) |
 | 1d ago | **QTS Data Centers** | Summer 2027 Internship: Software Engineering & DevOps | Ashburn, VA | speedyapply | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) |
+| 2d ago | **AMETEK** | Houston AI & Analytics Intern TX 77064 | Houston, US | zapplyjobs | [apply](https://www.google.com/search?q=AMETEK+%22Houston+AI+%26+Analytics+Intern+TX+77064%22+1454377600) |
 | 2d ago | **Arkansas Blue Cross** | Federal Employee Program Developer Intern | Little Rock, AR | speedyapply | [apply](https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890) |
 
 ## Watched company portals
