@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 01:31 UTC · 2 new listings_
+_Updated 2026-12-02 02:01 UTC · 0 new listings_
 
-## New listings (2) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Rivian** | FPGA Design Intern | Champaign, IL | vanshb03 | [apply](https://go.vansh.nyc/1OF) |
-| today | **Disney** | Software Engineering Intern | Orlando, FL / Glendale, CA | vanshb03 | [apply](https://go.vansh.nyc/1OE) |
+Nothing new this run.
 
 ## Watched company portals
 
