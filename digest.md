@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 17:32 UTC · 2 new listings_
+_Updated 2026-12-02 18:01 UTC · 0 new listings_
 
-## New listings (2) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Northrop Grumman** | 2027 Cyber Systems Engineer Intern-Tampa FL | United States-Florida-Tampa | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Cyber+Systems+Engineer+Intern-Tampa+FL%22+R10249196) |
-| today | **Sierra Nevada Corporation** | Financial Planning Analyst Intern | Sparks, NV | zapplyjobs | [apply](https://www.google.com/search?q=Sierra+Nevada+Corporation+%22Financial+Planning+Analyst+Intern%22+R0031493) |
+Nothing new this run.
 
 ## Watched company portals
 
