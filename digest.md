@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 15:01 UTC · 2 new listings_
+_Updated 2026-12-02 15:31 UTC · 2 new listings_
 
 ## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AECOM** | Highway Engineering Intern | Roanoke, VA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000164809729) |
-| today | **Nokia** | Engineering Support Co-op | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Engineering+Support+Co-op%22+42004) |
+| today | **Littelfuse** | Testing Engineering Intern | Shanghai, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1009d4311724ec505f5b39?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Hikma Pharmaceuticals** | Intern - Software Engineer, IT Manufacturing Ops | Columbus, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b10142c0e58d1ef57a3f0ef?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
