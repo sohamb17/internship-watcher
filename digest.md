@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 18:31 UTC · 0 new listings_
+_Updated 2026-12-02 19:01 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Data Device Corporation** | Engineering Intern - Software | Poway, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1044f59889c88010517b0c?utm_campaign=1079&utm_source=git) |
+| today | **Docusign** | Software Engineer Intern - Observability (Platform) | Seattle, WA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1049202359c0f0a54e9cc3?utm_campaign=1079&utm_source=git) |
+| today | **First PREMIER Bank/PREMIER Bankcard** | PREMIER Software Development Internship | Sioux Falls, SD, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1055b19889c88010518c2a?utm_campaign=1079&utm_source=git) |
+| today | **IBM** | Confluent Software Engineering Intern 2027 | Burlingame, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1055774594df9bdec1c81b?utm_campaign=1079&utm_source=git) |
+| today | **Spotlight** | Software Development Intern | Kansas City, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1042740e58d1ef57a40412?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
