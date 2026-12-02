@@ -1,15 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 04:31 UTC · 4 new listings_
+_Updated 2026-12-02 05:01 UTC · 0 new listings_
 
-## New listings (4) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Celestica** | Development Engineer Intern | Austin, TX | vanshb03 | [apply](https://go.vansh.nyc/1OM) |
-| — | **Bruce Power** | GIS Development Student Intern | Tiverton | nointernship.com | [apply](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/GIS-Development-Student_10014333) |
-| — | **NCR Atleos** | Robotics & Automation Intern | Dundee | nointernship.com | [apply](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213) |
-| — | **Wayve** | Spatial AI Intern | Sunnyvale, Vancouver | nointernship.com | [apply](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true) |
+Nothing new this run.
 
 ## Watched company portals
 
