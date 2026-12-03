@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 11:01 UTC · 18 new listings_
+_Updated 2026-12-03 11:31 UTC · 20 new listings_
 
-## New listings (18) — newest first
+## New listings (20) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **General Dynamics Mission Systems** | Data Engineering and Analytics Intern | Scottsdale, AZ | SimplifyJobs | [apply](https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false) |
+| today | **nGROUP** | NextGen Engineering Intern-PT | Sparks Glencoe, MD, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b113139277b2b5c22f4b37a?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Synopsys Inc** | Summer 2027: ASIC/SoC RTL Design Internship | Sunnyvale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b112d447b95ec2d6bf97a8a?utm_campaign=1079&utm_source=git) |
 | 19d ago | **Tapestry** | IT, Digital & Data Analytics Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1QE) |
 | 19d ago | **Zoox** | Software Engineer Intern, Mobile Developer Experience | Foster City, CA | vanshb03 | [apply](https://go.vansh.nyc/1QK) |
 | 20d ago | **Clyde Companies** | Business Intelligence Intern | Orem, UT | vanshb03 | [apply](https://go.vansh.nyc/1QC) |
