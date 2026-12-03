@@ -780,6 +780,20 @@
 "sk": "jobright:6b112d447b95ec2d6bf97a8a",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b112d447b95ec2d6bf97a8a?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "RTX",
+"degrees": [],
+"dk": "rtx|closed engineer part remote software time",
+"found": 20790,
+"loc": "TX-RICHARDSON-C17",
+"more": null,
+"night": true,
+"posted": 20790,
+"role": "Part time Software Engineer Co-op (Remote) (Closed)",
+"sk": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892812",
+"src": "zapply",
+"url": "https://www.google.com/search?q=RTX+%22Part+time+Software+Engineer+Co-op+%28Remote%29+%28Closed%29%22+01892812"
 }
 ],
 "roles": {
@@ -7531,6 +7545,7 @@
 "rtx|asic engineer fpga": 20789,
 "rtx|bmc2 engineering onsite systems": 20762,
 "rtx|cedar engineering ia onsite rapids saoc systems": 20768,
+"rtx|closed engineer part remote software time": 20790,
 "rtx|comm engineer onsite systems tac": 20760,
 "rtx|comm engineering onsite systems tac": 20773,
 "rtx|component electrical engineer onsite test": 20769,
@@ -25686,6 +25701,7 @@
 "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891148": 20788,
 "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892077": 20789,
 "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892451": 20790,
+"https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892812": 20790,
 "https://zapply.jobs/l/d/workday-globusmedical-gmed-careers-JR108063": 20766,
 "https://zapply.jobs/l/d/workday-globusmedical-gmed-careers-JR108098": 20790,
 "https://zapply.jobs/l/d/workday-granite-careers-Unknown": 20790,
@@ -25949,6 +25965,7 @@
 "https://zapply.jobs/l/d/workday-nasdaq-global-external-site-R0027379": 20789,
 "https://zapply.jobs/l/d/workday-nelnet-mynelnet-R23352": 20782,
 "https://zapply.jobs/l/d/workday-nelnet-mynelnet-R23367": 20790,
+"https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10245255": 20790,
 "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10248910": 20785,
 "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249196": 20790,
 "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471": 20781,
