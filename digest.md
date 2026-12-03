@@ -1,16 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 15:01 UTC · 5 new listings_
+_Updated 2026-12-03 15:32 UTC · 4 new listings_
 
-## New listings (5) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Diamond Foundry** | Front End Engineering Team Intern | California, USA | speedyapply | [apply](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) |
-| today | **iCapital Network** | Pre-Investments Technology - Summer 2027 Intern | New York, New York, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) |
-| today | **Minitab** | DevOps Software Engineering Intern | State College, PA | speedyapply | [apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003) |
-| 1d ago | **General Dynamics Mission Systems** | Network Developer Intern | Scottsdale, AZ +2 | speedyapply | [apply](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job) |
-| 33d ago | **Voya Financial** | Technology Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1Rh) |
+| today | **Federal Reserve System** | 2027 Summer Internship Program - Events Business Analyst Intern | Atlanta, GA | zapplyjobs | [apply](https://www.google.com/search?q=Federal+Reserve+System+%222027+Summer+Internship+Program+-+Events+Business+Analyst+Intern%22+0000034103) |
+| 30d ago | **Copeland** | Information Technology Intern | Sidney, OH / St. Louis, MO | vanshb03 | [apply](https://go.vansh.nyc/1Ri) |
+| 30d ago | **FOX** | Technology Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Rj) |
+| 30d ago | **Midland States Bank** | Service Center Engineer Intern, I.A.M. | St. Louis, MO | vanshb03 | [apply](https://go.vansh.nyc/1Rk) |
 
 ## Watched company portals
 
