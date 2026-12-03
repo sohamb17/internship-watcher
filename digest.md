@@ -1,31 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 00:31 UTC · 20 new listings_
+_Updated 2026-12-03 01:01 UTC · 4 new listings_
 
-## New listings (20) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Rivian** | Software Engineering Intern - Connected Systems (May/June - December 2027) | Irvine, California | Company portals | [apply](https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6) |
-| today | **GoFundMe** | Machine Learning Engineer Intern<br>Master's/PhD | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) |
-| today | **Hyundai Motor Company** | UX Prototype Intern | Irvine, CA | SimplifyJobs | [apply](https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700/?ats=successfactors) |
-| today | **Langan Engineering & Environmental Services** | GIS Intern Co-op - GIS | Philadelphia, PA (+2 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) |
-| today | **NREL** | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems | Golden, CO | zapplyjobs | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656) |
-| today | **NREL** | Graduate Intern - Power System Protection Study for IBRs and Data Centers | Golden, CO | zapplyjobs | [apply](https://www.google.com/search?q=NREL+%22Graduate+Intern+-+Power+System+Protection+Study+for+IBRs+and+Data+Centers%22+R14655) |
-| today | **Qualitest** | AI & Data Center of Excellence Intern | Santa Clara, CA (+1 more) | SimplifyJobs | [apply](https://careers.quality-ai.com/job/Santa-Clara-Intern-(AI-&-Data-CoE)-CA-95054/62051044/?ats=successfactors) |
-| today | **Shamrock Foods Company** | Data Science Intern - Workforce Intelligence | Phoenix, AZ | SimplifyJobs | [apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df) |
-| today | **Staples** | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA (+3 more) | SimplifyJobs | [apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) |
-| 1d ago | **Atlassian** | Financial Data Analyst Intern | SF (+1 more) | SimplifyJobs | [apply](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job) |
-| 1d ago | **Arkansas Blue Cross** | Data Integration Developer Intern | Little Rock, AR | SimplifyJobs | [apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897) |
-| 1d ago | **Arkansas Blue Cross and Blue Shield** | Enterprise System Team Developer Intern | Little Rock, AR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1095e7a32d5866a7ba8377?utm_campaign=1079&utm_source=git) |
-| 1d ago | **IBM** | Cloud Developer Intern - Storage - Austin, TX - 2027 | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6af24df062fb9f5fcd896d54?utm_campaign=1079&utm_source=git) |
-| 1d ago | **JPL** | Interactive / Web Development Intern (Summer 2027) | Harrisburg, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b108fbf47161f4e18f5d205?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Mubit** | Research Intern | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/mubit/49b1c4d0-0a92-48a8-9208-1b2fbfeb76e5/application?embed=true) |
-| 1d ago | **RFA Engineering** | Software Engineering Intern - Summer 2027 | Dubuque, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1081ea9889c8801051ac78?utm_campaign=1079&utm_source=git) |
-| 1d ago | **SisSync Marketing** | WordPress Developer Intern | Charleston, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1097a06429fb42eecfa158?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Systems Engineering** | Information Technology Internship | Portland, ME, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1094dda32d5866a7ba8273?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Withum** | Technology Innovation Intern | Hanover, NJ / NYC | SimplifyJobs | [apply](https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748) |
-| 73d ago | **Commerce Bank** | Data Science Intern | Kansas City, MO | SimplifyJobs | [apply](https://commercebank.wd1.myworkdayjobs.com/CommerceJobs/job/MO---Kansas-City-DowntownPlaza---Kansas-City---KC-Downtown-Trust-Building-922-Walnut-64106/Intern-EABI---Data-Science-Summer-2027_38483) |
+| today | **Rivian** | Software Engineering Intern - Vehicle Controls (May/June - December 2027) | Irvine, California | Company portals | [apply](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) |
+| today | **Mayo Clinic** | Computational Pathology and AI Intern | Rochester, MN (+1 more) | SimplifyJobs | [apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828) |
+| 1d ago | **KLA** | Computer Vision / Algorithm Engineering Intern<br>Master's/PhD | Milpitas, CA | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019) |
+| 1d ago | **Tapestry** | Data Analyst Intern | Jacksonville, FL | SimplifyJobs | [apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
 
 ## Watched company portals
 
