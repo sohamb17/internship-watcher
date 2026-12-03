@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 17:01 UTC · 2 new listings_
+_Updated 2026-12-03 17:31 UTC · 3 new listings_
 
-## New listings (2) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Marvell** | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA | zapplyjobs | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1) |
-| today | **Northrop Grumman** | Computer Systems Analyst Intern | Linthicum Heights, MD | SimplifyJobs | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887) |
+| today | **Idaho National Laboratory** | Computational Science and AI/SI Intern | Idaho Falls, ID | vanshb03 | [apply](https://go.vansh.nyc/1Rs) |
+| today | **Lazard** | AI Engineer Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Rt) |
+| today | **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Fremont, CA, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
 
 ## Watched company portals
 
