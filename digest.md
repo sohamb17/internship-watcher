@@ -1,8 +1,28 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 08:01 UTC · 0 new listings_
+_Updated 2026-12-03 08:31 UTC · 17 new listings_
 
-Nothing new this run.
+## New listings (17) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **General Dynamics Mission Systems** | Data Engineering and Analytics Intern | Scottsdale, AZ | SimplifyJobs | [apply](https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false) |
+| 19d ago | **Tapestry** | IT, Digital & Data Analytics Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1QE) |
+| 19d ago | **Zoox** | Software Engineer Intern, Mobile Developer Experience | Foster City, CA | vanshb03 | [apply](https://go.vansh.nyc/1QK) |
+| 20d ago | **Clyde Companies** | Business Intelligence Intern | Orem, UT | vanshb03 | [apply](https://go.vansh.nyc/1QC) |
+| 21d ago | **Civil Design** | GIS/Data Science Intern | Saint Louis, MO (+2 more) | vanshb03 | [apply](https://go.vansh.nyc/1Qx) |
+| 21d ago | **Johnson Financial Group** | Information Technology / Security Rotational Intern | Racine, WI | vanshb03 | [apply](https://go.vansh.nyc/1Qz) |
+| 21d ago | **Zoox** | Firmware Engineer Intern, FW Core System Services | Foster City, CA / San Diego, CA / Seattle, WA | vanshb03 | [apply](https://go.vansh.nyc/1QB) |
+| 22d ago | **Convoke** | Software Engineer Intern | South San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/1Qs) |
+| 22d ago | **Diffuse Bio** | ML Research Intern | Redwood City, CA | vanshb03 | [apply](https://go.vansh.nyc/1Qt) |
+| 23d ago | **National Grid** | Data, Analytics & Technology Intern | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/1Qu) |
+| 26d ago | **PPL** | Information Technology Intern | Allentown, PA | vanshb03 | [apply](https://go.vansh.nyc/1Qj) |
+| 26d ago | **Western & Southern Financial Group** | Cloud Infrastructure Intern | Cincinnati, OH | vanshb03 | [apply](https://go.vansh.nyc/1Qe) |
+| 27d ago | **Infinitive** | Technology Intern | Ashburn, VA | vanshb03 | [apply](https://go.vansh.nyc/1Qa) |
+| 38d ago | **Wells Fargo** | Technology Intern, Data Engineering | Iselin, NJ / Charlotte, NC / Irving, TX | vanshb03 | [apply](https://go.vansh.nyc/1Q1) |
+| 41d ago | **Constellation Energy** | Data & Digital Transformation Intern | Middletown, CA | vanshb03 | [apply](https://go.vansh.nyc/1Ql) |
+| 57d ago | **Qube Research and Technologies** | FPGA Engineering Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Q2) |
+| 73d ago | **EHC** | BI/Data Warehousing Intern | Birmingham, AL | vanshb03 | [apply](https://go.vansh.nyc/1Q0) |
 
 ## Watched company portals
 
