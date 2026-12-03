@@ -1,13 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 21:01 UTC · 2 new listings_
+_Updated 2026-12-03 21:36 UTC · 9 new listings_
 
-## New listings (2) — newest first
+## New listings (9) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Microsoft** | Research Intern - Cryptography | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Cryptography%22+200069858) |
-| today | **JPMorgan Chase** | 2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions | Columbus, OH, United States | zapplyjobs | [apply](https://www.google.com/search?q=JPMorgan+Chase+%222027+Focused+Analytics+Solutions+Team+%28FAST%29+Intern+Associate+Program+%E2%80%93+Analytics+Solutions%22+210774454) |
+| today | **Microsoft** | Research Intern - AI for Digital Fabrication: Models, Materials and Machines | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+AI+for+Digital+Fabrication%3A+Models%2C+Materials+and+Machines%22+200069869) |
+| today | **Berkshire Hathaway Energy** | Intern - Engineering (Clifton, KS) | Clifton, KS, United States | zapplyjobs | [apply](https://www.google.com/search?q=Berkshire+Hathaway+Energy+%22Intern+-+Engineering+%28Clifton%2C+KS%29%22+10006163) |
+| today | **GDIT** | Security Technical Intern | USA MD Windsor Mill | zapplyjobs | [apply](https://www.google.com/search?q=GDIT+%22Security+Technical+Intern%22+RQ231525) |
+| today | **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA | zapplyjobs | [apply](https://www.google.com/search?q=Graco+%22Environment%2C+Health+and+Safety+%28EHS%29+Data+Analytics+Intern%22+R0023530) |
+| today | **Jabil** | Plastics Engineering Intern | Clinton, MA | zapplyjobs | [apply](https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/Clinton-MA/Plastics-Engineering-Intern_J2474282) |
+| today | **Moog** | Intern, Project Engineering | Buffalo, NY | zapplyjobs | [apply](https://www.google.com/search?q=Moog+%22Intern%2C+Project+Engineering%22+21724) |
+| today | **NREL** | Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardware in the Loop (HIL)... | Golden, CO | zapplyjobs | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676) |
+| today | **STARKEY DE MÉXICO S.A. DE C.V.** | Systems Engineering Intern | Eden Prairie, MN | vanshb03 | [apply](https://go.vansh.nyc/1RF) |
+| today | **Zebra** | 2027 Summer Internship (US) – WLAN Engineer, Mobile Computing | Holtsville, New York | zapplyjobs | [apply](https://www.google.com/search?q=Zebra+%222027+Summer+Internship+%28US%29+%E2%80%93+WLAN+Engineer%2C+Mobile+Computing%22+JR103933) |
 
 ## Watched company portals
 
