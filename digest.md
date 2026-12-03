@@ -1,15 +1,25 @@
 # Internship watcher — latest
 
-_Updated 2026-12-02 23:31 UTC · 4 new listings_
+_Updated 2026-12-03 00:01 UTC · 14 new listings_
 
-## New listings (4) — newest first
+## New listings (14) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **GROB Systems, Inc** | IT Programmer Intern | Bluffton, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1071df9889c8801051a2d6?utm_campaign=1079&utm_source=git) |
-| today | **ICF** | 2027 Summer Intern, Energy Engineer (Southern California) | Los Angeles, CA | zapplyjobs | [apply](https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Los-Angeles-CA/XMLNAME-2027-Summer-Intern--Energy-Engineer--Southern-California-_R2603583) |
-| today | **Podium** | Software Engineering Intern | Lehi, Utah | zapplyjobs | [apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
-| 1d ago | **Ameren** | Application Development Co-Op | St. Louis, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b10685c311724ec505f93b4?utm_campaign=1079&utm_source=git) |
+| today | **Tesla** | CAE Engineer Intern - Drive Systems | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/291767) |
+| today | **7-Eleven** | Customer Insights Intern | Irving, TX | SimplifyJobs | [apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025) |
+| today | **Bosch Home Comfort** | AI Research Intern<br>Master's/PhD | Pittsburgh, PA | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) |
+| today | **Samsung Research America Internship** | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, New Jersey,... | zapplyjobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
+| today | **Synopsys** | Computational Mechanics & Meshing Intern<br>Master's | Sunnyvale, CA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/19909) |
+| today | **Synopsys** | R&D Intern - Hav | Sunnyvale, CA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/19943) |
+| 1d ago | **Granite Construction** | People Analytics Intern - Data Engineering | Watsonville, CA | SimplifyJobs | [apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) |
+| 1d ago | **M&T Bank** | Technology Intern | Buffalo, NY | SimplifyJobs | [apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
+| 1d ago | **Raymond James Financial** | Enterprise Data Office Summer Associate Intern | Pittsburgh, PA | SimplifyJobs | [apply](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980) |
+| 1d ago | **Raymond James Financial** | Technology Summer Associate Intern | Pittsburgh, PA | SimplifyJobs | [apply](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Technology-Summer-Associate---Pittsburgh--PA_R-0013984) |
+| 1d ago | **Sony** | Research Intern on Generative and Protective AI for Content Creation<br>Master's/PhD | California / Washington, DC / Connecticut / Florida / Virgin | SimplifyJobs | [apply](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975) |
+| 1d ago | **Texas Capital Bank** | Technology Intern | Richardson, TX | SimplifyJobs | [apply](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) |
+| 1d ago | **W.R. Berkley** | Data Science Intern | Chesterfield, MO (+1 more) | SimplifyJobs | [apply](https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false) |
+| 113d ago | **Northrop Grumman** | Software Engineer Intern - Aeronautics Systems | Melbourne, FL | SimplifyJobs | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10245255) |
 
 ## Watched company portals
 
