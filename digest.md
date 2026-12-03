@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 04:01 UTC · 1 new listing_
+_Updated 2026-12-03 04:31 UTC · 1 new listing_
 
 ## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Smiths Group** | Customer Reliability Engineer Intern (PT) | Baton Rouge, LA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/SmithsGroup2/744000164946949) |
+| — | **NVIDIA** | Software Engineer Intern - AI Inference Systems | Remote | nointernship.com | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) |
 
 ## Watched company portals
 
