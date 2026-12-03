@@ -1,16 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 23:01 UTC · 5 new listings_
+_Updated 2026-12-03 23:31 UTC · 1 new listing_
 
-## New listings (5) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Amazon** | Robotics - System Admin Engineer Intern 2027 | Austin, Texas, USA | Company portals | [apply](https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027) |
-| today | **CME Group** | Data & Analytics Intern - Summer 2027 | Chicago | zapplyjobs | [apply](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094) |
-| today | **Hyundai America Technical Center, Inc. (HATCI)** | ADAS Software Engineering Intern (Internship - Summer 2027) | Superior, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11cd36a7230599b17dc866?utm_campaign=1079&utm_source=git) |
-| today | **Illinois Housing Development Authority** | Software Engineer Intern | Chicago, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11d081cb4e76ecee63b0ac?utm_campaign=1079&utm_source=git) |
-| 20d ago | **HP Inc.** | Software and Engineering Intern, Imaging and Print | Corvallis, OR | vanshb03 | [apply](https://go.vansh.nyc/1RJ) |
+| 13d ago | **Illinois Tool Works** | Software Engineering Intern, PWS | Appleton, WI | vanshb03 | [apply](https://go.vansh.nyc/1RM) |
 
 ## Watched company portals
 
