@@ -1,15 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 15:32 UTC · 4 new listings_
+_Updated 2026-12-03 16:02 UTC · 2 new listings_
 
-## New listings (4) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Federal Reserve System** | 2027 Summer Internship Program - Events Business Analyst Intern | Atlanta, GA | zapplyjobs | [apply](https://www.google.com/search?q=Federal+Reserve+System+%222027+Summer+Internship+Program+-+Events+Business+Analyst+Intern%22+0000034103) |
-| 30d ago | **Copeland** | Information Technology Intern | Sidney, OH / St. Louis, MO | vanshb03 | [apply](https://go.vansh.nyc/1Ri) |
-| 30d ago | **FOX** | Technology Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Rj) |
-| 30d ago | **Midland States Bank** | Service Center Engineer Intern, I.A.M. | St. Louis, MO | vanshb03 | [apply](https://go.vansh.nyc/1Rk) |
+| today | **Johnson Controls** | Digital Engineering Intern | New Freedom-Pennsylvania-United... | zapplyjobs | [apply](https://www.google.com/search?q=Johnson+Controls+%22Digital+Engineering+Intern%22+WD30286512) |
+| 10d ago | **Cell Signaling Technology** | Automation Intern | Danvers, MA / Beverly, MA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006) |
 
 ## Watched company portals
 
