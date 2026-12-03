@@ -1,17 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 22:01 UTC · 6 new listings_
+_Updated 2026-12-03 22:31 UTC · 1 new listing_
 
-## New listings (6) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Cisco** | Financial Analyst (Intern)- United States Finance/SF ETR | San Jose, California, US | zapplyjobs | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Financial-Analyst--Intern---United-States-Finance-SF-ETR_2033077) |
-| today | **CliquePrize - Local Giveaway Marketing for Small Businesses** | Backend API Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11c94b1ea92104b5f859a9?utm_campaign=1079&utm_source=git) |
-| today | **Hyundai America Technical Center, Inc. (HATCI)** | Mobile App Validation Intern (Internship - Summer 2027) | Superior, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11cd1ca7230599b17dc844?utm_campaign=1079&utm_source=git) |
-| today | **Intact Insurance U.S.** | Software Developer Intern - Dewar (Hybrid) | Quincy, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11c5fbffcc4a68edc52451?utm_campaign=1079&utm_source=git) |
-| today | **Motorola Solutions** | Data Scientist Intern (Summer 2027 Internship Program) | Schaumburg, IL | zapplyjobs | [apply](https://www.google.com/search?q=Motorola+Solutions+%22Data+Scientist+Intern+%28Summer+2027+Internship+Program%29%22+R71024) |
-| today | **Sonatype** | Software Engineer Intern - 2027 Summer | Atlanta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11c17d1ea92104b5f85548?utm_campaign=1079&utm_source=git) |
+| today | **CME Group** | Data & Analytics Intern - Summer 2027 | Chicago | zapplyjobs | [apply](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094) |
 
 ## Watched company portals
 

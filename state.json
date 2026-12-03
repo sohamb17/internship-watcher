@@ -498,7 +498,21 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20790,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20790
 },
-"held": [],
+"held": [
+{
+"company": "CME Group",
+"degrees": [],
+"dk": "cme|analytics data",
+"found": 20790,
+"loc": "Chicago",
+"more": null,
+"posted": 20790,
+"role": "Data & Analytics Intern - Summer 2027",
+"sk": "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35094",
+"src": "zapply",
+"url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -2481,6 +2495,7 @@
 "clydecompanies|cyber security": 20790,
 "cme|ai analytics data quantitative": 20790,
 "cme|ai analytics data quantitative round year": 20790,
+"cme|analytics data": 20790,
 "cme|client development sale": 20772,
 "cme|engineering fellow software": 20790,
 "cme|engineering fellowship software": 20776,
@@ -25276,6 +25291,7 @@
 "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-34824": 20776,
 "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35042": 20772,
 "https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35061": 20790,
+"https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35094": 20790,
 "https://zapply.jobs/l/d/workday-cmu-sei-2025286": 20763,
 "https://zapply.jobs/l/d/workday-cmu-sei-2025287": 20766,
 "https://zapply.jobs/l/d/workday-cmu-sei-2025364": 20790,
