@@ -1,18 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 19:32 UTC · 7 new listings_
+_Updated 2026-12-03 20:02 UTC · 8 new listings_
 
-## New listings (7) — newest first
+## New listings (8) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CARIAD** | Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization | Mountain View, CA | zshah101 | [apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500796008) |
-| today | **Empire State Realty Trust** | Network & Infrastructure Intern | New York, New York, United States | zshah101 | [apply](https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340) |
-| today | **Jabil** | Software Engineer Intern (Power Electronics) | St. Petersburg/Tampa, FL | zapplyjobs | [apply](https://www.google.com/search?q=Jabil+%22Software+Engineer+Intern+%28Power+Electronics%29%22+J2470637) |
-| today | **National Interstate Insurance** | IT Asset Management Analyst Intern - Summer 2027 | Cincinnati, OH | zapplyjobs | [apply](https://www.google.com/search?q=National+Interstate+Insurance+%22IT+Asset+Management+Analyst+Intern+-+Summer+2027%22+R9906) |
-| 2d ago | **GoFundMe** | Data Science Intern, Summer 2027 | San Francisco, CA | zshah101 | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
-| 7d ago | **Zynga** | AI Production Intern | Austin, TX; New York, NY | zshah101 | [apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255473004) |
-| — | **Oracle** | OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 | Nashville, TN, United States | zshah101 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) |
+| today | **Honeywell** | Solution Development Engineer Co-Op (Atlanta, GA) | Atlanta, GA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Solution+Development+Engineer+Co-Op+%28Atlanta%2C+GA%29%22+158532) |
+| today | **NAVY EXCHANGE SERVICE COMMAND (NEXCOM)** | INTERN (INFORMATION TECHNOLOGY/APPLICATIONS) | Virginia Beach, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11a97d2334ce8f253c0f24?utm_campaign=1079&utm_source=git) |
+| today | **NAVY EXCHANGE SERVICE COMMAND (NEXCOM)** | INTERN (INFORMATION TECHNOLOGY/INFRASTRUCTURE) | Virginia Beach, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11a975ffcc4a68edc511d0?utm_campaign=1079&utm_source=git) |
+| today | **QTS Data Centers** | Summer 2027 Internship: QA Engineer | Irving, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1194993e3468f6f3db7d49?utm_campaign=1079&utm_source=git) |
+| today | **Stanley Black & Decker** | Engineering Intern, CAE and Materials – Summer 2027 | Towson, MD, United States | zapplyjobs | [apply](https://www.google.com/search?q=Stanley+Black+%26+Decker+%22Engineering+Intern%2C+CAE+and+Materials+%E2%80%93+Summer+2027%22+1000052586) |
+| today | **T-Mobile** | Summer 2027 Data Science Internship | Frisco Texas | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028) |
+| today | **T-Mobile** | Summer 2027 Systems Reliability Engineer Internship | Overland Park, Kansas | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Overland-Park-Kansas/Summer-2027-Systems-Reliability-Engineer-Internship_REQ384903) |
+| today | **Visa** | Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA | Ashburn, VA | zapplyjobs | [apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W-1) |
 
 ## Watched company portals
 
