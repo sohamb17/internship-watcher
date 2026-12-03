@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 09:01 UTC · 17 new listings_
+_Updated 2026-12-03 09:31 UTC · 18 new listings_
 
-## New listings (17) — newest first
+## New listings (18) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@ _Updated 2026-12-03 09:01 UTC · 17 new listings_
 | 26d ago | **PPL** | Information Technology Intern | Allentown, PA | vanshb03 | [apply](https://go.vansh.nyc/1Qj) |
 | 26d ago | **Western & Southern Financial Group** | Cloud Infrastructure Intern | Cincinnati, OH | vanshb03 | [apply](https://go.vansh.nyc/1Qe) |
 | 27d ago | **Infinitive** | Technology Intern | Ashburn, VA | vanshb03 | [apply](https://go.vansh.nyc/1Qa) |
+| 37d ago | **Wells Fargo** | Technology Intern, Cybersecurity | Charlotte, NC | vanshb03 | [apply](https://go.vansh.nyc/1R1) |
 | 38d ago | **Wells Fargo** | Technology Intern, Data Engineering | Iselin, NJ / Charlotte, NC / Irving, TX | vanshb03 | [apply](https://go.vansh.nyc/1Q1) |
 | 41d ago | **Constellation Energy** | Data & Digital Transformation Intern | Middletown, CA | vanshb03 | [apply](https://go.vansh.nyc/1Ql) |
 | 57d ago | **Qube Research and Technologies** | FPGA Engineering Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Q2) |
