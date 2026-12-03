@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 02:01 UTC · 2 new listings_
+_Updated 2026-12-03 02:31 UTC · 1 new listing_
 
-## New listings (2) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Honeywell** | HSE Engineering Intern (Bachelor's) | Muncie, IN, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22HSE+Engineering+Intern+%28Bachelor%27s%29%22+160507) |
-| today | **Northrop Grumman** | 2027 Process Engineering Intern - San Diego CA | United States-California-San Diego | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873) |
+| 1d ago | **Sierra Space** | 2027 Summer Internship - IT (Infrastructure, Analytics, AI) | Louisville, Colorado, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b10b33921c4a2a667e93839?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
