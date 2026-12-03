@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 17:31 UTC · 3 new listings_
+_Updated 2026-12-03 18:01 UTC · 0 new listings_
 
-## New listings (3) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Idaho National Laboratory** | Computational Science and AI/SI Intern | Idaho Falls, ID | vanshb03 | [apply](https://go.vansh.nyc/1Rs) |
-| today | **Lazard** | AI Engineer Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Rt) |
-| today | **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Fremont, CA, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/WesternDigital/744000165094193) |
+Nothing new this run.
 
 ## Watched company portals
 
