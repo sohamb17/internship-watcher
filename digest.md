@@ -1,12 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 03:01 UTC · 1 new listing_
+_Updated 2026-12-03 03:31 UTC · 7 new listings_
 
-## New listings (1) — newest first
+## New listings (7) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **GoFundMe** | Software Engineer Intern<br>Incomplete | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
+| 1d ago | **Revelyst** | Marketing Analyst Intern | Irvine, CA | SimplifyJobs | [apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) |
+| — | **Tesla** | Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering | Palo Alto | nointernship.com | [apply](https://www.tesla.com/careers/search/job/291570) |
+| — | **Tesla** | Hardware Validation Engineer Intern | Palo Alto | nointernship.com | [apply](https://www.tesla.com/careers/search/job/291638) |
+| — | **Diamond Foundry** | Device Engineering Intern | San Francisco, Stanford | nointernship.com | [apply](https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply) |
+| — | **Rivet Industries** | Hardware Engineer Intern | San Jose, Bellevue | nointernship.com | [apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) |
+| — | **Sierra Space** | Intern Test Engineering - Test Engineering | Durham, Louisville | nointernship.com | [apply](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Test-Engineering_R26634-1) |
+| — | **Sygaldry Technologies** | Quantum Hardware Intern | Ann Arbor | nointernship.com | [apply](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) |
 
 ## Watched company portals
 
