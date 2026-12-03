@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 05:01 UTC · 0 new listings_
+_Updated 2026-12-03 05:31 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| — | **Qualcomm** | AI/ML Research Intern - Autonomous Agents | Markham | nointernship.com | [apply](https://qualcomm.eightfold.ai/careers/job/446722470696) |
 
 ## Watched company portals
 
