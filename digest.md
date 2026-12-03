@@ -1,18 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 19:02 UTC · 7 new listings_
+_Updated 2026-12-03 19:32 UTC · 7 new listings_
 
 ## New listings (7) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship - Field Applications Engineer | Chandler, AZ, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Field+Applications+Engineer%22+00358901) |
-| today | **Bluecrest Partners** | Firmware and Software Test Intern | Mequon, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1192efa7230599b17d9038?utm_campaign=1079&utm_source=git) |
-| today | **CARIAD** | Engineer I Intern, VLA Data | Mountain View, CA | vanshb03 | [apply](https://go.vansh.nyc/1Rx) |
-| today | **GE Vernova** | GE Vernova SCS Functional Advisory AVR Analyst Intern | Atlanta | zapplyjobs | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-SCS-Functional-Advisory-AVR-Analyst-Intern_R5056511-2) |
-| today | **Los Alamos National Laboratory** | Earth System Modeling and Data Analyst Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/1Rw) |
-| today | **St. Luke's Health System** | IHT Intern: Enterprise Applications – Knowledge Management & AI Readiness | Boise, ID, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11986da7230599b17d938d?utm_campaign=1079&utm_source=git) |
-| today | **Stryker** | R&D Engineering Intern | Tempe, Arizona | zapplyjobs | [apply](https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842) |
+| today | **CARIAD** | Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization | Mountain View, CA | zshah101 | [apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500796008) |
+| today | **Empire State Realty Trust** | Network & Infrastructure Intern | New York, New York, United States | zshah101 | [apply](https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340) |
+| today | **Jabil** | Software Engineer Intern (Power Electronics) | St. Petersburg/Tampa, FL | zapplyjobs | [apply](https://www.google.com/search?q=Jabil+%22Software+Engineer+Intern+%28Power+Electronics%29%22+J2470637) |
+| today | **National Interstate Insurance** | IT Asset Management Analyst Intern - Summer 2027 | Cincinnati, OH | zapplyjobs | [apply](https://www.google.com/search?q=National+Interstate+Insurance+%22IT+Asset+Management+Analyst+Intern+-+Summer+2027%22+R9906) |
+| 2d ago | **GoFundMe** | Data Science Intern, Summer 2027 | San Francisco, CA | zshah101 | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) |
+| 7d ago | **Zynga** | AI Production Intern | Austin, TX; New York, NY | zshah101 | [apply](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255473004) |
+| — | **Oracle** | OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 | Nashville, TN, United States | zshah101 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) |
 
 ## Watched company portals
 
