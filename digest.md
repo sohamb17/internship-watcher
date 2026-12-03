@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 16:02 UTC · 2 new listings_
+_Updated 2026-12-03 16:31 UTC · 5 new listings_
 
-## New listings (2) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Johnson Controls** | Digital Engineering Intern | New Freedom-Pennsylvania-United... | zapplyjobs | [apply](https://www.google.com/search?q=Johnson+Controls+%22Digital+Engineering+Intern%22+WD30286512) |
-| 10d ago | **Cell Signaling Technology** | Automation Intern | Danvers, MA / Beverly, MA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006) |
+| today | **Dewberry** | GIS Analyst Intern | Tampa, FL | SimplifyJobs | [apply](https://careers-dewberry.icims.com/jobs/18352/job?mobile=true&needsRedirect=false) |
+| today | **Environmental Defense Fund** | Flood Resilience Intern | New Orleans, LA / Remote in USA | SimplifyJobs | [apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
+| today | **Space Dynamics Laboratory** | Applied Scientific AI and Machine Learning Intern | Albuquerque, NM (+1 more) | SimplifyJobs | [apply](https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship) |
+| today | **Sports Excitement** | Non Paid Mobile Developer internship US residents | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11808ea7230599b17d86f6?utm_campaign=1079&utm_source=git) |
+| today | **Toyota Research Institute** | Robotics Intern, Tactile Sensing | Cambridge, MA | Company portals | [apply](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) |
 
 ## Watched company portals
 
