@@ -1,12 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 14:32 UTC · 1 new listing_
+_Updated 2026-12-03 15:01 UTC · 5 new listings_
 
-## New listings (1) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Rocket Companies** | Philanthropy and Research Intern - Summer 2027 | Detroit, MI | zapplyjobs | [apply](https://www.google.com/search?q=Rocket+Companies+%22Philanthropy+and+Research+Intern+-+Summer+2027%22+084602) |
+| today | **Diamond Foundry** | Front End Engineering Team Intern | California, USA | speedyapply | [apply](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) |
+| today | **iCapital Network** | Pre-Investments Technology - Summer 2027 Intern | New York, New York, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) |
+| today | **Minitab** | DevOps Software Engineering Intern | State College, PA | speedyapply | [apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003) |
+| 1d ago | **General Dynamics Mission Systems** | Network Developer Intern | Scottsdale, AZ +2 | speedyapply | [apply](https://careers-gdms.icims.com/jobs/78791/network-developer-intern/job) |
+| 33d ago | **Voya Financial** | Technology Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1Rh) |
 
 ## Watched company portals
 
