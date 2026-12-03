@@ -1,19 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 20:02 UTC · 8 new listings_
+_Updated 2026-12-03 20:31 UTC · 0 new listings_
 
-## New listings (8) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Honeywell** | Solution Development Engineer Co-Op (Atlanta, GA) | Atlanta, GA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Solution+Development+Engineer+Co-Op+%28Atlanta%2C+GA%29%22+158532) |
-| today | **NAVY EXCHANGE SERVICE COMMAND (NEXCOM)** | INTERN (INFORMATION TECHNOLOGY/APPLICATIONS) | Virginia Beach, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11a97d2334ce8f253c0f24?utm_campaign=1079&utm_source=git) |
-| today | **NAVY EXCHANGE SERVICE COMMAND (NEXCOM)** | INTERN (INFORMATION TECHNOLOGY/INFRASTRUCTURE) | Virginia Beach, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11a975ffcc4a68edc511d0?utm_campaign=1079&utm_source=git) |
-| today | **QTS Data Centers** | Summer 2027 Internship: QA Engineer | Irving, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1194993e3468f6f3db7d49?utm_campaign=1079&utm_source=git) |
-| today | **Stanley Black & Decker** | Engineering Intern, CAE and Materials – Summer 2027 | Towson, MD, United States | zapplyjobs | [apply](https://www.google.com/search?q=Stanley+Black+%26+Decker+%22Engineering+Intern%2C+CAE+and+Materials+%E2%80%93+Summer+2027%22+1000052586) |
-| today | **T-Mobile** | Summer 2027 Data Science Internship | Frisco Texas | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028) |
-| today | **T-Mobile** | Summer 2027 Systems Reliability Engineer Internship | Overland Park, Kansas | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Overland-Park-Kansas/Summer-2027-Systems-Reliability-Engineer-Internship_REQ384903) |
-| today | **Visa** | Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA | Ashburn, VA | zapplyjobs | [apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W-1) |
+Nothing new this run.
 
 ## Watched company portals
 
