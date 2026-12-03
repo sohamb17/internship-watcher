@@ -1,16 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 16:31 UTC · 5 new listings_
+_Updated 2026-12-03 17:01 UTC · 2 new listings_
 
-## New listings (5) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Dewberry** | GIS Analyst Intern | Tampa, FL | SimplifyJobs | [apply](https://careers-dewberry.icims.com/jobs/18352/job?mobile=true&needsRedirect=false) |
-| today | **Environmental Defense Fund** | Flood Resilience Intern | New Orleans, LA / Remote in USA | SimplifyJobs | [apply](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) |
-| today | **Space Dynamics Laboratory** | Applied Scientific AI and Machine Learning Intern | Albuquerque, NM (+1 more) | SimplifyJobs | [apply](https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship) |
-| today | **Sports Excitement** | Non Paid Mobile Developer internship US residents | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11808ea7230599b17d86f6?utm_campaign=1079&utm_source=git) |
-| today | **Toyota Research Institute** | Robotics Intern, Tactile Sensing | Cambridge, MA | Company portals | [apply](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) |
+| today | **Marvell** | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA | zapplyjobs | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1) |
+| today | **Northrop Grumman** | Computer Systems Analyst Intern | Linthicum Heights, MD | SimplifyJobs | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887) |
 
 ## Watched company portals
 
