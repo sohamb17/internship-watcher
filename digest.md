@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 02:31 UTC · 1 new listing_
+_Updated 2026-12-03 03:01 UTC · 1 new listing_
 
 ## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **Sierra Space** | 2027 Summer Internship - IT (Infrastructure, Analytics, AI) | Louisville, Colorado, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b10b33921c4a2a667e93839?utm_campaign=1079&utm_source=git) |
+| today | **GoFundMe** | Software Engineer Intern<br>Incomplete | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
 
 ## Watched company portals
 
