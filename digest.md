@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 20:31 UTC · 0 new listings_
+_Updated 2026-12-03 21:01 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Microsoft** | Research Intern - Cryptography | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Cryptography%22+200069858) |
+| today | **JPMorgan Chase** | 2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions | Columbus, OH, United States | zapplyjobs | [apply](https://www.google.com/search?q=JPMorgan+Chase+%222027+Focused+Analytics+Solutions+Team+%28FAST%29+Intern+Associate+Program+%E2%80%93+Analytics+Solutions%22+210774454) |
 
 ## Watched company portals
 
