@@ -1,8 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 18:31 UTC · 0 new listings_
+_Updated 2026-12-03 19:02 UTC · 7 new listings_
 
-Nothing new this run.
+## New listings (7) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **ASML** | Internship - Field Applications Engineer | Chandler, AZ, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Field+Applications+Engineer%22+00358901) |
+| today | **Bluecrest Partners** | Firmware and Software Test Intern | Mequon, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1192efa7230599b17d9038?utm_campaign=1079&utm_source=git) |
+| today | **CARIAD** | Engineer I Intern, VLA Data | Mountain View, CA | vanshb03 | [apply](https://go.vansh.nyc/1Rx) |
+| today | **GE Vernova** | GE Vernova SCS Functional Advisory AVR Analyst Intern | Atlanta | zapplyjobs | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Atlanta/GE-Vernova-SCS-Functional-Advisory-AVR-Analyst-Intern_R5056511-2) |
+| today | **Los Alamos National Laboratory** | Earth System Modeling and Data Analyst Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/1Rw) |
+| today | **St. Luke's Health System** | IHT Intern: Enterprise Applications – Knowledge Management & AI Readiness | Boise, ID, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11986da7230599b17d938d?utm_campaign=1079&utm_source=git) |
+| today | **Stryker** | R&D Engineering Intern | Tempe, Arizona | zapplyjobs | [apply](https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842) |
 
 ## Watched company portals
 
