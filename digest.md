@@ -1,15 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 01:01 UTC · 4 new listings_
+_Updated 2026-12-03 01:32 UTC · 4 new listings_
 
 ## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Rivian** | Software Engineering Intern - Vehicle Controls (May/June - December 2027) | Irvine, California | Company portals | [apply](https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4) |
-| today | **Mayo Clinic** | Computational Pathology and AI Intern | Rochester, MN (+1 more) | SimplifyJobs | [apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828) |
-| 1d ago | **KLA** | Computer Vision / Algorithm Engineering Intern<br>Master's/PhD | Milpitas, CA | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019) |
-| 1d ago | **Tapestry** | Data Analyst Intern | Jacksonville, FL | SimplifyJobs | [apply](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) |
+| today | **Moderna** | Maintenance & Operations (M&O) Co-Op - Software Focus | Norwood, Massachusetts, Drug... | zapplyjobs | [apply](https://modernatx.wd1.myworkdayjobs.com/en-US/m_tx/job/Norwood-Massachusetts/Maintenance---Operations--M-O--Co-Op---Software-Focus_R20036) |
+| today | **Northrop Grumman** | 2027 Test Engineer Intern - Sykesville MD | United States-Maryland-Sykesville | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868) |
+| today | **RTX** | Systems Administrator Co-Op (Spring/Summer 2027) | MA-CAMBRIDGE-BBN06 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Systems-Administrator-Co-Op--Spring-Summer-2027-_01882888) |
+| 1d ago | **KEB America, Inc.** | Software Design Engineer Intern (Onsite: Shakopee, MN) | Shakopee, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa9c07809ae03adcacdee73?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
