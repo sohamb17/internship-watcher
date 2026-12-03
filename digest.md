@@ -1,15 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 01:32 UTC · 4 new listings_
+_Updated 2026-12-03 02:01 UTC · 2 new listings_
 
-## New listings (4) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Moderna** | Maintenance & Operations (M&O) Co-Op - Software Focus | Norwood, Massachusetts, Drug... | zapplyjobs | [apply](https://modernatx.wd1.myworkdayjobs.com/en-US/m_tx/job/Norwood-Massachusetts/Maintenance---Operations--M-O--Co-Op---Software-Focus_R20036) |
-| today | **Northrop Grumman** | 2027 Test Engineer Intern - Sykesville MD | United States-Maryland-Sykesville | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868) |
-| today | **RTX** | Systems Administrator Co-Op (Spring/Summer 2027) | MA-CAMBRIDGE-BBN06 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Systems-Administrator-Co-Op--Spring-Summer-2027-_01882888) |
-| 1d ago | **KEB America, Inc.** | Software Design Engineer Intern (Onsite: Shakopee, MN) | Shakopee, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa9c07809ae03adcacdee73?utm_campaign=1079&utm_source=git) |
+| today | **Honeywell** | HSE Engineering Intern (Bachelor's) | Muncie, IN, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22HSE+Engineering+Intern+%28Bachelor%27s%29%22+160507) |
+| today | **Northrop Grumman** | 2027 Process Engineering Intern - San Diego CA | United States-California-San Diego | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873) |
 
 ## Watched company portals
 
