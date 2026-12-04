@@ -1,17 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 14:01 UTC · 6 new listings_
+_Updated 2026-12-04 14:31 UTC · 0 new listings_
 
-## New listings (6) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Capula** | Trading and Research Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1S9) |
-| 1d ago | **American Industrial Transport - AITX** | IT - Software Development & QA Internship | St. Charles, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b126a2fcb4e76ecee63f9f9?utm_campaign=1079&utm_source=git) |
-| 1d ago | **American Industrial Transport - AITX** | IT - Technology & Governance Internship | St. Charles, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b126a3bcb4e76ecee63fa01?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Proofpoint** | AI GTM Engineer Intern - Marketing Intelligence | Sunnyvale, CA | SimplifyJobs | [apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080) |
-| 1d ago | **Relex Solutions** | Technical Analyst Intern | Atlanta, GA | vanshb03 | [apply](https://go.vansh.nyc/1Sc) |
-| — | **Roche** | Systems & Hardware Development Intern | Tucson | nointernship.com | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2) |
+Nothing new this run.
 
 ## Watched company portals
 
