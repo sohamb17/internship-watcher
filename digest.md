@@ -1,11 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 08:01 UTC · 1 new listing_
+_Updated 2026-12-04 08:31 UTC · 3 new listings_
 
-## New listings (1) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Capula** | Trading and Research Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1S9) |
+| 1d ago | **Proofpoint** | AI GTM Engineer Intern - Marketing Intelligence | Sunnyvale, CA | SimplifyJobs | [apply](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080) |
 | — | **Roche** | Systems & Hardware Development Intern | Tucson | nointernship.com | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2) |
 
 ## Watched company portals
