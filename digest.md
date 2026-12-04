@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 21:01 UTC · 5 new listings_
+_Updated 2026-12-04 21:02 UTC · 0 new listings_
 
-## New listings (5) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **First Solar** | Product and Technology Intern (Summer 2027) | Perrysburg, OH, United States | zapplyjobs | [apply](https://www.google.com/search?q=First+Solar+%22Product+and+Technology+Intern+%28Summer+2027%29%22+1026214) |
-| today | **LabCorp** | Intern – Financial Analytics & Technology | NC Durham 10 Moore Drive | zapplyjobs | [apply](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/USA---NC---Durham---10-Moore-Drive/Intern---Financial-Analytics---Technology_2630761) |
-| today | **Xometry** | Corporate Development Intern | North Bethesda, MD | zapplyjobs | [apply](https://job-boards.greenhouse.io/xometry/jobs/5317293007) |
-| 1d ago | **Charles Schwab** | 2027 Model Risk Software Engineering Intern - Southlake Only | Southlake, TX | speedyapply | [apply](https://career-schwab.icims.com/jobs/126262/2027-model-risk-software-engineering-intern-%28southlake-only%29/job) |
-| 1d ago | **CHIRP Robotics** | Hardware Intern - Electrical / Embedded Systems | Torrance, CA | speedyapply | [apply](https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09) |
+Nothing new this run.
 
 ## Watched company portals
 
