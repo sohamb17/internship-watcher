@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 05:31 UTC · 0 new listings_
+_Updated 2026-12-04 06:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| — | **Roche** | Systems & Hardware Development Intern | Tucson | nointernship.com | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2) |
 
 ## Watched company portals
 
