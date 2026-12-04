@@ -1,15 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 22:02 UTC · 4 new listings_
+_Updated 2026-12-04 22:31 UTC · 5 new listings_
 
-## New listings (4) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bloom Energy** | Data Science Intern, Edge AI / Model Optimization (MS/PhD) | San Jose, California | zapplyjobs | [apply](https://www.google.com/search?q=Bloom+Energy+%22Data+Science+Intern%2C+Edge+AI+%2F+Model+Optimization+%28MS%2FPhD%29%22+25614) |
-| today | **Bloom Energy** | MLOps Software Engineering Intern (MS/PhD) | San Jose, California | zapplyjobs | [apply](https://www.google.com/search?q=Bloom+Energy+%22MLOps+Software+Engineering+Intern+%28MS%2FPhD%29%22+25612) |
-| today | **Colorfuel** | Software Developer Intern | Minneapolis, MN | vanshb03 | [apply](https://go.vansh.nyc/1Sv) |
-| 1d ago | **Tolmar** | MF Data Analytics and Digital Transformation Intern | Windsor, CO | vanshb03 | [apply](https://go.vansh.nyc/1Su) |
+| today | **Crane Co.** | Software Engineering Intern | Lynnwood, Washington | zapplyjobs | [apply](https://www.google.com/search?q=Crane+Co.+%22Software+Engineering+Intern%22+JR103036) |
+| today | **Lux Aeterna** | Summer Internship - Software Engineering Intern, Ground & Operations | Denver, CO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b131afa27e95e21ac716e9b?utm_campaign=1079&utm_source=git) |
+| today | **Rescale** | Software Engineer Intern, AI | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1Sy) |
+| today | **WhenWeMeet?** | Software Engineer Intern | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b131cb78871bada0e27f8b5?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Chicago White Sox** | Research & Development Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/1Sx) |
 
 ## Watched company portals
 
