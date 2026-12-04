@@ -1,12 +1,25 @@
 # Internship watcher — latest
 
-_Updated 2026-12-03 23:31 UTC · 1 new listing_
+_Updated 2026-12-04 00:02 UTC · 14 new listings_
 
-## New listings (1) — newest first
+## New listings (14) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 13d ago | **Illinois Tool Works** | Software Engineering Intern, PWS | Appleton, WI | vanshb03 | [apply](https://go.vansh.nyc/1RM) |
+| today | **Meta** | Research Scientist Intern - Agentic Robot Policy | Redmond, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/2145755106044175) |
+| today | **Meta** | Research Scientist Intern - Robotics Sim-to-Real Learning | Redmond, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/2080894872740181) |
+| today | **Oracle** | OCI Undergrad Technical Intern - Return Internship, Summer 2027 | Nashville, TN, United States | zapplyjobs | [apply](https://www.google.com/search?q=Oracle+%22OCI+Undergrad+Technical+Intern+-+Return+Internship%2C+Summer+2027%22+352731) |
+| today | **CARIAD** | Data Engineer Intern | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500380008) |
+| today | **CARIAD** | Intern Engineer Intern - VLA Triage & Infrastructure Optimization | Mountain View, CA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500796008) |
+| today | **Draper** | Systems Concepts & Design Intern (Summer 2027) | Cambridge, MA | zapplyjobs | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210) |
+| today | **Draper** | Systems Engineering Intern (Summer 2027) | Cambridge, MA | zapplyjobs | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) |
+| today | **Hyundai Motor Company** | ADAS Software Engineer Intern | Superior Township, MI | vanshb03 | [apply](https://go.vansh.nyc/1RV) |
+| today | **Reyes Coca-Cola** | Data Science Intern | Niles, IL (+3 more) | SimplifyJobs | [apply](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us) |
+| 1d ago | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11e683d9699dd7c0d8fe61?utm_campaign=1079&utm_source=git) |
+| 1d ago | **KLA** | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) |
+| 1d ago | **KLA** | Scanning Electron Microscopy Digital Twin Intern | Ann Arbor, MI | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1) |
+| 1d ago | **Layer5** | Software Engineer Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11e276cb4e76ecee63bdd1?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Zebra Technologies** | Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing | Holtsville, NY (+1 more) | SimplifyJobs | [apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) |
 
 ## Watched company portals
 
