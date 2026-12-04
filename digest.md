@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 21:02 UTC · 0 new listings_
+_Updated 2026-12-04 21:31 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Trek Bicycle** | Software Delivery Intern | Waterloo, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b12eb081d0a5ca530b3ea83?utm_campaign=1079&utm_source=git) |
+| — | **Virtu Financial** | Internship - Trading Operations Analyst | New York | Company portals | [apply](https://job-boards.greenhouse.io/virtu/jobs/5827302002) |
 
 ## Watched company portals
 
