@@ -1,15 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 16:02 UTC · 4 new listings_
+_Updated 2026-12-04 16:33 UTC · 2 new listings_
 
-## New listings (4) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AbbVie** | 2027 mRNA Process Development Intern | North Chicago, IL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017248506) |
-| today | **CareBridge** | Engineering Intern | Indianapolis, IN / Richmond, VA / Chicago, IL / Mason, OH /  (+1 more) | SimplifyJobs | [apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2) |
-| today | **Chick-fil-A** | Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA (+1 more) | SimplifyJobs | [apply](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) |
-| today | **Northrop Grumman** | 2027 Test Engineer Intern - Rolling Meadows IL | United States-Illinois-Rolling... | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Test+Engineer+Intern+-+Rolling+Meadows+IL%22+R10262872) |
+| today | **ASML** | Internship- Applications Engineer | Dallas, TX, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship-+Applications+Engineer%22+00359627) |
+| today | **Northrop Grumman** | 2027 PC Network Support Tech Intern - Roy UT | United States-Utah-Roy | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Roy/XMLNAME-2027-PC-Network-Support-Tech-Intern---Roy-UT_R10263069) |
 
 ## Watched company portals
 
