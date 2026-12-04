@@ -1,19 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 01:03 UTC · 8 new listings_
+_Updated 2026-12-04 01:31 UTC · 0 new listings_
 
-## New listings (8) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **GlobalFoundries** | Commercial Systems & Automation Intern (Summer 2027) | USA - Texas - Austin | zapplyjobs | [apply](https://www.google.com/search?q=GlobalFoundries+%22Commercial+Systems+%26+Automation+Intern+%28Summer+2027%29%22+2604231) |
-| today | **Synopsys** | Research and Development Intern | Marlborough, MA (+1 more) | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/19962) |
-| today | **Toyota Research Institute** | Automated Driving Advanced Development Intern, Pre-training and Interpretability | Los Altos, CA (+1 more) | Company portals | [apply](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) |
-| 1d ago | **Pacific Defense** | Software Engineering Intern- Mukilteo, WA | Mukilteo, WA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11f78159467c9f3c098872?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Sandisk** | Summer 2027 - SSD Firmware Infrastructure Intern | Rochester, California, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11f471085aa0770a9314ef?utm_campaign=1079&utm_source=git) |
-| 1d ago | **The Andersons** | AI Development Intern - Information Services | Maumee, OH | SimplifyJobs | [apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472) |
-| 1d ago | **The Andersons** | Application Development Intern - Information Services | Maumee, OH (+1 more) | SimplifyJobs | [apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469) |
-| 1d ago | **The Andersons** | Data Analytics Intern - Information Services | Maumee, OH | SimplifyJobs | [apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474) |
+Nothing new this run.
 
 ## Watched company portals
 
