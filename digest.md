@@ -1,16 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 03:01 UTC · 5 new listings_
+_Updated 2026-12-04 03:31 UTC · 2 new listings_
 
-## New listings (5) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Tesla** | Software Engineer Intern - Robotaxi | Austin, TX | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/291830) |
-| today | **Keysight Technologies** | Machine Learning Engineer Intern<br>Master's/PhD | Santa Rosa, CA | SimplifyJobs | [apply](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us) |
-| 1d ago | **Great American Insurance Group** | IT Asset Management Analyst Intern - Summer 2027 | Cincinnati, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11d07f16fb26a9adf2c61a?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Hewlett Packard Enterprise** | Research Associate Intern<br>Master's/PhD | Milpitas, CA | SimplifyJobs | [apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930) |
-| 1d ago | **Marshall Aerospace** | Technology Intern - New York - 2027 | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b120e02d9699dd7c0d91a53?utm_campaign=1079&utm_source=git) |
+| — | **Ericsson** | Security Analyst Intern | Plano | nointernship.com | [apply](https://go.vansh.nyc/1Q4?s=y) |
+| — | **Rockwell Automation** | Firmware and Software Test Development Intern | Mequon, Milwaukee | nointernship.com | [apply](https://go.vansh.nyc/1R5?s=y) |
 
 ## Watched company portals
 
