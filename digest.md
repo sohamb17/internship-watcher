@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 15:02 UTC · 1 new listing_
+_Updated 2026-12-04 15:32 UTC · 1 new listing_
 
 ## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship - Electronics Development | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Electronics+Development%22+00356209) |
+| today | **Bloomberg Industry Group** | Engineering Intern - News Automation | Arlington, VA | zapplyjobs | [apply](https://www.google.com/search?q=Bloomberg+Industry+Group+%22Engineering+Intern+-+News+Automation%22+146017) |
 
 ## Watched company portals
 
