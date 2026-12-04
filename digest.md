@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 18:31 UTC · 0 new listings_
+_Updated 2026-12-04 19:01 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Ambiq** | Verification Engineer Summer Intern | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b12f29b8871bada0e27dd03?utm_campaign=1079&utm_source=git) |
+| today | **Rescale** | Intern - HPC Engineer, Services | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b12ed62593d8542eff52463?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
