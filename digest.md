@@ -1,15 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 18:02 UTC · 4 new listings_
+_Updated 2026-12-04 18:31 UTC · 0 new listings_
 
-## New listings (4) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **ASML** | Internship- Repair & Reuse Database | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship-+Repair+%26+Reuse+Database%22+00358614) |
-| today | **Bay Center Foods** | Digital Transformation & Technology Software Engineer Intern, Summer 2027 | Atlanta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b12e3d47a4d7d5d6e91a195?utm_campaign=1079&utm_source=git) |
-| today | **Code Metal** | Research Intern (Formal Methods) | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b12e74f64a918e3999f61f9?utm_campaign=1079&utm_source=git) |
-| today | **Trane Technologies** | 2027 Information Technology Intern | Davidson North Carolina | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%222027+Information+Technology+Intern%22+7606) |
+Nothing new this run.
 
 ## Watched company portals
 
