@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 14:31 UTC · 0 new listings_
+_Updated 2026-12-04 15:02 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **ASML** | Internship - Electronics Development | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Electronics+Development%22+00356209) |
 
 ## Watched company portals
 
