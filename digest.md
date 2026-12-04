@@ -1,25 +1,25 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 00:02 UTC · 14 new listings_
+_Updated 2026-12-04 00:31 UTC · 14 new listings_
 
 ## New listings (14) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Meta** | Research Scientist Intern - Agentic Robot Policy | Redmond, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/2145755106044175) |
-| today | **Meta** | Research Scientist Intern - Robotics Sim-to-Real Learning | Redmond, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/2080894872740181) |
-| today | **Oracle** | OCI Undergrad Technical Intern - Return Internship, Summer 2027 | Nashville, TN, United States | zapplyjobs | [apply](https://www.google.com/search?q=Oracle+%22OCI+Undergrad+Technical+Intern+-+Return+Internship%2C+Summer+2027%22+352731) |
-| today | **CARIAD** | Data Engineer Intern | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500380008) |
-| today | **CARIAD** | Intern Engineer Intern - VLA Triage & Infrastructure Optimization | Mountain View, CA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500796008) |
-| today | **Draper** | Systems Concepts & Design Intern (Summer 2027) | Cambridge, MA | zapplyjobs | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210) |
-| today | **Draper** | Systems Engineering Intern (Summer 2027) | Cambridge, MA | zapplyjobs | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) |
-| today | **Hyundai Motor Company** | ADAS Software Engineer Intern | Superior Township, MI | vanshb03 | [apply](https://go.vansh.nyc/1RV) |
-| today | **Reyes Coca-Cola** | Data Science Intern | Niles, IL (+3 more) | SimplifyJobs | [apply](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us) |
-| 1d ago | **Edible Brands** | Software Engineer Intern | Sandy Springs, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11e683d9699dd7c0d8fe61?utm_campaign=1079&utm_source=git) |
-| 1d ago | **KLA** | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) |
-| 1d ago | **KLA** | Scanning Electron Microscopy Digital Twin Intern | Ann Arbor, MI | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1) |
-| 1d ago | **Layer5** | Software Engineer Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11e276cb4e76ecee63bdd1?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Zebra Technologies** | Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing | Holtsville, NY (+1 more) | SimplifyJobs | [apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) |
+| today | **Northrop Grumman** | 2027 Test Engineering Intern - Promontory UT | United States-Utah-Corinne | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029) |
+| today | **Pacific Defense** | Software Engineer Intern | Mukilteo, WA (+1 more) | SimplifyJobs | [apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
+| today | **Starkey** | Systems Engineering Intern – Data Analytics | Eden Prairie, MN | SimplifyJobs | [apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816) |
+| today | **Toyota Research Institute** | Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics | Los Altos, CA | SimplifyJobs | [apply](https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply) |
+| today | **Toyota Research Institute** | Robotics Intern, Research Transfer and Operations | Los Altos, CA | Company portals | [apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) |
+| 1d ago | **Arkansas Blue Cross** | Data Engineer Intern | Little Rock, AR | SimplifyJobs | [apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) |
+| 1d ago | **Blue Cross Blue Shield of Massachusetts** | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | SimplifyJobs | [apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
+| 1d ago | **Cambridge Associates** | Data Science & AI Engineer Intern | Boston, MA | SimplifyJobs | [apply](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
+| 1d ago | **GE Appliances** | AI Lab Co-op: Synthetic Crowds & AI for Insights | Louisville, KY | SimplifyJobs | [apply](https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474) |
+| 1d ago | **GlobalFoundries** | Commercial Data & Insights Intern | Austin, TX / Santa Clara, CA | SimplifyJobs | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) |
+| 1d ago | **Life Time** | Digital Analytics Intern | United States | SimplifyJobs | [apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Analytics-Intern_R-177991) |
+| 1d ago | **Life Time** | Digital Product Analyst Intern | Chanhassen, MN | SimplifyJobs | [apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180) |
+| 1d ago | **Life Time** | Machine Learning Intern | United States | SimplifyJobs | [apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) |
+| 1d ago | **Waters** | IT Intern - AI Center of Excellence | Milford, MA (+1 more) | SimplifyJobs | [apply](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) |
 
 ## Watched company portals
 
