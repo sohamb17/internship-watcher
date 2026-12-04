@@ -1,16 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 17:02 UTC · 5 new listings_
+_Updated 2026-12-04 17:33 UTC · 4 new listings_
 
-## New listings (5) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017250267) |
-| today | **RTX** | RF Systems Engineer Intern (Summer 2027) | CA-GOLETA-H01 | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22RF+Systems+Engineer+Intern+%28Summer+2027%29%22+01880952) |
-| today | **T-Mobile** | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, Washington | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
-| today | **Trane Technologies** | Trane Technical Co-Op Student | Carrollton, Texas (+1 more) | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%22Trane+Technical+Co-Op+Student%22+19876) |
-| 1d ago | **Leidos** | Naval Architecture and Marine Engineering Intern | Chesapeake, VA | zapplyjobs | [apply](https://www.google.com/search?q=Leidos+%22Naval+Architecture+and+Marine+Engineering+Intern%22+00194266) |
+| today | **Baxter International** | Associate Data Scientist Co-op | Skaneateles, NY | zapplyjobs | [apply](https://www.google.com/search?q=Baxter+International+%22Associate+Data+Scientist+Co-op%22+207560) |
+| today | **General Motors** | 2027 Summer Intern - AI Acceleration Engineering | Warren, Michigan, United States... | zapplyjobs | [apply](https://www.google.com/search?q=General+Motors+%222027+Summer+Intern+-+AI+Acceleration+Engineering%22+202625048) |
+| today | **JLL** | Data Analytics Summer 2027 Internship - Atlanta, GA | Atlanta, GA | zapplyjobs | [apply](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
+| today | **RTX** | Electro-Optics Systems Engineer Intern (Summer 2027) | CA-EL SEGUNDO-E01 | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22Electro-Optics+Systems+Engineer+Intern+%28Summer+2027%29%22+01880582) |
 
 ## Watched company portals
 
