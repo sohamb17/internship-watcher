@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 03:31 UTC · 2 new listings_
+_Updated 2026-12-04 04:01 UTC · 0 new listings_
 
-## New listings (2) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| — | **Ericsson** | Security Analyst Intern | Plano | nointernship.com | [apply](https://go.vansh.nyc/1Q4?s=y) |
-| — | **Rockwell Automation** | Firmware and Software Test Development Intern | Mequon, Milwaukee | nointernship.com | [apply](https://go.vansh.nyc/1R5?s=y) |
+Nothing new this run.
 
 ## Watched company portals
 
