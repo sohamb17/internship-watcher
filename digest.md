@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 15:32 UTC · 1 new listing_
+_Updated 2026-12-04 16:02 UTC · 4 new listings_
 
-## New listings (1) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bloomberg Industry Group** | Engineering Intern - News Automation | Arlington, VA | zapplyjobs | [apply](https://www.google.com/search?q=Bloomberg+Industry+Group+%22Engineering+Intern+-+News+Automation%22+146017) |
+| today | **AbbVie** | 2027 mRNA Process Development Intern | North Chicago, IL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017248506) |
+| today | **CareBridge** | Engineering Intern | Indianapolis, IN / Richmond, VA / Chicago, IL / Mason, OH /  (+1 more) | SimplifyJobs | [apply](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2) |
+| today | **Chick-fil-A** | Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA (+1 more) | SimplifyJobs | [apply](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) |
+| today | **Northrop Grumman** | 2027 Test Engineer Intern - Rolling Meadows IL | United States-Illinois-Rolling... | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Test+Engineer+Intern+-+Rolling+Meadows+IL%22+R10262872) |
 
 ## Watched company portals
 
