@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 20:01 UTC · 2 new listings_
+_Updated 2026-12-04 20:31 UTC · 1 new listing_
 
-## New listings (2) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship - Distributed Tactical Awareness & Decision-Making Group | Laurel, MD, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1302a78871bada0e27e88d?utm_campaign=1079&utm_source=git) |
-| today | **Marketeq Digital Solutions** | Software Quality Assurance Internship ( U.S.A Only ) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b13003564a918e3999f741c?utm_campaign=1079&utm_source=git) |
+| — | **USAFacts** | Graduate Research & Data Analyst Intern | Bellevue, WA | Company portals | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) |
 
 ## Watched company portals
 
