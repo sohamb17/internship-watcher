@@ -1,15 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 17:33 UTC · 4 new listings_
+_Updated 2026-12-04 18:02 UTC · 4 new listings_
 
 ## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Baxter International** | Associate Data Scientist Co-op | Skaneateles, NY | zapplyjobs | [apply](https://www.google.com/search?q=Baxter+International+%22Associate+Data+Scientist+Co-op%22+207560) |
-| today | **General Motors** | 2027 Summer Intern - AI Acceleration Engineering | Warren, Michigan, United States... | zapplyjobs | [apply](https://www.google.com/search?q=General+Motors+%222027+Summer+Intern+-+AI+Acceleration+Engineering%22+202625048) |
-| today | **JLL** | Data Analytics Summer 2027 Internship - Atlanta, GA | Atlanta, GA | zapplyjobs | [apply](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
-| today | **RTX** | Electro-Optics Systems Engineer Intern (Summer 2027) | CA-EL SEGUNDO-E01 | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22Electro-Optics+Systems+Engineer+Intern+%28Summer+2027%29%22+01880582) |
+| today | **ASML** | Internship- Repair & Reuse Database | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship-+Repair+%26+Reuse+Database%22+00358614) |
+| today | **Bay Center Foods** | Digital Transformation & Technology Software Engineer Intern, Summer 2027 | Atlanta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b12e3d47a4d7d5d6e91a195?utm_campaign=1079&utm_source=git) |
+| today | **Code Metal** | Research Intern (Formal Methods) | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b12e74f64a918e3999f61f9?utm_campaign=1079&utm_source=git) |
+| today | **Trane Technologies** | 2027 Information Technology Intern | Davidson North Carolina | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%222027+Information+Technology+Intern%22+7606) |
 
 ## Watched company portals
 
