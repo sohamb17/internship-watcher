@@ -1,6 +1,6 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 08:31 UTC · 3 new listings_
+_Updated 2026-12-04 09:01 UTC · 3 new listings_
 
 ## New listings (3) — newest first
 
