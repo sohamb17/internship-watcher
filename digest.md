@@ -1,16 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 23:02 UTC · 5 new listings_
+_Updated 2026-12-04 23:31 UTC · 1 new listing_
 
-## New listings (5) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bloom Energy** | Fuel Cell Stack Reliability Intern | San Jose, California | zapplyjobs | [apply](https://www.google.com/search?q=Bloom+Energy+%22Fuel+Cell+Stack+Reliability+Intern%22+25611) |
-| today | **DLH** | AI & Technology Support Intern (Job 1552) | United States - Remote | zshah101 | [apply](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) |
-| today | **Gelber Group** | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago, IL | zshah101 | [apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) |
-| today | **NCR Voyix** | Software Engineer Intern | ATLANTA, GA, USA | zapplyjobs | [apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3) |
-| today | **Texas Instruments** | Magnetics Systems Engineering Intern | Santa Clara, CA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Texas+Instruments+%22Magnetics+Systems+Engineering+Intern%22+25016327) |
+| today | **Integration Innovation, Inc.** | Software Engineering Internship | Huntsville, AL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b132ada593d8542eff55001?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
