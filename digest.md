@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 21:31 UTC · 2 new listings_
+_Updated 2026-12-04 22:02 UTC · 4 new listings_
 
-## New listings (2) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Trek Bicycle** | Software Delivery Intern | Waterloo, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b12eb081d0a5ca530b3ea83?utm_campaign=1079&utm_source=git) |
-| — | **Virtu Financial** | Internship - Trading Operations Analyst | New York | Company portals | [apply](https://job-boards.greenhouse.io/virtu/jobs/5827302002) |
+| today | **Bloom Energy** | Data Science Intern, Edge AI / Model Optimization (MS/PhD) | San Jose, California | zapplyjobs | [apply](https://www.google.com/search?q=Bloom+Energy+%22Data+Science+Intern%2C+Edge+AI+%2F+Model+Optimization+%28MS%2FPhD%29%22+25614) |
+| today | **Bloom Energy** | MLOps Software Engineering Intern (MS/PhD) | San Jose, California | zapplyjobs | [apply](https://www.google.com/search?q=Bloom+Energy+%22MLOps+Software+Engineering+Intern+%28MS%2FPhD%29%22+25612) |
+| today | **Colorfuel** | Software Developer Intern | Minneapolis, MN | vanshb03 | [apply](https://go.vansh.nyc/1Sv) |
+| 1d ago | **Tolmar** | MF Data Analytics and Digital Transformation Intern | Windsor, CO | vanshb03 | [apply](https://go.vansh.nyc/1Su) |
 
 ## Watched company portals
 
