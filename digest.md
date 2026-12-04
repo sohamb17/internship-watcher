@@ -1,25 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 00:31 UTC · 14 new listings_
+_Updated 2026-12-04 01:03 UTC · 8 new listings_
 
-## New listings (14) — newest first
+## New listings (8) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Northrop Grumman** | 2027 Test Engineering Intern - Promontory UT | United States-Utah-Corinne | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029) |
-| today | **Pacific Defense** | Software Engineer Intern | Mukilteo, WA (+1 more) | SimplifyJobs | [apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply) |
-| today | **Starkey** | Systems Engineering Intern – Data Analytics | Eden Prairie, MN | SimplifyJobs | [apply](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816) |
-| today | **Toyota Research Institute** | Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics | Los Altos, CA | SimplifyJobs | [apply](https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply) |
-| today | **Toyota Research Institute** | Robotics Intern, Research Transfer and Operations | Los Altos, CA | Company portals | [apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) |
-| 1d ago | **Arkansas Blue Cross** | Data Engineer Intern | Little Rock, AR | SimplifyJobs | [apply](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) |
-| 1d ago | **Blue Cross Blue Shield of Massachusetts** | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | SimplifyJobs | [apply](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
-| 1d ago | **Cambridge Associates** | Data Science & AI Engineer Intern | Boston, MA | SimplifyJobs | [apply](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) |
-| 1d ago | **GE Appliances** | AI Lab Co-op: Synthetic Crowds & AI for Insights | Louisville, KY | SimplifyJobs | [apply](https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474) |
-| 1d ago | **GlobalFoundries** | Commercial Data & Insights Intern | Austin, TX / Santa Clara, CA | SimplifyJobs | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) |
-| 1d ago | **Life Time** | Digital Analytics Intern | United States | SimplifyJobs | [apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Analytics-Intern_R-177991) |
-| 1d ago | **Life Time** | Digital Product Analyst Intern | Chanhassen, MN | SimplifyJobs | [apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180) |
-| 1d ago | **Life Time** | Machine Learning Intern | United States | SimplifyJobs | [apply](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) |
-| 1d ago | **Waters** | IT Intern - AI Center of Excellence | Milford, MA (+1 more) | SimplifyJobs | [apply](https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false) |
+| today | **GlobalFoundries** | Commercial Systems & Automation Intern (Summer 2027) | USA - Texas - Austin | zapplyjobs | [apply](https://www.google.com/search?q=GlobalFoundries+%22Commercial+Systems+%26+Automation+Intern+%28Summer+2027%29%22+2604231) |
+| today | **Synopsys** | Research and Development Intern | Marlborough, MA (+1 more) | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/19962) |
+| today | **Toyota Research Institute** | Automated Driving Advanced Development Intern, Pre-training and Interpretability | Los Altos, CA (+1 more) | Company portals | [apply](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) |
+| 1d ago | **Pacific Defense** | Software Engineering Intern- Mukilteo, WA | Mukilteo, WA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11f78159467c9f3c098872?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Sandisk** | Summer 2027 - SSD Firmware Infrastructure Intern | Rochester, California, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b11f471085aa0770a9314ef?utm_campaign=1079&utm_source=git) |
+| 1d ago | **The Andersons** | AI Development Intern - Information Services | Maumee, OH | SimplifyJobs | [apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472) |
+| 1d ago | **The Andersons** | Application Development Intern - Information Services | Maumee, OH (+1 more) | SimplifyJobs | [apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469) |
+| 1d ago | **The Andersons** | Data Analytics Intern - Information Services | Maumee, OH | SimplifyJobs | [apply](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474) |
 
 ## Watched company portals
 
