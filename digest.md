@@ -1,17 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 19:31 UTC · 6 new listings_
+_Updated 2026-12-04 20:01 UTC · 2 new listings_
 
-## New listings (6) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bloom Energy** | Controls Engineering Intern | San Jose, California | zapplyjobs | [apply](https://www.google.com/search?q=Bloom+Energy+%22Controls+Engineering+Intern%22+25650) |
-| today | **Capcom** | Data Science & Business Analytics Intern | San Francisco, CA / Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1Sh) |
-| today | **Cisco** | Financial Analyst (Intern)- United States Finance/BEF ETR | RTP, North Carolina, US | zapplyjobs | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Financial-Analyst--Intern---United-States-Finance-BEF-ETR_2033078) |
-| today | **Honeywell** | Full Stack Data Engineer (Masters Coop) | Atlanta, GA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Full+Stack+Data+Engineer+%28Masters+Coop%29%22+159301) |
-| today | **Honeywell** | Intern (Master's) Data Eng | Atlanta, GA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Intern+%28Master%27s%29+Data+Eng%22+159289) |
-| — | **Impulse Space** | Materials Engineering Internship (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Materials+Engineering+Internship+%28Summer+2027%29%22+631939) |
+| today | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship - Distributed Tactical Awareness & Decision-Making Group | Laurel, MD, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1302a78871bada0e27e88d?utm_campaign=1079&utm_source=git) |
+| today | **Marketeq Digital Solutions** | Software Quality Assurance Internship ( U.S.A Only ) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b13003564a918e3999f741c?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
