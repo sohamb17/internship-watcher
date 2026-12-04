@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 16:33 UTC · 2 new listings_
+_Updated 2026-12-04 17:02 UTC · 5 new listings_
 
-## New listings (2) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship- Applications Engineer | Dallas, TX, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship-+Applications+Engineer%22+00359627) |
-| today | **Northrop Grumman** | 2027 PC Network Support Tech Intern - Roy UT | United States-Utah-Roy | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Utah-Roy/XMLNAME-2027-PC-Network-Support-Tech-Intern---Roy-UT_R10263069) |
+| today | **AbbVie** | 2027 Biologics Analytical Research & Development Intern | North Chicago, IL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017250267) |
+| today | **RTX** | RF Systems Engineer Intern (Summer 2027) | CA-GOLETA-H01 | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22RF+Systems+Engineer+Intern+%28Summer+2027%29%22+01880952) |
+| today | **T-Mobile** | Summer 2027 Software Engineering, AI & Data Intelligence Internship | Bellevue, Washington | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) |
+| today | **Trane Technologies** | Trane Technical Co-Op Student | Carrollton, Texas (+1 more) | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%22Trane+Technical+Co-Op+Student%22+19876) |
+| 1d ago | **Leidos** | Naval Architecture and Marine Engineering Intern | Chesapeake, VA | zapplyjobs | [apply](https://www.google.com/search?q=Leidos+%22Naval+Architecture+and+Marine+Engineering+Intern%22+00194266) |
 
 ## Watched company portals
 
