@@ -1,15 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 20:31 UTC · 4 new listings_
+_Updated 2026-12-05 21:01 UTC · 0 new listings_
 
-## New listings (4) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **i3 Corps** | Software Engineering Internship | Huntsville, AL | speedyapply | [apply](https://careers-i3-corps.icims.com/jobs/5819/software-engineering-internship/job) |
-| 1d ago | **NCR** | Software Engineer Intern | Atlanta, GA | speedyapply | [apply](https://ncr.wd1.myworkdayjobs.com/en-US/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3) |
-| 2d ago | **Dairyland Power Cooperative** | Intern - Reliability Engineering - On-Site - La Crosse - WI | La Crosse, WI | speedyapply | [apply](https://dairynet.wd1.myworkdayjobs.com/en-US/dpccareers/job/La-Crosse-Wisconsin/Intern--Reliability-Engineering--On-Site---La-Crosse--WI-_JR101127) |
-| 2d ago | **Raytheon** | Intern Summer 2027 - Engineering - Agile Software Development - Onsite | East Hartford, CT (+1 more) | speedyapply | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052) |
+Nothing new this run.
 
 ## Watched company portals
 
