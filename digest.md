@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 22:01 UTC · 0 new listings_
+_Updated 2026-12-05 22:31 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Oakwood PMS** | Software Engineering Intern – Front-End & UI/UX Design | Pennsylvania, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b146c69b9ba3f5e952ff7e1?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
