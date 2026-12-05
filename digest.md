@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 16:01 UTC · 0 new listings_
+_Updated 2026-12-05 16:31 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Hubbell Incorporated** | 2027 Summer Intern: Engineering (Firmware) - Farmington, CT | Farmington, CT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b09ff72dd884ad2cc58ee77?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
