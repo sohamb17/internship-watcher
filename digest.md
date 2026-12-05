@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 11:01 UTC · 4 new listings_
+_Updated 2026-12-05 11:31 UTC · 5 new listings_
 
-## New listings (4) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Preference Model** | Research Fellow - Alignment & Safety | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true) |
+| today | **Seven Research** | Machine Learning Engineer - Summer Intern | New York | zapplyjobs | [apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) |
 | 1d ago | **Skyworks Solutions, Inc.** | Test Engineering Summer Intern (May-Aug '27) | Beaverton, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b13904a05340fd786c50cd1?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Sourcebooks** | Summer Intern - Information Systems | Naperville, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b139bb877e3753873e1f006?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Tactile Medical** | Payer Relations Intern | Minneapolis, MN | SimplifyJobs | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009) |

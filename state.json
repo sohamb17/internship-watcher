@@ -556,6 +556,20 @@
 "sk": "04c53469-2eb9-4dfa-9c39-559e2833adfd",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009"
+},
+{
+"company": "Seven Research",
+"degrees": [],
+"dk": "sevenresearch|engineer learning machine",
+"found": 20792,
+"loc": "New York",
+"more": null,
+"night": true,
+"posted": 20792,
+"role": "Machine Learning Engineer - Summer Intern",
+"sk": "https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"
 }
 ],
 "roles": {
@@ -7825,6 +7839,7 @@
 "servicenow|product security": 20790,
 "servicenow|research scientist staff": 20775,
 "sesco|quantitative research trading": 20792,
+"sevenresearch|engineer learning machine": 20792,
 "sezzle|engineering i": 20787,
 "shamrockfoods|analytics data engineer": 20792,
 "shamrockfoods|analytics produce": 20792,
@@ -25051,6 +25066,7 @@
 "https://zapply.jobs/l/d/greenhouse-samsungsemiconductor-8221383003": 20792,
 "https://zapply.jobs/l/d/greenhouse-schonfeld-8171694": 20762,
 "https://zapply.jobs/l/d/greenhouse-schonfeld-8174538": 20760,
+"https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008": 20792,
 "https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4720340006": 20759,
 "https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4721651006": 20770,
 "https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4721682006": 20789,
