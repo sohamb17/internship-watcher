@@ -1,11 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 07:31 UTC · 2 new listings_
+_Updated 2026-12-05 08:01 UTC · 3 new listings_
 
-## New listings (2) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Preference Model** | Research Fellow - Alignment & Safety | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true) |
 | 1d ago | **Skyworks Solutions, Inc.** | Test Engineering Summer Intern (May-Aug '27) | Beaverton, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b13904a05340fd786c50cd1?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Sourcebooks** | Summer Intern - Information Systems | Naperville, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b139bb877e3753873e1f006?utm_campaign=1079&utm_source=git) |
 

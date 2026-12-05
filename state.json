@@ -526,6 +526,20 @@
 "sk": "jobright:6b13904a05340fd786c50cd1",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b13904a05340fd786c50cd1?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "Preference Model",
+"degrees": [],
+"dk": "preferencemodel|alignment fellow research safety",
+"found": 20792,
+"loc": "SF",
+"more": null,
+"night": true,
+"posted": 20792,
+"role": "Research Fellow - Alignment & Safety",
+"sk": "bc6d749e-26aa-45ee-8c96-5b92e6a1846b",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true"
 }
 ],
 "roles": {
@@ -6977,6 +6991,7 @@
 "pqshield|engineer hardware placement year": 20785,
 "pqshield|engineer software": 20785,
 "pramaana|research": 20792,
+"preferencemodel|alignment fellow research safety": 20792,
 "pretium|ai data innovation": 20760,
 "pretium|development strategic": 20760,
 "pretium|quantitative strategies": 20760,
@@ -19297,6 +19312,7 @@
 "bc1f458c-6db2-45dd-a119-b249ad9fb181": 20792,
 "bc4407ea-452d-4ef5-b173-3260a4f7db7b": 20771,
 "bc6412bd-7dbe-456e-8c67-d2002acadeaa": 20788,
+"bc6d749e-26aa-45ee-8c96-5b92e6a1846b": 20792,
 "bc7d4376-6b3f-4e31-8e71-be0610594d48": 20759,
 "bc95ef3d-75d4-459b-bd69-5d99d0e7f95c": 20792,
 "bcdcec45-2483-4ebd-8b02-b763219eecec": 20792,
