@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 06:31 UTC · 0 new listings_
+_Updated 2026-12-05 07:01 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **Skyworks Solutions, Inc.** | Test Engineering Summer Intern (May-Aug '27) | Beaverton, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b13904a05340fd786c50cd1?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Sourcebooks** | Summer Intern - Information Systems | Naperville, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b139bb877e3753873e1f006?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
