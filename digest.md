@@ -1,23 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 01:02 UTC · 12 new listings_
+_Updated 2026-12-05 01:31 UTC · 1 new listing_
 
-## New listings (12) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Honeywell** | Data Engineer Intern - Data Engineering | Atlanta, GA | SimplifyJobs | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289) |
-| today | **Honeywell** | Full Stack Data Engineer Co-op | Atlanta, GA | SimplifyJobs | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) |
-| today | **Pacific Northwest National Laboratory** | Master's Intern - Chemical & Bio Processing | United States | SimplifyJobs | [apply](https://careers.pnnl.gov/jobs/15398?icims=1&lang=en-us) |
-| today | **TerraPower** | AI Developer Intern - Finance | Bellevue, WA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
-| today | **TerraPower** | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
-| today | **TerraPower** | Digital Twin Developer Intern | Bellevue, WA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
-| today | **Xometry** | Marketing Analytics Intern | Lexington, KY / North Bethesda, MD | SimplifyJobs | [apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
-| 1d ago | **Skanska** | Data Intern | Charlotte, NC (+1 more) | SimplifyJobs | [apply](https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false) |
-| 1d ago | **Teradyne** | Software Engineering Intern | Tualatin, OR | vanshb03 | [apply](https://go.vansh.nyc/1SU) |
-| 1d ago | **Teza Technologies** | Quantitative Research Intern | Austin, TX | vanshb03 | [apply](https://go.vansh.nyc/1SW) |
-| 85d ago | **LabCorp** | Financial Analytics & Technology Intern - Financial Analytics Team | Remote in USA | SimplifyJobs | [apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761) |
-| — | **Parsons** | Missile Guidance & Control Systems Intern (Summer 2027) | AL, Huntsville, R189305 | zapplyjobs | [apply](https://www.google.com/search?q=Parsons+%22Missile+Guidance+%26+Control+Systems+Intern+%28Summer+2027%29%22+R189305) |
+| 1d ago | **Reid Petroleum LLC** | OLLO Development Intern | Lockport, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1348c877e3753873e1d59e?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
