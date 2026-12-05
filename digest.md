@@ -1,12 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-04 23:31 UTC · 1 new listing_
+_Updated 2026-12-05 00:01 UTC · 8 new listings_
 
-## New listings (1) — newest first
+## New listings (8) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Integration Innovation, Inc.** | Software Engineering Internship | Huntsville, AL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b132ada593d8542eff55001?utm_campaign=1079&utm_source=git) |
+| today | **Tesla** | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/292179) |
+| today | **Boston Scientific** | Design Assurance Engineer Intern | Maple Grove US-MN, United... | zapplyjobs | [apply](https://www.google.com/search?q=Boston+Scientific+%22Design+Assurance+Engineer+Intern%22+563602814053047) |
+| today | **McKinstry** | AI Intern | Seattle, WA | SimplifyJobs | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
+| today | **McKinstry** | AI Software Development Intern | Seattle, WA | SimplifyJobs | [apply](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) |
+| today | **North Carolina's Electric Cooperatives** | Data Analyst Intern | Raleigh, NC | SimplifyJobs | [apply](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354) |
+| 1d ago | **First Financial Bank** | Advanced Analytics & Product Delivery Intern | Cincinnati, OH | SimplifyJobs | [apply](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461) |
+| 1d ago | **Jones Lang LaSalle** | Data Analytics Intern | Atlanta, GA | SimplifyJobs | [apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
+| 1d ago | **US Foods** | Application Developer Intern | Rosemont, IL | SimplifyJobs | [apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447) |
 
 ## Watched company portals
 
