@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 15:01 UTC · 1 new listing_
+_Updated 2026-12-05 15:31 UTC · 1 new listing_
 
 ## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **Applied Materials** | Summer 2027 Systems Engineering Intern - Optics (Santa Clara, CA) | Santa Clara,CA | zapplyjobs | [apply](https://www.google.com/search?q=Applied+Materials+%22Summer+2027+Systems+Engineering+Intern+-+Optics+%28Santa+Clara%2C+CA%29%22+R2634526) |
+| 1d ago | **Roche** | Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution<br>Master's/PhD | Santa Clara, CA | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666) |
 
 ## Watched company portals
 
