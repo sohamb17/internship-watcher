@@ -1,19 +1,23 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 00:01 UTC · 8 new listings_
+_Updated 2026-12-05 00:32 UTC · 12 new listings_
 
-## New listings (8) — newest first
+## New listings (12) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Tesla** | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/292179) |
-| today | **Boston Scientific** | Design Assurance Engineer Intern | Maple Grove US-MN, United... | zapplyjobs | [apply](https://www.google.com/search?q=Boston+Scientific+%22Design+Assurance+Engineer+Intern%22+563602814053047) |
-| today | **McKinstry** | AI Intern | Seattle, WA | SimplifyJobs | [apply](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) |
-| today | **McKinstry** | AI Software Development Intern | Seattle, WA | SimplifyJobs | [apply](https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false) |
-| today | **North Carolina's Electric Cooperatives** | Data Analyst Intern | Raleigh, NC | SimplifyJobs | [apply](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354) |
-| 1d ago | **First Financial Bank** | Advanced Analytics & Product Delivery Intern | Cincinnati, OH | SimplifyJobs | [apply](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461) |
-| 1d ago | **Jones Lang LaSalle** | Data Analytics Intern | Atlanta, GA | SimplifyJobs | [apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) |
-| 1d ago | **US Foods** | Application Developer Intern | Rosemont, IL | SimplifyJobs | [apply](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447) |
+| today | **TikTok** | Product Operations Project Intern - Search Model Data<br>Master's | San Jose, CA | SimplifyJobs | [apply](https://lifeattiktok.com/search/7715241627905100037) |
+| today | **Altera** | Embedded Solutions-Intern | San Jose, California, United States | zapplyjobs | [apply](https://www.google.com/search?q=Altera+%22Embedded+Solutions-Intern%22+R03581) |
+| today | **Lazard** | Data Governance Intern | NYC | SimplifyJobs | [apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
+| today | **Tactile Medical** | Data Analytics Intern - Enablement | Minneapolis, MN | SimplifyJobs | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
+| today | **Tactile Medical** | Digital Firmware Engineer Intern | Minneapolis, MN (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/1SK) |
+| today | **Tactile Medical** | Salesforce Software Engineer Intern | Minneapolis, MN (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
+| 1d ago | **Bloom Energy** | Data Science Intern - Edge AI / Model Optimization - Master's/PhD<br>Master's/PhD | San Jose, CA | SimplifyJobs | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614) |
+| 1d ago | **Draper** | Machine Intelligence Intern | Cambridge, MA / Remote in USA | SimplifyJobs | [apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) |
+| 1d ago | **OCLC** | Software Engineer Intern | Dublin, OH | SimplifyJobs | [apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982) |
+| 1d ago | **OCLC** | Test Engineer Intern | Dublin, OH | SimplifyJobs | [apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980) |
+| 1d ago | **Parsons** | Data Science Intern | Huntsville, AL | SimplifyJobs | [apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
+| 1d ago | **RaceTrac** | Data Governance Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
 
 ## Watched company portals
 
