@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 14:31 UTC · 0 new listings_
+_Updated 2026-12-05 15:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **Applied Materials** | Summer 2027 Systems Engineering Intern - Optics (Santa Clara, CA) | Santa Clara,CA | zapplyjobs | [apply](https://www.google.com/search?q=Applied+Materials+%22Summer+2027+Systems+Engineering+Intern+-+Optics+%28Santa+Clara%2C+CA%29%22+R2634526) |
 
 ## Watched company portals
 
