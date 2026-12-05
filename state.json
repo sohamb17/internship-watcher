@@ -540,6 +540,22 @@
 "sk": "bc6d749e-26aa-45ee-8c96-5b92e6a1846b",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true"
+},
+{
+"company": "Tactile Medical",
+"degrees": [
+"Bachelor's"
+],
+"dk": "tactilemedical|payer relations",
+"found": 20792,
+"loc": "Minneapolis, MN",
+"more": null,
+"night": true,
+"posted": 20791,
+"role": "Payer Relations Intern",
+"sk": "04c53469-2eb9-4dfa-9c39-559e2833adfd",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009"
 }
 ],
 "roles": {
@@ -8367,6 +8383,7 @@
 "tactilemedical|analytics data enablement": 20792,
 "tactilemedical|digital engineer firmware": 20792,
 "tactilemedical|engineer salesforce software": 20792,
+"tactilemedical|payer relations": 20792,
 "takeda|complaint developer digital system": 20792,
 "talentrisesolutions|analyst programmer": 20790,
 "talostrading|dealer engineer software": 20763,
@@ -16465,6 +16482,7 @@
 "046091a9-a6ce-44b7-9a9f-151534102afe": 20761,
 "049e71f8-3beb-4b14-8569-e8b0ff0394a6": 20792,
 "049e7c3d-16e1-4ab9-adde-4ece12c192be": 20792,
+"04c53469-2eb9-4dfa-9c39-559e2833adfd": 20792,
 "04c61af9-3fff-42ea-b8cb-7e2f17ca3778": 20792,
 "04c78092-3f94-4e7e-a5f8-754e0bfa3a4b": 20787,
 "04e3e709-6116-4827-8ce4-ca1cdfcfa6cf": 20792,
