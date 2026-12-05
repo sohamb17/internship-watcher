@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 02:01 UTC · 0 new listings_
+_Updated 2026-12-05 02:32 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **NVIDIA** | Agentic AI Engineer Intern - Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://www.google.com/search?q=NVIDIA+%22Agentic+AI+Engineer+Intern+-+Summer+2027%22+JR2028524) |
+| today | **HP Inc** | Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling | Corvallis, Oregon, United... | zapplyjobs | [apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1) |
+| today | **Snap** | Research Intern - UMAP 2027 | Bellevue, Washington | zapplyjobs | [apply](https://www.google.com/search?q=Snap+%22Research+Intern+-+UMAP+2027%22+H127RI) |
+| 1d ago | **Starfish Space** | Software Engineering Intern | Tukwila, WA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1357b977e3753873e1dead?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
