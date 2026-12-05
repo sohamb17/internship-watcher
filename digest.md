@@ -1,15 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 03:01 UTC · 4 new listings_
+_Updated 2026-12-05 03:31 UTC · 2 new listings_
 
-## New listings (4) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **TerraPower** | Operations Technical Data Intern | Everett, WA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
-| 1d ago | **Applied Materials** | Product Line Management Intern | Santa Clara, CA | SimplifyJobs | [apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872) |
-| 1d ago | **Snap** | Research Intern | Bellevue, WA | SimplifyJobs | [apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
-| 1d ago | **Tencent** | Large Model Algorithm Researcher Intern<br>Master's/PhD | Palo Alto, CA (+1 more) | SimplifyJobs | [apply](https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458) |
+| 1d ago | **Air Combat Effectiveness Consulting Group** | AI Application Developer Intern | Manchester, NH | vanshb03 | [apply](https://go.vansh.nyc/1T5) |
+| — | **Johnson & Johnson** | AI/ML Intern | Maidenhead | nointernship.com | [apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002) |
 
 ## Watched company portals
 
