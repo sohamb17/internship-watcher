@@ -7852,7 +7852,7 @@
 "shure|communications technology unified": 20790,
 "shure|data driven sustainability": 20792,
 "shure|data engineer": 20792,
-"shure|embedded software": 20787,
+"shure|embedded software": 20792,
 "shure|engineer software": 20770,
 "shure|engineering software": 20764,
 "siemensdigitalindustriessoftware|applications digital enterprise software strategic": 20792,
@@ -15438,7 +15438,9 @@
 "jobright:6b134d401d0a5ca530b42e94": 20792,
 "jobright:6b1357b977e3753873e1dead": 20792,
 "jobright:6b135be5b9c61e97cf3cf98f": 20792,
-"jobright:6b13718c77e3753873e1e748": 20792
+"jobright:6b13718c77e3753873e1e748": 20792,
+"jobright:6b137e8094d171c12f0e2331": 20792,
+"jobright:6b137e8494d171c12f0e2336": 20792
 },
 "nointernship": {
 "nointernship:50673": 20760,

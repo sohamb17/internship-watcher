@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 04:31 UTC · 2 new listings_
+_Updated 2026-12-05 05:01 UTC · 0 new listings_
 
-## New listings (2) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| — | **Applied Materials** | Systems Engineering Intern - Optics | Santa Clara | nointernship.com | [apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) |
-| — | **ASML** | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton | nointernship.com | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) |
+Nothing new this run.
 
 ## Watched company portals
 
