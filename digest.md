@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 03:31 UTC · 2 new listings_
+_Updated 2026-12-05 03:42 UTC · 0 new listings_
 
-## New listings (2) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Air Combat Effectiveness Consulting Group** | AI Application Developer Intern | Manchester, NH | vanshb03 | [apply](https://go.vansh.nyc/1T5) |
-| — | **Johnson & Johnson** | AI/ML Intern | Maidenhead | nointernship.com | [apply](https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002) |
+Nothing new this run.
 
 ## Watched company portals
 
