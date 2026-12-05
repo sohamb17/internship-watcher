@@ -1,23 +1,23 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 00:32 UTC · 12 new listings_
+_Updated 2026-12-05 01:02 UTC · 12 new listings_
 
 ## New listings (12) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **TikTok** | Product Operations Project Intern - Search Model Data<br>Master's | San Jose, CA | SimplifyJobs | [apply](https://lifeattiktok.com/search/7715241627905100037) |
-| today | **Altera** | Embedded Solutions-Intern | San Jose, California, United States | zapplyjobs | [apply](https://www.google.com/search?q=Altera+%22Embedded+Solutions-Intern%22+R03581) |
-| today | **Lazard** | Data Governance Intern | NYC | SimplifyJobs | [apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894) |
-| today | **Tactile Medical** | Data Analytics Intern - Enablement | Minneapolis, MN | SimplifyJobs | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
-| today | **Tactile Medical** | Digital Firmware Engineer Intern | Minneapolis, MN (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/1SK) |
-| today | **Tactile Medical** | Salesforce Software Engineer Intern | Minneapolis, MN (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
-| 1d ago | **Bloom Energy** | Data Science Intern - Edge AI / Model Optimization - Master's/PhD<br>Master's/PhD | San Jose, CA | SimplifyJobs | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614) |
-| 1d ago | **Draper** | Machine Intelligence Intern | Cambridge, MA / Remote in USA | SimplifyJobs | [apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212) |
-| 1d ago | **OCLC** | Software Engineer Intern | Dublin, OH | SimplifyJobs | [apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982) |
-| 1d ago | **OCLC** | Test Engineer Intern | Dublin, OH | SimplifyJobs | [apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980) |
-| 1d ago | **Parsons** | Data Science Intern | Huntsville, AL | SimplifyJobs | [apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304) |
-| 1d ago | **RaceTrac** | Data Governance Intern | Atlanta, GA | SimplifyJobs | [apply](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) |
+| today | **Honeywell** | Data Engineer Intern - Data Engineering | Atlanta, GA | SimplifyJobs | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289) |
+| today | **Honeywell** | Full Stack Data Engineer Co-op | Atlanta, GA | SimplifyJobs | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) |
+| today | **Pacific Northwest National Laboratory** | Master's Intern - Chemical & Bio Processing | United States | SimplifyJobs | [apply](https://careers.pnnl.gov/jobs/15398?icims=1&lang=en-us) |
+| today | **TerraPower** | AI Developer Intern - Finance | Bellevue, WA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
+| today | **TerraPower** | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) |
+| today | **TerraPower** | Digital Twin Developer Intern | Bellevue, WA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) |
+| today | **Xometry** | Marketing Analytics Intern | Lexington, KY / North Bethesda, MD | SimplifyJobs | [apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
+| 1d ago | **Skanska** | Data Intern | Charlotte, NC (+1 more) | SimplifyJobs | [apply](https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false) |
+| 1d ago | **Teradyne** | Software Engineering Intern | Tualatin, OR | vanshb03 | [apply](https://go.vansh.nyc/1SU) |
+| 1d ago | **Teza Technologies** | Quantitative Research Intern | Austin, TX | vanshb03 | [apply](https://go.vansh.nyc/1SW) |
+| 85d ago | **LabCorp** | Financial Analytics & Technology Intern - Financial Analytics Team | Remote in USA | SimplifyJobs | [apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761) |
+| — | **Parsons** | Missile Guidance & Control Systems Intern (Summer 2027) | AL, Huntsville, R189305 | zapplyjobs | [apply](https://www.google.com/search?q=Parsons+%22Missile+Guidance+%26+Control+Systems+Intern+%28Summer+2027%29%22+R189305) |
 
 ## Watched company portals
 
