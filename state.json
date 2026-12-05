@@ -570,6 +570,20 @@
 "sk": "https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008",
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"
+},
+{
+"company": "Lockheed Martin",
+"degrees": [],
+"dk": "lockheedmartin|engineer reliability",
+"found": 20792,
+"loc": "Orlando, FL",
+"more": null,
+"night": true,
+"posted": 20791,
+"role": "Reliability Engineer Intern",
+"sk": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Lockheed+Martin+%22Reliability+Engineer+Intern%22+996477244133"
 }
 ],
 "roles": {
@@ -5386,6 +5400,7 @@
 "lockheedmartin|engineer integration systems test": 20791,
 "lockheedmartin|engineer modeling simulation systems": 20791,
 "lockheedmartin|engineer network systems": 20788,
+"lockheedmartin|engineer reliability": 20792,
 "lockheedmartin|engineer research": 20792,
 "lockheedmartin|engineer software": 20792,
 "lockheedmartin|engineer systems": 20792,
@@ -24897,6 +24912,7 @@
 "https://zapply.jobs/l/d/eightfold-eaton-687239817114": 20766,
 "https://zapply.jobs/l/d/eightfold-eaton-687239968190": 20759,
 "https://zapply.jobs/l/d/eightfold-eaton-687240116405": 20773,
+"https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133": 20792,
 "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477477430": 20787,
 "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477477979": 20792,
 "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477506388": 20788,
