@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-05 21:31 UTC · 1 new listing_
+_Updated 2026-12-05 21:57 UTC · 1 new listing_
 
 ## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **KLA** | Systems Engineering Intern | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2) |
+| 1d ago | **Rescale** | Intern - Agentic AI Solutions | Remote (United States) | zshah101 | [apply](https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3) |
 
 ## Watched company portals
 
