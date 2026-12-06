@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 05:31 UTC · 1 new listing_
+_Updated 2026-12-06 06:01 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **RTX** | Next Gen Systems - Intern Summer 2027 - Onsite | IA-CEDAR RAPIDS | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Next-Gen-Systems---Intern-Summer-2027---Onsite_01887587) |
+Nothing new this run.
 
 ## Watched company portals
 
