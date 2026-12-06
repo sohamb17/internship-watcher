@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 18:31 UTC · 0 new listings_
+_Updated 2026-12-06 19:02 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **ABB** | Finance Systems Intern- Summer 2027 | Fort Smith, Arkansas, United... | zapplyjobs | [apply](https://www.google.com/search?q=ABB+%22Finance+Systems+Intern-+Summer+2027%22+JR00054095) |
 
 ## Watched company portals
 
