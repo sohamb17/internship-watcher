@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 21:31 UTC · 1 new listing_
+_Updated 2026-12-06 21:58 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **SemiAnalysis** | AI Tokenomics Intern | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/1TB) |
+Nothing new this run.
 
 ## Watched company portals
 
