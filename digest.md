@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 02:31 UTC · 1 new listing_
+_Updated 2026-12-06 03:01 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Tesla** | Next Gen Internship, Software Engineer, Vehicle Software (Summer 2027) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b14af72741fcdbeaa472188?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
