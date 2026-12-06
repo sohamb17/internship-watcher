@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 20:32 UTC · 1 new listing_
+_Updated 2026-12-06 21:01 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 30d ago | **PIMCO** | 2027 Summer Intern - Masters Quant Research Analyst, Client Solutions & Analytics, US | Newport Beach, CA USA | zapplyjobs | [apply](https://www.google.com/search?q=PIMCO+%222027+Summer+Intern+-+Masters+Quant+Research+Analyst%2C+Client+Solutions+%26+Analytics%2C+US%22+R106816) |
+Nothing new this run.
 
 ## Watched company portals
 
