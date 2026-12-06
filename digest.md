@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 10:31 UTC · 22 new listings_
+_Updated 2026-12-06 11:01 UTC · 23 new listings_
 
-## New listings (22) — newest first
+## New listings (23) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@ _Updated 2026-12-06 10:31 UTC · 22 new listings_
 | 1d ago | **Pomo** | Software Engineer (Intern, 8 months) | San Francisco Bay Area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b14e3888417a14ef186317e?utm_campaign=1079&utm_source=git) |
 | 21d ago | **Lightmatter** | Systems Engineering, Intern Summer 2027 | Mountain View, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lightmatter/jobs/5473822008) |
 | 30d ago | **Campbell Soup Company** | Business Analyst (Co-op), DA&AI | USA - Remote | zapplyjobs | [apply](https://www.google.com/search?q=Campbell+Soup+Company+%22Business+Analyst+%28Co-op%29%2C+DA%26AI%22+65915) |
+| 30d ago | **Crane Co.** | Design Engineer Co-op | Spartanburg, South Carolina | zapplyjobs | [apply](https://www.google.com/search?q=Crane+Co.+%22Design+Engineer+Co-op%22+JR102425) |
 | 30d ago | **Expedia Group** | Mobile Engineering Intern - 2027 - Austin, San Jose, Seattle | Austin Domain 11 HomeAway | zapplyjobs | [apply](https://www.google.com/search?q=Expedia+Group+%22Mobile+Engineering+Intern+-+2027+-+Austin%2C+San+Jose%2C+Seattle%22+110306) |
 | 30d ago | **Trane Technologies** | 2027 Energy Engineering Intern | Chesapeake, Virginia | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%222027+Energy+Engineering+Intern%22+15161) |
 | 40d ago | **Skyworks** | Software Engineer Intern - Software R&D | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors) |
