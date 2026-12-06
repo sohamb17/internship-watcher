@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 22:31 UTC · 0 new listings_
+_Updated 2026-12-06 23:02 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Amgen** | Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027) | United States - Remote | zapplyjobs | [apply](https://www.google.com/search?q=Amgen+%22Undergrad+Intern+%E2%80%93+CPSO+AI-Enabled+Staff+Allocation+%28Summer+2027%29%22+261851) |
 
 ## Watched company portals
 
