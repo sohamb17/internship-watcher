@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 15:31 UTC · 1 new listing_
+_Updated 2026-12-06 16:01 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 30d ago | **Cboe** | Quant & Data Analytics Intern | Chicago, IL | zapplyjobs | [apply](https://www.google.com/search?q=Cboe+%22Quant+%26+Data+Analytics+Intern%22+4708) |
+Nothing new this run.
 
 ## Watched company portals
 
