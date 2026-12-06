@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 04:01 UTC · 1 new listing_
+_Updated 2026-12-06 04:31 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| — | **General Dynamics Information Technology** | Security Technical Intern | Windsor Mill | nointernship.com | [apply](https://go.vansh.nyc/1Ta?s=y) |
+Nothing new this run.
 
 ## Watched company portals
 
