@@ -1,11 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 09:01 UTC · 1 new listing_
+_Updated 2026-12-06 09:31 UTC · 4 new listings_
 
-## New listings (1) — newest first
+## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Frost** | Security Analyst Intern | San Antonio, TX | vanshb03 | [apply](https://go.vansh.nyc/1Ts) |
+| today | **Intel** | GPU Compiler Engineering Intern | Oregon Hillsboro | zapplyjobs | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517) |
+| today | **RGA Reinsurance Company** | Global Technology Intern | Creve Coeur, MO | vanshb03 | [apply](https://go.vansh.nyc/1Tr) |
 | 1d ago | **Pomo** | Software Engineer (Intern, 8 months) | San Francisco Bay Area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b14e3888417a14ef186317e?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
