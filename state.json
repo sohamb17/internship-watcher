@@ -498,7 +498,22 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20792,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20793
 },
-"held": [],
+"held": [
+{
+"company": "Pomo",
+"degrees": [],
+"dk": "pomo|8 engineer months software",
+"found": 20793,
+"loc": "San Francisco Bay Area, United States",
+"more": null,
+"night": true,
+"posted": 20792,
+"role": "Software Engineer (Intern, 8 months)",
+"sk": "jobright:6b14e3888417a14ef186317e",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b14e3888417a14ef186317e?utm_campaign=1079&utm_source=git"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -6943,6 +6958,7 @@
 "point72|nlp quantitative research": 20793,
 "point72|quantitative research": 20793,
 "point72|quantitative researcher": 20793,
+"pomo|8 engineer months software": 20793,
 "ponyai|deep learning research": 20778,
 "postman|ai engineer": 20788,
 "powerdevice|engineering software": 20776,
@@ -15486,7 +15502,8 @@
 "jobright:6b144c8c19a2251d9057fe8c": 20793,
 "jobright:6b14665b762b44279960d34b": 20793,
 "jobright:6b146c69b9ba3f5e952ff7e1": 20793,
-"jobright:6b14af72741fcdbeaa472188": 20793
+"jobright:6b14af72741fcdbeaa472188": 20793,
+"jobright:6b14e3888417a14ef186317e": 20793
 },
 "nointernship": {
 "nointernship:50673": 20760,
