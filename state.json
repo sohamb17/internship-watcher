@@ -4378,7 +4378,7 @@
 "ibm|developer digital product": 20767,
 "ibm|developer engineering ibm qa system test z": 20770,
 "ibm|developer firmware ny poughkeepsie systems": 20761,
-"ibm|developer mn rochester software": 20773,
+"ibm|developer mn rochester software": 20793,
 "ibm|developer software": 20779,
 "ibm|development engineering research silicon software technology": 20793,
 "ibm|engineer software": 20763,
@@ -4397,7 +4397,7 @@
 "iccu|development software": 20764,
 "icd|ai engineering ml": 20775,
 "icd|cyber security": 20793,
-"ice|automation development infrastructure": 20772,
+"ice|automation development infrastructure": 20793,
 "ice|developer software": 20772,
 "ice|development engineer in software test": 20793,
 "ice|development system trading": 20772,
@@ -13833,7 +13833,7 @@
 "jobright:6adbb01146a8cabdc1ff43e1": 20760,
 "jobright:6adbba9e389e06bb41ad3837": 20772,
 "jobright:6adbc2310a4cc7090f974930": 20782,
-"jobright:6adbc326c5c64fa3d9cb10a0": 20772,
+"jobright:6adbc326c5c64fa3d9cb10a0": 20793,
 "jobright:6adbc327389e06bb41ad3ae4": 20793,
 "jobright:6adbc327c5c64fa3d9cb10a3": 20793,
 "jobright:6adbc3285dc7953215a3451b": 20772,
@@ -15526,7 +15526,8 @@
 "jobright:6b14af72741fcdbeaa472188": 20793,
 "jobright:6b14e3888417a14ef186317e": 20793,
 "jobright:6b152ab27a738ffbabad7225": 20793,
-"jobright:6b152ab2b9ba3f5e9530079a": 20793
+"jobright:6b152ab2b9ba3f5e9530079a": 20793,
+"jobright:6b158535b9ba3f5e95300d10": 20793
 },
 "nointernship": {
 "nointernship:50673": 20760,
