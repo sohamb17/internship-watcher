@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 11:01 UTC · 23 new listings_
+_Updated 2026-12-06 11:32 UTC · 30 new listings_
 
-## New listings (23) — newest first
+## New listings (30) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -13,12 +13,18 @@ _Updated 2026-12-06 11:01 UTC · 23 new listings_
 | 21d ago | **Lightmatter** | Systems Engineering, Intern Summer 2027 | Mountain View, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lightmatter/jobs/5473822008) |
 | 30d ago | **Campbell Soup Company** | Business Analyst (Co-op), DA&AI | USA - Remote | zapplyjobs | [apply](https://www.google.com/search?q=Campbell+Soup+Company+%22Business+Analyst+%28Co-op%29%2C+DA%26AI%22+65915) |
 | 30d ago | **Crane Co.** | Design Engineer Co-op | Spartanburg, South Carolina | zapplyjobs | [apply](https://www.google.com/search?q=Crane+Co.+%22Design+Engineer+Co-op%22+JR102425) |
+| 30d ago | **Equifax** | Data & Analytics Intern | USA - Georgia - Alpharetta | zapplyjobs | [apply](https://equifax.wd5.myworkdayjobs.com/en-US/ur_external/job/USA---Georgia---Alpharetta---30005/Data---Analytics-Intern_J00171081) |
 | 30d ago | **Expedia Group** | Mobile Engineering Intern - 2027 - Austin, San Jose, Seattle | Austin Domain 11 HomeAway | zapplyjobs | [apply](https://www.google.com/search?q=Expedia+Group+%22Mobile+Engineering+Intern+-+2027+-+Austin%2C+San+Jose%2C+Seattle%22+110306) |
+| 30d ago | **Federal Reserve System** | Summer 2027 Intern-Data Science and Business Analytics | Chicago, IL | zapplyjobs | [apply](https://www.google.com/search?q=Federal+Reserve+System+%22Summer+2027+Intern-Data+Science+and+Business+Analytics%22+0000033609) |
 | 30d ago | **Trane Technologies** | 2027 Energy Engineering Intern | Chesapeake, Virginia | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%222027+Energy+Engineering+Intern%22+15161) |
+| 40d ago | **Skyworks** | Database Intern | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Apopka-Database-Intern-FL-32703/1443734000/?ats=successfactors) |
 | 40d ago | **Skyworks** | Software Engineer Intern - Software R&D | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors) |
+| 72d ago | **Skyworks** | AI/ML Intern | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Irvine-AIML-Intern-CA-92617/1433610500/?ats=successfactors) |
 | 73d ago | **Colgate-Palmolive** | Customer Experience Service Center Analyst Intern | Overland Park, KS | SimplifyJobs | [apply](https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors) |
 | 73d ago | **Colgate-Palmolive** | CX Measurement Analyst Intern | Overland Park, KS | SimplifyJobs | [apply](https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors) |
 | 75d ago | **Skyworks** | Software Engineer Intern | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors) |
+| 99d ago | **Skyworks** | Data Engineering Co-op | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors) |
+| 113d ago | **Skyworks** | Audio AI Engineer Intern<br>Master's/PhD | Hillsboro, OR | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors) |
 | — | **ByteDance** | AI Creator Operations Intern (CapCut) - 2027 Start | Los Angeles, California | zapplyjobs | [apply](https://www.google.com/search?q=ByteDance+%22AI+Creator+Operations+Intern+%28CapCut%29+-+2027+Start%22+7673715653065525509) |
 | — | **D. E. Shaw** | Quantitative Researcher Intern (New York) – Summer 2027 | New York | zapplyjobs | [apply](https://www.google.com/search?q=D.+E.+Shaw+%22Quantitative+Researcher+Intern+%28New+York%29+%E2%80%93+Summer+2027%22+5890) |
 | — | **D. E. Shaw** | Software Developer Intern (New York) – Summer 2027 | New York | zapplyjobs | [apply](https://www.google.com/search?q=D.+E.+Shaw+%22Software+Developer+Intern+%28New+York%29+%E2%80%93+Summer+2027%22+5894) |
@@ -29,6 +35,7 @@ _Updated 2026-12-06 11:01 UTC · 23 new listings_
 | — | **Impulse Space** | Avionics Test Engineering Intern (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Avionics+Test+Engineering+Intern+%28Summer+2027%29%22+569190) |
 | — | **Impulse Space** | Development Test Engineering Intern (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Development+Test+Engineering+Intern+%28Summer+2027%29%22+579195) |
 | — | **Impulse Space** | Information Technology Intern, Service Delivery (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Information+Technology+Intern%2C+Service+Delivery+%28Summer+2027%29%22+569377) |
+| — | **Parsons** | Drainage Engineering Intern - Summer 2027 | VA, Centreville, R187149 | zapplyjobs | [apply](https://www.google.com/search?q=Parsons+%22Drainage+Engineering+Intern+-+Summer+2027%22+R187149) |
 
 ## Watched company portals
 
