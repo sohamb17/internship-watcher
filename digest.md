@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 09:31 UTC · 4 new listings_
+_Updated 2026-12-06 10:03 UTC · 22 new listings_
 
-## New listings (4) — newest first
+## New listings (22) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,6 +10,24 @@ _Updated 2026-12-06 09:31 UTC · 4 new listings_
 | today | **Intel** | GPU Compiler Engineering Intern | Oregon Hillsboro | zapplyjobs | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517) |
 | today | **RGA Reinsurance Company** | Global Technology Intern | Creve Coeur, MO | vanshb03 | [apply](https://go.vansh.nyc/1Tr) |
 | 1d ago | **Pomo** | Software Engineer (Intern, 8 months) | San Francisco Bay Area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b14e3888417a14ef186317e?utm_campaign=1079&utm_source=git) |
+| 21d ago | **Lightmatter** | Systems Engineering, Intern Summer 2027 | Mountain View, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lightmatter/jobs/5473822008) |
+| 30d ago | **Campbell Soup Company** | Business Analyst (Co-op), DA&AI | USA - Remote | zapplyjobs | [apply](https://www.google.com/search?q=Campbell+Soup+Company+%22Business+Analyst+%28Co-op%29%2C+DA%26AI%22+65915) |
+| 30d ago | **Expedia Group** | Mobile Engineering Intern - 2027 - Austin, San Jose, Seattle | Austin Domain 11 HomeAway | zapplyjobs | [apply](https://www.google.com/search?q=Expedia+Group+%22Mobile+Engineering+Intern+-+2027+-+Austin%2C+San+Jose%2C+Seattle%22+110306) |
+| 30d ago | **Trane Technologies** | 2027 Energy Engineering Intern | Chesapeake, Virginia | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+%222027+Energy+Engineering+Intern%22+15161) |
+| 40d ago | **Skyworks** | Software Engineer Intern - Software R&D | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors) |
+| 73d ago | **Colgate-Palmolive** | Customer Experience Service Center Analyst Intern | Overland Park, KS | SimplifyJobs | [apply](https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors) |
+| 73d ago | **Colgate-Palmolive** | CX Measurement Analyst Intern | Overland Park, KS | SimplifyJobs | [apply](https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors) |
+| 75d ago | **Skyworks** | Software Engineer Intern | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors) |
+| — | **ByteDance** | AI Creator Operations Intern (CapCut) - 2027 Start | Los Angeles, California | zapplyjobs | [apply](https://www.google.com/search?q=ByteDance+%22AI+Creator+Operations+Intern+%28CapCut%29+-+2027+Start%22+7673715653065525509) |
+| — | **D. E. Shaw** | Quantitative Researcher Intern (New York) – Summer 2027 | New York | zapplyjobs | [apply](https://www.google.com/search?q=D.+E.+Shaw+%22Quantitative+Researcher+Intern+%28New+York%29+%E2%80%93+Summer+2027%22+5890) |
+| — | **D. E. Shaw** | Software Developer Intern (New York) – Summer 2027 | New York | zapplyjobs | [apply](https://www.google.com/search?q=D.+E.+Shaw+%22Software+Developer+Intern+%28New+York%29+%E2%80%93+Summer+2027%22+5894) |
+| — | **Boom Supersonic** | Summer 2027 Engineering and Tech Internship | Centennial, CO | zapplyjobs | [apply](https://ats.rippling.com/boom-supersonic/jobs/4053f749-3d30-4d71-a64c-5fa79e162bbf) |
+| — | **EXP** | Macy's 2027 Summer Internship – Consumer Insights: Customer & Digital Intelligence and Analytics | New York, NY, United States | zapplyjobs | [apply](https://www.google.com/search?q=EXP+%22Macy%27s+2027+Summer+Internship+%E2%80%93+Consumer+Insights%3A+Customer+%26+Digital+Intelligence+and+Analytics%22+93380) |
+| — | **EXP** | Macy's 2027 Summer Internship – Customer & Digital Growth, Insights and Platforms – Analytics | New York, NY, United States | zapplyjobs | [apply](https://www.google.com/search?q=EXP+%22Macy%27s+2027+Summer+Internship+%E2%80%93+Customer+%26+Digital+Growth%2C+Insights+and+Platforms+%E2%80%93+Analytics%22+93389) |
+| — | **Impulse Space** | Assembly, Integration, and Test (AI&T) Engineering Intern (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Assembly%2C+Integration%2C+and+Test+%28AI%26T%29+Engineering+Intern+%28Summer+2027%29%22+569338) |
+| — | **Impulse Space** | Avionics Test Engineering Intern (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Avionics+Test+Engineering+Intern+%28Summer+2027%29%22+569190) |
+| — | **Impulse Space** | Development Test Engineering Intern (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Development+Test+Engineering+Intern+%28Summer+2027%29%22+579195) |
+| — | **Impulse Space** | Information Technology Intern, Service Delivery (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Information+Technology+Intern%2C+Service+Delivery+%28Summer+2027%29%22+569377) |
 
 ## Watched company portals
 
