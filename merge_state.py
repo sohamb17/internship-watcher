@@ -61,5 +61,24 @@ def main(target, other):
         json.dump(merged, f, indent=0, sort_keys=True)
 
 
+def merge_listings(target, other):
+    """listings.json: union of both runs' open roles. One the other run
+    closed comes back until the next run closes it again."""
+    def get(p):
+        try:
+            with open(p) as f:
+                return (json.load(f) or {}).get("listings") or {}
+        except (OSError, ValueError, AttributeError):
+            return {}
+    merged = get(target)
+    merged.update(get(other))
+    with open(target, "w") as f:
+        json.dump({"version": 1, "listings": merged}, f, indent=0,
+                  sort_keys=True, ensure_ascii=False)
+
+
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    if sys.argv[1] == "--listings":
+        merge_listings(sys.argv[2], sys.argv[3])
+    else:
+        main(sys.argv[1], sys.argv[2])

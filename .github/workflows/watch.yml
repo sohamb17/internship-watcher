@@ -60,7 +60,7 @@ jobs:
         run: |
           git config user.name  "watcher"
           git config user.email "watcher@users.noreply.github.com"
-          git add state.json digest.md
+          git add state.json digest.md listings.json README.md OLDER_LISTINGS.md
           git diff --staged --quiet && exit 0
           # If another run pushed first, git can't rebase these generated
           # files (it conflicts on digest.md). Instead take the pushed state,
@@ -68,6 +68,7 @@ jobs:
           # and try again.
           T="$RUNNER_TEMP"
           cp state.json "$T/ours.json"; cp digest.md "$T/ours.md"
+          cp listings.json "$T/ours_list.json"
           cp merge_state.py "$T/merge_state.py"
           for i in 1 2 3 4 5; do
             git commit -qm "state $(date -u +%F_%H:%M)"
@@ -76,8 +77,12 @@ jobs:
             git fetch -q origin "${GITHUB_REF_NAME}"
             git reset -q --hard FETCH_HEAD
             python3 "$T/merge_state.py" state.json "$T/ours.json"
+            python3 "$T/merge_state.py" --listings listings.json "$T/ours_list.json"
             cp "$T/ours.md" digest.md
-            git add state.json digest.md
+            # README.md may carry someone else's edits: re-render only the
+            # generated list section on top of it.
+            python3 watch.py --render
+            git add state.json digest.md listings.json README.md OLDER_LISTINGS.md
             git diff --staged --quiet && exit 0
           done
           exit 1

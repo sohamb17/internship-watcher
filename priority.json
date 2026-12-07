@@ -1,5 +1,5 @@
 {
-  "_comment": "Company tiers for ordering alerts. Within the same posting age, tier 1 sorts first, then tier 2, then everyone else. Each entry is a display name -> aliases; a company matches an alias exactly, or starts with it when the alias is 6+ letters (so 'Amazon' covers 'Amazon Web Services' but 'Meta' does not cover 'Metabase'). Edit freely.",
+  "_comment": "Company tiers for ordering alerts. Within the same posting age, tier 1 sorts first, then tier 2, then everyone else. Each entry is a display name -> aliases; a company matches an alias exactly, or starts with it when the alias is 6+ letters (so 'Amazon' covers 'Amazon Web Services' but 'Meta' does not cover 'Metabase'). Edit freely. 'exclude' lists separate employers whose names merely start with a priority company's; they get no priority.",
   "tier1": {
     "Google": [
       "google",
@@ -187,5 +187,9 @@
     "DRW": [
       "drw"
     ]
-  }
+  },
+  "exclude": [
+    "Bloomberg Industry Group",
+    "Rivian and Volkswagen Group Technologies"
+  ]
 }

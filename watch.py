@@ -85,7 +85,9 @@ AMZN_MAX = int(os.environ.get("AMZN_MAX", "400"))
 # arrives as "You received a file: attachment.txt" instead of readable text.
 # Stay under it and link out to the digest for the rest.
 NTFY_MAX = 4096
-NTFY_BUDGET = int(os.environ.get("NTFY_BUDGET", "3500"))
+# Total body bytes, including the "full list" line. ntfy.sh turns anything
+# over 4096 into a .txt attachment, so stay just under it.
+NTFY_BUDGET = min(int(os.environ.get("NTFY_BUDGET", "4000")), 4000)
 
 DIGEST_FILE = os.environ.get("DIGEST_FILE", "digest.md")
 # Quiet hours, local time, "start-end" in 24h hours ("0-8" = midnight to
@@ -1547,15 +1549,41 @@ def notify(title, body, click, priority="high"):
     urllib.request.urlopen(req, timeout=20).read()
 
 
+FIRE = "🔥"                         # tier 1: MAG-7 + Netflix
+STAR = "⭐"                         # tier 2: rest of FAANG+ (priority.json)
+
+
+def tier_mark(name):
+    """'🔥 ' / '⭐ ' / '' - the same markers as the README list."""
+    return {1: FIRE + " ", 2: STAR + " "}.get(company_tier(name), "")
+
+
+def co_label(name):
+    return tier_mark(name) + (name or "")
+
+
+def age_label(r):
+    """'today' / '3d ago', or for a source that gives no date, when the
+    watcher first saw it."""
+    if r.get("age") is not None:
+        return ago(r["age"])
+    return "no date · seen " + (ago(r.get("found_age") or 0) or "today")
+
+
 def entry_lines(r):
-    meta = ago(r["age"])
+    meta = age_label(r)
     # Surface a degree ceiling the title does not mention.
     if r["degrees"] and "Bachelor's" not in r["degrees"]:
         meta += (" · " if meta else "") + "/".join(r["degrees"])
-    loc = r["loc"] + (f" (+{r['more']} more)" if r.get("more") else "")
-    return (f"• {r['company']} — {r['role']}\n   {loc}"
-            + (f"   [{meta}]" if meta else "")
-            + f"\n   {r['url']}")
+    loc = (r["loc"] or "") + (f" (+{r['more']} more)" if r.get("more") else "")
+    # One line per role, no URL: twice as many roles fit in ntfy's 4 KB, and
+    # tapping the notification opens the full list with apply links.
+    parts = [f"{co_label(r['company'])} — {r['role']}"]
+    if loc:
+        parts.append(loc[:45])
+    if meta:
+        parts.append(meta)
+    return "• " + " · ".join(parts)
 
 
 def in_quiet_hours(now=None):
@@ -1593,37 +1621,51 @@ def unhold(h, today):
     r = {k: h.get(k) for k in _HELD_KEYS}
     r["degrees"] = r["degrees"] or []
     r["age"] = None if h.get("posted") is None else max(0, today - h["posted"])
+    # Undated rows sort and display by when the watcher first saw them.
+    r["found_age"] = max(0, today - (h.get("found") or today))
     return h.get("src") or "ats", r
 
 
 def announce(new, link, overnight=False):
-    """One push per run across all sources, newest first."""
-    new = sorted(new, key=by_recency)
+    """One push per run across all sources: FAANG+ first, then newest."""
+    new = sorted(new, key=priority_first)
     companies = []
     for r in new:
         if r["company"] not in companies:
             companies.append(r["company"])
+    # Every 🔥/⭐ company is named before the "+N more"; others only fill
+    # up to four names. (companies is already priority-first.)
+    pri = [c for c in companies if company_tier(c) < 3]
+    named = pri + [c for c in companies if company_tier(c) == 3][:max(0, 4 - len(pri))]
     title = ("Overnight: " if overnight else "") + \
-        f"{len(new)} new: " + ", ".join(companies[:4])
-    if len(companies) > 4:
-        title += f" +{len(companies) - 4} more"
+        f"{len(new)} new: " + ", ".join(co_label(c) for c in named)
+    if len(companies) > len(named):
+        title += f" +{len(companies) - len(named)} more"
 
-    # Fill to the byte budget rather than a fixed count: entries vary from
-    # ~90 to ~300 bytes, and ntfy turns anything over 4096 into a file.
+    # Fill to the byte budget rather than a fixed count, keeping room for
+    # the closing "full list" line; ntfy turns anything over 4096 into a file.
+    tail_room = len(f"\n\n…and {len(new)} more — tap for the full list:\n{link}"
+                    .encode("utf-8"))
     lines, used, shown = [], 0, 0
+    # Android shows the title on one line, so a long list of priority
+    # companies is cut off there; repeat it in full at the top of the body.
+    if len(pri) > 3:
+        head = "Priority: " + ", ".join(co_label(c) for c in pri) + "\n"
+        lines.append(head)
+        used += len(head.encode("utf-8")) + 1
     for r in new:
         block = entry_lines(r)
-        cost = len(block.encode("utf-8")) + 2
-        if used + cost > NTFY_BUDGET:
+        cost = len(block.encode("utf-8")) + 1
+        if used + cost > NTFY_BUDGET - tail_room:
             break
         lines.append(block)
         used += cost
         shown += 1
+    body = "\n".join(lines)
     if shown < len(new):
-        lines.append(f"…and {len(new) - shown} more — full list:\n{link}")
+        body += f"\n\n…and {len(new) - shown} more — tap for the full list:\n{link}"
     else:
-        lines.append(f"Full list: {link}")
-    body = "\n\n".join(lines)
+        body += f"\n\nTap for apply links: {link}"
     if len(body.encode("utf-8")) > NTFY_MAX:
         body = body.encode("utf-8")[:NTFY_MAX - 200].decode("utf-8", "ignore")
         body += f"\n\n…truncated — full list:\n{link}"
@@ -1656,11 +1698,27 @@ def _load_tiers():
 TIERS = _load_tiers()
 
 
+def _load_excluded():
+    """priority.json "exclude": separate employers whose names start with a
+    priority company's (Bloomberg Industry Group is not Bloomberg L.P.)."""
+    try:
+        with open(PRIORITY_FILE) as f:
+            d = json.load(f)
+    except (OSError, ValueError):
+        return []
+    return [k for k in (_co_key(n) for n in d.get("exclude") or []) if k]
+
+
+EXCLUDED = _load_excluded()
+
+
 def company_tier(name):
     """1 for the MAG-7 + Netflix, 2 for FAANG+, 3 for everyone else. An
     alias matches exactly, or as a prefix when it is 6+ letters, so
     "Amazon Web Services" is Amazon but "Metabase" is not Meta."""
     k = _co_key(name)
+    if any(k.startswith(x) for x in EXCLUDED):
+        return 3
     best = 3
     for tier, a in TIERS:
         if tier < best and (k == a or (len(a) >= 6 and k.startswith(a))):
@@ -1674,6 +1732,24 @@ def by_recency(item):
     r = item[1] if isinstance(item, tuple) else item
     return (r["age"] is None, r["age"] or 0, company_tier(r["company"]),
             (r["company"] or "").lower(), (r["role"] or "").lower())
+
+
+def _eff_age(r):
+    """Posting age, or for undated rows days since first seen (a role the
+    watcher has just found is treated as new, not sorted to the bottom)."""
+    if r.get("age") is not None:
+        return r["age"]
+    return r.get("found_age") or 0
+
+
+def priority_first(item):
+    """Notification and digest order: tier-1 then tier-2 companies first,
+    whatever their age (undated ones included); then everyone else. Newest
+    first within each group."""
+    r = item[1] if isinstance(item, tuple) else item
+    t = company_tier(r["company"])
+    return (t, _eff_age(r), (r["company"] or "").lower(),
+            (r["role"] or "").lower())
 
 
 def write_digest(new_by_source, boards, path=DIGEST_FILE):
@@ -1693,8 +1769,8 @@ def write_digest(new_by_source, boards, path=DIGEST_FILE):
         # One list, newest posting first; unknown dates last; same-age
         # listings grouped by company. Source is a column, not a section.
         rows = [(src, r) for src in PRIORITY for r in new_by_source.get(src) or []]
-        rows.sort(key=by_recency)
-        out += [f"## New listings ({total}) — newest first", "",
+        rows.sort(key=priority_first)
+        out += [f"## New listings ({total}) — FAANG+ first, then newest", "",
                 "| Posted | Company | Role | Location | Source | Link |",
                 "|---|---|---|---|---|---|"]
         for src, r in rows:
@@ -1704,7 +1780,7 @@ def write_digest(new_by_source, boards, path=DIGEST_FILE):
             deg = ("<br>" + "/".join(r["degrees"])
                    if r["degrees"] and "Bachelor's" not in r["degrees"] else "")
             more = f" (+{r['more']} more)" if r.get("more") else ""
-            out.append(f"| {ago(r['age']) or '—'} | **{comp}** | {role}{deg} | "
+            out.append(f"| {age_label(r)} | {tier_mark(r['company'])}**{comp}** | {role}{deg} | "
                        f"{loc}{more} | {LABELS.get(src, src)} | "
                        f"[apply]({r['url']}) |")
         out.append("")
@@ -1735,6 +1811,146 @@ def write_digest(new_by_source, boards, path=DIGEST_FILE):
     with open(path, "w") as f:
         f.write("\n".join(out))
     return path
+
+
+
+# --------------------------------------------------------------------------
+# open-roles list (README.md, Simplify-style)
+# --------------------------------------------------------------------------
+
+LISTINGS_FILE = os.environ.get("LISTINGS_FILE", "listings.json")
+README_FILE = os.environ.get("README_FILE", "README.md")
+OLDER_FILE = os.environ.get("OLDER_FILE", "OLDER_LISTINGS.md")
+# A role leaves the list once no source has shown it for this many days.
+CLOSE_AFTER_DAYS = int(os.environ.get("CLOSE_AFTER_DAYS", "3"))
+# Non-FAANG+ roles older than this move from README.md to OLDER_FILE, which
+# keeps README.md under GitHub's ~500 KB render limit.
+README_RECENT_DAYS = int(os.environ.get("README_RECENT_DAYS", "30"))
+README_MAX_BYTES = 420_000         # shrink the window if the list grows past this
+_LIST_START = "<!-- LISTINGS:START - generated by watch.py, edits are overwritten -->"
+_LIST_END = "<!-- LISTINGS:END -->"
+_LIST_KEYS = ("company", "role", "loc", "url", "src", "posted", "found",
+              "degrees")
+
+
+def load_listings(path=None):
+    try:
+        with open(path or LISTINGS_FILE) as f:
+            d = json.load(f)
+        return dict(d.get("listings") or {})
+    except (OSError, ValueError, AttributeError):
+        return {}
+
+
+def save_listings(lst, path=None):
+    with open(path or LISTINGS_FILE, "w") as f:
+        json.dump({"version": 1, "listings": lst}, f, indent=0,
+                  sort_keys=True, ensure_ascii=False)
+
+
+def update_listings(lst, added_holds, roles, today, keep_srcs=()):
+    """Add every role alerted this run (keyed by its cross-source identity),
+    then drop roles no source has shown for CLOSE_AFTER_DAYS. A role whose
+    source failed this run is kept, since it wasn't observed."""
+    for h in added_holds:
+        if h.get("dk") and h["dk"] not in lst:
+            lst[h["dk"]] = {k: h.get(k) for k in _LIST_KEYS}
+    for dk in list(lst):
+        if lst[dk].get("src") in keep_srcs:
+            continue
+        if roles.get(dk, -1) < today - CLOSE_AFTER_DAYS:
+            del lst[dk]
+    return lst
+
+
+def _md(x):
+    return (x or "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def _list_rows(rows, today):
+    out = ["| Company | Role | Location | Application | Age |",
+           "|---|---|---|---|---|"]
+    prev = None
+    for r in rows:
+        co = r["company"] or ""
+        name = "↳" if co == prev else f"**{_md(co)}**"
+        if co != prev:
+            name = tier_mark(co) + name
+        prev = co
+        if r.get("posted") is not None:
+            age = f"{max(0, today - r['posted'])}d"
+        else:
+            age = f"seen {max(0, today - (r.get('found') or today))}d"
+        deg = r.get("degrees") or []
+        role = _md(r["role"]) + (" 🎓" if deg and "Bachelor's" not in deg else "")
+        url = r.get("url") or ""
+        app = f"[Apply]({url})" if url else "—"
+        out.append(f"| {name} | {role} | {_md(r.get('loc'))} | {app} | {age} |")
+    return out
+
+
+def render_lists(lst, today, readme=None, older=None):
+    """Rewrite the marked section of README.md and the overflow file."""
+    readme, older = readme or README_FILE, older or OLDER_FILE
+    def eff(r):
+        return today - (r["posted"] if r.get("posted") is not None
+                        else (r.get("found") or today))
+    rows = sorted(lst.values(), key=lambda r: (eff(r), (r["company"] or "").lower(),
+                                               (r["role"] or "").lower()))
+    pri = [r for r in rows if company_tier(r["company"]) < 3]
+    rest = [r for r in rows if company_tier(r["company"]) == 3]
+    days = README_RECENT_DAYS
+    while True:
+        recent = [r for r in rest if eff(r) <= days]
+        size = sum(len("\n".join(_list_rows(x, today)).encode())
+                   for x in (pri, recent))
+        if size <= README_MAX_BYTES or days <= 3:
+            break
+        days -= 1
+    old = [r for r in rest if eff(r) > days]
+    now = datetime.datetime.now(datetime.timezone.utc)
+    sec = [_LIST_START, "",
+           f"## Open internships ({len(rows)})", "",
+           f"_Every role the watcher has alerted on that a source still lists "
+           f"(Summer/Fall 2027, US, software/data/ML). Updated "
+           f"{now:%Y-%m-%d %H:%M} UTC. Age is days since posting; "
+           f"**seen Nd** means the source gives no date and the watcher first "
+           f"saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · "
+           f"↳ same company · "
+           f"🎓 Master's/PhD only. How the watcher works: "
+           f"[Sources](#sources)._", "",
+           f"### FAANG+ ({len(pri)})", ""]
+    sec += _list_rows(pri, today) if pri else ["_None open right now._"]
+    sec += ["", f"### Other companies — last {days} days "
+                f"({len(recent)})", ""]
+    sec += _list_rows(recent, today) if recent else ["_None._"]
+    ob = os.path.basename(older)
+    sec += ["", f"Older open roles ({len(old)}): [{ob}]({ob})",
+            "", _LIST_END]
+    try:
+        with open(readme, encoding="utf-8") as f:
+            doc = f.read()
+    except OSError:
+        doc = "# internship-watcher\n"
+    block = "\n".join(sec)
+    if _LIST_START.split(" -")[0] in doc and _LIST_END in doc:
+        a = doc.index(_LIST_START.split(" -")[0])
+        b = doc.index(_LIST_END) + len(_LIST_END)
+        doc = doc[:a] + block + doc[b:]
+    else:
+        # First run: after the title and intro paragraph, before the docs.
+        cut = doc.find("\n## ")
+        cut = len(doc) if cut < 0 else cut + 1
+        doc = doc[:cut] + block + "\n\n" + doc[cut:]
+    with open(readme, "w", encoding="utf-8") as f:
+        f.write(doc)
+    body = ["# Older open internships", "",
+            f"_Non-FAANG+ roles posted more than {days} days ago "
+            f"that a source still lists. Newer ones are in "
+            f"[README.md](README.md#open-internships)._", ""]
+    body += _list_rows(old, today) if old else ["_None._"]
+    with open(older, "w", encoding="utf-8") as f:
+        f.write("\n".join(body) + "\n")
 
 
 # --------------------------------------------------------------------------
@@ -1864,10 +2080,21 @@ def main():
             st.held = pending
             failures.append("notify")
 
+    lst = update_listings(load_listings(),
+                          [hold_record(name, r, st.now) for name, r in added],
+                          st.roles, st.now,
+                          keep_srcs=set(failures) | set(unavailable))
+    save_listings(lst)
+    render_lists(lst, st.now)
     st.save(failed_sources=failures + unavailable)
     if failures:
         sys.exit(f"failed: {', '.join(failures)}")
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--render"]:
+        # Re-render README.md / OLDER_FILE from listings.json (the workflow
+        # uses this after merging with a concurrent run's push).
+        render_lists(load_listings(), int(time.time()) // 86400)
+    else:
+        main()
