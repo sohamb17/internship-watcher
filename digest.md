@@ -1,12 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 23:01 UTC · 1 new listing_
+_Updated 2026-12-07 23:31 UTC · 7 new listings_
 
-## New listings (1) — newest first
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Dell Technologies** | Cloud Software Security (CSS) Summer Internship, Undergraduate Intern | Round Rock, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Dell+Technologies+%22Cloud+Software+Security+%28CSS%29+Summer+Internship%2C+Undergraduate+Intern%22+300404) |
+| today | **Aerospace Corporation** | 2027 Decision Analytics & Acquisition Research Undergraduate Intern | El Segundo, CA | zapplyjobs | [apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Decision+Analytics+%26+Acquisition+Research+Undergraduate+Intern%22+R017411) |
+| today | **Aerospace Corporation** | 2027 Space Systems Decision Analysis & Acquisition Research Graduate Intern | El Segundo, CA | zapplyjobs | [apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Space-Systems-Decision-Analysis---Acquisition-Research-Graduate-Intern_R017412) |
+| today | **Amentum** | Controls and Instrumentation Engineer Intern | MI-Detroit | zapplyjobs | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MI-Detroit/Controls-and-Instrumentation-Engineer-Intern_R0177315) |
+| today | **Firefly Aerospace** | Internship - Software Engineering - Summer 2027 | Cedar Park, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b171c38cdbb1ec8fa4abaf5?utm_campaign=1079&utm_source=git) |
+| today | **Heartflow** | Software Development Intern (Reporting and Visualization), Summer 2027 | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b171be6846376c5e53c86c7?utm_campaign=1079&utm_source=git) |
+| today | **Northrop Grumman** | 2027 AI and Data Analyst Intern - Falls Church VA | United States-Virginia-Falls Church | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
+| today | **XPENG Motors** | Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) |
 
 ## Watched company portals
 
