@@ -1,12 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 19:02 UTC · 1 new listing_
+_Updated 2026-12-07 20:04 UTC · 10 new listings_
 
-## New listings (1) — newest first
+## New listings (10) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Draper** | Systems Integration & Test Intern (Summer 2027) | Cambridge, MA | zapplyjobs | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
+| today | **BMW Group** | IT Innovation & Research Intern (Summer 2027) | Greenville, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b16f2830e5f00f17d069395?utm_campaign=1079&utm_source=git) |
+| today | **Bosch** | AI for Embedded System Intern | Pittsburgh, PA, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) |
+| today | **Bristol Myers Squibb** | Summer Intern, Data Science – Pharmacometric Programming | Cambridge Crossing MA US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) |
+| today | **Intuitive Surgical** | Computer Vision Engineering Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000165830379) |
+| today | **JPMorgan Chase** | 2027 Quantitative Research – Markets – Summer Internship - Analyst – United States | New York, NY, United States | zapplyjobs | [apply](https://www.google.com/search?q=JPMorgan+Chase+%222027+Quantitative+Research+%E2%80%93+Markets+%E2%80%93+Summer+Internship+-+Analyst+%E2%80%93+United+States%22+210774038) |
+| today | **Proofpoint** | AI Platform Engineer Intern - Enterprise AI Enablement | Sunnyvale, CA | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22AI+Platform+Engineer+Intern+-+Enterprise+AI+Enablement%22+R15092) |
+| today | **SRC** | Software Engineer (Intern - Summer 2027) | Fairborn, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b16f3b9cdbb1ec8fa4a9c2c?utm_campaign=1079&utm_source=git) |
+| today | **Zebra** | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, Illinois | zapplyjobs | [apply](https://www.google.com/search?q=Zebra+%222027+Summer+Internship+%28US%29+-+Firmware+%2F+Software+Engineer%22+JR104265) |
+| today | **Zebra** | 2027 Summer Internship (US) - Machine Vision Application Engineer | USA - Holtsville, New York | zapplyjobs | [apply](https://www.google.com/search?q=Zebra+%222027+Summer+Internship+%28US%29+-+Machine+Vision+Application+Engineer%22+JR103661) |
+| 1d ago | **N.C. Department of Information Technology** | Application Development Intern | North Carolina, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b16f36acdbb1ec8fa4a9b94?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
