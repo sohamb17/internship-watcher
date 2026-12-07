@@ -1,18 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 14:01 UTC · 7 new listings_
+_Updated 2026-12-07 14:31 UTC · 1 new listing_
 
-## New listings (7) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **BMW Group** | IT Infrastructure Engineer Intern (Summer 2027) | Greenville, SC, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b1697a66bbb371406ba958c?utm_campaign=1079&utm_source=git) |
-| today | **BMW Group** | Production Digitalization (Data / Computer Science) Intern (Summer 2027) | Woodruff, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1697991b008128d0cd18ca?utm_campaign=1079&utm_source=git) |
-| today | **BMW Group** | Software Engineering Co-op (Summer 2027) | Spartanburg, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b169798762b442799611aa8?utm_campaign=1079&utm_source=git) |
-| today | **RTX** | Statistics & Data Analytics Intern - Summer 2027 | CT-EAST HARTFORD-ETC | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) |
-| 1d ago | **A Better Way PAC** | Website Development Intern/Volunter (Unpaid) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1663681b008128d0cd1018?utm_campaign=1079&utm_source=git) |
-| 1d ago | **RTX** | Engine Diagnostics Analytics and Data Engineer Intern | Connecticut / East Hartford, CT | SimplifyJobs | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654) |
-| 1d ago | **Solventum** | Data Science Intern | Eagan, MN | SimplifyJobs | [apply](https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929) |
+| today | **Nokia** | Passive Optical Network Intern | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Passive+Optical+Network+Intern%22+42544) |
 
 ## Watched company portals
 
