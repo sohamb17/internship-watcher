@@ -1,15 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 17:31 UTC · 4 new listings_
+_Updated 2026-12-07 18:04 UTC · 4 new listings_
 
 ## New listings (4) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CACI** | Finance Operations, Automation and AI Intern - Summer 2027 | Reston, VA, US | zapplyjobs | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1) |
-| today | **HeartFlow** | Information Security Analyst Intern | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/1U4) |
-| today | **iCapital Network** | Data Governance, Engineering and Analytics Intern | New York, NY (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/1U3) |
-| — | **Pinterest** | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | Company portals | [apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
+| today | **Proofpoint** | AI Engineer Intern | Sunnyvale, CA | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22AI+Engineer+Intern%22+R15099) |
+| today | **Proofpoint** | AI Program Intern | Draper, UT | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22AI+Program+Intern%22+R15095) |
+| today | **Proofpoint** | Professional Services Operations Business Analyst Intern | Sunnyvale, CA | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22Professional+Services+Operations+Business+Analyst+Intern%22+R15096) |
+| today | **Thermo Fisher Scientific** | Co-op, Research & Development | Hillsboro, Oregon, USA | zapplyjobs | [apply](https://www.google.com/search?q=Thermo+Fisher+Scientific+%22Co-op%2C+Research+%26+Development%22+01366598) |
 
 ## Watched company portals
 
