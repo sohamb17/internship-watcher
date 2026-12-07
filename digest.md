@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 05:31 UTC · 1 new listing_
+_Updated 2026-12-07 06:01 UTC · 0 new listings_
 
-## New listings (1) — newest first
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 2d ago | **Saab** | Systems Engineering Co-op | East Syracuse, NY | vanshb03 | [apply](https://go.vansh.nyc/1TL) |
+Nothing new this run.
 
 ## Watched company portals
 
