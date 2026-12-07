@@ -1,19 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 20:31 UTC · 8 new listings_
+_Updated 2026-12-07 21:01 UTC · 1 new listing_
 
-## New listings (8) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Microsoft** | UX Research INTERN | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22UX+Research+INTERN%22+200069676) |
-| today | **Waymo** | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | zapplyjobs | [apply](https://job-boards.greenhouse.io/waymo/jobs/8458009) |
-| today | **Duolingo** | Creative Technology, Thrive Intern | Pittsburgh, PA | zapplyjobs | [apply](https://job-boards.greenhouse.io/duolingo/jobs/8974248002) |
-| today | **Duolingo** | Technical Animator, Thrive Intern | Pittsburgh, PA | zapplyjobs | [apply](https://job-boards.greenhouse.io/duolingo/jobs/8974266002) |
-| today | **Nokia** | Corporate Development Co-op | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Corporate+Development+Co-op%22+36549) |
-| today | **State of North Carolina** | Application Development Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/1U9) |
-| — | **ByteDance** | Mobility Operation Analyst Project Intern (HROP) - 2027 Start | Seattle, Washington | zapplyjobs | [apply](https://www.google.com/search?q=ByteDance+%22Mobility+Operation+Analyst+Project+Intern+%28HROP%29+-+2027+Start%22+7677417010806982917) |
-| — | **Impulse Space** | Avionics Engineering Intern (Summer 2027) | Redondo Beach, California | zapplyjobs | [apply](https://www.google.com/search?q=Impulse+Space+%22Avionics+Engineering+Intern+%28Summer+2027%29%22+568562) |
+| today | **L3Harris Technologies** | Integration/Test Engineering Intern Job Details / L3HHCM20 | Carlsbad, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b140bc419a2251d9057f461?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
