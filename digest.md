@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 16:31 UTC · 1 new listing_
+_Updated 2026-12-07 17:01 UTC · 2 new listings_
 
-## New listings (1) — newest first
+## New listings (2) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Pilot Company** | Program Intern, Leadership Development | Knoxville, TN, United States | Company portals | [apply](https://jobs.smartrecruiters.com/PilotCompany/744000165790216) |
+| today | **KLA** | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA (+2 more) | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389) |
+| 5d ago | **Data Systems Analysts** | Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008) |
 
 ## Watched company portals
 
