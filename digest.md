@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-06 23:31 UTC · 0 new listings_
+_Updated 2026-12-07 00:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Philips** | Service Operations Intern | Bedford, MA | SimplifyJobs | [apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710) |
 
 ## Watched company portals
 
