@@ -1,17 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 22:01 UTC · 6 new listings_
+_Updated 2026-12-07 22:31 UTC · 5 new listings_
 
-## New listings (6) — newest first
+## New listings (5) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Austin Sensing Company** | Software Test Engineer Intern | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1710e2cdbb1ec8fa4ab127?utm_campaign=1079&utm_source=git) |
-| today | **Bristol Myers Squibb** | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308) |
-| today | **Growvix** | Programmer Analyst Intern | Waller, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1709cabacfefb9f725bac9?utm_campaign=1079&utm_source=git) |
-| today | **GRVTY** | AI Scientist Intern | Cambridge, MA | vanshb03 | [apply](https://go.vansh.nyc/1Ub) |
-| today | **NREL** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | zapplyjobs | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) |
-| today | **Parspec** | Application Engineer Intern | Hybrid - San Mateo, California | zapplyjobs | [apply](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244) |
+| today | **Nebo** | Full Stack Engineering Intern | Atlanta, GA | vanshb03 | [apply](https://go.vansh.nyc/1Uf) |
+| today | **RAVE Aerospace** | Engineering Analytics Intern | Brea, CA | SimplifyJobs | [apply](https://apply.workable.com/raveaerospace/j/181611F66A/apply) |
+| today | **Smartsheet Job Ads** | Software Engineering Intern, Table Team | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1Ue) |
+| — | **Sanofi** | 2027 Summer Intern Analytical Development Bioassay and Impurities Framingham MA | Framingham, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+%222027+Summer+Intern+Analytical+Development+Bioassay+and+Impurities+Framingham+MA%22+47578250816) |
+| — | **Sanofi** | 2027 US Coop Analytical Chemistry AI in NMR Cambridge | Cambridge, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+%222027+US+Coop+Analytical+Chemistry+AI+in+NMR+Cambridge%22+47578250688) |
 
 ## Watched company portals
 
