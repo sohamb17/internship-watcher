@@ -16,7 +16,7 @@ dependencies, runs free on GitHub Actions.
 | `zapply` | [zapplyjobs/Internships-2027](https://github.com/zapplyjobs/Internships-2027) — its `zapply.jobs/l/d/…` links often land on zapply's home page, so new rows are relinked to the employer's posting (Greenhouse, Lever, Ashby, SmartRecruiters, Rippling, Workday); anything else gets a Google search for company + title + requisition id | none |
 | `sndsh` | [sndsh404/summer-2027-internships](https://github.com/sndsh404/summer-2027-internships) — hand-curated; 🔒 / 🛂 / 🇺🇸 rows dropped | none |
 | `jobright` | [jobright-ai/2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — named 2026 but a live rolling list carrying 2027 roles | none |
-| `nointernship` | [nointernship.com/internships](https://www.nointernship.com/internships) — the 25 newest listings from the page's schema.org `ItemList`, joined to each card's location and apply link | none |
+| `nointernship` | [nointernship.com/internships](https://www.nointernship.com/internships) — the 25 newest listings from the page's schema.org `ItemList`, joined to each card's location and apply link. Since Dec 2026 the page ships an empty list and loads listings from `/api/` (disallowed by robots.txt), so this source is skipped with a warning, not a failure, until the page lists them again | none |
 
 The five table sources were taken from the upstream list in
 [DereC4/internships-and-newgrad](https://github.com/DereC4/internships-and-newgrad)'s

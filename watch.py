@@ -972,6 +972,12 @@ _NI_ID = re.compile(r"/internships/(\d+)")
 _NI_CARD = re.compile(r'href="/internships/(\d+)"')
 
 
+class SourceUnavailable(RuntimeError):
+    """A source that answered but published no listings - e.g. a page that
+    moved its list behind a script. Its memory is kept and the run is not
+    failed; the log carries a warning instead."""
+
+
 def source_nointernship(_boards):
     """nointernship.com. Its robots.txt allows /internships and disallows
     /api/, so this reads only the public page, once per run.
@@ -990,6 +996,11 @@ def source_nointernship(_boards):
             continue
         if isinstance(d, dict) and d.get("@type") == "ItemList":
             items = d.get("itemListElement") or []
+    if not items:
+        # Since Dec 2026 the page renders its list in the browser from
+        # /api/, which robots.txt disallows, and ships an empty ItemList.
+        raise SourceUnavailable("page lists 0 internships (now rendered "
+                                "client-side) - skipped")
     if len(items) < 5:
         raise RuntimeError(f"ItemList has {len(items)} items - page format "
                            "probably changed")
@@ -1733,7 +1744,7 @@ def main():
     boards = load_boards()
     active = [n for n in PRIORITY if not ONLY or n in ONLY]
 
-    rows_by_source, failures = {}, []
+    rows_by_source, failures, unavailable = {}, [], []
     for name in active:
         try:
             rows = SOURCES[name](boards)
@@ -1741,6 +1752,10 @@ def main():
             if EXCLUDE_PHD:
                 rows = [r for r in rows if not phd_only(r.get("role") or "")]
             rows_by_source[name] = rows
+        except SourceUnavailable as e:
+            # ::warning:: shows on the run page without turning it red.
+            print(f"::warning::[{name}] {e}")
+            unavailable.append(name)
         except Exception as e:                       # noqa: BLE001
             print(f"[{name}] FAILED, keeping previous state: "
                   f"{type(e).__name__}: {e}", file=sys.stderr)
@@ -1849,7 +1864,7 @@ def main():
             st.held = pending
             failures.append("notify")
 
-    st.save(failed_sources=failures)
+    st.save(failed_sources=failures + unavailable)
     if failures:
         sys.exit(f"failed: {', '.join(failures)}")
 
