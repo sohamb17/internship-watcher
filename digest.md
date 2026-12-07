@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 18:32 UTC · 3 new listings_
+_Updated 2026-12-07 19:02 UTC · 1 new listing_
 
-## New listings (3) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **KLA** | AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1) |
-| today | **Nike** | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | zapplyjobs | [apply](https://www.google.com/search?q=Nike+%22NIKE%2C+Inc.+Innovation+Underfoot+Systems+Engineer+Graduate+Internship%22+94431) |
-| today | **Nokia** | Bell Labs Platform & ASIC Research Intern | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Bell+Labs+Platform+%26+ASIC+Research+Intern%22+41797) |
+| today | **Draper** | Systems Integration & Test Intern (Summer 2027) | Cambridge, MA | zapplyjobs | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156) |
 
 ## Watched company portals
 
