@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 15:45 UTC · 0 new listings_
+_Updated 2026-12-07 16:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Intel** | AI and GPU Research Undergraduate Intern | California Santa Clara | zapplyjobs | [apply](https://www.google.com/search?q=Intel+%22AI+and+GPU+Research+Undergraduate+Intern%22+JR0289744) |
 
 ## Watched company portals
 
