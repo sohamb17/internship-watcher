@@ -512,6 +512,39 @@
 "sk": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891089",
 "src": "zapply",
 "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089"
+},
+{
+"company": "Solventum",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"dk": "solventum|data science",
+"found": 20794,
+"loc": "Eagan, MN",
+"more": null,
+"night": true,
+"posted": 20793,
+"role": "Data Science Intern",
+"sk": "d399c341-4a3c-4c0f-96e3-69859255bb3e",
+"src": "simplify",
+"url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929"
+},
+{
+"company": "RTX",
+"degrees": [
+"Bachelor's"
+],
+"dk": "rtx|analytics data diagnostics engine engineer",
+"found": 20794,
+"loc": "Connecticut / East Hartford, CT",
+"more": null,
+"night": true,
+"posted": 20793,
+"role": "Engine Diagnostics Analytics and Data Engineer Intern",
+"sk": "861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
+"src": "simplify",
+"url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
 }
 ],
 "roles": {
@@ -5900,6 +5933,7 @@
 "microsoft|opportunities phd research security": 20775,
 "microsoft|opportunities research ux": 20788,
 "microsoft|processing research speech": 20767,
+"microsoft|research": 20794,
 "microsoft|research security": 20794,
 "midlandstatesbank|admin cloud financial salesforce services": 20794,
 "midlandstatesbank|ai engineer solutions": 20784,
@@ -7494,6 +7528,7 @@
 "rtx|analysis engine engineering f135 onsite propulsion systems": 20775,
 "rtx|analyst business governance intelligence": 20759,
 "rtx|analyst data global sales": 20759,
+"rtx|analytics data diagnostics engine engineer": 20794,
 "rtx|analytics data statistics": 20794,
 "rtx|analytics data sustainment": 20760,
 "rtx|application portfolio support": 20769,
@@ -8067,6 +8102,7 @@
 "solink|apps engineer software": 20759,
 "solopulse|engineer software": 20759,
 "solopulse|engineering systems": 20794,
+"solventum|data science": 20794,
 "somnigroup|analytics market": 20789,
 "sonatype|engineer software": 20794,
 "sonos|boston engineering partner software": 20767,
@@ -15573,7 +15609,9 @@
 "jobright:6b152ab27a738ffbabad7225": 20794,
 "jobright:6b152ab2b9ba3f5e9530079a": 20794,
 "jobright:6b158535b9ba3f5e95300d10": 20794,
-"jobright:6b162809762b44279961017e": 20794
+"jobright:6b162809762b44279961017e": 20794,
+"jobright:6b164cc66bbb371406ba8afc": 20794,
+"jobright:6b16551a762b442799611179": 20794
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -18424,6 +18462,7 @@
 "7d6f686a-2a53-4b3c-a6a4-4f72dbf4775e": 20787,
 "7d892ff4-eb46-4bee-a563-ba85495ae59c": 20787,
 "7db598e3-bc08-420a-a69f-e39447549d49": 20771,
+"7dc4ec01-5082-4ac8-a68a-fe8400ca9bae": 20794,
 "7dc90744-70aa-4c04-9ca8-7c5d6dd193a3": 20790,
 "7dd43831-e7c5-4a2c-8a46-8163de373bf1": 20794,
 "7ddf277e-2015-4e65-ba79-906aa7c813de": 20794,
@@ -18552,6 +18591,7 @@
 "8609e4f1-e274-4b9c-9dc2-bec25213f987": 20787,
 "860a5d35-fd73-4f09-9dab-71f9950473cf": 20763,
 "8617ce4d-04fe-4f3d-ab6d-ea8c0dba1bea": 20788,
+"861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1": 20794,
 "861c7a8a-d9c3-4137-b070-331f0d26e5b3": 20794,
 "86211428-83c5-4e73-823b-83ec240734ad": 20759,
 "863aa53a-69a4-4402-8157-d1656030c5bf": 20794,
@@ -19748,6 +19788,7 @@
 "d351a269-c79d-416c-8fab-f91ef363ddee": 20794,
 "d35f3d80-1382-4ac7-96f7-d7e26e2368c5": 20794,
 "d37bfc1d-586d-41c9-afb1-81c8929e4d7e": 20787,
+"d399c341-4a3c-4c0f-96e3-69859255bb3e": 20794,
 "d3a06147-0758-442a-a7b5-578fcc38219a": 20764,
 "d3a912ff-5ed8-40a6-8a28-91397669ffe8": 20761,
 "d3c0c779-480d-4810-9393-88d215aa5e7e": 20794,
@@ -25325,6 +25366,7 @@
 "https://zapply.jobs/l/d/microsoft-200042199": 20768,
 "https://zapply.jobs/l/d/microsoft-200042630": 20763,
 "https://zapply.jobs/l/d/microsoft-200046156": 20762,
+"https://zapply.jobs/l/d/microsoft-200050324": 20794,
 "https://zapply.jobs/l/d/microsoft-200052449": 20773,
 "https://zapply.jobs/l/d/microsoft-200053343": 20771,
 "https://zapply.jobs/l/d/microsoft-200053346": 20770,
@@ -26895,6 +26937,7 @@
 "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084815": 20773,
 "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084978": 20773,
 "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-085167": 20773,
+"https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102438": 20794,
 "https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102439": 20794,
 "https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102440": 20794,
 "https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102441": 20794,
