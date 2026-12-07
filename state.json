@@ -545,6 +545,20 @@
 "sk": "861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
 "src": "simplify",
 "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654"
+},
+{
+"company": "A Better Way PAC",
+"degrees": [],
+"dk": "abetterwaypac|development unpaid volunter website",
+"found": 20794,
+"loc": "United States",
+"more": null,
+"night": true,
+"posted": 20793,
+"role": "Website Development Intern/Volunter (Unpaid)",
+"sk": "jobright:6b1663681b008128d0cd1018",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1663681b008128d0cd1018?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -598,6 +612,7 @@
 "abb|engineering process": 20769,
 "abb|engineering systems": 20794,
 "abb|finance systems": 20794,
+"abetterwaypac|development unpaid volunter website": 20794,
 "abridge|member staff technical": 20794,
 "abundant|fellow research": 20794,
 "abundant|member research staff technical": 20794,
@@ -5901,7 +5916,7 @@
 "microsoft|cambridge engineer identity opportunities security software": 20784,
 "microsoft|computer deep learning research vision": 20794,
 "microsoft|coreai data scientist": 20794,
-"microsoft|coreai engineer opportunities redmond software wa": 20767,
+"microsoft|coreai engineer opportunities redmond software wa": 20794,
 "microsoft|coreai engineer software": 20794,
 "microsoft|cryptography research": 20794,
 "microsoft|ctj engineering software ts": 20794,
@@ -15611,7 +15626,8 @@
 "jobright:6b158535b9ba3f5e95300d10": 20794,
 "jobright:6b162809762b44279961017e": 20794,
 "jobright:6b164cc66bbb371406ba8afc": 20794,
-"jobright:6b16551a762b442799611179": 20794
+"jobright:6b16551a762b442799611179": 20794,
+"jobright:6b1663681b008128d0cd1018": 20794
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -25410,6 +25426,7 @@
 "https://zapply.jobs/l/d/microsoft-200069521": 20793,
 "https://zapply.jobs/l/d/microsoft-200069858": 20794,
 "https://zapply.jobs/l/d/microsoft-200069869": 20794,
+"https://zapply.jobs/l/d/microsoft-200070001": 20794,
 "https://zapply.jobs/l/d/microsoft-200070031": 20794,
 "https://zapply.jobs/l/d/netflix-790319819644": 20794,
 "https://zapply.jobs/l/d/oracle-atlantic-health-34551": 20794,
