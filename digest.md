@@ -1,16 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 22:31 UTC · 5 new listings_
+_Updated 2026-12-07 23:01 UTC · 1 new listing_
 
-## New listings (5) — newest first
+## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Nebo** | Full Stack Engineering Intern | Atlanta, GA | vanshb03 | [apply](https://go.vansh.nyc/1Uf) |
-| today | **RAVE Aerospace** | Engineering Analytics Intern | Brea, CA | SimplifyJobs | [apply](https://apply.workable.com/raveaerospace/j/181611F66A/apply) |
-| today | **Smartsheet Job Ads** | Software Engineering Intern, Table Team | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1Ue) |
-| — | **Sanofi** | 2027 Summer Intern Analytical Development Bioassay and Impurities Framingham MA | Framingham, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+%222027+Summer+Intern+Analytical+Development+Bioassay+and+Impurities+Framingham+MA%22+47578250816) |
-| — | **Sanofi** | 2027 US Coop Analytical Chemistry AI in NMR Cambridge | Cambridge, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+%222027+US+Coop+Analytical+Chemistry+AI+in+NMR+Cambridge%22+47578250688) |
+| today | **Dell Technologies** | Cloud Software Security (CSS) Summer Internship, Undergraduate Intern | Round Rock, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Dell+Technologies+%22Cloud+Software+Security+%28CSS%29+Summer+Internship%2C+Undergraduate+Intern%22+300404) |
 
 ## Watched company portals
 
