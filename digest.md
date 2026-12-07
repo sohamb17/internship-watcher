@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 18:04 UTC · 4 new listings_
+_Updated 2026-12-07 18:32 UTC · 3 new listings_
 
-## New listings (4) — newest first
+## New listings (3) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Proofpoint** | AI Engineer Intern | Sunnyvale, CA | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22AI+Engineer+Intern%22+R15099) |
-| today | **Proofpoint** | AI Program Intern | Draper, UT | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22AI+Program+Intern%22+R15095) |
-| today | **Proofpoint** | Professional Services Operations Business Analyst Intern | Sunnyvale, CA | zapplyjobs | [apply](https://www.google.com/search?q=Proofpoint+%22Professional+Services+Operations+Business+Analyst+Intern%22+R15096) |
-| today | **Thermo Fisher Scientific** | Co-op, Research & Development | Hillsboro, Oregon, USA | zapplyjobs | [apply](https://www.google.com/search?q=Thermo+Fisher+Scientific+%22Co-op%2C+Research+%26+Development%22+01366598) |
+| today | **KLA** | AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1) |
+| today | **Nike** | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | zapplyjobs | [apply](https://www.google.com/search?q=Nike+%22NIKE%2C+Inc.+Innovation+Underfoot+Systems+Engineer+Graduate+Internship%22+94431) |
+| today | **Nokia** | Bell Labs Platform & ASIC Research Intern | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Bell+Labs+Platform+%26+ASIC+Research+Intern%22+41797) |
 
 ## Watched company portals
 
