@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 04:01 UTC · 0 new listings_
+_Updated 2026-12-07 04:31 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — newest first
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 30d ago | **Plexus** | Intern - IT Data Science (Summer 2027) | Neenah, WI | zapplyjobs | [apply](https://www.google.com/search?q=Plexus+%22Intern+-+IT+Data+Science+%28Summer+2027%29%22+R041586) |
 
 ## Watched company portals
 
