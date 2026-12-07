@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 21:01 UTC · 1 new listing_
+_Updated 2026-12-07 21:31 UTC · 1 new listing_
 
 ## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **L3Harris Technologies** | Integration/Test Engineering Intern Job Details / L3HHCM20 | Carlsbad, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b140bc419a2251d9057f461?utm_campaign=1079&utm_source=git) |
+| today | **iCapital Network** | Platform Infrastructure - Summer 2027 Intern | New York, New York, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002) |
 
 ## Watched company portals
 
