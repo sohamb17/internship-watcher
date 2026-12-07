@@ -1,12 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 21:31 UTC · 1 new listing_
+_Updated 2026-12-07 22:01 UTC · 6 new listings_
 
-## New listings (1) — newest first
+## New listings (6) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **iCapital Network** | Platform Infrastructure - Summer 2027 Intern | New York, New York, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002) |
+| today | **Austin Sensing Company** | Software Test Engineer Intern | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1710e2cdbb1ec8fa4ab127?utm_campaign=1079&utm_source=git) |
+| today | **Bristol Myers Squibb** | Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration | Seattle 400 Dexter - WA - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308) |
+| today | **Growvix** | Programmer Analyst Intern | Waller, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1709cabacfefb9f725bac9?utm_campaign=1079&utm_source=git) |
+| today | **GRVTY** | AI Scientist Intern | Cambridge, MA | vanshb03 | [apply](https://go.vansh.nyc/1Ub) |
+| today | **NREL** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | zapplyjobs | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) |
+| today | **Parspec** | Application Engineer Intern | Hybrid - San Mateo, California | zapplyjobs | [apply](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244) |
 
 ## Watched company portals
 
