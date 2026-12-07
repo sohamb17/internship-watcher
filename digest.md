@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 00:01 UTC · 1 new listing_
+_Updated 2026-12-07 00:31 UTC · 1 new listing_
 
 ## New listings (1) — newest first
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Philips** | Service Operations Intern | Bedford, MA | SimplifyJobs | [apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710) |
+| 30d ago | **FOX** | Summer 2027 FOX News Media Internship Program - Data Analytics - New York | New York, New York, USA | zapplyjobs | [apply](https://www.google.com/search?q=FOX+%22Summer+2027+FOX+News+Media+Internship+Program+-+Data+Analytics+-+New+York%22+R50033981) |
 
 ## Watched company portals
 
