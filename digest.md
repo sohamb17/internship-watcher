@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 22:31 UTC · 2 new listings_
+_Updated 2026-12-08 23:02 UTC · 5 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AECOM** | Engineering Intern - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000166072309) |
-| today | **Veolia Environnement SA** | Process Engineering Intern | Minnetonka, MN | zapplyjobs | [apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166072299) |
+| today | **Baxter International** | Intern - Data Science | Round Lake, Illinois | zapplyjobs | [apply](https://www.google.com/search?q=Baxter+International+%22Intern+-+Data+Science%22+214618) |
+| today | **L3Harris Technologies** | Intern, Software/Cloud Engineer | Melbourne, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b186902a54f2b9c74e6718d?utm_campaign=1079&utm_source=git) |
+| today | **Portage Learning** | Software Development Intern | Beaver Falls, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b186f8d2577beec1bc17306?utm_campaign=1079&utm_source=git) |
+| today | **Scout AI** | Embedded Software Engineer Intern (Summer 2027) | Sunnyvale, CA | Company portals | [apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292) |
+| today | **Williams International** | (4) Intern - Full Stack Developer (Summer 2027) | Pontiac, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1870b4a54f2b9c74e6795c?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
