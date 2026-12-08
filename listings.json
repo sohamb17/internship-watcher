@@ -4524,6 +4524,36 @@
 "src": "simplify",
 "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542900"
 },
+"bradyplus|assurance quality software": {
+"company": "BradyPLUS",
+"degrees": [],
+"found": 20795,
+"loc": "Plymouth, MN, United States",
+"posted": 20795,
+"role": "Software Quality Assurance Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1818e475229156218a100d?utm_campaign=1079&utm_source=git"
+},
+"bradyplus|development software": {
+"company": "BradyPLUS",
+"degrees": [],
+"found": 20795,
+"loc": "Milwaukee, WI, United States",
+"posted": 20795,
+"role": "Software Development Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1818c7f28a70c90949538b?utm_campaign=1079&utm_source=git"
+},
+"bradyplus|engineer firmware": {
+"company": "BradyPLUS",
+"degrees": [],
+"found": 20795,
+"loc": "Milwaukee, WI, United States",
+"posted": 20795,
+"role": "Firmware Engineer Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1818da37079c74d558a11a?utm_campaign=1079&utm_source=git"
+},
 "breezeairways|data science": {
 "company": "Breeze Airways",
 "degrees": [],
@@ -12763,6 +12793,33 @@
 "role": "Data, Analytics & AI Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1d1"
+},
+"innovativedefense|ai engineer software": {
+"company": "Innovative Defense Technologies",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20795,
+"loc": "Mt Laurel Township, NJ / Arlington County, Arlington, VA",
+"posted": 20795,
+"role": "AI Software Engineer Intern",
+"src": "simplify",
+"url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq"
+},
+"innovativedefense|engineer software tactical": {
+"company": "Innovative Defense Technologies",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20795,
+"loc": "Mt Laurel Township, NJ",
+"posted": 20795,
+"role": "Tactical Software Engineer Intern",
+"src": "simplify",
+"url": "https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq"
 },
 "innovative|engineering software": {
 "company": "Innovative Systems",

@@ -1,16 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 16:02 UTC · 5 new listings_
+_Updated 2026-12-08 16:31 UTC · 5 new listings_
 
 ## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Allstate** | Supply Management & Data Analytics Intern (Summer 2027) | USA - IL | zapplyjobs | [apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Supply-Management---Data-Analytics-Intern--Summer-2027-_R36103) |
-| today | **Axcelis Technologies** | Data Scientist Co-op | Beverly, MA | SimplifyJobs | [apply](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184) |
-| today | **Base Power Company** | Supplier Industrialization Engineering Intern | Austin, TX (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9) |
-| today | **Crowe** | AI Engineering Intern | Chicago IL USA | zapplyjobs | [apply](https://www.google.com/search?q=Crowe+%22AI+Engineering+Intern%22+51782) |
-| today | **Hitachi** | Software Tooling Intern (AI & Developer Productivity | Santa Clara, California, United... | zapplyjobs | [apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Santa-Clara-California-United-States/Software-Tooling-Intern--AI---Developer-Productivity_R0154502) |
+| today | **BradyPLUS** | Firmware Engineer Intern | Milwaukee, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1818da37079c74d558a11a?utm_campaign=1079&utm_source=git) |
+| today | **BradyPLUS** | Software Development Intern | Milwaukee, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1818c7f28a70c90949538b?utm_campaign=1079&utm_source=git) |
+| today | **BradyPLUS** | Software Quality Assurance Intern | Plymouth, MN, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b1818e475229156218a100d?utm_campaign=1079&utm_source=git) |
+| today | **Innovative Defense Technologies** | AI Software Engineer Intern | Mt Laurel Township, NJ / Arlington County, Arlington, VA (+2 more) | SimplifyJobs | [apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
+| today | **Innovative Defense Technologies** | Tactical Software Engineer Intern | Mt Laurel Township, NJ (+1 more) | SimplifyJobs | [apply](https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq) |
 
 ## Watched company portals
 
