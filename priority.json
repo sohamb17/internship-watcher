@@ -1,5 +1,5 @@
 {
-  "_comment": "Company tiers for ordering alerts. Within the same posting age, tier 1 sorts first, then tier 2, then everyone else. Each entry is a display name -> aliases; a company matches an alias exactly, or starts with it when the alias is 6+ letters (so 'Amazon' covers 'Amazon Web Services' but 'Meta' does not cover 'Metabase'). Edit freely. 'exclude' lists separate employers whose names merely start with a priority company's; they get no priority.",
+  "_comment": "Company tiers (tier 2 = SimplifyJobs' FAANG+ list, minus tier 1, plus quant firms, xAI, Scale AI, Bloomberg, Spotify, Confluent and MongoDB) for ordering alerts. Within the same posting age, tier 1 sorts first, then tier 2, then everyone else. Each entry is a display name -> aliases; a company matches an alias exactly, or starts with it when the alias is 6+ letters (so 'Amazon' covers 'Amazon Web Services' but 'Meta' does not cover 'Metabase'). Edit freely. 'exclude' lists separate employers whose names merely start with a priority company's; they get no priority.",
   "tier1": {
     "Google": [
       "google",
@@ -98,15 +98,9 @@
     "Ramp": [
       "ramp"
     ],
-    "Rivian": [
-      "rivian"
-    ],
     "TikTok": [
       "tiktok",
       "bytedance"
-    ],
-    "Twitch": [
-      "twitch"
     ],
     "Waymo": [
       "waymo"
@@ -123,26 +117,14 @@
     "Cloudflare": [
       "cloudflare"
     ],
-    "MongoDB": [
-      "mongodb"
-    ],
-    "Confluent": [
-      "confluent"
-    ],
     "Atlassian": [
       "atlassian"
-    ],
-    "Spotify": [
-      "spotify"
     ],
     "Instacart": [
       "instacart"
     ],
     "Reddit": [
       "reddit"
-    ],
-    "Discord": [
-      "discord"
     ],
     "Dropbox": [
       "dropbox"
@@ -186,10 +168,89 @@
     ],
     "DRW": [
       "drw"
+    ],
+    "AMD": [
+      "amd",
+      "advanced micro devices"
+    ],
+    "Asana": [
+      "asana"
+    ],
+    "CrowdStrike": [
+      "crowdstrike"
+    ],
+    "Duolingo": [
+      "duolingo"
+    ],
+    "IBM": [
+      "ibm"
+    ],
+    "Intel": [
+      "intel"
+    ],
+    "Notion": [
+      "notion",
+      "notion labs"
+    ],
+    "PayPal": [
+      "paypal"
+    ],
+    "Perplexity": [
+      "perplexity",
+      "perplexity ai"
+    ],
+    "Rippling": [
+      "rippling"
+    ],
+    "Samsara": [
+      "samsara"
+    ],
+    "ServiceNow": [
+      "servicenow"
+    ],
+    "Shopify": [
+      "shopify"
+    ],
+    "Slack": [
+      "slack"
+    ],
+    "Snap": [
+      "snap",
+      "snapchat"
+    ],
+    "SpaceX": [
+      "spacex"
+    ],
+    "Splunk": [
+      "splunk"
+    ],
+    "Block": [
+      "block",
+      "square"
+    ],
+    "Tinder": [
+      "tinder"
+    ],
+    "Visa": [
+      "visa"
+    ],
+    "X": [
+      "x",
+      "x corp",
+      "twitter"
+    ],
+    "Spotify": [
+      "spotify"
+    ],
+    "Confluent": [
+      "confluent"
+    ],
+    "MongoDB": [
+      "mongodb"
     ]
   },
   "exclude": [
     "Bloomberg Industry Group",
-    "Rivian and Volkswagen Group Technologies"
+    "Squarepoint Capital"
   ]
 }
