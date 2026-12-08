@@ -1,16 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 16:31 UTC · 5 new listings_
+_Updated 2026-12-08 17:02 UTC · 6 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **BradyPLUS** | Firmware Engineer Intern | Milwaukee, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1818da37079c74d558a11a?utm_campaign=1079&utm_source=git) |
-| today | **BradyPLUS** | Software Development Intern | Milwaukee, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1818c7f28a70c90949538b?utm_campaign=1079&utm_source=git) |
-| today | **BradyPLUS** | Software Quality Assurance Intern | Plymouth, MN, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b1818e475229156218a100d?utm_campaign=1079&utm_source=git) |
-| today | **Innovative Defense Technologies** | AI Software Engineer Intern | Mt Laurel Township, NJ / Arlington County, Arlington, VA (+2 more) | SimplifyJobs | [apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) |
-| today | **Innovative Defense Technologies** | Tactical Software Engineer Intern | Mt Laurel Township, NJ (+1 more) | SimplifyJobs | [apply](https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq) |
+| today | **AECOM** | Science Intern – Hiring Event with AECOM – Coral Gables, FL | Coral Gables, FL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000166025939) |
+| today | **ASML** | Internship - Proto Operations Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Proto+Operations+Engineer%22+00359449) |
+| today | **Boston Scientific** | Software Engineer Intern | Arden Hills US-MN, United... | zapplyjobs | [apply](https://www.google.com/search?q=Boston+Scientific+%22Software+Engineer+Intern%22+563602813542891) |
+| today | **Marmon Holdings** | AI Development Intern - Data Services | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
+| today | **Marmon Holdings** | ERP Data Reporting Intern | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
+| today | **Viavi Solutions** | Summer Intern, Software Engineer (Full-Time) | Indianapolis, IN USA | zapplyjobs | [apply](https://www.google.com/search?q=Viavi+Solutions+%22Summer+Intern%2C+Software+Engineer+%28Full-Time%29%22+260005464) |
 
 ## Watched company portals
 
