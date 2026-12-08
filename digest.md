@@ -1,15 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 19:01 UTC · 4 new listings_
+_Updated 2026-12-08 19:31 UTC · 5 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Booz Allen Hamilton** | Corporate Growth AI & Data Intelligence Intern | McLean, VA | zapplyjobs | [apply](https://www.google.com/search?q=Booz+Allen+Hamilton+%22Corporate+Growth+AI+%26+Data+Intelligence+Intern%22+R0254911) |
-| today | **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290803007) |
-| today | **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290807007) |
-| today | **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290776007) |
+| today | **Castelion** | Embedded Software Engineering Intern - Spring/Summer 2027 | Torrance, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6af29e4012ea2d46c53e269a?utm_campaign=1079&utm_source=git) |
+| today | **HRL Laboratories, LLC** | GNC Embedded Software engineer Co-Op/Intern | Malibu, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1843f0cba916cb1a635540?utm_campaign=1079&utm_source=git) |
+| today | **Lockheed Martin** | Software Engineer (OOP) - Intern | Huntsville, AL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b16f47bbacfefb9f725a9b8?utm_campaign=1079&utm_source=git) |
+| today | **The American Housing Corporation** | Software Engineering Internship (Summer 2027) | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b183dd3cba916cb1a63515a?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Southern First Bank** | Summer 2027 Intern - Development/Programming | Greenville, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b183ae6a54f2b9c74e65109?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
