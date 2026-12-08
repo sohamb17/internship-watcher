@@ -1,17 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 17:02 UTC · 6 new listings_
+_Updated 2026-12-08 17:31 UTC · 6 new listings_
 
 ## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AECOM** | Science Intern – Hiring Event with AECOM – Coral Gables, FL | Coral Gables, FL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000166025939) |
-| today | **ASML** | Internship - Proto Operations Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Proto+Operations+Engineer%22+00359449) |
-| today | **Boston Scientific** | Software Engineer Intern | Arden Hills US-MN, United... | zapplyjobs | [apply](https://www.google.com/search?q=Boston+Scientific+%22Software+Engineer+Intern%22+563602813542891) |
-| today | **Marmon Holdings** | AI Development Intern - Data Services | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1) |
-| today | **Marmon Holdings** | ERP Data Reporting Intern | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1) |
-| today | **Viavi Solutions** | Summer Intern, Software Engineer (Full-Time) | Indianapolis, IN USA | zapplyjobs | [apply](https://www.google.com/search?q=Viavi+Solutions+%22Summer+Intern%2C+Software+Engineer+%28Full-Time%29%22+260005464) |
+| today | **Brady Corporation** | Firmware Engineer Intern | Milwaukee, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b181d68a9b2dca430aef585?utm_campaign=1079&utm_source=git) |
+| today | **Innovative Defense Technologies (IDT)** | Tactical Software Engineer Intern - JobID-0363 | Mount Laurel, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b181b1f37079c74d558a247?utm_campaign=1079&utm_source=git) |
+| today | **LLNL** | Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027 | Livermore, CA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/llnl/3743990017312816) |
+| today | **Thermo Fisher Scientific** | Sr. Co-op, Research & Development | Hillsboro, Oregon, USA | zapplyjobs | [apply](https://www.google.com/search?q=Thermo+Fisher+Scientific+%22Sr.+Co-op%2C+Research+%26+Development%22+01366614) |
+| today | **To & Fro** | Software Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b182509b018f2dbc216b0e7?utm_campaign=1079&utm_source=git) |
+| today | **Vortexion Labs** | Firmware and Software Test Intern | Mequon, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b181b9b37079c74d558a28a?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
