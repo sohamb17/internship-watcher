@@ -1220,6 +1220,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Serval** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b/application?embed=true) | 147d |
 | **Pylon** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d/application) | 151d |
 | **AMEND Consulting** | Quality Assurance Analyst Co-op Intern | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/amendconsulting/jobs/4113831009) | 152d |
+| **Odyssey** | Research Intern | Palo Alto, CA / London, UK | [Apply](https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be/application?embed=true) | 156d |
 | **CTGT** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155/application) | 157d |
 | **Tencent** | Multimodal Algorithm Researcher Intern - Omni-Modal | Palo Alto, CA | [Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051) | 157d |
 | **City Utilities of Springfield** | Power Station CMMS Intern 🎓 | Springfield, MO | [Apply](https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/Power-Station-CMMS-Intern_R26_249) | 173d |
