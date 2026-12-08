@@ -1,16 +1,24 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 23:02 UTC · 5 new listings_
+_Updated 2026-12-08 23:31 UTC · 13 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (13) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Baxter International** | Intern - Data Science | Round Lake, Illinois | zapplyjobs | [apply](https://www.google.com/search?q=Baxter+International+%22Intern+-+Data+Science%22+214618) |
-| today | **L3Harris Technologies** | Intern, Software/Cloud Engineer | Melbourne, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b186902a54f2b9c74e6718d?utm_campaign=1079&utm_source=git) |
-| today | **Portage Learning** | Software Development Intern | Beaver Falls, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b186f8d2577beec1bc17306?utm_campaign=1079&utm_source=git) |
-| today | **Scout AI** | Embedded Software Engineer Intern (Summer 2027) | Sunnyvale, CA | Company portals | [apply](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292) |
-| today | **Williams International** | (4) Intern - Full Stack Developer (Summer 2027) | Pontiac, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1870b4a54f2b9c74e6795c?utm_campaign=1079&utm_source=git) |
+| today | **AstraZeneca** | Cell Line Development Intern, Viral Vector for Cell Therapy | Gaithersburg - MD | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Cell+Line+Development+Intern%2C+Viral+Vector+for+Cell+Therapy%22+266091) |
+| today | **Geoprobe Systems** | Software Development Intern | Salina, KS (+1 more) | SimplifyJobs | [apply](https://apply.workable.com/geoprobe/j/C17B5D6E69/apply) |
+| today | **Honeywell** | Cyber Security Intern – Identity & Access Management (IAM) | Phoenix, AZ, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Cyber+Security+Intern+%E2%80%93+Identity+%26+Access+Management+%28IAM%29%22+158455) |
+| today | **IDT** | AI Software Engineer Intern | Mount Laurel, NJ | vanshb03 | [apply](https://go.vansh.nyc/1Vg) |
+| today | **Innovative Defense Technologies** | AI Software Engineer Intern - JobID-0364 | Arlington, VA | speedyapply | [apply](https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0) |
+| today | **Planet** | Intern, Spacecraft Systems Engineering | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458229) |
+| today | **RTX** | Tool Design Engineering Intern (Summer 2027) | CT-WINDSOR LOCKS-B1 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Tool-Design-Engineering-Intern--Summer-2027-_01893061) |
+| today | **VIAVI** | Summer Intern - Software Engineer - Full-Time | Indianapolis, IN | speedyapply | [apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464) |
+| 1d ago | **Bosch** | Scalable Firmware Update Systems | Pittsburgh, PA | speedyapply | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000165827644-scalable-firmware-update-systems?oga=true) |
+| 1d ago | **Internships** | Software Development Intern | Indianapolis, IN | vanshb03 | [apply](https://go.vansh.nyc/1Vi) |
+| 1d ago | **Nebo Agency** | Full Stack Engineering Intern | Atlanta, GA | speedyapply | [apply](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) |
+| 9d ago | **Lockheed Martin** | Software Engineer - Cyber/Information Systems - Intern | Huntsville, AL | speedyapply | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478226301) |
+| 14d ago | **Lockheed Martin** | Software Engineer - Math/Physics - Intern | Huntsville, AL | speedyapply | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478147457) |
 
 ## Watched company portals
 
