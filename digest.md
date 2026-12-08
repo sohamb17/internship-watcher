@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 18:48 UTC · 1 new listing_
+_Updated 2026-12-08 19:01 UTC · 4 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **Takeda** | R&D Quality Data Science Intern | Lexington, MA | vanshb03 | [apply](https://go.vansh.nyc/1V2) |
+| today | **Booz Allen Hamilton** | Corporate Growth AI & Data Intelligence Intern | McLean, VA | zapplyjobs | [apply](https://www.google.com/search?q=Booz+Allen+Hamilton+%22Corporate+Growth+AI+%26+Data+Intelligence+Intern%22+R0254911) |
+| today | **Lucid Motors** | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290803007) |
+| today | **Lucid Motors** | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290807007) |
+| today | **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290776007) |
 
 ## Watched company portals
 
