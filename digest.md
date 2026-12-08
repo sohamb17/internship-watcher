@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 08:01 UTC · 1 new listing_
+_Updated 2026-12-08 08:31 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **ConocoPhillips** | Information Technology Intern | Bartlesville, OK / Houston, TX / Anchorage, AK | vanshb03 | [apply](https://go.vansh.nyc/1UQ) |
 | no date · seen today | **Samsung** | Intern, Generative AI Software Engineer | San Jose, California, United States | Company portals | [apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
+| 1d ago | **Takeda** | Process Data Engineer Intern | Lexington, MA | vanshb03 | [apply](https://go.vansh.nyc/1UP) |
 
 ## Watched company portals
 
