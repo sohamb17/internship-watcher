@@ -1,18 +1,28 @@
 # Internship watcher — latest
 
-_Updated 2026-12-07 23:31 UTC · 7 new listings_
+_Updated 2026-12-08 00:01 UTC · 17 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (17) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Aerospace Corporation** | 2027 Decision Analytics & Acquisition Research Undergraduate Intern | El Segundo, CA | zapplyjobs | [apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Decision+Analytics+%26+Acquisition+Research+Undergraduate+Intern%22+R017411) |
-| today | **Aerospace Corporation** | 2027 Space Systems Decision Analysis & Acquisition Research Graduate Intern | El Segundo, CA | zapplyjobs | [apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Space-Systems-Decision-Analysis---Acquisition-Research-Graduate-Intern_R017412) |
-| today | **Amentum** | Controls and Instrumentation Engineer Intern | MI-Detroit | zapplyjobs | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MI-Detroit/Controls-and-Instrumentation-Engineer-Intern_R0177315) |
-| today | **Firefly Aerospace** | Internship - Software Engineering - Summer 2027 | Cedar Park, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b171c38cdbb1ec8fa4abaf5?utm_campaign=1079&utm_source=git) |
-| today | **Heartflow** | Software Development Intern (Reporting and Visualization), Summer 2027 | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b171be6846376c5e53c86c7?utm_campaign=1079&utm_source=git) |
-| today | **Northrop Grumman** | 2027 AI and Data Analyst Intern - Falls Church VA | United States-Virginia-Falls Church | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
-| today | **XPENG Motors** | Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) |
+| today | 🔥 **Meta** | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1788979895518004) |
+| today | **AbbVie** | RDQA External Partner Oversight Intern | North Chicago, IL | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
+| today | **AeroVironment** | Data Analytics and GenAI Intern | Simi Valley, CA (+1 more) | zapplyjobs | [apply](https://www.google.com/search?q=AeroVironment+%22Data+Analytics+and+GenAI+Intern%22+9513) |
+| today | **GM Financial** | Robotic Process Automation Intern | Irving, TX | SimplifyJobs | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
+| today | **Nokia** | Optics Mfg Industrial Engineering Intern | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Optics+Mfg+Industrial+Engineering+Intern%22+42619) |
+| today | **Robert Bosch Venture Capital** | AI for Embedded System Intern<br>Master's/PhD | Pittsburgh, PA | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) |
+| today | **Smartsheet** | Software Engineering Intern - Subscriptions Team | Bellevue, WA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
+| no date · seen today | **Trace3** | Software Engineer Intern | Colorado Springs, CO (+1 more) | Company portals | [apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
+| 1d ago | **OCLC** | Security Engineer Intern | Dublin, OH | SimplifyJobs | [apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992) |
+| 1d ago | **State of North Carolina** | Economic Research Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894) |
+| 1d ago | **State of North Carolina** | Environmental Science Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) |
+| 1d ago | **State of North Carolina** | Geographic Information System Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706) |
+| 1d ago | **State of North Carolina** | Geographic Information System Technician Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
+| 1d ago | **State of North Carolina** | Groundwater Quality Data & Visualization Intern | Raleigh, NC | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) |
+| 1d ago | **State of North Carolina** | Recovery Court Data Support Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Recovery-Court-Data-Support_JR-129901) |
+| 1d ago | **Vertex Pharmaceuticals** | Statistical Programming Intern - Statistical Programming<br>Master's/PhD | Boston, MA | SimplifyJobs | [apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411) |
+| 90d ago | **Kensho** | Machine Learning Engineer Intern | Cambridge, MA / NYC | SimplifyJobs | [apply](https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714) |
 
 ## Watched company portals
 
