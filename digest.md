@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 03:32 UTC · 1 new listing_
+_Updated 2026-12-08 04:01 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **ASML** | Internship – Production Data Analyst | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+%E2%80%93+Production+Data+Analyst%22+00358884) |
+Nothing new this run.
 
 ## Watched company portals
 
