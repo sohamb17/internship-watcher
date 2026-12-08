@@ -1,15 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 03:04 UTC · 4 new listings_
+_Updated 2026-12-08 03:32 UTC · 1 new listing_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship - Optical Alignment & Metrology Competency Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Optical+Alignment+%26+Metrology+Competency+Engineer%22+00358860) |
-| today | **ASML** | Internship – Mechatronics & Test Competency Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+%E2%80%93+Mechatronics+%26+Test+Competency+Engineer%22+00358877) |
-| today | **Smartsheet** | Software Engineer Intern - Find Team | Bellevue, WA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) |
-| today | **Smartsheet** | Software Engineering Intern - Vsactual | Bellevue, WA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
+| today | **ASML** | Internship – Production Data Analyst | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+%E2%80%93+Production+Data+Analyst%22+00358884) |
 
 ## Watched company portals
 
