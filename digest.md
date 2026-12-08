@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 05:01 UTC · 1 new listing_
+_Updated 2026-12-08 05:12 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Philo Homes** | Full-Stack Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b17751837079c74d55872e7?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
