@@ -1,28 +1,25 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 00:01 UTC · 17 new listings_
+_Updated 2026-12-08 00:31 UTC · 14 new listings_
 
-## New listings (17) — FAANG+ first, then newest
+## New listings (14) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Meta** | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1788979895518004) |
-| today | **AbbVie** | RDQA External Partner Oversight Intern | North Chicago, IL | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
-| today | **AeroVironment** | Data Analytics and GenAI Intern | Simi Valley, CA (+1 more) | zapplyjobs | [apply](https://www.google.com/search?q=AeroVironment+%22Data+Analytics+and+GenAI+Intern%22+9513) |
-| today | **GM Financial** | Robotic Process Automation Intern | Irving, TX | SimplifyJobs | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) |
-| today | **Nokia** | Optics Mfg Industrial Engineering Intern | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Optics+Mfg+Industrial+Engineering+Intern%22+42619) |
-| today | **Robert Bosch Venture Capital** | AI for Embedded System Intern<br>Master's/PhD | Pittsburgh, PA | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) |
-| today | **Smartsheet** | Software Engineering Intern - Subscriptions Team | Bellevue, WA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) |
-| no date · seen today | **Trace3** | Software Engineer Intern | Colorado Springs, CO (+1 more) | Company portals | [apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) |
-| 1d ago | **OCLC** | Security Engineer Intern | Dublin, OH | SimplifyJobs | [apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992) |
-| 1d ago | **State of North Carolina** | Economic Research Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894) |
-| 1d ago | **State of North Carolina** | Environmental Science Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) |
-| 1d ago | **State of North Carolina** | Geographic Information System Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706) |
-| 1d ago | **State of North Carolina** | Geographic Information System Technician Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Geographic-Information-System--GIS--Technician-Intern_JR-129786) |
-| 1d ago | **State of North Carolina** | Groundwater Quality Data & Visualization Intern | Raleigh, NC | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687) |
-| 1d ago | **State of North Carolina** | Recovery Court Data Support Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Recovery-Court-Data-Support_JR-129901) |
-| 1d ago | **Vertex Pharmaceuticals** | Statistical Programming Intern - Statistical Programming<br>Master's/PhD | Boston, MA | SimplifyJobs | [apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411) |
-| 90d ago | **Kensho** | Machine Learning Engineer Intern | Cambridge, MA / NYC | SimplifyJobs | [apply](https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714) |
+| today | **Bland & Associates** | Accounting & MIS Intern | Omaha, NE | SimplifyJobs | [apply](https://blandandassociates.bamboohr.com/careers/86/) |
+| today | **Bristol Myers Squibb** | Summer Intern, iPSC-Derived Neuronal Models (Translational Development) | Princeton - NJ - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Summer-Intern--iPSC-Derived-Neuronal-Models--Translational-Development-_R1609329) |
+| today | **Danaher** | R&D Process Research Co-Op (Spring-Summer 2027) | Pensacola, Florida, United States | zapplyjobs | [apply](https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs/job/Pensacola-Florida-United-States/R-D-Process-Research-Co-Op--Spring-Summer-2027-_R1321351) |
+| today | **MerQube** | Financial Engineering Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Ur) |
+| today | **Samsung Research America** | 2027 Spring/Summer Intern - Memory and Personalization<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) |
+| today | **SS&C Technologies** | Investment Banking & AI Product Intern | Waltham MA | zapplyjobs | [apply](https://ssctech.wd1.myworkdayjobs.com/en-US/ssctechnologies/job/Waltham-MA---10-CityPoint/Investment-Banking---AI-Product-Intern_R48292) |
+| today | **XPENG Motors** | Research Scientist Intern - Multiple Teams<br>Master's/PhD | Santa Clara, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) |
+| 1d ago | **AeroVironment** | Data Analytics and Generative AI Intern | Simi Valley, CA | SimplifyJobs | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
+| 1d ago | **Ally Financial** | Technology Intern - Software Engineering | Detroit, MI / Charlotte, NC | SimplifyJobs | [apply](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501) |
+| 1d ago | **CliquePrize - Local Giveaway Marketing for Small Businesses** | Back-end Software Engineer Intern – Auto Dialer, API & Systems Integration | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b172d67846376c5e53c91e6?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Cooper Standard** | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | SimplifyJobs | [apply](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594) |
+| 1d ago | **PNC Financial Services** | Data, Modeling, and Analytics Intern - Modeling | Tysons, VA / Pittsburgh, PA / East Brunswick, NJ | SimplifyJobs | [apply](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) |
+| 1d ago | **RAVE Aerospace** | Intern - Software Engineering (Test Automation) | Laramie, WY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b17252ebacfefb9f725cdd4?utm_campaign=1079&utm_source=git) |
+| 1d ago | **SPX Technologies** | Intern, Embedded Software Engineer | Fremont, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b171abdb9f85466568f3332?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
