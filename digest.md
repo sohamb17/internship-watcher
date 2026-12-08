@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 18:01 UTC · 1 new listing_
+_Updated 2026-12-08 18:31 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Honeywell** | Global Security Software Intern (Masters) | Atlanta, GA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Global+Security+Software+Intern+%28Masters%29%22+161427) |
+| today | 🔥 **NVIDIA** | Research Intern, MONAI-Physio — Summer 2027 | US, NC, Durham | zapplyjobs | [apply](https://www.google.com/search?q=NVIDIA+%22Research+Intern%2C+MONAI-Physio+%E2%80%94+Summer+2027%22+JR2030436) |
+| today | **Kentucky Farm Bureau Insurance** | Application Programmer Analyst Intern | Louisville, KY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1831b6d3076a5cf9aa0503?utm_campaign=1079&utm_source=git) |
+| today | **Nokia** | Bell Labs Radio Systems 6G Intern | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Bell+Labs+Radio+Systems+6G+Intern%22+42628) |
 
 ## Watched company portals
 
