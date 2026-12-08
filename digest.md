@@ -1,17 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 17:31 UTC · 6 new listings_
+_Updated 2026-12-08 18:01 UTC · 1 new listing_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Brady Corporation** | Firmware Engineer Intern | Milwaukee, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b181d68a9b2dca430aef585?utm_campaign=1079&utm_source=git) |
-| today | **Innovative Defense Technologies (IDT)** | Tactical Software Engineer Intern - JobID-0363 | Mount Laurel, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b181b1f37079c74d558a247?utm_campaign=1079&utm_source=git) |
-| today | **LLNL** | Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027 | Livermore, CA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/llnl/3743990017312816) |
-| today | **Thermo Fisher Scientific** | Sr. Co-op, Research & Development | Hillsboro, Oregon, USA | zapplyjobs | [apply](https://www.google.com/search?q=Thermo+Fisher+Scientific+%22Sr.+Co-op%2C+Research+%26+Development%22+01366614) |
-| today | **To & Fro** | Software Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b182509b018f2dbc216b0e7?utm_campaign=1079&utm_source=git) |
-| today | **Vortexion Labs** | Firmware and Software Test Intern | Mequon, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b181b9b37079c74d558a28a?utm_campaign=1079&utm_source=git) |
+| today | **Honeywell** | Global Security Software Intern (Masters) | Atlanta, GA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Global+Security+Software+Intern+%28Masters%29%22+161427) |
 
 ## Watched company portals
 
