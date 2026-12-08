@@ -1907,6 +1907,8 @@ the end of a dated range ("Sept 2026 - May 2027" starts in Fall 2026).
 | Var | Default | Meaning |
 |---|---|---|
 | `NTFY_TOPIC` | — | ntfy topic. Unset ⇒ notifications print to stdout |
+| `TELEGRAM_BOT_TOKEN` | — | Optional second channel: Telegram bot token from @BotFather |
+| `TELEGRAM_CHAT_ID` | — | Channel/chat the bot posts to (e.g. `-100…` for a channel). Find it with `python3 watch.py --telegram-chats` |
 | `STATE_FILE` | `state.json` | Seen-listing state |
 | `BOARDS_FILE` | `boards.json` | ATS board config |
 | `SOURCES` | all | Comma list to restrict, e.g. `SOURCES=ats` |
@@ -2136,6 +2138,24 @@ once: a second trigger waits, then checks out the branch tip so it starts from
 the state the first run just saved. If a push still loses a race, Save state
 merges the two `state.json` files key by key (`merge_state.py`) instead of
 rebasing, which can't merge these generated files. The repo is public, so Actions minutes are free and unlimited.
+
+## Telegram (for iPhone)
+
+The ntfy iOS app relies on Apple push relayed through ntfy.sh, which often
+fails to show banners. Alerts can also go to a Telegram channel, which is
+reliable on iOS: same text, same 🔥/⭐ order, same quiet hours and morning
+summary. ntfy stays the primary channel; a Telegram failure only logs a
+warning.
+
+1. In Telegram, message @BotFather → `/newbot` → copy the token.
+2. Create a private channel, add the bot as an administrator (it only needs
+   "Post messages"), and post any message in the channel.
+3. `TELEGRAM_BOT_TOKEN=<token> python3 watch.py --telegram-chats` prints the
+   channel's ID (`-100…`).
+4. Add repo secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+5. Test: `TELEGRAM_BOT_TOKEN=… TELEGRAM_CHAT_ID=… python3 watch.py --test-notify`.
+
+Others join the channel through its invite link.
 
 ## Open-roles list
 

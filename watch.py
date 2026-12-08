@@ -60,6 +60,11 @@ STATE = os.environ.get("STATE_FILE", "state.json")
 BOARDS_FILE = os.environ.get("BOARDS_FILE", "boards.json")
 PRIORITY_FILE = os.environ.get("PRIORITY_FILE", "priority.json")
 TOPIC = os.environ.get("NTFY_TOPIC")
+# Optional second channel. iOS often drops ntfy.sh pushes; Telegram's are
+# reliable. Unset = ntfy only.
+TG_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
+TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID")
+TG_MAX = 4096                      # Telegram's limit, in UTF-16 code units
 ONLY = {s.strip() for s in os.environ.get("SOURCES", "").split(",") if s.strip()}
 US_ONLY = os.environ.get("US_ONLY", "1") != "0"
 MIN_YEAR = int(os.environ.get("MIN_YEAR", "2027"))
@@ -1532,10 +1537,59 @@ def load_boards():
 # --------------------------------------------------------------------------
 
 def notify(title, body, click, priority="high"):
-    if not TOPIC:
-        print(f"\n--- NTFY_TOPIC unset, printing instead ---\n{title}\n\n"
+    """Send to every configured channel. ntfy is the primary: if it fails
+    the error propagates and the alerts are queued for the next run.
+    Telegram failing only logs a warning, so a Telegram outage can't cause
+    the ntfy alerts to be re-sent."""
+    if not TOPIC and not (TG_TOKEN and TG_CHAT):
+        print(f"\n--- no channel configured, printing instead ---\n{title}\n\n"
               f"{body}\n")
         return
+    if TG_TOKEN and TG_CHAT:
+        try:
+            notify_telegram(title, body)
+        except Exception as e:                       # noqa: BLE001
+            print(f"::warning::Telegram send failed: {type(e).__name__}: "
+                  f"{_redact(str(e))}")
+    if TOPIC:
+        notify_ntfy(title, body, click, priority)
+
+
+def _redact(text):
+    return text.replace(TG_TOKEN, "***") if TG_TOKEN else text
+
+
+def _utf16_cut(text, limit):
+    if len(text.encode("utf-16-le")) // 2 <= limit:
+        return text
+    while len(text.encode("utf-16-le")) // 2 > limit - 2:
+        text = text[:-50]
+    return text + "…"
+
+
+def telegram_api(method, payload=None):
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{TG_TOKEN}/{method}",
+        data=json.dumps(payload or {}).encode("utf-8"),
+        headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        # Telegram explains itself in the body ("chat not found", ...).
+        detail = e.read().decode("utf-8", "replace")[:300]
+        raise RuntimeError(f"HTTP {e.code}: {detail}") from None
+
+
+def notify_telegram(title, body):
+    """Plain text (no parse mode, so role titles need no escaping); links
+    are made tappable by Telegram itself."""
+    text = _utf16_cut(f"{title}\n\n{body}", TG_MAX)
+    telegram_api("sendMessage", {"chat_id": TG_CHAT, "text": text,
+                                 "link_preview_options": {"is_disabled": True}})
+
+
+def notify_ntfy(title, body, click, priority="high"):
     # JSON publishing keeps everything in the UTF-8 body. The old header-based
     # form crashed on any non-Latin-1 character in a title ("—", "é", "ē"),
     # because HTTP headers are Latin-1 only.
@@ -2092,7 +2146,28 @@ def main():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--render"]:
+    if sys.argv[1:] == ["--telegram-chats"]:
+        # Setup helper: lists the chats the bot has seen, with their IDs.
+        if not TG_TOKEN:
+            sys.exit("set TELEGRAM_BOT_TOKEN first")
+        seen = {}
+        for u in telegram_api("getUpdates").get("result", []):
+            for k in ("message", "channel_post", "my_chat_member",
+                      "edited_message", "edited_channel_post"):
+                c = (u.get(k) or {}).get("chat")
+                if c:
+                    seen[c["id"]] = c.get("title") or c.get("username") or \
+                        c.get("first_name") or "?"
+        if not seen:
+            print("No chats yet: post a message in the channel (or message "
+                  "the bot), then run this again.")
+        for cid, name in seen.items():
+            print(f"{cid}\t{name}")
+    elif sys.argv[1:] == ["--test-notify"]:
+        notify("Internship watcher test", "If you can read this on your "
+               "phone, notifications work. 🔥 ⭐", digest_url())
+        print("sent")
+    elif sys.argv[1:] == ["--render"]:
         # Re-render README.md / OLDER_FILE from listings.json (the workflow
         # uses this after merging with a concurrent run's push).
         render_lists(load_listings(), int(time.time()) // 86400)
