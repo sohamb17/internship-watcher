@@ -1,19 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 01:31 UTC · 8 new listings_
+_Updated 2026-12-08 02:02 UTC · 3 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Woven** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) |
-| 1d ago | **BMW Group** | Digitalization Software Developer Intern (Summer 2027) | Woodruff, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b174056b9f85466568f4f08?utm_campaign=1079&utm_source=git) |
-| 1d ago | **MKS Inc.** | 2027 Summer Fall SW Engineer Undergraduate Co-op (R20389) | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d56de7588c096cb1676?utm_campaign=1079&utm_source=git) |
-| 1d ago | **MKS Inc.** | 2027 Summer Fall SW Engineering Undergraduate Intern/Co-op (R20681) | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d6cde7588c096cb168f?utm_campaign=1079&utm_source=git) |
-| 1d ago | **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78?utm_campaign=1079&utm_source=git) |
-| 1d ago | **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20380) | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d47752291562189c98b?utm_campaign=1079&utm_source=git) |
-| 1d ago | **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20381) | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d5d752291562189c9a1?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Sandisk** | Intern for AI Infrastructure Engineer | Milpitas, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173dbede7588c096cb16c7?utm_campaign=1079&utm_source=git) |
+| today | **Bristol Myers Squibb** | Neuroscience Co-op: Assay Development (Microfluidics) | Cambridge Crossing - MA - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Neuroscience-Co-op--Assay-Development--Microfluidics-_R1609337) |
+| today | **Bristol Myers Squibb** | Spatial Omics Data Platform & AI Agents Intern | Cambridge Crossing MA US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335) |
+| 1d ago | **Ally Bank** | Summer 2027 Internship - Technology - Software Engineering | Charlotte, NC +1 | speedyapply | [apply](https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501) |
 
 ## Watched company portals
 
