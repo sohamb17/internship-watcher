@@ -496,7 +496,7 @@
 "workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": 20795,
 "workday:https://zendesk.wd1.myworkdayjobs.com/zendesk": 20794,
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20794,
-"workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20794
+"workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20795
 },
 "held": [],
 "roles": {
@@ -2113,6 +2113,8 @@
 "bytedance|development engineer network observation software": 20795,
 "bytedance|development engineer network software switch": 20795,
 "bytedance|devops engineer production project server system": 20795,
+"bytedance|distributed engineer infrastructure software start storage": 20795,
+"bytedance|distributed engineer infrastructure software storage": 20795,
 "bytedance|edge lab multimedia phd research scientist start video": 20768,
 "bytedance|edge lab multimedia research scientist start video": 20773,
 "bytedance|edge lab multimedia research scientist video": 20795,
@@ -6326,6 +6328,7 @@
 "newyorkpresbyterian|finance": 20771,
 "nexorant|engineer software": 20775,
 "nexstar|programming": 20795,
+"nexteerautomotive|ai application development enterprise integration": 20795,
 "nexteraenergy|engineering software technical": 20787,
 "nexthink|engineer java software": 20795,
 "nexthink|engineer software": 20795,
@@ -15177,7 +15180,7 @@
 "jobright:6b04993e7bec27df08f92578": 20781,
 "jobright:6b049a5c7bec27df08f925fd": 20781,
 "jobright:6b049b7713646880439e363c": 20780,
-"jobright:6b049c89b4933fb9f435f6cf": 20781,
+"jobright:6b049c89b4933fb9f435f6cf": 20795,
 "jobright:6b049e1a13646880439e37f3": 20795,
 "jobright:6b049e422d88b678f1177d30": 20781,
 "jobright:6b049e5258147eafa29943b0": 20781,
@@ -15723,9 +15726,11 @@
 "jobright:6b1711aa0e5f00f17d06abd2": 20795,
 "jobright:6b171385846376c5e53c7f1b": 20795,
 "jobright:6b171a1dcdbb1ec8fa4ab94a": 20795,
+"jobright:6b171a3ade7588c096cafc63": 20795,
 "jobright:6b171abdb9f85466568f3332": 20795,
 "jobright:6b171be6846376c5e53c86c7": 20795,
 "jobright:6b171c38cdbb1ec8fa4abaf5": 20795,
+"jobright:6b171f730e5f00f17d06b726": 20795,
 "jobright:6b17252ebacfefb9f725cdd4": 20795,
 "jobright:6b172916bacfefb9f725cf86": 20795,
 "jobright:6b172bb50e5f00f17d06bebf": 20795,
@@ -15738,7 +15743,9 @@
 "jobright:6b173d6cde7588c096cb168f": 20795,
 "jobright:6b173dbede7588c096cb16c7": 20795,
 "jobright:6b173f61b9f85466568f4e5e": 20795,
-"jobright:6b174056b9f85466568f4f08": 20795
+"jobright:6b174056b9f85466568f4f08": 20795,
+"jobright:6b174673752291562189ce12": 20795,
+"jobright:6b1746b5d3076a5cf9a9b509": 20795
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -24757,6 +24764,7 @@
 "db5b9af3-87f5-459a-ab27-07cecbb489df": 20795,
 "db6dd5a0-d69a-41a6-8ca0-69010cbfb6d1": 20759,
 "db8f94f1-00ac-4915-8ca5-97f9bfb510b5": 20795,
+"db94716d-9ddd-426f-893d-fb13708b3742": 20795,
 "db9f9f7f-d42b-423f-8ab6-7c8018ff379d": 20761,
 "dbb2d427-5528-4c5b-be53-0fc3a539fb2b": 20795,
 "dbbcf90c-4c7e-42ea-a42c-f2a30a99f6bc": 20773,
@@ -25143,6 +25151,7 @@
 "ff4f572a-2531-4acf-8e27-648b8a3929f7": 20795,
 "ff6e837e-8909-432c-a106-265c643f271b": 20770,
 "ffa3c317-dd9d-455a-895f-5801cd98fc52": 20795,
+"ffaa4a44-7760-4c62-8ef6-9651084cea91": 20795,
 "ffe0a043-7948-43c1-a3b4-3f5d314df447": 20781,
 "ffebb72a-ab4c-4605-9a69-98afc8dfce31": 20775,
 "ffef1301-deea-401a-9af8-b1319adcb2b3": 20763
@@ -25262,6 +25271,7 @@
 "https://zapply.jobs/l/d/bytedance-7701477754169968901": 20773,
 "https://zapply.jobs/l/d/bytedance-7702155940239264005": 20768,
 "https://zapply.jobs/l/d/bytedance-7713877957139810613": 20795,
+"https://zapply.jobs/l/d/bytedance-7714139341548554501": 20795,
 "https://zapply.jobs/l/d/deshaw-5890": 20794,
 "https://zapply.jobs/l/d/deshaw-5894": 20794,
 "https://zapply.jobs/l/d/eightfold-bostonscientific-563602813515928": 20774,

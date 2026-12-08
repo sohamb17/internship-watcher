@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 02:02 UTC · 3 new listings_
+_Updated 2026-12-08 02:31 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bristol Myers Squibb** | Neuroscience Co-op: Assay Development (Microfluidics) | Cambridge Crossing - MA - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Neuroscience-Co-op--Assay-Development--Microfluidics-_R1609337) |
-| today | **Bristol Myers Squibb** | Spatial Omics Data Platform & AI Agents Intern | Cambridge Crossing MA US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335) |
-| 1d ago | **Ally Bank** | Summer 2027 Internship - Technology - Software Engineering | Charlotte, NC +1 | speedyapply | [apply](https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501) |
+| no date · seen today | ⭐ **ByteDance** | Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start | San Jose, California | zapplyjobs | [apply](https://www.google.com/search?q=ByteDance+%22Software+Engineer+Intern+%28Infrastructure+Distributed+Storage%29+-+2027+Start%22+7714139341548554501) |
+| today | ⭐ **ByteDance** | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/1UD) |
+| 1d ago | **Nexteer Automotive** | Enterprise Application Development and AI Integration -  Summer Internship | Saginaw, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b171f730e5f00f17d06b726?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
