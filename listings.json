@@ -4028,6 +4028,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b1697991b008128d0cd18ca?utm_campaign=1079&utm_source=git"
 },
+"bmw|developer digitalization software": {
+"company": "BMW Group",
+"degrees": [],
+"found": 20795,
+"loc": "Woodruff, SC, United States",
+"posted": 20794,
+"role": "Digitalization Software Developer Intern (Summer 2027)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b174056b9f85466568f4f08?utm_campaign=1079&utm_source=git"
+},
 "bmw|engineer infrastructure it": {
 "company": "BMW Group",
 "degrees": [],
@@ -17571,6 +17581,56 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=MITRE+%22Systems+Engineer+Intern%22+R117611"
 },
+"mks|engineer r20389 sw": {
+"company": "MKS Inc.",
+"degrees": [],
+"found": 20795,
+"loc": "Rochester, NY, United States",
+"posted": 20794,
+"role": "2027 Summer Fall SW Engineer Undergraduate Co-op (R20389)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b173d56de7588c096cb1676?utm_campaign=1079&utm_source=git"
+},
+"mks|engineering firmware r20556 software": {
+"company": "MKS Inc.",
+"degrees": [],
+"found": 20795,
+"loc": "Milpitas, CA, United States",
+"posted": 20794,
+"role": "2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b173d5837079c74d5585a78?utm_campaign=1079&utm_source=git"
+},
+"mks|engineering r20380 software": {
+"company": "MKS Inc.",
+"degrees": [],
+"found": 20795,
+"loc": "Rochester, NY, United States",
+"posted": 20794,
+"role": "2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20380)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b173d47752291562189c98b?utm_campaign=1079&utm_source=git"
+},
+"mks|engineering r20381 software": {
+"company": "MKS Inc.",
+"degrees": [],
+"found": 20795,
+"loc": "Rochester, NY, United States",
+"posted": 20794,
+"role": "2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20381)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b173d5d752291562189c9a1?utm_campaign=1079&utm_source=git"
+},
+"mks|engineering r20681 sw": {
+"company": "MKS Inc.",
+"degrees": [],
+"found": 20795,
+"loc": "Rochester, NY, United States",
+"posted": 20794,
+"role": "2027 Summer Fall SW Engineering Undergraduate Intern/Co-op (R20681)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b173d6cde7588c096cb168f?utm_campaign=1079&utm_source=git"
+},
 "moderna|budgets contracts data integration investigator reporting site": {
 "company": "Moderna",
 "degrees": [],
@@ -23456,6 +23516,16 @@
 "role": "Systems Software Engineer Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003"
+},
+"sandisk|ai engineer infrastructure": {
+"company": "Sandisk",
+"degrees": [],
+"found": 20795,
+"loc": "Milpitas, CA, United States",
+"posted": 20794,
+"role": "Intern for AI Infrastructure Engineer",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b173dbede7588c096cb16c7?utm_campaign=1079&utm_source=git"
 },
 "sanfranciscodata|engineer": {
 "company": "San Francisco Data",
@@ -29674,6 +29744,16 @@
 "posted": 20795,
 "role": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
 "src": "zapply",
+"url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
+},
+"woven|engineer fusion learning machine pose sensor vehicle": {
+"company": "Woven",
+"degrees": [],
+"found": 20795,
+"loc": "Palo Alto, CA",
+"posted": 20795,
+"role": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
+"src": "zshah",
 "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
 },
 "wrberkley|data science": {

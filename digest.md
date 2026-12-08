@@ -1,18 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 01:02 UTC · 7 new listings_
+_Updated 2026-12-08 01:31 UTC · 8 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Princeton NJ US | zapplyjobs | [apply](https://www.google.com/search?q=Bristol+Myers+Squibb+%22Agentic+AI+%26+Enterprise+Workflow+Automation+Intern%22+R1609336) |
-| today | **Northrop Grumman** | 2027 Industrial Engineering Intern - San Diego CA | United States-California-San Diego | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Industrial+Engineering+Intern+-+San+Diego+CA%22+R10263245) |
-| today | **Synopsys** | R&D Intern - AI-Driven FPGA<br>Master's | Sunnyvale, CA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20005) |
-| today | **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | zapplyjobs | [apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) |
-| 1d ago | **Bristol Myers Squibb** | Deep Learning & Foundation Models for Drug Discovery Intern<br>Master's/PhD | Cambridge, MA | SimplifyJobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297) |
-| 1d ago | **Northrop Grumman** | AI and Data Analyst Intern | Falls Church, VA | SimplifyJobs | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
-| 1d ago | **Underwriters Laboratories** | Data Science Intern | Remote in USA (+1 more) | SimplifyJobs | [apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
+| today | **Woven** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) |
+| 1d ago | **BMW Group** | Digitalization Software Developer Intern (Summer 2027) | Woodruff, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b174056b9f85466568f4f08?utm_campaign=1079&utm_source=git) |
+| 1d ago | **MKS Inc.** | 2027 Summer Fall SW Engineer Undergraduate Co-op (R20389) | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d56de7588c096cb1676?utm_campaign=1079&utm_source=git) |
+| 1d ago | **MKS Inc.** | 2027 Summer Fall SW Engineering Undergraduate Intern/Co-op (R20681) | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d6cde7588c096cb168f?utm_campaign=1079&utm_source=git) |
+| 1d ago | **MKS Inc.** | 2027 Summer Software/Firmware Engineering Undergraduate Intern (R20556) | Milpitas, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d5837079c74d5585a78?utm_campaign=1079&utm_source=git) |
+| 1d ago | **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20380) | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d47752291562189c98b?utm_campaign=1079&utm_source=git) |
+| 1d ago | **MKS Inc.** | 2027 Summer/Fall Software Engineering Undergraduate Intern/Co-op (R20381) | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173d5d752291562189c9a1?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Sandisk** | Intern for AI Infrastructure Engineer | Milpitas, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b173dbede7588c096cb16c7?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
