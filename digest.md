@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 21:01 UTC · 3 new listings_
+_Updated 2026-12-08 21:31 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **BlackRock** | 2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional... | Chicago, IL | zapplyjobs | [apply](https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475) |
-| today | **Kimball International** | IT Intern: SAP Business Systems Analyst | Jasper, IN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b184a6f9ba6f7c1231d389e?utm_campaign=1079&utm_source=git) |
-| today | **Mercury** | Software Engineering Intern - Summer 2027 | New York, NY or San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) |
+| today | ⭐ **LinkedIn** | Information Security Engineering Intern (Detection & Response), Summer 2027 | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249) |
+| today | **Nokia** | Technical Documentation Writer Summer Intern | United States | zapplyjobs | [apply](https://www.google.com/search?q=Nokia+%22Technical+Documentation+Writer+Summer+Intern%22+42523) |
 
 ## Watched company portals
 

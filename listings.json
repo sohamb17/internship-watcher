@@ -15381,6 +15381,16 @@
 "src": "ats",
 "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950"
 },
+"linkedin|detection engineering information response security": {
+"company": "LinkedIn",
+"degrees": [],
+"found": 20795,
+"loc": "Sunnyvale, CA, United States",
+"posted": 20795,
+"role": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+"src": "ats",
+"url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"
+},
 "linkedin|engineer infrastructure systems": {
 "company": "LinkedIn",
 "degrees": [
@@ -19558,6 +19568,16 @@
 "role": "Corporate Development Co-op",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Nokia+%22Corporate+Development+Co-op%22+36549"
+},
+"nokia|documentation technical writer": {
+"company": "Nokia",
+"degrees": [],
+"found": 20795,
+"loc": "United States",
+"posted": 20795,
+"role": "Technical Documentation Writer Summer Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Nokia+%22Technical+Documentation+Writer+Summer+Intern%22+42523"
 },
 "nokia|engineer software": {
 "company": "Nokia",
