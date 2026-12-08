@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 20:03 UTC · 5 new listings_
+_Updated 2026-12-08 20:31 UTC · 0 new listings_
 
-## New listings (5) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **AbbVie** | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017319524) |
-| today | **AbbVie** | 2027 RDQA AI Tools Intern | North Chicago, IL, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017319561) |
-| today | **ASML** | Internship - Technical Author/Knowledge Management | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Technical+Author%2FKnowledge+Management%22+00359009) |
-| today | **Clarios** | Engineering Intern - Geneva, IL (Summer 2027) | IL | zapplyjobs | [apply](https://www.google.com/search?q=Clarios+%22Engineering+Intern+-+Geneva%2C+IL+%28Summer+2027%29%22+WD51483) |
-| today | **Smartsheet Job Ads** | Software Engineering Intern, Knowledge Graph | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1V5) |
+Nothing new this run.
 
 ## Watched company portals
 
