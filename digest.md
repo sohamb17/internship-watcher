@@ -1,25 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 00:31 UTC · 14 new listings_
+_Updated 2026-12-08 01:02 UTC · 7 new listings_
 
-## New listings (14) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bland & Associates** | Accounting & MIS Intern | Omaha, NE | SimplifyJobs | [apply](https://blandandassociates.bamboohr.com/careers/86/) |
-| today | **Bristol Myers Squibb** | Summer Intern, iPSC-Derived Neuronal Models (Translational Development) | Princeton - NJ - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Summer-Intern--iPSC-Derived-Neuronal-Models--Translational-Development-_R1609329) |
-| today | **Danaher** | R&D Process Research Co-Op (Spring-Summer 2027) | Pensacola, Florida, United States | zapplyjobs | [apply](https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs/job/Pensacola-Florida-United-States/R-D-Process-Research-Co-Op--Spring-Summer-2027-_R1321351) |
-| today | **MerQube** | Financial Engineering Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Ur) |
-| today | **Samsung Research America** | 2027 Spring/Summer Intern - Memory and Personalization<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) |
-| today | **SS&C Technologies** | Investment Banking & AI Product Intern | Waltham MA | zapplyjobs | [apply](https://ssctech.wd1.myworkdayjobs.com/en-US/ssctechnologies/job/Waltham-MA---10-CityPoint/Investment-Banking---AI-Product-Intern_R48292) |
-| today | **XPENG Motors** | Research Scientist Intern - Multiple Teams<br>Master's/PhD | Santa Clara, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) |
-| 1d ago | **AeroVironment** | Data Analytics and Generative AI Intern | Simi Valley, CA | SimplifyJobs | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
-| 1d ago | **Ally Financial** | Technology Intern - Software Engineering | Detroit, MI / Charlotte, NC | SimplifyJobs | [apply](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501) |
-| 1d ago | **CliquePrize - Local Giveaway Marketing for Small Businesses** | Back-end Software Engineer Intern – Auto Dialer, API & Systems Integration | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b172d67846376c5e53c91e6?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Cooper Standard** | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | SimplifyJobs | [apply](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594) |
-| 1d ago | **PNC Financial Services** | Data, Modeling, and Analytics Intern - Modeling | Tysons, VA / Pittsburgh, PA / East Brunswick, NJ | SimplifyJobs | [apply](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) |
-| 1d ago | **RAVE Aerospace** | Intern - Software Engineering (Test Automation) | Laramie, WY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b17252ebacfefb9f725cdd4?utm_campaign=1079&utm_source=git) |
-| 1d ago | **SPX Technologies** | Intern, Embedded Software Engineer | Fremont, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b171abdb9f85466568f3332?utm_campaign=1079&utm_source=git) |
+| today | **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Princeton NJ US | zapplyjobs | [apply](https://www.google.com/search?q=Bristol+Myers+Squibb+%22Agentic+AI+%26+Enterprise+Workflow+Automation+Intern%22+R1609336) |
+| today | **Northrop Grumman** | 2027 Industrial Engineering Intern - San Diego CA | United States-California-San Diego | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Industrial+Engineering+Intern+-+San+Diego+CA%22+R10263245) |
+| today | **Synopsys** | R&D Intern - AI-Driven FPGA<br>Master's | Sunnyvale, CA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20005) |
+| today | **Woven by Toyota** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | zapplyjobs | [apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) |
+| 1d ago | **Bristol Myers Squibb** | Deep Learning & Foundation Models for Drug Discovery Intern<br>Master's/PhD | Cambridge, MA | SimplifyJobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297) |
+| 1d ago | **Northrop Grumman** | AI and Data Analyst Intern | Falls Church, VA | SimplifyJobs | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
+| 1d ago | **Underwriters Laboratories** | Data Science Intern | Remote in USA (+1 more) | SimplifyJobs | [apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) |
 
 ## Watched company portals
 

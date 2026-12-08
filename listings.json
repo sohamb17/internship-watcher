@@ -4462,6 +4462,16 @@
 "src": "simplify",
 "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597"
 },
+"bristolmyerssquibb|agentic ai automation enterprise workflow": {
+"company": "Bristol Myers Squibb",
+"degrees": [],
+"found": 20795,
+"loc": "Princeton NJ US",
+"posted": 20795,
+"role": "Agentic AI & Enterprise Workflow Automation Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Bristol+Myers+Squibb+%22Agentic+AI+%26+Enterprise+Workflow+Automation+Intern%22+R1609336"
+},
 "bristolmyerssquibb|ai cell genomics in neurodegeneration single spatial": {
 "company": "Bristol Myers Squibb",
 "degrees": [],
@@ -4491,6 +4501,19 @@
 "role": "Data Science Intern (Undergrad)-Summer 2027",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Bristol+Myers+Squibb+%22Data+Science+Intern+%28Undergrad%29-Summer+2027%22+R1608665"
+},
+"bristolmyerssquibb|deep discovery drug foundation learning models": {
+"company": "Bristol Myers Squibb",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20795,
+"loc": "Cambridge, MA",
+"posted": 20794,
+"role": "Deep Learning & Foundation Models for Drug Discovery Intern",
+"src": "simplify",
+"url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297"
 },
 "bristolmyerssquibb|derived development ipsc models neuronal translational": {
 "company": "Bristol Myers Squibb",
@@ -19091,6 +19114,19 @@
 "src": "zapply",
 "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262"
 },
+"northropgrumman|ai analyst data": {
+"company": "Northrop Grumman",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20795,
+"loc": "Falls Church, VA",
+"posted": 20794,
+"role": "AI and Data Analyst Intern",
+"src": "simplify",
+"url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262"
+},
 "northropgrumman|ai engineering ml morrisville nc": {
 "company": "Northrop Grumman",
 "degrees": [],
@@ -19140,6 +19176,16 @@
 "role": "2027 Software Engineering Intern - Chandler AZ",
 "src": "zapply",
 "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1"
+},
+"northropgrumman|ca diego engineering industrial san": {
+"company": "Northrop Grumman",
+"degrees": [],
+"found": 20795,
+"loc": "United States-California-San Diego",
+"posted": 20795,
+"role": "2027 Industrial Engineering Intern - San Diego CA",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Northrop+Grumman+%222027+Industrial+Engineering+Intern+-+San+Diego+CA%22+R10263245"
 },
 "northropgrumman|ca diego engineering process san": {
 "company": "Northrop Grumman",
@@ -25590,6 +25636,18 @@
 "src": "simplify",
 "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Summer-2027_2602661"
 },
+"synopsys|ai d driven fpga r": {
+"company": "Synopsys",
+"degrees": [
+"Master's"
+],
+"found": 20795,
+"loc": "Sunnyvale, CA",
+"posted": 20795,
+"role": "R&D Intern - AI-Driven FPGA",
+"src": "simplify",
+"url": "https://synopsys.avature.net/careers/JobDetail/20005"
+},
 "synopsys|asic design rtl soc": {
 "company": "Synopsys Inc",
 "degrees": [],
@@ -27983,6 +28041,19 @@
 "src": "simplify",
 "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/AI-Intern_R-9796"
 },
+"underwriterslaboratories|data science": {
+"company": "Underwriters Laboratories",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20795,
+"loc": "Remote in USA",
+"posted": 20794,
+"role": "Data Science Intern",
+"src": "simplify",
+"url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1"
+},
 "unisys|engineer software": {
 "company": "Unisys",
 "degrees": [],
@@ -29594,6 +29665,16 @@
 "role": "AI Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Gj"
+},
+"wovenbytoyota|engineer fusion learning machine pose sensor vehicle": {
+"company": "Woven by Toyota",
+"degrees": [],
+"found": 20795,
+"loc": "Palo Alto, CA",
+"posted": 20795,
+"role": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
+"src": "zapply",
+"url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
 },
 "wrberkley|data science": {
 "company": "W.R. Berkley",
