@@ -1,16 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 19:31 UTC · 5 new listings_
+_Updated 2026-12-08 20:03 UTC · 5 new listings_
 
 ## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Castelion** | Embedded Software Engineering Intern - Spring/Summer 2027 | Torrance, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6af29e4012ea2d46c53e269a?utm_campaign=1079&utm_source=git) |
-| today | **HRL Laboratories, LLC** | GNC Embedded Software engineer Co-Op/Intern | Malibu, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1843f0cba916cb1a635540?utm_campaign=1079&utm_source=git) |
-| today | **Lockheed Martin** | Software Engineer (OOP) - Intern | Huntsville, AL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b16f47bbacfefb9f725a9b8?utm_campaign=1079&utm_source=git) |
-| today | **The American Housing Corporation** | Software Engineering Internship (Summer 2027) | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b183dd3cba916cb1a63515a?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Southern First Bank** | Summer 2027 Intern - Development/Programming | Greenville, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b183ae6a54f2b9c74e65109?utm_campaign=1079&utm_source=git) |
+| today | **AbbVie** | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017319524) |
+| today | **AbbVie** | 2027 RDQA AI Tools Intern | North Chicago, IL, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017319561) |
+| today | **ASML** | Internship - Technical Author/Knowledge Management | San Diego, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Technical+Author%2FKnowledge+Management%22+00359009) |
+| today | **Clarios** | Engineering Intern - Geneva, IL (Summer 2027) | IL | zapplyjobs | [apply](https://www.google.com/search?q=Clarios+%22Engineering+Intern+-+Geneva%2C+IL+%28Summer+2027%29%22+WD51483) |
+| today | **Smartsheet Job Ads** | Software Engineering Intern, Knowledge Graph | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1V5) |
 
 ## Watched company portals
 
