@@ -554,6 +554,20 @@
 "sk": "2aa02756-c774-42ae-8b68-dc689ad21b91",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be/application?embed=true"
+},
+{
+"company": "Haskell",
+"degrees": [],
+"dk": "haskell|analytics system",
+"found": 20795,
+"loc": "Atlanta, GA",
+"more": null,
+"night": true,
+"posted": 20795,
+"role": "System Analytics Intern",
+"sk": "3941e6e7-541e-4bfe-adea-31548d5eacaa",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1UR"
 }
 ],
 "roles": {
@@ -4129,6 +4143,7 @@
 "hasbro|it software": 20795,
 "haskell|ai design engineering": 20795,
 "haskell|ai design engineering facility": 20795,
+"haskell|analytics system": 20795,
 "hcsc|analyst data enterprise": 20795,
 "hcsc|classification data security": 20759,
 "hcsc|engineer infrastructure": 20795,
@@ -15712,7 +15727,7 @@
 "jobright:6b12e309593d8542eff51d48": 20792,
 "jobright:6b12e3d47a4d7d5d6e91a195": 20792,
 "jobright:6b12e66964a918e3999f6194": 20792,
-"jobright:6b12e74f64a918e3999f61f9": 20792,
+"jobright:6b12e74f64a918e3999f61f9": 20795,
 "jobright:6b12eb081d0a5ca530b3ea83": 20792,
 "jobright:6b12ed62593d8542eff52463": 20792,
 "jobright:6b12f29b8871bada0e27dd03": 20792,
@@ -23054,6 +23069,7 @@
 "38fcc3d3-be2e-4c50-ae98-43a6589de8e8": 20795,
 "39097508-5e8a-4eda-8c5e-e43631b82d4e": 20795,
 "392d065e-cfcd-456b-b438-b265c4a79101": 20795,
+"3941e6e7-541e-4bfe-adea-31548d5eacaa": 20795,
 "395c8341-cbf7-482e-b253-2b607235b024": 20763,
 "395f3518-a9e5-45ac-9f4d-2345db529a66": 20780,
 "39921447-a8dd-44f6-9508-1b7ad5534ed9": 20795,
@@ -27896,6 +27912,7 @@
 "zshah:greenhouse:samsungsemiconductor:8208494003": 20795,
 "zshah:greenhouse:samsungsemiconductor:8208600003": 20795,
 "zshah:greenhouse:samsungsemiconductor:8221383003": 20795,
+"zshah:greenhouse:samsungsemiconductor:8227801003": 20795,
 "zshah:greenhouse:scaleai:4730845005": 20795,
 "zshah:greenhouse:scaleai:4735665005": 20795,
 "zshah:greenhouse:schonfeld:8171692": 20795,
