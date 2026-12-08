@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 05:31 UTC · 0 new listings_
+_Updated 2026-12-08 06:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| no date · seen today | **Samsung** | Intern, Generative AI Software Engineer | San Jose, California, United States | Company portals | [apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
 
 ## Watched company portals
 
