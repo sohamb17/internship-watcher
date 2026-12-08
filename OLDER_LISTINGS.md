@@ -58,8 +58,6 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Moody's** | Applied AI & Analytics Intern | Newark, NJ | [Apply](https://go.vansh.nyc/1mn) | 32d |
 | **National Interstate Insurance** | Claims Technical Intern | Cincinnati, OH | [Apply](https://go.vansh.nyc/1kH) | 32d |
 | **Niural** | AI Product Operator Intern | New York City | [Apply](https://jobs.ashbyhq.com/niural/0daacf58-a15d-4c6f-bfa0-0fc069e4956e) | 32d |
-| **Notion** | Software Engineering Intern, Frontend (Summer 2027) | New York, New York | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | 32d |
-| ↳ | Software Engineering Intern, iOS (Summer 2027) | New York, New York | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) | 32d |
 | **Oshkosh** | Customer Support AI Intern | McConnellsburg, Pennsylvania, United States | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Customer-Support-Business-Analyst-Intern_R49501) | 32d |
 | **Parspec** | Applied AI Engineer Intern | Hybrid - San Mateo, California | [Apply](https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504) | 32d |
 | **PIMCO** | 2027 Summer Intern - Masters Quant Research Analyst, Client Solutions & Analytics, US | Newport Beach, CA USA | [Apply](https://www.google.com/search?q=PIMCO+%222027+Summer+Intern+-+Masters+Quant+Research+Analyst%2C+Client+Solutions+%26+Analytics%2C+US%22+R106816) | 32d |
@@ -67,6 +65,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Raft** | DevOps Engineering Intern - Summer 2027 | McLean, VA | [Apply](https://job-boards.greenhouse.io/raft/jobs/6239819004) | 32d |
 | **Republic Finance** | React Developer Intern | Plano, TX, United States | [Apply](https://jobright.ai/jobs/info/6aee54e8bd2f33eea72dadcf?utm_campaign=1079&utm_source=git) | 32d |
 | **Rhoda ai** | Optical Sensing Intern - Robot Perception | Mountain View | [Apply](https://jobs.ashbyhq.com/rhoda-ai/df2aa2a4-ca56-4fa6-b106-89a7fc6a9bb4) | 32d |
+| **Rivian** | ML AI Motor Controls Algorithm Intern | Champaign, IL | [Apply](https://go.vansh.nyc/1kS) | 32d |
 | **Robert Bosch Venture Capital** | Motorsport Software and Data Analytics Graduate Intern 🎓 | Farmington Hills, MI | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000160208440) | 32d |
 | **Ryzoe** | Trainee (Intern) Full Stack Developer | United States | [Apply](https://jobright.ai/jobs/info/6aee5894d20350c7a507c6bf?utm_campaign=1079&utm_source=git) | 32d |
 | **S&P Global** | Managed Data Services Intern - Ilevel - GP Mds | Dallas, TX | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--iLevel---GP-MDS_332651-1) | 32d |
@@ -77,11 +76,6 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **T-Mobile** | Summer 2027 AI Engineering Internship | Bellevue, Washington | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765) | 32d |
 | ↳ | Summer 2027 AI Strategist Internship | Bellevue, Washington | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-AI-Strategist-Internship_REQ381279) | 32d |
 | ↳ | Summer 2027 Software Engineer HR Data Products Internship | Bellevue, Washington | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineer-HR-Data-Products-Internship_REQ380766) | 32d |
-| **Tinder** | Android Engineer Intern | LA | [Apply](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d/apply) | 32d |
-| ↳ | Backend Engineer Intern | Palo Alto, CA / LA | [Apply](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply) | 32d |
-| ↳ | Data Scientist Intern | SF | [Apply](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff/apply) | 32d |
-| ↳ | iOS Engineer Intern | Palo Alto, CA / LA | [Apply](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef/apply) | 32d |
-| ↳ | Machine Learning Engineer Intern | Palo Alto, CA | [Apply](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply) | 32d |
 | **Toyota Research Institute** | Robotics Intern, World Action Models for Robot Policy | Cambridge, MA | [Apply](https://jobs.lever.co/tri/e1ed2b1f-d345-4e7c-b963-76195369538d) | 32d |
 | **Trajectory** | Member of Technical Staff Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/1jK) | 32d |
 | **Trane Technologies** | 2027 Energy Engineering Intern | Chesapeake, Virginia | [Apply](https://www.google.com/search?q=Trane+Technologies+%222027+Energy+Engineering+Intern%22+15161) | 32d |
@@ -104,7 +98,6 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Constellation Brands** | AI Innovation Intern | Rochester, NY / Chicago, IL | [Apply](https://go.vansh.nyc/1iF) | 33d |
 | **Constellation Energy** | Renewable Energy Intern | Houston, TX | [Apply](https://jobs.constellationenergy.com/jobs/141851?icims=1&lang=en-us) | 33d |
 | **Copart** | Strategic Analyst Intern | Dallas, TX - Headquarters | [Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1) | 33d |
-| **CrowdStrike** | Sales Data Analytics Intern | Arlington County, Arlington, VA / Sunnyvale, CA | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sales-Data-Analytics-Intern_R30801) | 33d |
 | **Daikin Comfort** | Programmer Analyst Intern, Summer 2027 | Waller, TX, United States | [Apply](https://jobright.ai/jobs/info/6a98478d11f73b6462c8d988?utm_campaign=1079&utm_source=git) | 33d |
 | **DwyerOmega** | Cyber Resilience & Product Security Intern | Michigan City, IN | [Apply](https://go.vansh.nyc/1kY) | 33d |
 | ↳ | Software Engineer Intern | Westerville, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640548) | 33d |
@@ -133,9 +126,6 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | ↳ | Web Development Intern | Atlanta, GA | [Apply](https://go.vansh.nyc/1i6) | 33d |
 | **Nooks** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true) | 33d |
 | **Novelis** | Automotive Engineering Co-op | Kennesaw, GA | [Apply](https://careers-novelis.icims.com/jobs/53836/job?mobile=true&needsRedirect=false) | 33d |
-| **PayPal** | Data Scientist Intern | San Jose, CA | [Apply](https://paypal.eightfold.ai/careers/job/274922982821) | 33d |
-| ↳ | Machine Learning Engineer Intern | San Jose, CA | [Apply](https://paypal.eightfold.ai/careers/job/274922983149) | 33d |
-| ↳ | Mobile Engineer Intern | Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scotts | [Apply](https://paypal.eightfold.ai/careers/job/274922982818) | 33d |
 | **Peraton** | Cyber Research Intern | West Lafayette, IN / Basking Ridge, Bernards, NJ / Silver Sp | [Apply](https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false) | 33d |
 | ↳ | Social Media & Marketing Analyst Intern | San Diego, CA | [Apply](https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false) | 33d |
 | **Prospect Equities** | Backend / Frontend Developer Intern | Chicago, IL | [Apply](https://go.vansh.nyc/1ia) | 33d |
@@ -401,7 +391,6 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Skyworks** | Database Intern | United States | [Apply](https://careers.skyworksinc.com/job/Apopka-Database-Intern-FL-32703/1443734000/?ats=successfactors) | 42d |
 | ↳ | Software Engineer Intern - Software R&D | United States | [Apply](https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors) | 42d |
 | **Tradeweb** | Human Resources Data & Analytics Intern | NYC | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301987) | 42d |
-| **Visa** | Data Science Intern - Data and AI Team | Foster City, CA | [Apply](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Science-Intern--Data-and-AI-Team---Summer-2027_REF089883W-1) | 42d |
 | **Wells Fargo** | Technology Intern, Cybersecurity | Charlotte, NC | [Apply](https://go.vansh.nyc/1R1) | 42d |
 | **Analog Devices** | DevOps Co-Op | US, MA, Boston | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/DevOps-Co-Op_R267690) | 43d |
 | ↳ | Embedded Systems Co-Op | US, MA, Boston | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689) | 43d |
@@ -484,6 +473,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Morph Labs** | Research Intern | NYC | [Apply](https://job-boards.greenhouse.io/morph/jobs/4463089009) | 47d |
 | **OpenSesame** | AI Product Builder Intern | Austin, TX | [Apply](https://boards.greenhouse.io/opensesame/jobs/8313424) | 47d |
 | **Skydio** | Frontend Software Engineer Intern | San Mateo, CA | [Apply](https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application?embed=true) | 47d |
+| **Twitch** | Undergrad Software Engineer Intern | SF | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8886605002) | 47d |
 | **Uline** | Software Developer Intern | Waukegan, IL / Milwaukee, WI / Glenview, IL / Pleasant Prair | [Apply](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Software-Development-Internship---Summer-2027_R268537) | 47d |
 | **Walrus** | Full Stack Developer Intern | NYC | [Apply](https://jobs.ashbyhq.com/walrusfi/7dd09f17-cfff-48d8-8e4e-c3e016fe8cf5/application?embed=true) | 47d |
 | **ABB** | Power BI Intern | Cary, NC | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/Power-BI-Intern--Summer-2027_JR00047437) | 48d |
@@ -600,7 +590,6 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | ↳ | 2027 Summer Internship - Sector Analyst, Proprietary Research | New York, NY | [Apply](https://boards.greenhouse.io/point72/jobs/8885715002?gh_jid=8885715002) | seen 55d |
 | ↳ | Data Scientist Intern 🎓 | NYC | [Apply](https://boards.greenhouse.io/point72/jobs/8885299002) | 55d |
 | ↳ | Software Engineer Intern | NYC | [Apply](https://boards.greenhouse.io/point72/jobs/8885733002) | 55d |
-| **Snap** | Generative Media Research Intern | LA | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/XMLNAME-2027-Generative-Media-Researc_R0047179) | 55d |
 | **Whataburger** | Data Scientist Intern | San Antonio, TX | [Apply](https://whataburger.wd5.myworkdayjobs.com/WAB_CAREERS/job/300-Concord-Plaza-Dr-San-Antonio-TX-78216-6903/Data-Scientist-Intern_JR10014201) | 55d |
 | **Wing** | Machine Learning Engineering Intern | Palo Alto, CA | [Apply](https://go.vansh.nyc/1tH) | 55d |
 | **Anduril** | 2027 Firmware Engineer Intern | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007) | seen 56d |
@@ -634,6 +623,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Tencent** | Data Science Intern 🎓 | Palo Alto, CA | [Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213) | 58d |
 | **Energy Solutions** | Clean Transportation Intern | Remote in USA | [Apply](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | 59d |
 | ↳ | Solar Intern | Remote in USA | [Apply](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | 59d |
+| **Rivian** | Electrical & Software Systems - Summer 2027 Internships | Palo Alto, CA | [Apply](https://us-careers-rivian.icims.com/jobs/34308/job) | 59d |
 | **Affirm** | IT Engineer Intern - Early Careers | SF | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011375003) | 60d |
 | **Aptiv** | Compiler Intern - Compiler Team | Walnut Creek, CA | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/USA-Walnut-Creek-CA---WR/Intern---Compiler-Team_J000704385) | 60d |
 | ↳ | Embedded Software Engineer Intern | Walnut Creek, CA | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/USA-Walnut-Creek-CA---WR/Embedded-Software---Engineering-Intern_J000704386) | 60d |
@@ -654,6 +644,8 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Parsons** | Software Engineer Co-op | Centreville, VA | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-Co-Op---TS-SCI_R187147) | 60d |
 | **Peraton** | Software Developer Intern | Topeka, KS | [Apply](https://peraton.jibeapply.com/jobs/172061?icims=1) | 60d |
 | ↳ | Software Development Intern | Topeka, KS | [Apply](https://careers-peraton.icims.com/jobs/172061/job?mobile=true&needsRedirect=false) | 60d |
+| **Rivian** | Controls - Automation & Embedded Software - Summer 2027 Internships | Palo Alto, CA | [Apply](https://us-careers-rivian.icims.com/jobs/34310/job) | 60d |
+| ↳ | Software Engineering - Summer 2027 Internships | Palo Alto, CA | [Apply](https://us-careers-rivian.icims.com/jobs/34303/job) | 60d |
 | **SageSure** | Data Operations Engineer Intern | Jersey City, NJ / Cheshire, CT | [Apply](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719517006) | 60d |
 | ↳ | Data Science Intern | Jersey City, NJ | [Apply](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719539006) | 60d |
 | ↳ | Data Scientist Intern | Jersey City, NJ / Cheshire, CT | [Apply](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719514006) | 60d |
@@ -1072,7 +1064,6 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Innovative Systems** | Software Engineering Intern/Co-op | Pittsburgh, PA | [Apply](http://innovativesystems.applytojob.com/apply/wJuSCjOOqx/InternCoopSpring-2027-Software-Engineering) | 95d |
 | **Marvell** | Application Engineer Intern, MS - Summer 2027 | Santa Clara CA | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Application-Engineer-Intern--MS---Summer-2027_2604509-1) | 95d |
 | ↳ | IC Validation Engineer Intern, MS - Summer 2027 | Santa Clara CA | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515) | 95d |
-| **PayPal** | Software Engineer Intern | Austin, TX / San Jose, CA / Chicago, IL | [Apply](https://paypal.eightfold.ai/careers/job/274922260559) | 95d |
 | **Rivian and Volkswagen Group Technologies** | Software Engineering Intern - Applications - Infotainment & Mobile | Palo Alto, CA / Irvine, CA | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/c5c0f2e3-ae78-4ca6-94f8-b6940d3cdb69/application?embed=true) | 95d |
 | **Saab** | Software Engineering Co-op | East Syracuse, NY | [Apply](https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Spring---Summer-2027-_R-03240-1) | 95d |
 | **Schonfeld** | 2027 Business Analytics Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | seen 95d |
@@ -1234,7 +1225,6 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **City Utilities of Springfield** | Power Station CMMS Intern 🎓 | Springfield, MO | [Apply](https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/Power-Station-CMMS-Intern_R26_249) | 173d |
 | **Quantiq** | Software Developer Intern | Austin, TX | [Apply](https://job-boards.greenhouse.io/quantiq/jobs/4287936009) | 174d |
 | **Anduril** | Software Engineer Intern | Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007) | 180d |
-| **Rippling** | Machine Learning Software Engineer Intern 🎓 | SF | [Apply](https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781) | 185d |
 | **Etched** | Chip Simulation Software Intern | San Jose, CA | [Apply](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8/application?embed=true) | 202d |
 | **Brookfield** | Artificial Intelligence Intern - Renewable Power & Transition | Toronto, ON, Canada / NYC | [Apply](https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741) | 205d |
 | **Latent Defense** | Software Engineer Intern | NYC | [Apply](https://jobs.ashbyhq.com/latent%20defense/54841e7d-d80a-4c2f-8c44-d492fe8eb487/application?embed=true) | 237d |

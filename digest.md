@@ -1,14 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 02:31 UTC · 3 new listings_
+_Updated 2026-12-08 03:04 UTC · 4 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| no date · seen today | ⭐ **ByteDance** | Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start | San Jose, California | zapplyjobs | [apply](https://www.google.com/search?q=ByteDance+%22Software+Engineer+Intern+%28Infrastructure+Distributed+Storage%29+-+2027+Start%22+7714139341548554501) |
-| today | ⭐ **ByteDance** | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/1UD) |
-| 1d ago | **Nexteer Automotive** | Enterprise Application Development and AI Integration -  Summer Internship | Saginaw, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b171f730e5f00f17d06b726?utm_campaign=1079&utm_source=git) |
+| today | **ASML** | Internship - Optical Alignment & Metrology Competency Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Optical+Alignment+%26+Metrology+Competency+Engineer%22+00358860) |
+| today | **ASML** | Internship – Mechatronics & Test Competency Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+%E2%80%93+Mechatronics+%26+Test+Competency+Engineer%22+00358877) |
+| today | **Smartsheet** | Software Engineer Intern - Find Team | Bellevue, WA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) |
+| today | **Smartsheet** | Software Engineering Intern - Vsactual | Bellevue, WA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) |
 
 ## Watched company portals
 
