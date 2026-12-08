@@ -1,16 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 22:02 UTC · 5 new listings_
+_Updated 2026-12-08 22:31 UTC · 2 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Barry-Wehmiller** | Industrial Engineering Intern | Green Bay, WI | zapplyjobs | [apply](https://www.google.com/search?q=Barry-Wehmiller+%22Industrial+Engineering+Intern%22+R023522) |
-| today | **General Dynamics** | ServiceNow SRE Engineer Intern | Dedham, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1865b9cba916cb1a636ec5?utm_campaign=1079&utm_source=git) |
-| today | **Keysight Technologies** | AI and Business Analytics Intern | Santa Rosa, CA | vanshb03 | [apply](https://go.vansh.nyc/1Ve) |
-| today | **Smart Data Solutions** | Software Engineer Intern, Monitoring | Dallas, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1861622577beec1bc168ee?utm_campaign=1079&utm_source=git) |
-| today | **Treevah** | Software Engineer Intern (Unpaid) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1859cb6e492f1d10aa8958?utm_campaign=1079&utm_source=git) |
+| today | **AECOM** | Engineering Intern - Hiring Event with AECOM - Coral Gables, FL | Coral Gables, FL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000166072309) |
+| today | **Veolia Environnement SA** | Process Engineering Intern | Minnetonka, MN | zapplyjobs | [apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166072299) |
 
 ## Watched company portals
 
