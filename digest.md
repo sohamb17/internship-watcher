@@ -1,12 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 15:31 UTC · 1 new listing_
+_Updated 2026-12-08 16:02 UTC · 5 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Synopsys Inc** | Summer 2027: R&D Software Engineering Intern, RedHawk-SC | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1735ed846376c5e53c98d0?utm_campaign=1079&utm_source=git) |
+| today | **Allstate** | Supply Management & Data Analytics Intern (Summer 2027) | USA - IL | zapplyjobs | [apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Supply-Management---Data-Analytics-Intern--Summer-2027-_R36103) |
+| today | **Axcelis Technologies** | Data Scientist Co-op | Beverly, MA | SimplifyJobs | [apply](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184) |
+| today | **Base Power Company** | Supplier Industrialization Engineering Intern | Austin, TX (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9) |
+| today | **Crowe** | AI Engineering Intern | Chicago IL USA | zapplyjobs | [apply](https://www.google.com/search?q=Crowe+%22AI+Engineering+Intern%22+51782) |
+| today | **Hitachi** | Software Tooling Intern (AI & Developer Productivity | Santa Clara, California, United... | zapplyjobs | [apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Santa-Clara-California-United-States/Software-Tooling-Intern--AI---Developer-Productivity_R0154502) |
 
 ## Watched company portals
 
