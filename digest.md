@@ -1,20 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 00:31 UTC · 9 new listings_
+_Updated 2026-12-09 01:01 UTC · 3 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Automated Diagnostics Intern | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/292511) |
-| 1d ago | 🔥 **Amazon.com Services LLC** | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle... | Seattle, WA | zapplyjobs | [apply](https://www.google.com/search?q=Amazon.com+Services+LLC+%22Applied+Scientist+Intern%2C+Prime+Air+Flight+Sciences+%E2%80%94+Vehicle+Design%2C+Modeling%2C+%26+Test%2C++Vehicle...%22) |
-| today | **Gordon Food Service** | MMSC Category Technology Intern | Wyoming, MI | SimplifyJobs | [apply](https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/MMSC-Category-Technology-Internship_R-57187-2) |
-| today | **Johns Hopkins Applied Physics Laboratory** | Neural Engineering Intern - Neural Engineering | Laurel, MD | SimplifyJobs | [apply](https://careers.jhuapl.edu/jobs/61116?icims=1&lang=en-us) |
-| today | **Kaiser Permanente** | Master's Level Student Temp Intern | Pasadena, CA | SimplifyJobs | [apply](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1464822) |
-| today | **Synopsys** | DME Intern | Exton, PA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/19985) |
-| today | **Viking Forest Products** | Business Analytics Intern - Trading Operations | Eden Prairie, MN | SimplifyJobs | [apply](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) |
-| 1d ago | **Amgen** | R&D Business Insights & Performance Intern | Remote in USA | SimplifyJobs | [apply](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375) |
-| 1d ago | **T-Mobile** | Product Owner Intern | Bellevue, WA / Overland Park, KS | SimplifyJobs | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605) |
+| today | **Aerospace Corporation** | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, CA | zapplyjobs | [apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Computer+Science%2FData+Engineering+Grad+Intern%22+R017436) |
+| 1d ago | **GEICO** | TDP Software and AI Intern | Palo Alto, CA / NYC / Bethesda, MD | SimplifyJobs | [apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) |
+| 1d ago | **Teradyne** | Software Engineering Intern, Summer 2027, (Teradyne, North Reading, MA) | North Reading, MA, United States (+2 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b1870142577beec1bc17399?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

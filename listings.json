@@ -492,6 +492,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Aerospace+Corporation+%222027+Software+Tools+and+Assurance+Grad+Intern%22+R017260"
 },
+"aerospace|computer data engineering science": {
+"company": "Aerospace Corporation",
+"degrees": [],
+"found": 20796,
+"loc": "El Segundo, CA",
+"posted": 20796,
+"role": "2027 Computer Science/Data Engineering Grad Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Aerospace+Corporation+%222027+Computer+Science%2FData+Engineering+Grad+Intern%22+R017436"
+},
 "aerospace|data engineer": {
 "company": "Aerospace Corporation",
 "degrees": [],
@@ -9780,6 +9790,19 @@
 "role": "Full Stack Software Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082/application?embed=true"
+},
+"geico|ai software tdp": {
+"company": "GEICO",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20796,
+"loc": "Palo Alto, CA / NYC / Bethesda, MD",
+"posted": 20795,
+"role": "TDP Software and AI Intern",
+"src": "simplify",
+"url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024"
 },
 "gelber|graduation infrastructure part school time year": {
 "company": "Gelber Group",
@@ -26585,6 +26608,16 @@
 "role": "AI Software Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007"
+},
+"teradyne|engineering ma north reading software teradyne": {
+"company": "Teradyne",
+"degrees": [],
+"found": 20796,
+"loc": "North Reading, MA, United States",
+"posted": 20795,
+"role": "Software Engineering Intern, Summer 2027, (Teradyne, North Reading, MA)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1870142577beec1bc17399?utm_campaign=1079&utm_source=git"
 },
 "teradyne|engineering software": {
 "company": "Teradyne",
