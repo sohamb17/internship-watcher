@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 01:31 UTC · 0 new listings_
+_Updated 2026-12-09 02:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Marvell** | Business Analyst Intern, BS - Summer 2027 | Burlington, VT | zapplyjobs | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783) |
 
 ## Watched company portals
 
