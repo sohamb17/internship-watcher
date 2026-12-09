@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 13:31 UTC · 9 new listings_
+_Updated 2026-12-09 14:01 UTC · 10 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Ascension** | Technology Analyst Intern | Remote in USA | SimplifyJobs | [apply](https://jobs.ascension.org/us/en/job/33927) |
+| today | **CACI** | Intelligence Analyst Intern - Summer 2027 | Remote | zapplyjobs | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Remote-Any-State/Intelligence-Analyst-Intern---Summer-2027_335844) |
 | today | **Emerson Electric** | Cloud Software Engineering Intern | Austin, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Emerson+Electric+%22Cloud+Software+Engineering+Intern%22+26008995) |
 | today | **EPRI** | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA / Charlotte, NC | SimplifyJobs | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
 | today | **Medpace** | Information Security Intern | Cincinnati, OH | vanshb03 | [apply](https://go.vansh.nyc/1VH) |
