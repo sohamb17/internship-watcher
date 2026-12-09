@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 07:31 UTC · 1 new listing_
+_Updated 2026-12-09 08:01 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Emerson Electric** | Cloud Software Engineering Intern | Austin, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Emerson+Electric+%22Cloud+Software+Engineering+Intern%22+26008995) |
+| today | **EPRI** | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA / Charlotte, NC | SimplifyJobs | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
 
 ## Watched company portals
 
