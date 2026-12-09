@@ -9671,6 +9671,26 @@
 "src": "speedy",
 "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395"
 },
+"forwardnetworks|ai engineering": {
+"company": "Forward Networks",
+"degrees": [],
+"found": 20796,
+"loc": "Santa Clara, CA",
+"posted": 20796,
+"role": "AI Engineering Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1W0"
+},
+"forwardnetworks|apps engineer java software team": {
+"company": "Forward Networks",
+"degrees": [],
+"found": 20796,
+"loc": "Santa Clara, CA",
+"posted": 20796,
+"role": "Software Engineer Intern, Java Apps Team",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1W1"
+},
 "foundenergy|data engineer": {
 "company": "Found Energy",
 "degrees": [],
@@ -31356,6 +31376,16 @@
 "role": "Software Engineer Intern",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6af4b2252278454e18c37a2e?utm_campaign=1079&utm_source=git"
+},
+"zotecpartners|information security": {
+"company": "Zotec Partners",
+"degrees": [],
+"found": 20796,
+"loc": "Carmel, IN",
+"posted": 20796,
+"role": "Information Security Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1W2"
 },
 "zurnelkaywatersolutions|analytics sales": {
 "company": "Zurn Elkay Water Solutions",

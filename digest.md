@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 17:31 UTC · 4 new listings_
+_Updated 2026-12-09 18:01 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Cerebras Systems** | System Engineer Intern | Sunnyvale, CA | zapplyjobs | [apply](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) |
-| today | **Octaura** | Security Engineering Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1VZ) |
-| today | **Philips** | Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027 | Bothell, Washington, United States | zapplyjobs | [apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bothell-Washington-United-States/Intern---Ultrasound-Acoustics-Engineering---Bothell--WA---Summer-2027_596983) |
-| today | **Sanofi** | 2027 Summer Co-op Operational Excellence Digital Analytics, Framingham, MA | Framingham, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+%222027+Summer+Co-op+Operational+Excellence+Digital+Analytics%2C+Framingham%2C+MA%22+47628764800) |
+| today | **Forward Networks** | AI Engineering Intern | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/1W0) |
+| today | **Forward Networks** | Software Engineer Intern, Java Apps Team | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/1W1) |
+| today | **Zotec Partners** | Information Security Intern | Carmel, IN | vanshb03 | [apply](https://go.vansh.nyc/1W2) |
 
 ## Watched company portals
 
