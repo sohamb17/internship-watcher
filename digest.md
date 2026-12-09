@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 05:31 UTC · 1 new listing_
+_Updated 2026-12-09 06:01 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Boston Scientific** | Design Assurance Engineer Intern Job Details / Boston Scientific | Maple Grove, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b139a2205340fd786c50e30?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
