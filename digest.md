@@ -1,15 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 21:01 UTC · 4 new listings_
+_Updated 2026-12-09 21:23 UTC · 0 new listings_
 
-## New listings (4) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Lanteris Space** | Flight Software Engineering Intern | Palo Alto, CA | vanshb03 | [apply](https://go.vansh.nyc/1Wb) |
-| today | **Lanteris Space** | Flight Software Intern, Integrated Computer Unit (ICU) | Palo Alto, CA | vanshb03 | [apply](https://go.vansh.nyc/1Wa) |
-| today | **Lightmatter** | Laser Development Intern – Summer 2027 | Mountain View, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lightmatter/jobs/5506048008) |
-| today | **Lucid Motors** | Intern, IT Salesforce Engineering, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290774007) |
+Nothing new this run.
 
 ## Watched company portals
 
