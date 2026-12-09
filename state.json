@@ -540,6 +540,20 @@
 "sk": "zshah:greenhouse:samsungresearchamericainternship:8971522002",
 "src": "zshah",
 "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002"
+},
+{
+"company": "Medpace",
+"degrees": [],
+"dk": "medpace|information security",
+"found": 20796,
+"loc": "Cincinnati, OH",
+"more": null,
+"night": true,
+"posted": 20796,
+"role": "Information Security Intern",
+"sk": "1011e2e9-b8dc-4e67-b3fc-1064af9640a2",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1VH"
 }
 ],
 "roles": {
@@ -5786,6 +5800,7 @@
 "medpace|developer python": 20776,
 "medpace|development software": 20796,
 "medpace|feasibility informatics": 20762,
+"medpace|information security": 20796,
 "medpace|python": 20775,
 "medpro|application developer": 20787,
 "medtronic|attending candidates conference engineering national swe": 20773,
@@ -22861,6 +22876,7 @@
 "0f2b7458-590a-42ac-a7e5-16cca80bf4c2": 20767,
 "0f4a72e9-6d0c-4212-b73c-c77687d8bc1f": 20767,
 "0f4de317-1233-42d7-8033-1e6ace6cc4ec": 20796,
+"1011e2e9-b8dc-4e67-b3fc-1064af9640a2": 20796,
 "1020db72-afb0-4478-89c8-6a7f14c5b5dd": 20767,
 "1026c810-c164-4212-b162-cc4482482cc9": 20796,
 "102f6f28-c45f-4d90-9991-6e816a2f8df1": 20781,
@@ -27945,7 +27961,7 @@
 "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7398": 20790,
 "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7468": 20790,
 "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7675": 20790,
-"https://zapply.jobs/l/d/workday-uline-uline-careers-R268537": 20795,
+"https://zapply.jobs/l/d/workday-uline-uline-careers-R268537": 20796,
 "https://zapply.jobs/l/d/workday-uline-uline-careers-R268900": 20763,
 "https://zapply.jobs/l/d/workday-uline-uline-careers-R268901": 20770,
 "https://zapply.jobs/l/d/workday-unisys-external-REQ575421": 20770,

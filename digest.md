@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 09:01 UTC · 3 new listings_
+_Updated 2026-12-09 09:31 UTC · 4 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Emerson Electric** | Cloud Software Engineering Intern | Austin, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Emerson+Electric+%22Cloud+Software+Engineering+Intern%22+26008995) |
 | today | **EPRI** | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA / Charlotte, NC | SimplifyJobs | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
+| today | **Medpace** | Information Security Intern | Cincinnati, OH | vanshb03 | [apply](https://go.vansh.nyc/1VH) |
 | today | **Samsung Research America** | 2027 Summer Intern, ML Research Engineer (AI Agent Security) | 665 Clyde Avenue, Mountain View,  CA, USA | zshah101 | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) |
 
 ## Watched company portals
