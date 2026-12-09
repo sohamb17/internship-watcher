@@ -1,12 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 02:31 UTC · 1 new listing_
+_Updated 2026-12-09 03:01 UTC · 8 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **The Davey Tree Expert Company** | Software Engineering Intern | Richfield, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b189e1b2577beec1bc18a59?utm_campaign=1079&utm_source=git) |
+| today | **KLA** | Installation OpEx Intern - Systems Modernization & AI Analytics | Ann Arbor, MI | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745-1) |
+| today | **KLA** | LKS Training Development Intern - NPI Products | Phoenix, AZ | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Phoenix-AZ/LKS-Training-Development-Intern---NPI-Products_2643692-1) |
+| today | **Lockheed Martin** | Cyber Security Intern | Cherry Hill, NJ | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Cyber+Security+Intern%22+996478009368) |
+| today | **Lockheed Martin** | DevSecOps Engineering Intern - Summer 2027 | King of Prussia, PA | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22DevSecOps+Engineering+Intern+-+Summer+2027%22+996477564738) |
+| today | **Lockheed Martin** | Systems Engineer (System Safety) - Intern | King of Prussia, PA | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Systems+Engineer+%28System+Safety%29+-+Intern%22+996477968678) |
+| today | **Lockheed Martin** | Vehicle Systems Integration Engineer - Intern | Fort Worth, TX | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Vehicle+Systems+Integration+Engineer+-+Intern%22+996478382785) |
+| today | **Samsung Research America** | Machine Learning Research Engineer Intern - AI Agent Security<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) |
+| 1d ago | **The Aerospace Corporation** | Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division | El Segundo, CA | SimplifyJobs | [apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) |
 
 ## Watched company portals
 
