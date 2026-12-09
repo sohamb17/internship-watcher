@@ -3747,6 +3747,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b12e3d47a4d7d5d6e91a195?utm_campaign=1079&utm_source=git"
 },
+"bayesianhealth|data science": {
+"company": "Bayesian Health",
+"degrees": [],
+"found": 20796,
+"loc": "Remote / United States",
+"posted": 20796,
+"role": "Data Science Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1W6"
+},
 "bcmone|ai automation": {
 "company": "BCM One",
 "degrees": [],
@@ -10037,6 +10047,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+Software+Engineer+%28Robotics%29+-+Lab+Automation%22+129832"
 },
+"genentech|banking bioprocess cell culture development operations pharma technical": {
+"company": "Genentech",
+"degrees": [],
+"found": 20796,
+"loc": "South San Francisco",
+"posted": 20796,
+"role": "2027 Fall Intern - Pharma Technical Development - Cell Culture & Bioprocess Operations, Cell Banking",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+Culture+%26+Bioprocess+Operations%2C+Cell+Banking%22+130730"
+},
 "genentech|clinical pharmacology": {
 "company": "Genentech",
 "degrees": [],
@@ -13946,6 +13966,16 @@
 "role": "Engineer/SW Developer/Analyst Intern - Maritime Force Engagement Control",
 "src": "simplify",
 "url": "https://careers.jhuapl.edu/jobs/59598?icims=1"
+},
+"johnshopkinsappliedphysicslaboratory|analyst security": {
+"company": "Johns Hopkins Applied Physics Laboratory",
+"degrees": [],
+"found": 20796,
+"loc": "Laurel, MD",
+"posted": 20796,
+"role": "Security Analyst Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1W5"
 },
 "johnshopkinsappliedphysicslaboratory|artificial complex intelligence systems": {
 "company": "Johns Hopkins Applied Physics Laboratory",

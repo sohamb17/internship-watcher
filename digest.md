@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 18:31 UTC · 4 new listings_
+_Updated 2026-12-09 19:01 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **CrowdStrike** | HR Learning & Development Launch Intern (Summer 2027) | Sunnyvale, CA | zapplyjobs | [apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/HR-Learning---Development-Launch-Intern--Summer-2027-_R30620) |
-| today | **Analog Devices** | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) |
-| today | **ASML** | Internship - DevOps AI Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+DevOps+AI+Engineer%22+00356311) |
-| today | **Bose** | Audio Machine Learning Research Intern \| Summer 2027 | US, MA - Framingham | Company portals | [apply](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) |
+| today | **Bayesian Health** | Data Science Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1W6) |
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell Culture & Bioprocess Operations, Cell Banking | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+Culture+%26+Bioprocess+Operations%2C+Cell+Banking%22+130730) |
+| today | **Johns Hopkins Applied Physics Laboratory** | Security Analyst Intern | Laurel, MD | vanshb03 | [apply](https://go.vansh.nyc/1W5) |
 
 ## Watched company portals
 
