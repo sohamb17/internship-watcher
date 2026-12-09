@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 14:32 UTC · 1 new listing_
+_Updated 2026-12-09 15:01 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **General Motors** | 2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research | Warren, Michigan, United States... | zapplyjobs | [apply](https://www.google.com/search?q=General+Motors+%222027+Summer+Intern+-+Research+and+Development+-+Connected+Experience+and+Agentic+Systems+Research%22+202624575) |
+| today | **AbbVie** | 2027 Technical Operations Intern - Drug Product Pilot Plant | North Chicago, IL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017337926) |
+| today | **Bristol Myers Squibb** | Radiopharmaceutical Engineering and Design - Fall Co-op | Indianapolis - RayzeBio - IN | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417) |
+| today | **iCapital Network** | Post-Investments Technology - Summer 2027 Intern | New York, New York, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002) |
 
 ## Watched company portals
 
