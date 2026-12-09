@@ -610,6 +610,20 @@
 "sk": "955997da-eba9-4c30-a92d-554456a77a2c",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1VJ"
+},
+{
+"company": "Ascension",
+"degrees": [],
+"dk": "ascension|analyst technology",
+"found": 20796,
+"loc": "Remote in USA",
+"more": null,
+"night": true,
+"posted": 20796,
+"role": "Technology Analyst Intern",
+"sk": "28655a91-0db5-42b5-8be7-06e5f1b189cd",
+"src": "simplify",
+"url": "https://jobs.ascension.org/us/en/job/33927"
 }
 ],
 "roles": {
@@ -1383,6 +1397,7 @@
 "artofproblemsolving|engineer software": 20769,
 "artofproblemsolving|engineering software": 20770,
 "ascendlearning|ascend details engineering job learning llc software": 20784,
+"ascension|analyst technology": 20796,
 "ascension|analytics care managed": 20788,
 "ascension|analytics sourcing strategic": 20763,
 "asmglobal|data specialist": 20781,
@@ -14303,7 +14318,7 @@
 "jobright:6adf5d2b0a4cc7090f97e6ca": 20796,
 "jobright:6adf7a445dc7953215a3f355": 20775,
 "jobright:6adf9ab05dc7953215a40c2c": 20781,
-"jobright:6adfa1649a8c91d5c35877fb": 20775,
+"jobright:6adfa1649a8c91d5c35877fb": 20796,
 "jobright:6adfa4d20a4cc7090f9818ee": 20767,
 "jobright:6adfac209e3e874dbfbaefa7": 20783,
 "jobright:6adfc0ebc5c64fa3d9cbf34b": 20762,
@@ -17652,6 +17667,7 @@
 "283213fc-0d11-43a9-bd90-2104401c919a": 20795,
 "2851e500-7a2b-4e96-a2fa-681730e8d48e": 20796,
 "285be14e-467c-40bd-9e7d-e1efeee8735f": 20764,
+"28655a91-0db5-42b5-8be7-06e5f1b189cd": 20796,
 "28838c9c-1d54-4f35-ba17-e5543e9cbdeb": 20759,
 "2892cb3f-9aea-4076-b536-63a821a5fecd": 20759,
 "2898b74c-bc91-4f06-b910-1d62bdba0c18": 20768,
@@ -27494,6 +27510,7 @@
 "https://zapply.jobs/l/d/workday-leidos-external-R-00197802": 20795,
 "https://zapply.jobs/l/d/workday-leidos-external-R-00198282": 20796,
 "https://zapply.jobs/l/d/workday-leidos-external-R-00198482": 20795,
+"https://zapply.jobs/l/d/workday-leidos-external-R-00198704": 20796,
 "https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94525": 20796,
 "https://zapply.jobs/l/d/workday-lumentum-lite-20261580": 20780,
 "https://zapply.jobs/l/d/workday-lumentum-lite-20261644": 20766,
