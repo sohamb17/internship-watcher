@@ -1,14 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 18:01 UTC · 3 new listings_
+_Updated 2026-12-09 18:31 UTC · 4 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Forward Networks** | AI Engineering Intern | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/1W0) |
-| today | **Forward Networks** | Software Engineer Intern, Java Apps Team | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/1W1) |
-| today | **Zotec Partners** | Information Security Intern | Carmel, IN | vanshb03 | [apply](https://go.vansh.nyc/1W2) |
+| today | ⭐ **CrowdStrike** | HR Learning & Development Launch Intern (Summer 2027) | Sunnyvale, CA | zapplyjobs | [apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/HR-Learning---Development-Launch-Intern--Summer-2027-_R30620) |
+| today | **Analog Devices** | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) |
+| today | **ASML** | Internship - DevOps AI Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+DevOps+AI+Engineer%22+00356311) |
+| today | **Bose** | Audio Machine Learning Research Intern \| Summer 2027 | US, MA - Framingham | Company portals | [apply](https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) |
 
 ## Watched company portals
 
