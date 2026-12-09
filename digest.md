@@ -1,21 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 14:01 UTC · 10 new listings_
+_Updated 2026-12-09 14:32 UTC · 1 new listing_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Ascension** | Technology Analyst Intern | Remote in USA | SimplifyJobs | [apply](https://jobs.ascension.org/us/en/job/33927) |
-| today | **CACI** | Intelligence Analyst Intern - Summer 2027 | Remote | zapplyjobs | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Remote-Any-State/Intelligence-Analyst-Intern---Summer-2027_335844) |
-| today | **Emerson Electric** | Cloud Software Engineering Intern | Austin, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Emerson+Electric+%22Cloud+Software+Engineering+Intern%22+26008995) |
-| today | **EPRI** | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA / Charlotte, NC | SimplifyJobs | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
-| today | **Medpace** | Information Security Intern | Cincinnati, OH | vanshb03 | [apply](https://go.vansh.nyc/1VH) |
-| today | **Samsung Research America** | 2027 Summer Intern, ML Research Engineer (AI Agent Security) | 665 Clyde Avenue, Mountain View,  CA, USA | zshah101 | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) |
-| today | **Tools for Humanity** | Software Engineering Fellow | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/1VJ) |
-| 2d ago | **National Laboratory of the Rockies** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | Company portals | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) |
-| 7d ago | **National Laboratory of the Rockies** | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems | Golden, CO | Company portals | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656) |
-| 7d ago | **National Laboratory of the Rockies** | Graduate Intern - Power System Protection Study for IBRs and Data Centers | Golden, CO | Company portals | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655) |
+| today | **General Motors** | 2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research | Warren, Michigan, United States... | zapplyjobs | [apply](https://www.google.com/search?q=General+Motors+%222027+Summer+Intern+-+Research+and+Development+-+Connected+Experience+and+Agentic+Systems+Research%22+202624575) |
 
 ## Watched company portals
 
