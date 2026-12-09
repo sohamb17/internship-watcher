@@ -1,13 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 19:32 UTC · 2 new listings_
+_Updated 2026-12-09 20:04 UTC · 6 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Purification, Microbiology and Virology (PMV) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharma+Technical+Development+-+Purification%2C+Microbiology+and+Virology+%28PMV%29%22+130871) |
-| today | **T-Mobile** | Summer 2027 RF Engineering Internship | Tampa, Florida | zapplyjobs | [apply](https://www.google.com/search?q=T-Mobile+%22Summer+2027+RF+Engineering+Internship%22+REQ385251) |
+| today | ⭐ **Waymo** | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California,... | zapplyjobs | [apply](https://job-boards.greenhouse.io/waymo/jobs/8465430) |
+| today | **Baxter International** | Intern - Product Development Engineering | Round Lake, Illinois | zapplyjobs | [apply](https://www.google.com/search?q=Baxter+International+%22Intern+-+Product+Development+Engineering%22+214585) |
+| today | **Elevance Health** | CarelonRx Business & Data Services Intern – Summer 2027 | FL-LAKE MARY | zapplyjobs | [apply](https://www.google.com/search?q=Elevance+Health+%22CarelonRx+Business+%26+Data+Services+Intern+%E2%80%93+Summer+2027%22+JR211120) |
+| today | **Genentech** | 2027 Fall Intern - Pharmaceutical Technical Development - Analytical Development – Digital Sciences | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharmaceutical+Technical+Development+-+Analytical+Development+%E2%80%93+Digital+Sciences%22+131225) |
+| today | **Northrop Grumman** | SkillBridge Internship - Systems Engineer - 2 | United States-Alabama-Huntsville | zapplyjobs | [apply](https://www.google.com/search?q=Northrop+Grumman+%22SkillBridge+Internship+-+Systems+Engineer+-+2%22+R10260427) |
+| today | **Vertiv** | Test Engineering Intern (Summer 2027) | Huntsville, AL, United States | zapplyjobs | [apply](https://www.google.com/search?q=Vertiv+%22Test+Engineering+Intern+%28Summer+2027%29%22+20283408) |
 
 ## Watched company portals
 
