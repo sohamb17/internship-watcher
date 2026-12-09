@@ -1,12 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 22:01 UTC · 1 new listing_
+_Updated 2026-12-09 22:32 UTC · 5 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Lockheed Martin** | IT Health Digital Solutions / AI Intern | Fort Worth, TX | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22IT+Health+Digital+Solutions+%2F+AI+Intern%22+996477363194) |
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+and+Gene+Therapy%22+131646) |
+| today | **Goaly** | Applied AI Engineer Intern | Palo Alto, CA | vanshb03 | [apply](https://go.vansh.nyc/1We) |
+| today | **iCapital Network** | AI - Summer 2027 Intern | New York, New York, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002) |
+| today | **Magna** | AI & Business Process Improvement Intern | Highland Park, Michigan, US | zapplyjobs | [apply](https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) |
+| today | **Smartsheet Job Ads** | Software Engineering Intern, Agent Engineering | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1Wc) |
 
 ## Watched company portals
 
