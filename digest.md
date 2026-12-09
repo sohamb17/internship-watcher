@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 10:31 UTC · 4 new listings_
+_Updated 2026-12-09 11:01 UTC · 7 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,6 +10,9 @@ _Updated 2026-12-09 10:31 UTC · 4 new listings_
 | today | **EPRI** | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA / Charlotte, NC | SimplifyJobs | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) |
 | today | **Medpace** | Information Security Intern | Cincinnati, OH | vanshb03 | [apply](https://go.vansh.nyc/1VH) |
 | today | **Samsung Research America** | 2027 Summer Intern, ML Research Engineer (AI Agent Security) | 665 Clyde Avenue, Mountain View,  CA, USA | zshah101 | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) |
+| 2d ago | **National Laboratory of the Rockies** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | Company portals | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) |
+| 7d ago | **National Laboratory of the Rockies** | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems | Golden, CO | Company portals | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656) |
+| 7d ago | **National Laboratory of the Rockies** | Graduate Intern - Power System Protection Study for IBRs and Data Centers | Golden, CO | Company portals | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655) |
 
 ## Watched company portals
 
