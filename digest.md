@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 19:01 UTC · 3 new listings_
+_Updated 2026-12-09 19:32 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bayesian Health** | Data Science Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1W6) |
-| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell Culture & Bioprocess Operations, Cell Banking | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+Culture+%26+Bioprocess+Operations%2C+Cell+Banking%22+130730) |
-| today | **Johns Hopkins Applied Physics Laboratory** | Security Analyst Intern | Laurel, MD | vanshb03 | [apply](https://go.vansh.nyc/1W5) |
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Purification, Microbiology and Virology (PMV) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharma+Technical+Development+-+Purification%2C+Microbiology+and+Virology+%28PMV%29%22+130871) |
+| today | **T-Mobile** | Summer 2027 RF Engineering Internship | Tampa, Florida | zapplyjobs | [apply](https://www.google.com/search?q=T-Mobile+%22Summer+2027+RF+Engineering+Internship%22+REQ385251) |
 
 ## Watched company portals
 
