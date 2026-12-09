@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 04:01 UTC · 0 new listings_
+_Updated 2026-12-09 04:31 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Autonomique** | Robotics/Physical AI Manipulation Intern | Menlo Park, CA | vanshb03 | [apply](https://go.vansh.nyc/1VD) |
 
 ## Watched company portals
 
