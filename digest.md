@@ -1,24 +1,22 @@
 # Internship watcher — latest
 
-_Updated 2026-12-08 23:31 UTC · 13 new listings_
+_Updated 2026-12-09 00:01 UTC · 11 new listings_
 
-## New listings (13) — FAANG+ first, then newest
+## New listings (11) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AstraZeneca** | Cell Line Development Intern, Viral Vector for Cell Therapy | Gaithersburg - MD | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Cell+Line+Development+Intern%2C+Viral+Vector+for+Cell+Therapy%22+266091) |
-| today | **Geoprobe Systems** | Software Development Intern | Salina, KS (+1 more) | SimplifyJobs | [apply](https://apply.workable.com/geoprobe/j/C17B5D6E69/apply) |
-| today | **Honeywell** | Cyber Security Intern – Identity & Access Management (IAM) | Phoenix, AZ, United States | zapplyjobs | [apply](https://www.google.com/search?q=Honeywell+%22Cyber+Security+Intern+%E2%80%93+Identity+%26+Access+Management+%28IAM%29%22+158455) |
-| today | **IDT** | AI Software Engineer Intern | Mount Laurel, NJ | vanshb03 | [apply](https://go.vansh.nyc/1Vg) |
-| today | **Innovative Defense Technologies** | AI Software Engineer Intern - JobID-0364 | Arlington, VA | speedyapply | [apply](https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0) |
-| today | **Planet** | Intern, Spacecraft Systems Engineering | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458229) |
-| today | **RTX** | Tool Design Engineering Intern (Summer 2027) | CT-WINDSOR LOCKS-B1 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Tool-Design-Engineering-Intern--Summer-2027-_01893061) |
-| today | **VIAVI** | Summer Intern - Software Engineer - Full-Time | Indianapolis, IN | speedyapply | [apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464) |
-| 1d ago | **Bosch** | Scalable Firmware Update Systems | Pittsburgh, PA | speedyapply | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000165827644-scalable-firmware-update-systems?oga=true) |
-| 1d ago | **Internships** | Software Development Intern | Indianapolis, IN | vanshb03 | [apply](https://go.vansh.nyc/1Vi) |
-| 1d ago | **Nebo Agency** | Full Stack Engineering Intern | Atlanta, GA | speedyapply | [apply](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) |
-| 9d ago | **Lockheed Martin** | Software Engineer - Cyber/Information Systems - Intern | Huntsville, AL | speedyapply | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478226301) |
-| 14d ago | **Lockheed Martin** | Software Engineer - Math/Physics - Intern | Huntsville, AL | speedyapply | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478147457) |
+| 1d ago | 🔥 **Amazon** | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev | Seattle, Washington, USA | Company portals | [apply](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) |
+| today | **Absci** | AI Research Intern, Antibody Design | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Vn) |
+| today | **ASML** | Internship-US CS UIR | Austin, TX, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship-US+CS+UIR%22+00360556) |
+| today | **Lucid Motors** | Intern, Supplier Industrialization Engineer, Summer 2027 | Southfield, MI | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5321001007) |
+| today | **Samsung Research America** | Computational Designer Intern | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) |
+| today | **Samsung Research America** | Computational Designer Intern - 3D Specialist | SF | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) |
+| today | **Shamrock Foods Company** | Business Analytics Intern - Commercial Sales | Phoenix, AZ | SimplifyJobs | [apply](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07) |
+| today | **Smartsheet** | Software Engineering Internship, Knowledge Graph Team | Bellevue, WA, USA | zshah101 | [apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) |
+| today | **Virginia Green** | Applications & Analytics Intern | Richmond, VA | SimplifyJobs | [apply](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) |
+| 1d ago | **Kentucky Farm Bureau** | Business Research Assistant Intern | Louisville, KY | SimplifyJobs | [apply](https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false) |
+| 1d ago | **Leidos** | Site Reliability Engineering Metrics Analyst Intern | United States | SimplifyJobs | [apply](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Metrics-Analyst_R-00197653) |
 
 ## Watched company portals
 
