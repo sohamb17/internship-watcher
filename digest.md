@@ -1,16 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 22:32 UTC · 5 new listings_
+_Updated 2026-12-09 23:01 UTC · 1 new listing_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+and+Gene+Therapy%22+131646) |
-| today | **Goaly** | Applied AI Engineer Intern | Palo Alto, CA | vanshb03 | [apply](https://go.vansh.nyc/1We) |
-| today | **iCapital Network** | AI - Summer 2027 Intern | New York, New York, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002) |
-| today | **Magna** | AI & Business Process Improvement Intern | Highland Park, Michigan, US | zapplyjobs | [apply](https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) |
-| today | **Smartsheet Job Ads** | Software Engineering Intern, Agent Engineering | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1Wc) |
+| today | **JLL** | Project & Development Services Summer 2027 Internship - Jacksonville, FL | Jacksonville, FL | zapplyjobs | [apply](https://www.google.com/search?q=JLL+%22Project+%26+Development+Services+Summer+2027+Internship+-+Jacksonville%2C+FL%22+REQ549789) |
 
 ## Watched company portals
 
