@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 01:01 UTC · 3 new listings_
+_Updated 2026-12-09 01:31 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Aerospace Corporation** | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, CA | zapplyjobs | [apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Computer+Science%2FData+Engineering+Grad+Intern%22+R017436) |
-| 1d ago | **GEICO** | TDP Software and AI Intern | Palo Alto, CA / NYC / Bethesda, MD | SimplifyJobs | [apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) |
-| 1d ago | **Teradyne** | Software Engineering Intern, Summer 2027, (Teradyne, North Reading, MA) | North Reading, MA, United States (+2 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b1870142577beec1bc17399?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
