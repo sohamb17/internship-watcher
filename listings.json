@@ -2516,6 +2516,16 @@
 "src": "ats",
 "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship--Co-Op--AI-Engineer_J-00355628"
 },
+"asml|algorithm deep learning": {
+"company": "ASML",
+"degrees": [],
+"found": 20796,
+"loc": "San Jose, CA, USA",
+"posted": 20796,
+"role": "Internship-Algorithm/Deep Learning",
+"src": "zapply",
+"url": "https://www.google.com/search?q=ASML+%22Internship-Algorithm%2FDeep+Learning%22+00359297"
+},
 "asml|alignment competency engineer metrology optical": {
 "company": "ASML",
 "degrees": [],
@@ -10472,6 +10482,16 @@
 "src": "simplify",
 "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Engineer--Autonomous-Vehicle--Simulation_JR-202621503"
 },
+"generalmotors|computational continuum development materials research science": {
+"company": "General Motors",
+"degrees": [],
+"found": 20796,
+"loc": "Warren, Michigan, United States...",
+"posted": 20796,
+"role": "2027 Summer Intern - Research and Development - Computational Materials Science: Continuum...",
+"src": "zapply",
+"url": "https://www.google.com/search?q=General+Motors+%222027+Summer+Intern+-+Research+and+Development+-+Computational+Materials+Science%3A+Continuum...%22+202621642"
+},
 "generalmotors|data engineer governance": {
 "company": "General Motors",
 "degrees": [],
@@ -15681,6 +15701,16 @@
 "role": "Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027",
 "src": "zapply",
 "url": "https://jobs.smartrecruiters.com/llnl/3743990017312816"
+},
+"lockheedmartin|ai": {
+"company": "Lockheed Martin",
+"degrees": [],
+"found": 20796,
+"loc": "Virtual Two, NJ",
+"posted": 20796,
+"role": "AI Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Lockheed+Martin+%22AI+Intern%22+996477615737"
 },
 "lockheedmartin|asic design engineer fpga": {
 "company": "Lockheed Martin",
@@ -21913,6 +21943,18 @@
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229"
 },
+"planningandanalysis|ai developer full stack": {
+"company": "Systems Planning and Analysis",
+"degrees": [
+"Bachelor's"
+],
+"found": 20796,
+"loc": "Alexandria, VA",
+"posted": 20796,
+"role": "Full Stack AI Developer Intern",
+"src": "simplify",
+"url": "https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us"
+},
 "planningandanalysis|data engineer": {
 "company": "Systems Planning and Analysis",
 "degrees": [],
@@ -22437,6 +22479,19 @@
 "role": "Summer 2027 Internship: Software Engineering & DevOps",
 "src": "speedy",
 "url": "https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591"
+},
+"qts|development product software": {
+"company": "QTS",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20796,
+"loc": "Ashburn, VA",
+"posted": 20796,
+"role": "Software Product Development Intern",
+"src": "simplify",
+"url": "https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684"
 },
 "qts|devops engineering software": {
 "company": "QTS",
@@ -23568,6 +23623,16 @@
 "role": "Creative Developer Intern",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b05bf9dd43f730eab595b22?utm_campaign=1079&utm_source=git"
+},
+"rtx|advanced aiss engineering onsite technology": {
+"company": "RTX",
+"degrees": [],
+"found": 20796,
+"loc": "MA-TEWKSBURY-TB2",
+"posted": 20796,
+"role": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
+"src": "zapply",
+"url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750"
 },
 "rtx|agile development engineering onsite software": {
 "company": "RTX",
