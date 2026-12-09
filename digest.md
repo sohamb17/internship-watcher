@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 23:01 UTC · 1 new listing_
+_Updated 2026-12-09 23:32 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **JLL** | Project & Development Services Summer 2027 Internship - Jacksonville, FL | Jacksonville, FL | zapplyjobs | [apply](https://www.google.com/search?q=JLL+%22Project+%26+Development+Services+Summer+2027+Internship+-+Jacksonville%2C+FL%22+REQ549789) |
+| today | **AstraZeneca** | Summer 2027 Research Assistant – Novel Hematological Cancer Drug Research | Cambridge Kendall SQ - MA | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Summer+2027+Research+Assistant+%E2%80%93+Novel+Hematological+Cancer+Drug+Research%22+266229) |
+| today | **Baxter International** | Intern, Digital Applications SW-Systems | Raleigh, North Carolina | zapplyjobs | [apply](https://www.google.com/search?q=Baxter+International+%22Intern%2C+Digital+Applications+SW-Systems%22+214575) |
 
 ## Watched company portals
 
