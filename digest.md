@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 02:01 UTC · 1 new listing_
+_Updated 2026-12-09 02:31 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Marvell** | Business Analyst Intern, BS - Summer 2027 | Burlington, VT | zapplyjobs | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783) |
+| 1d ago | **The Davey Tree Expert Company** | Software Engineering Intern | Richfield, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b189e1b2577beec1bc18a59?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
