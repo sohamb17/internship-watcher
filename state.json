@@ -498,7 +498,22 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20795,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20796
 },
-"held": [],
+"held": [
+{
+"company": "Emerson Electric",
+"degrees": [],
+"dk": "emersonelectric|cloud engineering software",
+"found": 20796,
+"loc": "Austin, TX, United States",
+"more": null,
+"night": true,
+"posted": 20796,
+"role": "Cloud Software Engineering Intern",
+"sk": "https://zapply.jobs/l/d/oracle-emerson-electric-26008995",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Emerson+Electric+%22Cloud+Software+Engineering+Intern%22+26008995"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -3202,6 +3217,7 @@
 "emcinsurance|claims property": 20760,
 "emergent|engineering software": 20796,
 "emergent|experience patient": 20796,
+"emersonelectric|cloud engineering software": 20796,
 "emersonelectric|dec engineering jul rf": 20769,
 "emersonelectric|dec engineering jun software": 20796,
 "emersonelectric|december engineer july mechanical": 20759,
@@ -26072,6 +26088,7 @@
 "https://zapply.jobs/l/d/oracle-dell-technologies-302635": 20788,
 "https://zapply.jobs/l/d/oracle-dell-technologies-302688": 20793,
 "https://zapply.jobs/l/d/oracle-emerson-electric-26008993": 20796,
+"https://zapply.jobs/l/d/oracle-emerson-electric-26008995": 20796,
 "https://zapply.jobs/l/d/oracle-emerson-electric-26010384": 20759,
 "https://zapply.jobs/l/d/oracle-emerson-electric-26010840": 20762,
 "https://zapply.jobs/l/d/oracle-emerson-electric-26010996": 20759,

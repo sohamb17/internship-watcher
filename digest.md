@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 07:01 UTC · 0 new listings_
+_Updated 2026-12-09 07:31 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Emerson Electric** | Cloud Software Engineering Intern | Austin, TX, United States | zapplyjobs | [apply](https://www.google.com/search?q=Emerson+Electric+%22Cloud+Software+Engineering+Intern%22+26008995) |
 
 ## Watched company portals
 
