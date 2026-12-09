@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 21:23 UTC · 0 new listings_
+_Updated 2026-12-09 21:31 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **GE Vernova** | Decarbonization Analyst Intern – Scope 3 Category 11 & SBTi | Washington, DC | zapplyjobs | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2) |
+| today | **Merck & Co.** | 2027 Future Talent Program – Quantitative Pharmacology & Pharmacometrics – Intern | New Jersey Rahway | zapplyjobs | [apply](https://www.google.com/search?q=Merck+%26+Co.+%222027+Future+Talent+Program+%E2%80%93+Quantitative+Pharmacology+%26+Pharmacometrics+%E2%80%93+Intern%22+R412399) |
 
 ## Watched company portals
 
