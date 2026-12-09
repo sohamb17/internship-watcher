@@ -1,15 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 17:01 UTC · 4 new listings_
+_Updated 2026-12-09 17:31 UTC · 4 new listings_
 
 ## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Keysight Technologies** | Process AI Automation Intern | Austin, TX | vanshb03 | [apply](https://go.vansh.nyc/1VW) |
-| today | **KLA** | Operations Research & Simulation Intern | Ann Arbor, MI | zapplyjobs | [apply](https://www.google.com/search?q=KLA+%22Operations+Research+%26+Simulation+Intern%22+2643502) |
-| today | **Sanofi** | Operational Excellence Digital Analytics Co-op | Framingham, MA | SimplifyJobs | [apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
-| 1d ago | **Marvell** | Machine Learning Engineer Intern, BS/MS - Summer 2027 | Santa Clara, CA | Company portals | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989) |
+| today | **Cerebras Systems** | System Engineer Intern | Sunnyvale, CA | zapplyjobs | [apply](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) |
+| today | **Octaura** | Security Engineering Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1VZ) |
+| today | **Philips** | Intern – Ultrasound Acoustics Engineering – Bothell, WA – Summer 2027 | Bothell, Washington, United States | zapplyjobs | [apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Bothell-Washington-United-States/Intern---Ultrasound-Acoustics-Engineering---Bothell--WA---Summer-2027_596983) |
+| today | **Sanofi** | 2027 Summer Co-op Operational Excellence Digital Analytics, Framingham, MA | Framingham, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+%222027+Summer+Co-op+Operational+Excellence+Digital+Analytics%2C+Framingham%2C+MA%22+47628764800) |
 
 ## Watched company portals
 
