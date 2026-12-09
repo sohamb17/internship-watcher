@@ -5804,6 +5804,16 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/category-labs/248a6400-c18e-4627-9c8c-1b1054869075/application?embed=true"
 },
+"caterpillar|aise autonomy corporate engineering intelligent systems": {
+"company": "Caterpillar",
+"degrees": [],
+"found": 20796,
+"loc": "Irving Texas",
+"posted": 20796,
+"role": "2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering (AISE)",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Caterpillar+%222027+Summer+Corporate+Intern+-+Autonomy+%26+Intelligent+Systems+Engineering+%28AISE%29%22+R0000409025"
+},
 "caterpillar|information technology": {
 "company": "Caterpillar",
 "degrees": [],
@@ -10029,6 +10039,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=General+Atomics+%22Intern+-+Systems+Engineer%22+5238036"
 },
+"generalatomics|engineering materials modeling": {
+"company": "General Atomics",
+"degrees": [],
+"found": 20796,
+"loc": "San Diego, California",
+"posted": 20796,
+"role": "Intern - Materials Modeling Engineering",
+"src": "zapply",
+"url": "https://www.google.com/search?q=General+Atomics+%22Intern+-+Materials+Modeling+Engineering%22+5238297"
+},
 "generalatomics|engineering spacecraft test": {
 "company": "General Atomics",
 "degrees": [],
@@ -12382,6 +12402,16 @@
 "role": "SI and Annuities Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002"
+},
+"icapitalnetwork|business solutions": {
+"company": "iCapital Network",
+"degrees": [],
+"found": 20796,
+"loc": "NYC",
+"posted": 20796,
+"role": "Business Solutions Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002"
 },
 "icapitalnetwork|data solutions": {
 "company": "iCapital Network",
@@ -16772,6 +16802,16 @@
 "role": "Software Engineer - Intern",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Member+Solutions+%22Software+Engineer+-+Intern%22+R55584"
+},
+"menasha|data governance pricing": {
+"company": "Menasha Corporation",
+"degrees": [],
+"found": 20796,
+"loc": "Neenah, Wisconsin",
+"posted": 20796,
+"role": "Pricing Data Governance Intern",
+"src": "zapply",
+"url": "https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Pricing-Data-Governance-Intern_R16565-1"
 },
 "merck|": {
 "company": "Merck",
@@ -21576,6 +21616,36 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/perpay/jobs/4076988007"
 },
+"personaai|collection data engineer": {
+"company": "Persona AI",
+"degrees": [],
+"found": 20796,
+"loc": "Houston, TX",
+"posted": 20796,
+"role": "Intern, Data Collection Engineer",
+"src": "ats",
+"url": "https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5"
+},
+"personaai|engineer learning reinforcement": {
+"company": "Persona AI",
+"degrees": [],
+"found": 20796,
+"loc": "Pensacola, FL or Houston, TX",
+"posted": 20796,
+"role": "Intern, Reinforcement Learning Engineer",
+"src": "ats",
+"url": "https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb"
+},
+"personaai|engineer perception": {
+"company": "Persona AI",
+"degrees": [],
+"found": 20796,
+"loc": "Pensacola, FL or Houston, TX",
+"posted": 20796,
+"role": "Intern, Perception Engineer",
+"src": "ats",
+"url": "https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38"
+},
 "personaai|humanoid robotics software": {
 "company": "Persona AI",
 "degrees": [],
@@ -24368,6 +24438,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1OI"
 },
+"schneiderelectric|engineer firmware software": {
+"company": "Schneider Electric",
+"degrees": [],
+"found": 20796,
+"loc": "Cedar Rapids, IA",
+"posted": 20796,
+"role": "Firmware/Software Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1VR"
+},
 "schnucks|ai data generative science": {
 "company": "Schnucks",
 "degrees": [
@@ -26500,6 +26580,16 @@
 "role": "Summer 2027: R&D Software Engineering Intern, RedHawk-SC",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b1735ed846376c5e53c98d0?utm_campaign=1079&utm_source=git"
+},
+"synopsys|d engineering r software": {
+"company": "Synopsys Inc",
+"degrees": [],
+"found": 20796,
+"loc": "Exton, PA, United States",
+"posted": 20796,
+"role": "Summer 2027 R&D Software Engineering Internship",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b18878a125a56f8b6ca41e3?utm_campaign=1079&utm_source=git"
 },
 "synopsys|d hav r": {
 "company": "Synopsys",
@@ -30642,6 +30732,16 @@
 "role": "Research Intern - Robotics Data - Real-to-Sim",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/worldengine/ba22a6ae-9b75-4078-83c4-d908a29ccdd9/application?embed=true"
+},
+"worldmechanics|fellow": {
+"company": "World Mechanics",
+"degrees": [],
+"found": 20796,
+"loc": "Montreal, QC, Canada / Berkeley, CA",
+"posted": 20796,
+"role": "Fellow",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true"
 },
 "worthingtonenterprises|ai": {
 "company": "Worthington Enterprises",

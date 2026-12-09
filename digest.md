@@ -1,8 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 15:31 UTC · 0 new listings_
+_Updated 2026-12-09 16:02 UTC · 10 new listings_
 
-Nothing new this run.
+## New listings (10) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Caterpillar** | 2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering (AISE) | Irving Texas | zapplyjobs | [apply](https://www.google.com/search?q=Caterpillar+%222027+Summer+Corporate+Intern+-+Autonomy+%26+Intelligent+Systems+Engineering+%28AISE%29%22+R0000409025) |
+| today | **General Atomics** | Intern - Materials Modeling Engineering | San Diego, California | zapplyjobs | [apply](https://www.google.com/search?q=General+Atomics+%22Intern+-+Materials+Modeling+Engineering%22+5238297) |
+| today | **iCapital Network** | Business Solutions Intern | NYC | SimplifyJobs | [apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002) |
+| today | **Menasha Corporation** | Pricing Data Governance Intern | Neenah, Wisconsin | zapplyjobs | [apply](https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Pricing-Data-Governance-Intern_R16565-1) |
+| today | **Persona AI** | Intern, Data Collection Engineer | Houston, TX (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5) |
+| today | **Persona AI** | Intern, Perception Engineer | Pensacola, FL or Houston, TX | Company portals | [apply](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38) |
+| today | **Persona AI** | Intern, Reinforcement Learning Engineer | Pensacola, FL or Houston, TX | Company portals | [apply](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb) |
+| today | **Schneider Electric** | Firmware/Software Engineer Intern | Cedar Rapids, IA | vanshb03 | [apply](https://go.vansh.nyc/1VR) |
+| today | **Synopsys Inc** | Summer 2027 R&D Software Engineering Internship | Exton, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b18878a125a56f8b6ca41e3?utm_campaign=1079&utm_source=git) |
+| today | **World Mechanics** | Fellow | Montreal, QC, Canada / Berkeley, CA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) |
 
 ## Watched company portals
 
