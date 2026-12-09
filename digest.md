@@ -1,17 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-09 16:32 UTC · 6 new listings_
+_Updated 2026-12-09 17:01 UTC · 4 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship-Algorithm/Deep Learning | San Jose, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship-Algorithm%2FDeep+Learning%22+00359297) |
-| today | **General Motors** | 2027 Summer Intern - Research and Development - Computational Materials Science: Continuum... | Warren, Michigan, United States... | zapplyjobs | [apply](https://www.google.com/search?q=General+Motors+%222027+Summer+Intern+-+Research+and+Development+-+Computational+Materials+Science%3A+Continuum...%22+202621642) |
-| today | **Lockheed Martin** | AI Intern | Virtual Two, NJ | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22AI+Intern%22+996477615737) |
-| today | **QTS** | Software Product Development Intern | Ashburn, VA | SimplifyJobs | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684) |
-| today | **RTX** | Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite) | MA-TEWKSBURY-TB2 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750) |
-| today | **Systems Planning and Analysis** | Full Stack AI Developer Intern | Alexandria, VA | SimplifyJobs | [apply](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) |
+| today | **Keysight Technologies** | Process AI Automation Intern | Austin, TX | vanshb03 | [apply](https://go.vansh.nyc/1VW) |
+| today | **KLA** | Operations Research & Simulation Intern | Ann Arbor, MI | zapplyjobs | [apply](https://www.google.com/search?q=KLA+%22Operations+Research+%26+Simulation+Intern%22+2643502) |
+| today | **Sanofi** | Operational Excellence Digital Analytics Co-op | Framingham, MA | SimplifyJobs | [apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
+| 1d ago | **Marvell** | Machine Learning Engineer Intern, BS/MS - Summer 2027 | Santa Clara, CA | Company portals | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989) |
 
 ## Watched company portals
 
