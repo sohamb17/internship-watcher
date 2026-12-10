@@ -1,16 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 21:32 UTC · 5 new listings_
+_Updated 2026-12-10 22:03 UTC · 6 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Atlantic Health System** | Medical Laboratory Scientist Intern | Morristown, NJ, United States | zapplyjobs | [apply](https://www.google.com/search?q=Atlantic+Health+System+%22Medical+Laboratory+Scientist+Intern%22+35126) |
-| today | **Freddie Mac** | Risk Management Graduate Intern - Quant | McLean, VA | zapplyjobs | [apply](https://www.google.com/search?q=Freddie+Mac+%22Risk+Management+Graduate+Intern+-+Quant%22+JR17854) |
-| today | **GDIT** | 2027 Summer Intern - Defense Angencies (AI/ML) | USA VA Falls Church | zapplyjobs | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3) |
-| today | **Humble Robotics** | Autonomy Engineer, Data - 2027 Internship | San Francisco | Company portals | [apply](https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb) |
-| today | **Micron Technology** | Intern - Design Engineer | San Jose, CA (+1 more) | zapplyjobs | [apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379) |
+| today | 🔥 **Microsoft** | Research Intern - Compiler and Runtime Optimization of LLM Inference | Mountain View, California,... | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Compiler+and+Runtime+Optimization+of+LLM+Inference%22+200070769) |
+| today | **AstraZeneca** | Process Development AI & Data Science Engineering Intern | – Santa Monica Colorado Avenue – CA | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Process+Development+AI+%26+Data+Science+Engineering+Intern%22+266331) |
+| today | **Gauss Management Research & Engineering (GMRE Inc.)** | Web Application Developer Intern | South Ogden, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b00a11cfd1407e7fdfaee?utm_campaign=1079&utm_source=git) |
+| today | **GDIT** | Summer 2027 Cloud Services Internship | USA VA Chantilly | zapplyjobs | [apply](https://www.google.com/search?q=GDIT+%22Summer+2027+Cloud+Services+Internship%22+RQ233855) |
+| today | **Oakwood PMS** | UI/UX Engineer Intern – Front-End Design | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1afceae958dcd034886752?utm_campaign=1079&utm_source=git) |
+| today | **Smartsheet Job Ads** | Software Engineering Intern, Resource Management Team | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1X9) |
 
 ## Watched company portals
 
