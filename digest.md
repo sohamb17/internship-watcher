@@ -1,12 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 02:31 UTC · 1 new listing_
+_Updated 2026-12-10 03:01 UTC · 5 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Aerospace Corporation** | 2027 Surface Decontamination Research Undergraduate Intern | El Segundo, CA | zapplyjobs | [apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Surface+Decontamination+Research+Undergraduate+Intern%22+R017451) |
+| today | **Hypercubic** | Founding Software Engineer - Backend - Intern | San Francisco, CA | speedyapply | [apply](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f) |
+| today | **Penlink** | Software Support Intern | Lincoln, NE | speedyapply | [apply](https://www.comeet.com/jobs/penlink/E5.002) |
+| 1d ago | **QTS Data Centers** | Summer 2027 Internship: Software Product Development Team | Ashburn, VA | speedyapply | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684) |
+| 1d ago | **RAVE Aerospace** | Intern - Software Release Management | Brea, CA | speedyapply | [apply](https://apply.workable.com/raveaerospace/j/8991373FD4/) |
+| 2d ago | **Marel** | Software/Controls Engineering Intern | Sandusky, OH | speedyapply | [apply](https://jbtm.wd108.myworkdayjobs.com/en-US/jbt_marel_career_site/job/US---Sandusky-OH/Software-Controls-Engineering-Intern_25673-1) |
 
 ## Watched company portals
 
