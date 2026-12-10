@@ -1,17 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 11:32 UTC · 9 new listings_
+_Updated 2026-12-10 12:01 UTC · 11 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (11) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | 1d ago | ⭐ **IBM** | Software Developer Intern 2027 SVL | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a2fe3cb7d2a9b3f64e208?utm_campaign=1079&utm_source=git) |
 | today | **Danaher** | Hardware Engineer Intern | Irvine, California, United States | zapplyjobs | [apply](https://www.google.com/search?q=Danaher+%22Hardware+Engineer+Intern%22+R1322349) |
+| today | **Nokia** | Quantum Information Research Intern | New Providence, NJ | SimplifyJobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) |
 | today | **Northrop Grumman** | 2027 H/W Electronics Engineering Intern – Apopka FL | United States-Florida-Apopka | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) |
 | today | **Northrop Grumman** | 2027 Systems Engineering Intern – Apopka FL | United States-Florida-Apopka | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Apopka/XMLNAME-2027-Systems-Engineering-Intern---Apopka-FL_R10263128-1) |
 | 1d ago | **Bohr Systems** | Embedded Software Engineering Intern | Hawthorne, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a2674acbb325ef7207f68?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Parker Hannifin** | Intern - Embedded Software Engineer | Livermore, CA, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b1a2dc382dc2339512e3cf6?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Penlink** | Software Development Intern - Summer 2027 | Lincoln, NE, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a730eb24cbc6d68328457?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Troon** | Information Technology Intern, Security | Scottsdale, AZ | vanshb03 | [apply](https://go.vansh.nyc/1WP) |
 | 2d ago | **Morgan Street** | Security Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/1WQ) |
 | 6d ago | **BAE Systems** | Research Engineering Intern IV, Summer 2027 (Onsite) | Merrimack, New Hampshire | zapplyjobs | [apply](https://www.google.com/search?q=BAE+Systems+%22Research+Engineering+Intern+IV%2C+Summer+2027+%28Onsite%29%22+131390BR) |
