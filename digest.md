@@ -1,17 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 21:01 UTC · 6 new listings_
+_Updated 2026-12-10 21:32 UTC · 5 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, South Carolina,... | zapplyjobs | [apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) |
-| today | **Atlantic Health System** | Information Technology Support Tech Intern | Morristown, NJ, United States | zapplyjobs | [apply](https://www.google.com/search?q=Atlantic+Health+System+%22Information+Technology+Support+Tech+Intern%22+35115) |
-| today | **General Dynamics Information Technology** | 2027 Summer Intern - Defense Angencies (AI/ML) | USA VA Falls Church | Company portals | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275) |
-| today | **General Dynamics Information Technology** | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | USA VA Chantilly | Company portals | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) |
-| today | **General Dynamics Information Technology** | Summer 2027 Artificial Intelligence/Machine Learning Associate Internship | USA VA Chantilly | Company portals | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852) |
-| today | **General Dynamics Information Technology** | Summer 2027 Cloud Services Internship | USA VA Chantilly | Company portals | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855) |
+| today | **Atlantic Health System** | Medical Laboratory Scientist Intern | Morristown, NJ, United States | zapplyjobs | [apply](https://www.google.com/search?q=Atlantic+Health+System+%22Medical+Laboratory+Scientist+Intern%22+35126) |
+| today | **Freddie Mac** | Risk Management Graduate Intern - Quant | McLean, VA | zapplyjobs | [apply](https://www.google.com/search?q=Freddie+Mac+%22Risk+Management+Graduate+Intern+-+Quant%22+JR17854) |
+| today | **GDIT** | 2027 Summer Intern - Defense Angencies (AI/ML) | USA VA Falls Church | zapplyjobs | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3) |
+| today | **Humble Robotics** | Autonomy Engineer, Data - 2027 Internship | San Francisco | Company portals | [apply](https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb) |
+| today | **Micron Technology** | Intern - Design Engineer | San Jose, CA (+1 more) | zapplyjobs | [apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379) |
 
 ## Watched company portals
 
