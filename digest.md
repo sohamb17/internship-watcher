@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 18:31 UTC · 2 new listings_
+_Updated 2026-12-10 19:02 UTC · 3 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Sphere Entertainment Co.** | Technology Operations - Summer 2027 Graduate Student Associate | Los Angeles metropolitan area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ad29c49662caa721adba4?utm_campaign=1079&utm_source=git) |
-| today | **Winklevoss Capital** | Software Engineering Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1acd05c431073053251c7d?utm_campaign=1079&utm_source=git) |
+| today | **ASML** | Internship - High Performance Computing Engineer | San Jose, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+High+Performance+Computing+Engineer%22+00360732) |
+| today | **Genentech** | 2027 Summer Intern - AI for Biology and Translation (AIBT) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+AI+for+Biology+and+Translation+%28AIBT%29%22+131178) |
+| today | **Kroger** | Summer 2027 Facility Engineering Intern - King Soopers | Denver, CO, United States | zapplyjobs | [apply](https://www.google.com/search?q=Kroger+%22Summer+2027+Facility+Engineering+Intern+-+King+Soopers%22+261527) |
 
 ## Watched company portals
 
