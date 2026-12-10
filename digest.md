@@ -1,17 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 16:32 UTC · 6 new listings_
+_Updated 2026-12-10 17:03 UTC · 5 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Analog Devices** | Process Development Engineering Intern | US, MA, Chelmsford, Alpha | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925) |
-| today | **ClearEdge** | Software Engineer Intern - Artificial Intelligence/Machine Learning | Annapolis Junction, MD (+1 more) | SimplifyJobs | [apply](https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98/apply) |
-| today | **Draper** | Software Engineering Intern (Summer 2027) | Cambridge, MA | zapplyjobs | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) |
-| today | **Genentech** | 2027 Summer Intern - Multimodal AI - Lab Automation | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+Multimodal+AI+-+Lab+Automation%22+130830) |
-| today | **ICE** | Summer Internship Program 2027 - Software Engineering Intern, Java | Jacksonville, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6adbc32946a8cabdc1ff4981?utm_campaign=1079&utm_source=git) |
-| today | **The Travelers Companies** | Bond & Specialty Underwriting Professional Development Program (BSI UPDP) Internship | MA - Braintree | zapplyjobs | [apply](https://www.google.com/search?q=The+Travelers+Companies+%22Bond+%26+Specialty+Underwriting+Professional+Development+Program+%28BSI+UPDP%29+Internship%22+52879) |
+| today | ⭐ **Salesforce** | Summer 2027 Intern - DevOps Engineer - Security & Government | California   San Francisco (+2 more) | Company portals | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
+| today | **AstraZeneca** | Biologics Engineering Summer Intern - Multispecific Antibody Engineering | Gaithersburg - MD | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Biologics+Engineering+Summer+Intern+-+Multispecific+Antibody+Engineering%22+266307) |
+| today | **Microchip Technology** | Intern-Engineering (Power Electronics) | AZ - Chandler | zapplyjobs | [apply](https://www.google.com/search?q=Microchip+Technology+%22Intern-Engineering+%28Power+Electronics%29%22+26) |
+| today | **Port Authority NY NJ** | Summer Intern - Regional Planning | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false) |
+| today | **Universal Health Services** | Software Engineer Intern | King of Prussia, PA | SimplifyJobs | [apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
 
 ## Watched company portals
 

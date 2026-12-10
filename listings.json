@@ -2941,6 +2941,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=AstraZeneca+%22Network+Planning+%26+Data+Analytics+Intern%22+263845"
 },
+"astrazeneca|antibody biologics engineering multispecific": {
+"company": "AstraZeneca",
+"degrees": [],
+"found": 20797,
+"loc": "Gaithersburg - MD",
+"posted": 20797,
+"role": "Biologics Engineering Summer Intern - Multispecific Antibody Engineering",
+"src": "zapply",
+"url": "https://www.google.com/search?q=AstraZeneca+%22Biologics+Engineering+Summer+Intern+-+Multispecific+Antibody+Engineering%22+266307"
+},
 "astrazeneca|assistant cancer drug hematological novel research": {
 "company": "AstraZeneca",
 "degrees": [],
@@ -17889,6 +17899,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Microchip+Technology+%22Intern+%28Data+Analyst%29%22+26"
 },
+"microchip|electronics engineering power": {
+"company": "Microchip Technology",
+"degrees": [],
+"found": 20797,
+"loc": "AZ - Chandler",
+"posted": 20797,
+"role": "Intern-Engineering (Power Electronics)",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Microchip+Technology+%22Intern-Engineering+%28Power+Electronics%29%22+26"
+},
 "micron|ai development product": {
 "company": "Micron Technology",
 "degrees": [],
@@ -22165,6 +22185,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b186f8d2577beec1bc17306?utm_campaign=1079&utm_source=git"
 },
+"portauthoritynynj|planning regional": {
+"company": "Port Authority NY NJ",
+"degrees": [],
+"found": 20797,
+"loc": "NYC",
+"posted": 20797,
+"role": "Summer Intern - Regional Planning",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false"
+},
 "postman|ai engineer": {
 "company": "Postman",
 "degrees": [],
@@ -23939,6 +23969,16 @@
 "role": "AI Research Intern",
 "src": "simplify",
 "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111"
+},
+"salesforce|devops engineer government security": {
+"company": "Salesforce",
+"degrees": [],
+"found": 20797,
+"loc": "California   San Francisco",
+"posted": 20797,
+"role": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+"src": "ats",
+"url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2"
 },
 "salesforce|engineer government security software": {
 "company": "Salesforce",
@@ -29303,6 +29343,18 @@
 "role": "Software Engineer Intern - Data Analytics",
 "src": "simplify",
 "url": "https://jobs.uhsinc.com/jobs/367247?icims=1"
+},
+"universalhealthservices|engineer software": {
+"company": "Universal Health Services",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "King of Prussia, PA",
+"posted": 20797,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us"
 },
 "unum|it": {
 "company": "Unum Group",
