@@ -454,6 +454,16 @@
 "src": "ats",
 "url": "https://jobs.smartrecruiters.com/AECOM2/744000166025939"
 },
+"aecom|dam engineering safety": {
+"company": "AECOM",
+"degrees": [],
+"found": 20797,
+"loc": "Germantown, MD, United States",
+"posted": 20797,
+"role": "Dam Safety Engineering Intern",
+"src": "ats",
+"url": "https://jobs.smartrecruiters.com/AECOM2/744000166520178"
+},
 "aecom|engineering highway": {
 "company": "AECOM",
 "degrees": [],
@@ -576,6 +586,16 @@
 "role": "Data Analytics and GenAI Intern",
 "src": "zapply",
 "url": "https://www.google.com/search?q=AeroVironment+%22Data+Analytics+and+GenAI+Intern%22+9513"
+},
+"aerovironment|assurance engineering quality software": {
+"company": "AeroVironment",
+"degrees": [],
+"found": 20797,
+"loc": "Melbourne, FL",
+"posted": 20797,
+"role": "Software Quality Assurance Engineering Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=AeroVironment+%22Software+Quality+Assurance+Engineering+Intern%22+9586"
 },
 "aerovironment|autonomy engineer robotics": {
 "company": "AeroVironment",
@@ -766,6 +786,16 @@
 "role": "Embedded Firmware Co-op",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1nC"
+},
+"alliedconsultants|developer software": {
+"company": "Allied Consultants, Inc.",
+"degrees": [],
+"found": 20797,
+"loc": "Austin, TX, United States",
+"posted": 20797,
+"role": "Software Developer Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ad7cc8a4d453428afd7f8?utm_campaign=1079&utm_source=git"
 },
 "allisontransmission|analyst business": {
 "company": "Allison Transmission",
@@ -2688,6 +2718,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=ASML+%22Internship-+Repair+%26+Reuse+Database%22+00358614"
 },
+"asml|design engineer optical": {
+"company": "ASML",
+"degrees": [],
+"found": 20797,
+"loc": "Wilton, CT, USA",
+"posted": 20797,
+"role": "Internship - Optical Design Engineer",
+"src": "zapply",
+"url": "https://www.google.com/search?q=ASML+%22Internship+-+Optical+Design+Engineer%22+00358233"
+},
 "asml|developer frontend": {
 "company": "ASML",
 "degrees": [],
@@ -3390,6 +3430,16 @@
 "role": "Programmer Analyst Intern - Summer 2027",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6af7b0ea16215fdeb90d30c2?utm_campaign=1079&utm_source=git"
+},
+"bae|engineering iii material": {
+"company": "BAE Systems",
+"degrees": [],
+"found": 20797,
+"loc": "Cedar Rapids, Iowa",
+"posted": 20797,
+"role": "Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027)",
+"src": "zapply",
+"url": "https://www.google.com/search?q=BAE+Systems+%22Material+Engineering+Co-op+III+%28Spring%2FSummer+2027+or+Summer%2FFall+2027%29%22+129786BR"
 },
 "bae|engineering iv onsite research": {
 "company": "BAE Systems",
@@ -10184,6 +10234,16 @@
 "src": "simplify",
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225"
 },
+"genentech|oncology research": {
+"company": "Genentech",
+"degrees": [],
+"found": 20797,
+"loc": "South San Francisco",
+"posted": 20797,
+"role": "2027 Summer Intern - Research Oncology",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+Research+Oncology%22+130866"
+},
 "generac|ai engineering": {
 "company": "Generac",
 "degrees": [
@@ -13987,6 +14047,26 @@
 "role": "JMP Core User Interface Team R&D Intern - Master's/PhD",
 "src": "simplify",
 "url": "https://jmp-sas.icims.com/jobs/47455/job?mobile=true&needsRedirect=false"
+},
+"jobsatuhs|analyst application behavioral business health systems": {
+"company": "Jobs at UHS",
+"degrees": [],
+"found": 20797,
+"loc": "Brentwood, TN, United States",
+"posted": 20797,
+"role": "Application Analyst Intern - Behavioral Health Business Systems",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ae07f33da2cbc90ec38dd?utm_campaign=1079&utm_source=git"
+},
+"jobsatuhs|analyst application documentation imaging": {
+"company": "Jobs at UHS",
+"degrees": [],
+"found": 20797,
+"loc": "King of Prussia, PA, United States",
+"posted": 20797,
+"role": "Application Analyst Intern - Imaging and Documentation*",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ae1024bab701e690c93bf?utm_campaign=1079&utm_source=git"
 },
 "jobsatuhs|analyst information security": {
 "company": "Jobs at UHS",
@@ -23916,6 +23996,16 @@
 "role": "Factory Enablement Engineering Intern (Summer 2027)",
 "src": "zapply",
 "url": "https://www.google.com/search?q=RTX+%22Factory+Enablement+Engineering+Intern+%28Summer+2027%29%22+01893911"
+},
+"rtx|engineer networking research": {
+"company": "RTX",
+"degrees": [],
+"found": 20797,
+"loc": "MA-CAMBRIDGE-BBN06",
+"posted": 20797,
+"role": "Networking Research Engineer – Summer 2027 Intern",
+"src": "zapply",
+"url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546"
 },
 "rtx|engineer rf systems": {
 "company": "RTX",

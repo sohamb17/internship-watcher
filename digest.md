@@ -1,14 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 19:02 UTC · 3 new listings_
+_Updated 2026-12-10 19:33 UTC · 9 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship - High Performance Computing Engineer | San Jose, CA, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+High+Performance+Computing+Engineer%22+00360732) |
-| today | **Genentech** | 2027 Summer Intern - AI for Biology and Translation (AIBT) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+AI+for+Biology+and+Translation+%28AIBT%29%22+131178) |
-| today | **Kroger** | Summer 2027 Facility Engineering Intern - King Soopers | Denver, CO, United States | zapplyjobs | [apply](https://www.google.com/search?q=Kroger+%22Summer+2027+Facility+Engineering+Intern+-+King+Soopers%22+261527) |
+| today | **AECOM** | Dam Safety Engineering Intern | Germantown, MD, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000166520178) |
+| today | **AeroVironment** | Software Quality Assurance Engineering Intern | Melbourne, FL | zapplyjobs | [apply](https://www.google.com/search?q=AeroVironment+%22Software+Quality+Assurance+Engineering+Intern%22+9586) |
+| today | **Allied Consultants, Inc.** | Software Developer Intern | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ad7cc8a4d453428afd7f8?utm_campaign=1079&utm_source=git) |
+| today | **ASML** | Internship - Optical Design Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Optical+Design+Engineer%22+00358233) |
+| today | **BAE Systems** | Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027) | Cedar Rapids, Iowa | zapplyjobs | [apply](https://www.google.com/search?q=BAE+Systems+%22Material+Engineering+Co-op+III+%28Spring%2FSummer+2027+or+Summer%2FFall+2027%29%22+129786BR) |
+| today | **Genentech** | 2027 Summer Intern - Research Oncology | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+Research+Oncology%22+130866) |
+| today | **Jobs at UHS** | Application Analyst Intern - Behavioral Health Business Systems | Brentwood, TN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ae07f33da2cbc90ec38dd?utm_campaign=1079&utm_source=git) |
+| today | **Jobs at UHS** | Application Analyst Intern - Imaging and Documentation* | King of Prussia, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ae1024bab701e690c93bf?utm_campaign=1079&utm_source=git) |
+| today | **RTX** | Networking Research Engineer – Summer 2027 Intern | MA-CAMBRIDGE-BBN06 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546) |
 
 ## Watched company portals
 
