@@ -18,7 +18,7 @@ library, no dependencies, runs free on GitHub Actions.
 
 ## Open internships (3153)
 
-_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-10 22:52 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
+_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-10 23:06 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
 
 ### FAANG+ (387)
 
@@ -34,11 +34,11 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | ⭐ **Waymo** | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Mountain View, California,... | [Apply](https://job-boards.greenhouse.io/waymo/jobs/8465430) | 1d |
 | 🔥 **Amazon** | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev | Seattle, Washington, USA | [Apply](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) | 2d |
 | 🔥 **Amazon.com Services LLC** | Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle... | Seattle, WA | [Apply](https://www.google.com/search?q=Amazon.com+Services+LLC+%22Applied+Scientist+Intern%2C+Prime+Air+Flight+Sciences+%E2%80%94+Vehicle+Design%2C+Modeling%2C+%26+Test%2C++Vehicle...%22) | 2d |
-| ⭐ **ByteDance** | Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start | San Jose, California | [Apply](https://www.google.com/search?q=ByteDance+%22Software+Engineer+Intern+%28Infrastructure+Distributed+Storage%29+-+2027+Start%22+7714139341548554501) | seen 2d |
+| ⭐ **ByteDance** | Software Engineer Intern (Infrastructure Distributed Storage) - 2027 Start | San Jose, California | [Apply](https://joinbytedance.com/search/7714139341548554501) | seen 2d |
 | ↳ | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA | [Apply](https://go.vansh.nyc/1UD) | 2d |
 | ⭐ **LinkedIn** | Information Security Engineering Intern (Detection & Response), Summer 2027 | Sunnyvale, CA, United States | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249) | 2d |
 | 🔥 **Meta** | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | [Apply](https://www.metacareers.com/jobs/1788979895518004) | 2d |
-| 🔥 **NVIDIA** | Research Intern, MONAI-Physio — Summer 2027 | US, NC, Durham | [Apply](https://www.google.com/search?q=NVIDIA+%22Research+Intern%2C+MONAI-Physio+%E2%80%94+Summer+2027%22+JR2030436) | 2d |
+| 🔥 **NVIDIA** | Research Intern, MONAI-Physio — Summer 2027 | US, NC, Durham | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436) | 2d |
 | ⭐ **ByteDance** | Mobility Operation Analyst Project Intern (HROP) - 2027 Start | Seattle, Washington | [Apply](https://www.google.com/search?q=ByteDance+%22Mobility+Operation+Analyst+Project+Intern+%28HROP%29+-+2027+Start%22+7677417010806982917) | seen 3d |
 | ⭐ **Duolingo** | Creative Technology, Thrive Intern | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/duolingo/jobs/8974248002) | 3d |
 | ↳ | Technical Animator, Thrive Intern | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/duolingo/jobs/8974266002) | 3d |
@@ -419,18 +419,18 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, South Carolina,... | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) | 0d |
 | **AECOM** | Dam Safety Engineering Intern | Germantown, MD, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166520178) | 0d |
 | **Aerospace Corporation** | 2027 Surface Decontamination Research Undergraduate Intern | El Segundo, CA | [Apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Surface+Decontamination+Research+Undergraduate+Intern%22+R017451) | 0d |
-| **AeroVironment** | Software Quality Assurance Engineering Intern | Melbourne, FL | [Apply](https://www.google.com/search?q=AeroVironment+%22Software+Quality+Assurance+Engineering+Intern%22+9586) | 0d |
+| **AeroVironment** | Software Quality Assurance Engineering Intern | Melbourne, FL | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586) | 0d |
 | **Allied Consultants, Inc.** | Software Developer Intern | Austin, TX, United States | [Apply](https://jobright.ai/jobs/info/6b1ad7cc8a4d453428afd7f8?utm_campaign=1079&utm_source=git) | 0d |
 | **Analog Devices** | Process Development Engineering Intern | US, MA, Chelmsford, Alpha | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925) | 0d |
-| **ASML** | Internship - High Performance Computing Engineer | San Jose, CA, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship+-+High+Performance+Computing+Engineer%22+00360732) | 0d |
-| ↳ | Internship - Optical Design Engineer | Wilton, CT, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship+-+Optical+Design+Engineer%22+00358233) | 0d |
-| **AstraZeneca** | Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization | Gaithersburg - MD | [Apply](https://www.google.com/search?q=AstraZeneca+%22Biologics+Engineering+Intern%3A+Benchmarking+AI-Guided+Bispecific+Antibody+Design+and+Characterization%22+266326) | 0d |
+| **ASML** | Internship - High Performance Computing Engineer | San Jose, CA, USA | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00360732) | 0d |
+| ↳ | Internship - Optical Design Engineer | Wilton, CT, USA | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00358233) | 0d |
+| **AstraZeneca** | Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization | Gaithersburg - MD | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326) | 0d |
 | ↳ | Biologics Engineering Summer Intern - Multispecific Antibody Engineering | Gaithersburg - MD | [Apply](https://www.google.com/search?q=AstraZeneca+%22Biologics+Engineering+Summer+Intern+-+Multispecific+Antibody+Engineering%22+266307) | 0d |
 | ↳ | Process Development AI & Data Science Engineering Intern | – Santa Monica Colorado Avenue – CA | [Apply](https://www.google.com/search?q=AstraZeneca+%22Process+Development+AI+%26+Data+Science+Engineering+Intern%22+266331) | 0d |
 | ↳ | Summer 2027 Research Assistant – AI Drug Discovery in Preclinical Hematology | Cambridge Kendall SQ - MA | [Apply](https://www.google.com/search?q=AstraZeneca+%22Summer+2027+Research+Assistant+%E2%80%93+AI+Drug+Discovery+in+Preclinical+Hematology%22+266232) | 0d |
-| **Atlantic Health System** | Data Management (Clinical Education) Intern | Morristown, NJ, United States | [Apply](https://www.google.com/search?q=Atlantic+Health+System+%22Data+Management+%28Clinical+Education%29+Intern%22+35132) | 0d |
-| ↳ | Information Technology Support Tech Intern | Morristown, NJ, United States | [Apply](https://www.google.com/search?q=Atlantic+Health+System+%22Information+Technology+Support+Tech+Intern%22+35115) | 0d |
-| ↳ | Medical Laboratory Scientist Intern | Morristown, NJ, United States | [Apply](https://www.google.com/search?q=Atlantic+Health+System+%22Medical+Laboratory+Scientist+Intern%22+35126) | 0d |
+| **Atlantic Health System** | Data Management (Clinical Education) Intern | Morristown, NJ, United States | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132) | 0d |
+| ↳ | Information Technology Support Tech Intern | Morristown, NJ, United States | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35115) | 0d |
+| ↳ | Medical Laboratory Scientist Intern | Morristown, NJ, United States | [Apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35126) | 0d |
 | **BAE Systems** | Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027) | Cedar Rapids, Iowa | [Apply](https://www.google.com/search?q=BAE+Systems+%22Material+Engineering+Co-op+III+%28Spring%2FSummer+2027+or+Summer%2FFall+2027%29%22+129786BR) | 0d |
 | **Baker Hughes** | Intern – System Engineering – 2027 (M/F/D) | Celle, DE | [Apply](https://www.google.com/search?q=Baker+Hughes+%22Intern+%E2%80%93+System+Engineering+%E2%80%93+2027+%28M%2FF%2FD%29%22+R174771) | 0d |
 | **Baxter International** | Materials Development R&D Intern | Round Lake, Illinois | [Apply](https://www.google.com/search?q=Baxter+International+%22Materials+Development+R%26D+Intern%22+214296) | 0d |
@@ -524,10 +524,10 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Winklevoss Capital** | Software Engineering Intern | New York, NY, United States | [Apply](https://jobright.ai/jobs/info/6b1acd05c431073053251c7d?utm_campaign=1079&utm_source=git) | 0d |
 | **AbbVie** | 2027 Technical Operations Intern - Drug Product Pilot Plant | North Chicago, IL, United States | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017337926) | 1d |
 | **Absci** | AI Research Intern, Antibody Design | New York, NY | [Apply](https://go.vansh.nyc/1Vn) | 1d |
-| **Aerospace Corporation** | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, CA | [Apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Computer+Science%2FData+Engineering+Grad+Intern%22+R017436) | 1d |
+| **Aerospace Corporation** | 2027 Computer Science/Data Engineering Grad Intern | El Segundo, CA | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436) | 1d |
 | **Analog Devices** | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) | 1d |
 | **Ascension** | Technology Analyst Intern | Remote in USA | [Apply](https://jobs.ascension.org/us/en/job/33927) | 1d |
-| **ASML** | Internship - DevOps AI Engineer | Wilton, CT, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship+-+DevOps+AI+Engineer%22+00356311) | 1d |
+| **ASML** | Internship - DevOps AI Engineer | Wilton, CT, USA | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00356311) | 1d |
 | ↳ | Internship-Algorithm/Deep Learning | San Jose, CA, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship-Algorithm%2FDeep+Learning%22+00359297) | 1d |
 | ↳ | Internship-US CS UIR | Austin, TX, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship-US+CS+UIR%22+00360556) | 1d |
 | **AstraZeneca** | Summer 2027 Research Assistant – Novel Hematological Cancer Drug Research | Cambridge Kendall SQ - MA | [Apply](https://www.google.com/search?q=AstraZeneca+%22Summer+2027+Research+Assistant+%E2%80%93+Novel+Hematological+Cancer+Drug+Research%22+266229) | 1d |
@@ -541,10 +541,10 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Bristol Myers Squibb** | Radiopharmaceutical Engineering and Design - Fall Co-op | Indianapolis - RayzeBio - IN | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417) | 1d |
 | **CACI** | Intelligence Analyst Intern - Summer 2027 | Remote | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Remote-Any-State/Intelligence-Analyst-Intern---Summer-2027_335844) | 1d |
 | **Callaway Golf** | Business Data Reporting and Analytics Intern | Carlsbad, CA | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) | 1d |
-| **Caterpillar** | 2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering (AISE) | Irving Texas | [Apply](https://www.google.com/search?q=Caterpillar+%222027+Summer+Corporate+Intern+-+Autonomy+%26+Intelligent+Systems+Engineering+%28AISE%29%22+R0000409025) | 1d |
+| **Caterpillar** | 2027 Summer Corporate Intern - Autonomy & Intelligent Systems Engineering (AISE) | Irving Texas | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) | 1d |
 | **Cerebras Systems** | System Engineer Intern | Sunnyvale, CA | [Apply](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) | 1d |
 | **Elevance Health** | CarelonRx Business & Data Services Intern – Summer 2027 | FL-LAKE MARY | [Apply](https://www.google.com/search?q=Elevance+Health+%22CarelonRx+Business+%26+Data+Services+Intern+%E2%80%93+Summer+2027%22+JR211120) | 1d |
-| **Emerson Electric** | Cloud Software Engineering Intern | Austin, TX, United States | [Apply](https://www.google.com/search?q=Emerson+Electric+%22Cloud+Software+Engineering+Intern%22+26008995) | 1d |
+| **Emerson Electric** | Cloud Software Engineering Intern | Austin, TX, United States | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) | 1d |
 | **EPRI** | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA / Charlotte, NC | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | 1d |
 | **Forward Networks** | AI Engineering Intern | Santa Clara, CA | [Apply](https://go.vansh.nyc/1W0) | 1d |
 | ↳ | Software Engineer Intern, Java Apps Team | Santa Clara, CA | [Apply](https://go.vansh.nyc/1W1) | 1d |
@@ -572,14 +572,14 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Keysight Technologies** | Process AI Automation Intern | Austin, TX | [Apply](https://go.vansh.nyc/1VW) | 1d |
 | **KLA** | Installation OpEx Intern - Systems Modernization & AI Analytics | Ann Arbor, MI | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745-1) | 1d |
 | ↳ | LKS Training Development Intern - NPI Products | Phoenix, AZ | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Phoenix-AZ/LKS-Training-Development-Intern---NPI-Products_2643692-1) | 1d |
-| ↳ | Operations Research & Simulation Intern | Ann Arbor, MI | [Apply](https://www.google.com/search?q=KLA+%22Operations+Research+%26+Simulation+Intern%22+2643502) | 1d |
+| ↳ | Operations Research & Simulation Intern | Ann Arbor, MI | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502-1) | 1d |
 | **Lanteris Space** | Flight Software Engineering Intern | Palo Alto, CA | [Apply](https://go.vansh.nyc/1Wb) | 1d |
 | ↳ | Flight Software Intern, Integrated Computer Unit (ICU) | Palo Alto, CA | [Apply](https://go.vansh.nyc/1Wa) | 1d |
 | **Lightmatter** | Laser Development Intern – Summer 2027 | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/lightmatter/jobs/5506048008) | 1d |
-| **Lockheed Martin** | AI Intern | Virtual Two, NJ | [Apply](https://www.google.com/search?q=Lockheed+Martin+%22AI+Intern%22+996477615737) | 1d |
+| **Lockheed Martin** | AI Intern | Virtual Two, NJ | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477615737) | 1d |
 | ↳ | Cyber Security Intern | Cherry Hill, NJ | [Apply](https://www.google.com/search?q=Lockheed+Martin+%22Cyber+Security+Intern%22+996478009368) | 1d |
-| ↳ | DevSecOps Engineering Intern - Summer 2027 | King of Prussia, PA | [Apply](https://www.google.com/search?q=Lockheed+Martin+%22DevSecOps+Engineering+Intern+-+Summer+2027%22+996477564738) | 1d |
-| ↳ | IT Health Digital Solutions / AI Intern | Fort Worth, TX | [Apply](https://www.google.com/search?q=Lockheed+Martin+%22IT+Health+Digital+Solutions+%2F+AI+Intern%22+996477363194) | 1d |
+| ↳ | DevSecOps Engineering Intern - Summer 2027 | King of Prussia, PA | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477564738) | 1d |
+| ↳ | IT Health Digital Solutions / AI Intern | Fort Worth, TX | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477363194) | 1d |
 | ↳ | Systems Engineer (System Safety) - Intern | King of Prussia, PA | [Apply](https://www.google.com/search?q=Lockheed+Martin+%22Systems+Engineer+%28System+Safety%29+-+Intern%22+996477968678) | 1d |
 | ↳ | Vehicle Systems Integration Engineer - Intern | Fort Worth, TX | [Apply](https://www.google.com/search?q=Lockheed+Martin+%22Vehicle+Systems+Integration+Engineer+-+Intern%22+996478382785) | 1d |
 | **Lowes Foods Grocery Stores** | Data Analytics & Analytics Intern | Winston-Salem, NC | [Apply](https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false) | 1d |
@@ -626,10 +626,10 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Synopsys** | DME Intern | Exton, PA | [Apply](https://synopsys.avature.net/careers/JobDetail/19985) | 1d |
 | **Synopsys Inc** | Summer 2027 R&D Software Engineering Internship | Exton, PA, United States | [Apply](https://jobright.ai/jobs/info/6b18878a125a56f8b6ca41e3?utm_campaign=1079&utm_source=git) | 1d |
 | **Systems Planning and Analysis** | Full Stack AI Developer Intern | Alexandria, VA | [Apply](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) | 1d |
-| **T-Mobile** | Summer 2027 RF Engineering Internship | Tampa, Florida | [Apply](https://www.google.com/search?q=T-Mobile+%22Summer+2027+RF+Engineering+Internship%22+REQ385251) | 1d |
+| **T-Mobile** | Summer 2027 RF Engineering Internship | Tampa, Florida | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Tampa-Florida/Summer-2027-RF-Engineering-Internship_REQ385251) | 1d |
 | **Tools for Humanity** | Software Engineering Fellow | San Francisco, CA | [Apply](https://go.vansh.nyc/1VJ) | 1d |
 | **Troon** | Information Technology Intern, Security | Scottsdale, AZ | [Apply](https://go.vansh.nyc/1WP) | 1d |
-| **Vertiv** | Test Engineering Intern (Summer 2027) | Huntsville, AL, United States | [Apply](https://www.google.com/search?q=Vertiv+%22Test+Engineering+Intern+%28Summer+2027%29%22+20283408) | 1d |
+| **Vertiv** | Test Engineering Intern (Summer 2027) | Huntsville, AL, United States | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20283408) | 1d |
 | **Viking Forest Products** | Business Analytics Intern - Trading Operations | Eden Prairie, MN | [Apply](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) | 1d |
 | **Virginia Green** | Applications & Analytics Intern | Richmond, VA | [Apply](https://jobs.lever.co/virginiagreen/3cdb9dc4-7bbf-4bb7-a04b-e2636404abfd/apply) | 1d |
 | **World Mechanics** | Fellow | Montreal, QC, Canada / Berkeley, CA | [Apply](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | 1d |
@@ -646,12 +646,12 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | ↳ | Internship - Proto Operations Engineer | Wilton, CT, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship+-+Proto+Operations+Engineer%22+00359449) | 2d |
 | ↳ | Internship - Technical Author/Knowledge Management | San Diego, CA, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship+-+Technical+Author%2FKnowledge+Management%22+00359009) | 2d |
 | ↳ | Internship – Mechatronics & Test Competency Engineer | Wilton, CT, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship+%E2%80%93+Mechatronics+%26+Test+Competency+Engineer%22+00358877) | 2d |
-| ↳ | Internship – Production Data Analyst | Wilton, CT, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship+%E2%80%93+Production+Data+Analyst%22+00358884) | 2d |
+| ↳ | Internship – Production Data Analyst | Wilton, CT, USA | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00358884) | 2d |
 | **AstraZeneca** | Cell Line Development Intern, Viral Vector for Cell Therapy | Gaithersburg - MD | [Apply](https://www.google.com/search?q=AstraZeneca+%22Cell+Line+Development+Intern%2C+Viral+Vector+for+Cell+Therapy%22+266091) | 2d |
 | **Axcelis Technologies** | Data Scientist Co-op | Beverly, MA | [Apply](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184) | 2d |
 | **Barry-Wehmiller** | Industrial Engineering Intern | Green Bay, WI | [Apply](https://www.google.com/search?q=Barry-Wehmiller+%22Industrial+Engineering+Intern%22+R023522) | 2d |
 | **Base Power Company** | Supplier Industrialization Engineering Intern | Austin, TX | [Apply](https://jobs.ashbyhq.com/base-power/aaf3b9dc-e691-44db-9281-fd9ddcbd07e9) | 2d |
-| **Baxter International** | Intern - Data Science | Round Lake, Illinois | [Apply](https://www.google.com/search?q=Baxter+International+%22Intern+-+Data+Science%22+214618) | 2d |
+| **Baxter International** | Intern - Data Science | Round Lake, Illinois | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1) | 2d |
 | **BlackRock** | 2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional... | Chicago, IL | [Apply](https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Chicago-IL/XMLNAME-2027-Quantitative-Masters-Internship-Program---Sales---Relationship-Management---Institutional-Wealth---Chicago_R266475) | 2d |
 | **Bland & Associates** | Accounting & MIS Intern | Omaha, NE | [Apply](https://blandandassociates.bamboohr.com/careers/86/) | 2d |
 | **Booz Allen Hamilton** | Corporate Growth AI & Data Intelligence Intern | McLean, VA | [Apply](https://www.google.com/search?q=Booz+Allen+Hamilton+%22Corporate+Growth+AI+%26+Data+Intelligence+Intern%22+R0254911) | 2d |
@@ -661,14 +661,14 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **BradyPLUS** | Firmware Engineer Intern | Milwaukee, WI, United States | [Apply](https://jobright.ai/jobs/info/6b1818da37079c74d558a11a?utm_campaign=1079&utm_source=git) | 2d |
 | ↳ | Software Development Intern | Milwaukee, WI, United States | [Apply](https://jobright.ai/jobs/info/6b1818c7f28a70c90949538b?utm_campaign=1079&utm_source=git) | 2d |
 | ↳ | Software Quality Assurance Intern | Plymouth, MN, United States | [Apply](https://jobright.ai/jobs/info/6b1818e475229156218a100d?utm_campaign=1079&utm_source=git) | 2d |
-| **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Princeton NJ US | [Apply](https://www.google.com/search?q=Bristol+Myers+Squibb+%22Agentic+AI+%26+Enterprise+Workflow+Automation+Intern%22+R1609336) | 2d |
+| **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Princeton NJ US | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336) | 2d |
 | ↳ | Neuroscience Co-op: Assay Development (Microfluidics) | Cambridge Crossing - MA - US | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Neuroscience-Co-op--Assay-Development--Microfluidics-_R1609337) | 2d |
 | ↳ | Spatial Omics Data Platform & AI Agents Intern | Cambridge Crossing MA US | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335) | 2d |
 | ↳ | Summer Intern, iPSC-Derived Neuronal Models (Translational Development) | Princeton - NJ - US | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Summer-Intern--iPSC-Derived-Neuronal-Models--Translational-Development-_R1609329) | 2d |
 | **Castelion** | Embedded Software Engineering Intern - Spring/Summer 2027 | Torrance, CA, United States | [Apply](https://jobright.ai/jobs/info/6af29e4012ea2d46c53e269a?utm_campaign=1079&utm_source=git) | 2d |
-| **Clarios** | Engineering Intern - Geneva, IL (Summer 2027) | IL | [Apply](https://www.google.com/search?q=Clarios+%22Engineering+Intern+-+Geneva%2C+IL+%28Summer+2027%29%22+WD51483) | 2d |
+| **Clarios** | Engineering Intern - Geneva, IL (Summer 2027) | IL | [Apply](https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers/job/United-States-Illinois-Geneva/Engineering-Intern---Geneva--IL--Summer-2027-_WD51483) | 2d |
 | **ConocoPhillips** | Information Technology Intern | Bartlesville, OK / Houston, TX / Anchorage, AK | [Apply](https://go.vansh.nyc/1UQ) | 2d |
-| **Crowe** | AI Engineering Intern | Chicago IL USA | [Apply](https://www.google.com/search?q=Crowe+%22AI+Engineering+Intern%22+51782) | 2d |
+| **Crowe** | AI Engineering Intern | Chicago IL USA | [Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/AI-Engineering-Intern_R-51782) | 2d |
 | **Danaher** | R&D Process Research Co-Op (Spring-Summer 2027) | Pensacola, Florida, United States | [Apply](https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs/job/Pensacola-Florida-United-States/R-D-Process-Research-Co-Op--Spring-Summer-2027-_R1321351) | 2d |
 | **GEICO** | TDP Software and AI Intern | Palo Alto, CA / NYC / Bethesda, MD | [Apply](https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024) | 2d |
 | **General Dynamics** | ServiceNow SRE Engineer Intern | Dedham, MA, United States | [Apply](https://jobright.ai/jobs/info/6b1865b9cba916cb1a636ec5?utm_campaign=1079&utm_source=git) | 2d |
@@ -705,7 +705,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **MerQube** | Financial Engineering Intern | New York, NY | [Apply](https://go.vansh.nyc/1Ur) | 2d |
 | **Morgan Street** | Security Intern | Chicago, IL | [Apply](https://go.vansh.nyc/1WQ) | 2d |
 | **Nokia** | Bell Labs Radio Systems 6G Intern | United States | [Apply](https://www.google.com/search?q=Nokia+%22Bell+Labs+Radio+Systems+6G+Intern%22+42628) | 2d |
-| ↳ | Optics Mfg Industrial Engineering Intern | United States | [Apply](https://www.google.com/search?q=Nokia+%22Optics+Mfg+Industrial+Engineering+Intern%22+42619) | 2d |
+| ↳ | Optics Mfg Industrial Engineering Intern | United States | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619) | 2d |
 | ↳ | Technical Documentation Writer Summer Intern | United States | [Apply](https://www.google.com/search?q=Nokia+%22Technical+Documentation+Writer+Summer+Intern%22+42523) | 2d |
 | **Northrop Grumman** | 2027 Industrial Engineering Intern - San Diego CA | United States-California-San Diego | [Apply](https://www.google.com/search?q=Northrop+Grumman+%222027+Industrial+Engineering+Intern+-+San+Diego+CA%22+R10263245) | 2d |
 | **Planet** | Intern, Spacecraft Systems Engineering | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458229) | 2d |
@@ -735,7 +735,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Veolia Environnement SA** | Process Engineering Intern | Minnetonka, MN | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166072299) | 2d |
 | **ViaSat** | Cybersecurity Software Engineer Intern | Carlsbad, CA | [Apply](https://go.vansh.nyc/1UL) | 2d |
 | **VIAVI** | Summer Intern - Software Engineer - Full-Time | Indianapolis, IN | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464) | 2d |
-| **Viavi Solutions** | Summer Intern, Software Engineer (Full-Time) | Indianapolis, IN USA | [Apply](https://www.google.com/search?q=Viavi+Solutions+%22Summer+Intern%2C+Software+Engineer+%28Full-Time%29%22+260005464) | 2d |
+| **Viavi Solutions** | Summer Intern, Software Engineer (Full-Time) | Indianapolis, IN USA | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464) | 2d |
 | **Vortexion Labs** | Firmware and Software Test Intern | Mequon, WI, United States | [Apply](https://jobright.ai/jobs/info/6b181b9b37079c74d558a28a?utm_campaign=1079&utm_source=git) | 2d |
 | **Williams International** | (4) Intern - Full Stack Developer (Summer 2027) | Pontiac, MI, United States | [Apply](https://jobright.ai/jobs/info/6b1870b4a54f2b9c74e6795c?utm_campaign=1079&utm_source=git) | 2d |
 | **Woven** | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | [Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) | 2d |
@@ -799,9 +799,9 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Pilot Company** | Program Intern, Leadership Development | Knoxville, TN, United States | [Apply](https://jobs.smartrecruiters.com/PilotCompany/744000165790216) | 3d |
 | **PNC Financial Services** | Data, Modeling, and Analytics Intern - Modeling | Tysons, VA / Pittsburgh, PA / East Brunswick, NJ | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) | 3d |
 | **Proofpoint** | AI Engineer Intern | Sunnyvale, CA | [Apply](https://www.google.com/search?q=Proofpoint+%22AI+Engineer+Intern%22+R15099) | 3d |
-| ↳ | AI Platform Engineer Intern - Enterprise AI Enablement | Sunnyvale, CA | [Apply](https://www.google.com/search?q=Proofpoint+%22AI+Platform+Engineer+Intern+-+Enterprise+AI+Enablement%22+R15092) | 3d |
+| ↳ | AI Platform Engineer Intern - Enterprise AI Enablement | Sunnyvale, CA | [Apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092) | 3d |
 | ↳ | AI Program Intern | Draper, UT | [Apply](https://www.google.com/search?q=Proofpoint+%22AI+Program+Intern%22+R15095) | 3d |
-| ↳ | Professional Services Operations Business Analyst Intern | Sunnyvale, CA | [Apply](https://www.google.com/search?q=Proofpoint+%22Professional+Services+Operations+Business+Analyst+Intern%22+R15096) | 3d |
+| ↳ | Professional Services Operations Business Analyst Intern | Sunnyvale, CA | [Apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Sunnyvale-CA/Professional-Services-Operations-Business-Analyst-Intern_R15096-1) | 3d |
 | **RAVE Aerospace** | Engineering Analytics Intern | Brea, CA | [Apply](https://apply.workable.com/raveaerospace/j/181611F66A/apply) | 3d |
 | ↳ | Intern - Software Engineering (Test Automation) | Laramie, WY, United States | [Apply](https://jobright.ai/jobs/info/6b17252ebacfefb9f725cdd4?utm_campaign=1079&utm_source=git) | 3d |
 | **RTX** | Statistics & Data Analytics Intern - Summer 2027 | CT-EAST HARTFORD-ETC | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089) | 3d |
@@ -825,7 +825,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Underwriters Laboratories** | Data Science Intern | Remote in USA | [Apply](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) | 3d |
 | **Vertex Pharmaceuticals** | Statistical Programming Intern - Statistical Programming 🎓 | Boston, MA | [Apply](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411) | 3d |
 | **XPENG Motors** | Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA | [Apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | 3d |
-| **Zebra** | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, Illinois | [Apply](https://www.google.com/search?q=Zebra+%222027+Summer+Internship+%28US%29+-+Firmware+%2F+Software+Engineer%22+JR104265) | 3d |
+| **Zebra** | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, Illinois | [Apply](https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265) | 3d |
 | ↳ | 2027 Summer Internship (US) - Machine Vision Application Engineer | USA - Holtsville, New York | [Apply](https://www.google.com/search?q=Zebra+%222027+Summer+Internship+%28US%29+-+Machine+Vision+Application+Engineer%22+JR103661) | 3d |
 | **A Better Way PAC** | Website Development Intern/Volunter (Unpaid) | United States | [Apply](https://jobright.ai/jobs/info/6b1663681b008128d0cd1018?utm_campaign=1079&utm_source=git) | 4d |
 | **ABB** | Finance Systems Intern- Summer 2027 | Fort Smith, Arkansas, United... | [Apply](https://www.google.com/search?q=ABB+%22Finance+Systems+Intern-+Summer+2027%22+JR00054095) | 4d |
