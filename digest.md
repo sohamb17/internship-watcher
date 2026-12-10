@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 01:32 UTC · 3 new listings_
+_Updated 2026-12-10 02:01 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - Quantum Error Correction | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Quantum+Error+Correction%22+200070649) |
-| today | **Crane Co.** | Systems Engineering Intern | Lynnwood, Washington | zapplyjobs | [apply](https://www.google.com/search?q=Crane+Co.+%22Systems+Engineering+Intern%22+JR103033) |
-| today | **Crane Co.** | Test Engineering Intern | Lynnwood, Washington | zapplyjobs | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) |
+Nothing new this run.
 
 ## Watched company portals
 
