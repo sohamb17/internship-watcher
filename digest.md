@@ -1,20 +1,23 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 19:33 UTC · 9 new listings_
+_Updated 2026-12-10 20:03 UTC · 12 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (12) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AECOM** | Dam Safety Engineering Intern | Germantown, MD, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000166520178) |
-| today | **AeroVironment** | Software Quality Assurance Engineering Intern | Melbourne, FL | zapplyjobs | [apply](https://www.google.com/search?q=AeroVironment+%22Software+Quality+Assurance+Engineering+Intern%22+9586) |
-| today | **Allied Consultants, Inc.** | Software Developer Intern | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ad7cc8a4d453428afd7f8?utm_campaign=1079&utm_source=git) |
-| today | **ASML** | Internship - Optical Design Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://www.google.com/search?q=ASML+%22Internship+-+Optical+Design+Engineer%22+00358233) |
-| today | **BAE Systems** | Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027) | Cedar Rapids, Iowa | zapplyjobs | [apply](https://www.google.com/search?q=BAE+Systems+%22Material+Engineering+Co-op+III+%28Spring%2FSummer+2027+or+Summer%2FFall+2027%29%22+129786BR) |
-| today | **Genentech** | 2027 Summer Intern - Research Oncology | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+Research+Oncology%22+130866) |
-| today | **Jobs at UHS** | Application Analyst Intern - Behavioral Health Business Systems | Brentwood, TN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ae07f33da2cbc90ec38dd?utm_campaign=1079&utm_source=git) |
-| today | **Jobs at UHS** | Application Analyst Intern - Imaging and Documentation* | King of Prussia, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ae1024bab701e690c93bf?utm_campaign=1079&utm_source=git) |
-| today | **RTX** | Networking Research Engineer – Summer 2027 Intern | MA-CAMBRIDGE-BBN06 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546) |
+| today | **AstraZeneca** | Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization | Gaithersburg - MD | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Biologics+Engineering+Intern%3A+Benchmarking+AI-Guided+Bispecific+Antibody+Design+and+Characterization%22+266326) |
+| no date · seen today | **Legend Biotech** | Data Science, Omics Intern | Somerset, New Jersey, United States | Company portals | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) |
+| no date · seen today | **Legend Biotech** | Master Data Management & Governance Intern | Raritan, New Jersey, United States | Company portals | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762592005) |
+| no date · seen today | **Legend Biotech** | Process Data Analyst Intern | Somerset, New Jersey, United States | Company portals | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) |
+| no date · seen today | **Legend Biotech** | Research Intern | Philadelphia, Pennsylvania, United States | Company portals | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762659005) |
+| no date · seen today | **Legend Biotech** | Science Intern | Somerset, New Jersey, United States | Company portals | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762649005) |
+| no date · seen today | **Legend Biotech** | Security Operations Center (SOC) Intern | Somerset, New Jersey, United States | Company portals | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762587005) |
+| no date · seen today | **Legend Biotech** | Translational Data Science Intern | Somerset, New Jersey, United States | Company portals | [apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) |
+| today | **Lockheed Martin** | Classified Cyber Security Intern- Orlando, FL | Orlando, FL | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Classified+Cyber+Security+Intern-+Orlando%2C+FL%22+996478364883) |
+| today | **Menasha Corporation** | Data Analyst Intern | Neenah, Wisconsin | zapplyjobs | [apply](https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Data-Analyst-Intern_R16500) |
+| today | **Menasha Corporation** | Data Analytics Intern | Neenah, Wisconsin | zapplyjobs | [apply](https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) |
+| today | **Menasha Corporation** | Industrial Engineering Intern | Neenah, Wisconsin | zapplyjobs | [apply](https://menasha.wd12.myworkdayjobs.com/en-US/menashacorp/job/Neenah-Wisconsin/Industrial-Engineering-Intern_R16684) |
 
 ## Watched company portals
 
