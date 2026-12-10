@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 22:31 UTC · 2 new listings_
+_Updated 2026-12-10 22:49 UTC · 4 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **Waymo** | 2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation | Mountain View, CA, USA | zapplyjobs | [apply](https://job-boards.greenhouse.io/waymo/jobs/8471060) |
-| today | **Atlantic Health System** | Data Management (Clinical Education) Intern | Morristown, NJ, United States | zapplyjobs | [apply](https://www.google.com/search?q=Atlantic+Health+System+%22Data+Management+%28Clinical+Education%29+Intern%22+35132) |
+| today | **Genentech** | 2027 Summer Intern - Computational Biology and Medicine / AI for Drug Response Modeling | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Computational+Biology+and+Medicine+%2F+AI+for+Drug+Response+Modeling+131035) |
+| today | **John Deere** | Data Science and Engineering Student Intern | Urbandale, IA / Ames, IA | vanshb03 | [apply](https://go.vansh.nyc/1Xe) |
+| today | **SEKISUI KYDEX** | IT Programmer Analyst Intern SUMMER | Bloomsburg, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b0fcacff1146cbfb4974f?utm_campaign=1079&utm_source=git) |
+| today | **Trimble** | AI Quality Assurance Intern | OR, Lake Oswego | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840) |
 
 ## Watched company portals
 
