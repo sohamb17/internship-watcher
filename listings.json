@@ -3113,6 +3113,16 @@
 "src": "simplify",
 "url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34551"
 },
+"atlantichealthsystem|clinical data education management": {
+"company": "Atlantic Health System",
+"degrees": [],
+"found": 20797,
+"loc": "Morristown, NJ, United States",
+"posted": 20797,
+"role": "Data Management (Clinical Education) Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Atlantic+Health+System+%22Data+Management+%28Clinical+Education%29+Intern%22+35132"
+},
 "atlantichealthsystem|information support tech technology": {
 "company": "Atlantic Health System",
 "degrees": [],
@@ -31030,6 +31040,16 @@
 "role": "Software Engineer Intern - MS/PhD - Onboard Developer Platform",
 "src": "simplify",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198"
+},
+"waymo|dynamics modeling ms phd simulation vehicle": {
+"company": "Waymo",
+"degrees": [],
+"found": 20797,
+"loc": "Mountain View, CA, USA",
+"posted": 20797,
+"role": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/waymo/jobs/8471060"
 },
 "waymo|efficiency engineer frameworks ml ms phd software": {
 "company": "Waymo",

@@ -1,17 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 22:03 UTC · 6 new listings_
+_Updated 2026-12-10 22:31 UTC · 2 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - Compiler and Runtime Optimization of LLM Inference | Mountain View, California,... | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Compiler+and+Runtime+Optimization+of+LLM+Inference%22+200070769) |
-| today | **AstraZeneca** | Process Development AI & Data Science Engineering Intern | – Santa Monica Colorado Avenue – CA | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Process+Development+AI+%26+Data+Science+Engineering+Intern%22+266331) |
-| today | **Gauss Management Research & Engineering (GMRE Inc.)** | Web Application Developer Intern | South Ogden, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b00a11cfd1407e7fdfaee?utm_campaign=1079&utm_source=git) |
-| today | **GDIT** | Summer 2027 Cloud Services Internship | USA VA Chantilly | zapplyjobs | [apply](https://www.google.com/search?q=GDIT+%22Summer+2027+Cloud+Services+Internship%22+RQ233855) |
-| today | **Oakwood PMS** | UI/UX Engineer Intern – Front-End Design | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1afceae958dcd034886752?utm_campaign=1079&utm_source=git) |
-| today | **Smartsheet Job Ads** | Software Engineering Intern, Resource Management Team | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1X9) |
+| today | ⭐ **Waymo** | 2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation | Mountain View, CA, USA | zapplyjobs | [apply](https://job-boards.greenhouse.io/waymo/jobs/8471060) |
+| today | **Atlantic Health System** | Data Management (Clinical Education) Intern | Morristown, NJ, United States | zapplyjobs | [apply](https://www.google.com/search?q=Atlantic+Health+System+%22Data+Management+%28Clinical+Education%29+Intern%22+35132) |
 
 ## Watched company portals
 
