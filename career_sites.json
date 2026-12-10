@@ -1,0 +1,26 @@
+{
+  "_help": "Where zapply's Oracle and Phenom links really point. The key is the company part of zapply's link (zapply.jobs/l/d/oracle-<key>-<id>). Oracle: 'host/site' from any of that company's job URLs (.../hcmUI/CandidateExperience/en/sites/<site>/job/<id>). Phenom: the part of a job URL before /job/<id>. A company missing here gets a Google search link, and its Oracle host is also learned automatically once any other source lists one of its jobs.",
+  "oracle": {
+    "atlantic-health": "erqh.fa.us2.oraclecloud.com/CX_1001",
+    "cummins": "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+    "dell-technologies": "iawmqy.fa.ocs.oraclecloud.com/careers",
+    "emerson-electric": "hdjq.fa.us2.oraclecloud.com/CX_1",
+    "fortive": "ejta.fa.us6.oraclecloud.com/CX_2001",
+    "gm-financial": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+    "hdhl": "hdhl.fa.us6.oraclecloud.com/CX_1",
+    "honeywell": "ibqbjb.fa.ocs.oraclecloud.com/Honeywell",
+    "jpmorgan-chase": "jpmc.fa.oraclecloud.com/CX_1001",
+    "kroger": "eluq.fa.us2.oraclecloud.com/CX_2001",
+    "nokia": "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+    "sherwin-williams": "ejhp.fa.us6.oraclecloud.com/CX_2",
+    "texas-instruments": "edbz.fa.us2.oraclecloud.com/CX",
+    "vertiv": "egup.fa.us2.oraclecloud.com/CX",
+    "wsp": "emit.fa.ca3.oraclecloud.com/CX_2001"
+  },
+  "phenom": {
+    "bae-systems": "https://jobs.baesystems.com/global/en",
+    "cisco": "https://careers.cisco.com/global/en",
+    "danaher": "https://jobs.danaher.com/global/en",
+    "ups": "https://www.jobs-ups.com/us/en"
+  }
+}
