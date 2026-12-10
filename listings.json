@@ -3753,6 +3753,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Baxter+International+%22Associate+Data+Scientist+Co-op%22+207560"
 },
+"baxterinternational|d development materials r": {
+"company": "Baxter International",
+"degrees": [],
+"found": 20797,
+"loc": "Round Lake, Illinois",
+"posted": 20797,
+"role": "Materials Development R&D Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Baxter+International+%22Materials+Development+R%26D+Intern%22+214296"
+},
 "baxterinternational|data science": {
 "company": "Baxter International",
 "degrees": [],
@@ -14596,6 +14606,18 @@
 "src": "ats",
 "url": "https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129"
 },
+"kla|ai edge sensors smart": {
+"company": "KLA",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "Ann Arbor, MI",
+"posted": 20797,
+"role": "Edge AI / Smart Sensors Intern",
+"src": "simplify",
+"url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530"
+},
 "kla|ai engineer": {
 "company": "KLA",
 "degrees": [
@@ -15267,6 +15289,16 @@
 "role": "Software Developer Intern",
 "src": "simplify",
 "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00191713"
+},
+"leidos|engineer fgpa": {
+"company": "Leidos",
+"degrees": [],
+"found": 20797,
+"loc": "Arlington, VA",
+"posted": 20797,
+"role": "FGPA Engineer Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Leidos+%22FGPA+Engineer+Intern%22+00198750"
 },
 "leidos|engineer integration software systems": {
 "company": "Leidos",
@@ -29139,6 +29171,16 @@
 "role": "Software Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1uC"
+},
+"unitededucators|data scientist": {
+"company": "United Educators",
+"degrees": [],
+"found": 20797,
+"loc": "Bethesda, MD",
+"posted": 20797,
+"role": "Data Scientist Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1WU"
 },
 "unitedparcelservice|americas analytics business region": {
 "company": "United Parcel Service",

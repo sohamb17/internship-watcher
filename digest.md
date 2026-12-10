@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 15:31 UTC · 1 new listing_
+_Updated 2026-12-10 16:02 UTC · 4 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Motorola Solutions** | 2027 Summer Internship - Embedded Software | Schaumburg, IL | zapplyjobs | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) |
+| today | **Baxter International** | Materials Development R&D Intern | Round Lake, Illinois | zapplyjobs | [apply](https://www.google.com/search?q=Baxter+International+%22Materials+Development+R%26D+Intern%22+214296) |
+| today | **KLA** | Edge AI / Smart Sensors Intern | Ann Arbor, MI (+1 more) | SimplifyJobs | [apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) |
+| today | **Leidos** | FGPA Engineer Intern | Arlington, VA | zapplyjobs | [apply](https://www.google.com/search?q=Leidos+%22FGPA+Engineer+Intern%22+00198750) |
+| today | **United Educators** | Data Scientist Intern | Bethesda, MD | vanshb03 | [apply](https://go.vansh.nyc/1WU) |
 
 ## Watched company portals
 
