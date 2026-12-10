@@ -1,14 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 23:01 UTC · 0 new listings_
+_Updated 2026-12-10 23:31 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Genentech** | 2027 Summer Intern - Agentic AI   AI for Drug Discovery | New York | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Agentic+AI+++AI+for+Drug+Discovery+131324) |
+| today | **Trimble** | DevOps Engineering Intern | OR, Lake Oswego | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844) |
+| today | **Trimble** | Software Testing Engineer Intern | CO, Westminster | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077) |
 
 ## Watched company portals
 
 Every board polled each run, with the page to check by hand.
 
-_484 boards_
+_477 boards_
 
 | Company | Platform | Careers page |
 |---|---|---|
@@ -33,7 +39,6 @@ _484 boards_
 | Allegion | workday | [open](https://allegion.wd5.myworkdayjobs.com/careers) |
 | Allen Control Systems | ashby | [open](https://jobs.ashbyhq.com/allen-control-systems) |
 | Amazon | amazon | [open](https://www.amazon.jobs/en/search?base_query=intern) |
-| AMCA | greenhouse | [open](https://job-boards.greenhouse.io/amca) |
 | AMEND Consulting | greenhouse | [open](https://job-boards.greenhouse.io/amendconsulting) |
 | American Family Insurance Group | workday | [open](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers) |
 | Amgen | workday | [open](https://amgen.wd1.myworkdayjobs.com/careers) |
@@ -131,7 +136,6 @@ _484 boards_
 | Crest Industries | lever | [open](https://jobs.lever.co/crestoperations) |
 | Crystal Dynamics | greenhouse | [open](https://job-boards.greenhouse.io/crystaldynamics) |
 | CTGT | ashby | [open](https://jobs.ashbyhq.com/ctgt) |
-| Cursor | ashby | [open](https://jobs.ashbyhq.com/cursor) |
 | CVS Health | workday | [open](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers) |
 | Cybernetic Labs | ashby | [open](https://jobs.ashbyhq.com/netic) |
 | Cyvl | ashby | [open](https://jobs.ashbyhq.com/cyvl) |
@@ -148,7 +152,6 @@ _484 boards_
 | DoorDash | greenhouse | [open](https://job-boards.greenhouse.io/doordashusa) |
 | Dow Jones | workday | [open](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career) |
 | DraftKings | workday | [open](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal) |
-| DriveWealth | greenhouse | [open](https://job-boards.greenhouse.io/drivewealth) |
 | DriveWealth | ashby | [open](https://jobs.ashbyhq.com/drivewealth) |
 | Dropbox | greenhouse | [open](https://job-boards.greenhouse.io/dropbox) |
 | DRW | greenhouse | [open](https://job-boards.greenhouse.io/drweng) |
@@ -334,7 +337,6 @@ _484 boards_
 | Point72 | greenhouse | [open](https://job-boards.greenhouse.io/point72) |
 | Powertown | ashby | [open](https://jobs.ashbyhq.com/powertown) |
 | Pramaana Labs | ashby | [open](https://jobs.ashbyhq.com/pramaana-labs) |
-| Pretium | greenhouse | [open](https://job-boards.greenhouse.io/pretiuminternships2027) |
 | Primer | ashby | [open](https://jobs.ashbyhq.com/primer) |
 | Procter & Gamble | workday | [open](https://pg.wd5.myworkdayjobs.com/1000) |
 | Profluent | greenhouse | [open](https://job-boards.greenhouse.io/profluent) |
@@ -387,7 +389,6 @@ _484 boards_
 | ServiceNow | smartrecruiters | [open](https://jobs.smartrecruiters.com/ServiceNow) |
 | SharkNinja | greenhouse | [open](https://job-boards.greenhouse.io/sharkninjaoperatingllc) |
 | Shield AI | lever | [open](https://jobs.lever.co/shieldai) |
-| Shield AI | ashby | [open](https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a) |
 | ShopBack | lever | [open](https://jobs.lever.co/shopback-2) |
 | Sierra | ashby | [open](https://jobs.ashbyhq.com/Sierra) |
 | Sierra Nevada Corporation | workday | [open](https://snc.wd1.myworkdayjobs.com/snc_external_career_site) |
@@ -435,7 +436,6 @@ _484 boards_
 | The MJ Companies | greenhouse | [open](https://job-boards.greenhouse.io/themjcos) |
 | The New York Times | greenhouse | [open](https://job-boards.greenhouse.io/thenewyorktimes) |
 | The Nuclear Company | greenhouse | [open](https://job-boards.greenhouse.io/thenuclearcompany) |
-| The Robotics Company | ashby | [open](https://jobs.ashbyhq.com/the-robotics-company) |
 | The Trade Desk | greenhouse | [open](https://job-boards.greenhouse.io/thetradedesk) |
 | The Voleon Group | ashby | [open](https://jobs.ashbyhq.com/voleon) |
 | Together AI | greenhouse | [open](https://job-boards.greenhouse.io/togetherai) |
@@ -486,7 +486,6 @@ _484 boards_
 | Workshop | greenhouse | [open](https://job-boards.greenhouse.io/workshop) |
 | WorldEngine AI | ashby | [open](https://jobs.ashbyhq.com/worldengine) |
 | Wurl | greenhouse | [open](https://job-boards.greenhouse.io/wurljobs) |
-| xAI | greenhouse | [open](https://job-boards.greenhouse.io/xai) |
 | Xcimer Energy | lever | [open](https://jobs.lever.co/xcimer) |
 | Xterra AI | ashby | [open](https://jobs.ashbyhq.com/xterra%20ai) |
 | XTX Markets | greenhouse | [open](https://job-boards.greenhouse.io/xtxmarketstechnologies) |
