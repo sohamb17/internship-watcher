@@ -382,6 +382,18 @@
 "src": "ats",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064"
 },
+"adobe|consultant support technical": {
+"company": "Adobe",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "San Jose, CA",
+"posted": 20755,
+"role": "Technical Support Consultant Intern",
+"src": "simplify",
+"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785"
+},
 "adobe|engineer learning machine": {
 "company": "Adobe",
 "degrees": [],
@@ -8342,6 +8354,16 @@
 "src": "simplify",
 "url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065"
 },
+"emersoncollective|cyber operations technology": {
+"company": "Emerson Collective",
+"degrees": [],
+"found": 20797,
+"loc": "Washington, DC",
+"posted": 20782,
+"role": "Technology Intern, Cyber Operations",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1Ww"
+},
 "emersoncollective|data": {
 "company": "Emerson Collective",
 "degrees": [
@@ -11436,6 +11458,16 @@
 "role": "Software Engineer Intern - Modeling & Simulation - Multiple Teams",
 "src": "simplify",
 "url": "https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936/apply"
+},
+"herzog|software": {
+"company": "Herzog",
+"degrees": [],
+"found": 20797,
+"loc": "St. Joseph, MO, United States",
+"posted": 20796,
+"role": "Software Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6aa02fb0500b01124c777326?utm_campaign=1079&utm_source=git"
 },
 "hewlettpackardenterprise|ai automation sourcing strategic": {
 "company": "Hewlett Packard Enterprise",
@@ -29291,6 +29323,18 @@
 "role": "Cybersecurity Software Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1UL"
+},
+"viasat|engineer full software stack": {
+"company": "ViaSat",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "Carlsbad, CA",
+"posted": 20797,
+"role": "Full-Stack Software Engineer Intern",
+"src": "simplify",
+"url": "https://careers.viasat.com/jobs/13019?icims=1&lang=en-us"
 },
 "viatris|worker": {
 "company": "Viatris",

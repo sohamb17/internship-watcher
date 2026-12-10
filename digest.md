@@ -1,19 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 00:31 UTC · 8 new listings_
+_Updated 2026-12-10 01:01 UTC · 4 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Emerson Collective** | Data Intern | Chicago, IL | SimplifyJobs | [apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
-| today | **Forward Networks** | Productivity Engineering Intern | Santa Clara, CA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
-| today | **M.C. Dean** | Software Engineer Intern | Tysons, VA (+1 more) | SimplifyJobs | [apply](https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us) |
-| today | **nLIGHT** | Software Engineer Intern | Camas, WA | vanshb03 | [apply](https://go.vansh.nyc/1Wl) |
-| 1d ago | **Baird** | Finance Data & Analytics Intern | Milwaukee, WI | SimplifyJobs | [apply](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) |
-| 1d ago | **Callaway Golf** | Business Data Reporting and Analytics Intern | Carlsbad, CA | SimplifyJobs | [apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) |
-| 92d ago | **The Aerospace Corporation** | Machine Learning Engineering Intern<br>Master's/PhD | Colorado Springs, CO / El Segundo, CA | SimplifyJobs | [apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432) |
-| 124d ago | **Axon** | Software Engineer Intern | Boston, MA / Seattle, WA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003) |
+| 42d ago | ⭐ **Adobe** | Technical Support Consultant Intern | San Jose, CA | SimplifyJobs | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785) |
+| today | **ViaSat** | Full-Stack Software Engineer Intern | Carlsbad, CA (+1 more) | SimplifyJobs | [apply](https://careers.viasat.com/jobs/13019?icims=1&lang=en-us) |
+| 1d ago | **Herzog** | Software Intern | St. Joseph, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa02fb0500b01124c777326?utm_campaign=1079&utm_source=git) |
+| 15d ago | **Emerson Collective** | Technology Intern, Cyber Operations | Washington, DC | vanshb03 | [apply](https://go.vansh.nyc/1Ww) |
 
 ## Watched company portals
 
