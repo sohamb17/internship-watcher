@@ -1,16 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 17:03 UTC · 5 new listings_
+_Updated 2026-12-10 17:31 UTC · 9 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **Salesforce** | Summer 2027 Intern - DevOps Engineer - Security & Government | California   San Francisco (+2 more) | Company portals | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2) |
-| today | **AstraZeneca** | Biologics Engineering Summer Intern - Multispecific Antibody Engineering | Gaithersburg - MD | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Biologics+Engineering+Summer+Intern+-+Multispecific+Antibody+Engineering%22+266307) |
-| today | **Microchip Technology** | Intern-Engineering (Power Electronics) | AZ - Chandler | zapplyjobs | [apply](https://www.google.com/search?q=Microchip+Technology+%22Intern-Engineering+%28Power+Electronics%29%22+26) |
-| today | **Port Authority NY NJ** | Summer Intern - Regional Planning | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false) |
-| today | **Universal Health Services** | Software Engineer Intern | King of Prussia, PA | SimplifyJobs | [apply](https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us) |
+| today | **Cognizant** | Fusion Internship Program / Frontier Engineer Track (Agentic/AI) | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1abe308a4d453428afcbf6?utm_campaign=1079&utm_source=git) |
+| today | **Mayhill Hospital** | Application Analyst Intern - Behavioral Health Business Systems | Brentwood, TN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ac01fe958dcd0348847e9?utm_campaign=1079&utm_source=git) |
+| today | **Mayhill Hospital** | Application Analyst Intern - Imaging and Documentation* | King of Prussia, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ac0234bab701e690c8094?utm_campaign=1079&utm_source=git) |
+| today | **Mayhill Hospital** | Software Engineer Intern* | King of Prussia, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ac00c8a4d453428afcc6a?utm_campaign=1079&utm_source=git) |
+| today | **UHS** | Application Analyst Intern - Behavioral Health Business Systems | Brentwood, TN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1abf1b49662caa721ad2f4?utm_campaign=1079&utm_source=git) |
+| today | **UHS** | Application Analyst Intern - Imaging and Documentation* | King of Prussia, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1abf2d8bc4b81ca059c62c?utm_campaign=1079&utm_source=git) |
+| today | **UHS Physician Careers** | Application Analyst Intern - Behavioral Health Business Systems | Brentwood, TN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ac118c431073053251815?utm_campaign=1079&utm_source=git) |
+| today | **UHS Physician Careers** | Application Analyst Intern - Imaging and Documentation* | King of Prussia, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ac136cff1146cbfb472b2?utm_campaign=1079&utm_source=git) |
+| today | **UHS Physician Careers** | Software Engineer Intern* | King of Prussia, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ac11433da2cbc90ec292d?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

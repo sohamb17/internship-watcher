@@ -6630,6 +6630,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1JE"
 },
+"cognizant|agentic ai engineer frontier fusion track": {
+"company": "Cognizant",
+"degrees": [],
+"found": 20797,
+"loc": "New York, NY, United States",
+"posted": 20797,
+"role": "Fusion Internship Program / Frontier Engineer Track (Agentic/AI)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1abe308a4d453428afcbf6?utm_campaign=1079&utm_source=git"
+},
 "cohesity|engineer software": {
 "company": "Cohesity",
 "degrees": [],
@@ -16881,6 +16891,36 @@
 "role": "Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/maxinsights/5c921b00-e1eb-47d1-8a1b-ca50e5ac926d/application?embed=true"
+},
+"mayhillhospital|analyst application behavioral business health systems": {
+"company": "Mayhill Hospital",
+"degrees": [],
+"found": 20797,
+"loc": "Brentwood, TN, United States",
+"posted": 20797,
+"role": "Application Analyst Intern - Behavioral Health Business Systems",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ac01fe958dcd0348847e9?utm_campaign=1079&utm_source=git"
+},
+"mayhillhospital|analyst application documentation imaging": {
+"company": "Mayhill Hospital",
+"degrees": [],
+"found": 20797,
+"loc": "King of Prussia, PA, United States",
+"posted": 20797,
+"role": "Application Analyst Intern - Imaging and Documentation*",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ac0234bab701e690c8094?utm_campaign=1079&utm_source=git"
+},
+"mayhillhospital|engineer software": {
+"company": "Mayhill Hospital",
+"degrees": [],
+"found": 20797,
+"loc": "King of Prussia, PA, United States",
+"posted": 20797,
+"role": "Software Engineer Intern*",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ac00c8a4d453428afcc6a?utm_campaign=1079&utm_source=git"
 },
 "mayoclinic|ai ml oncology radiation": {
 "company": "Mayo Clinic",
@@ -29190,6 +29230,56 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://udig.com/careers/job-listing/?gh_jid=7999436003"
+},
+"uhsphysiciancareers|analyst application behavioral business health systems": {
+"company": "UHS Physician Careers",
+"degrees": [],
+"found": 20797,
+"loc": "Brentwood, TN, United States",
+"posted": 20797,
+"role": "Application Analyst Intern - Behavioral Health Business Systems",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ac118c431073053251815?utm_campaign=1079&utm_source=git"
+},
+"uhsphysiciancareers|analyst application documentation imaging": {
+"company": "UHS Physician Careers",
+"degrees": [],
+"found": 20797,
+"loc": "King of Prussia, PA, United States",
+"posted": 20797,
+"role": "Application Analyst Intern - Imaging and Documentation*",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ac136cff1146cbfb472b2?utm_campaign=1079&utm_source=git"
+},
+"uhsphysiciancareers|engineer software": {
+"company": "UHS Physician Careers",
+"degrees": [],
+"found": 20797,
+"loc": "King of Prussia, PA, United States",
+"posted": 20797,
+"role": "Software Engineer Intern*",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1ac11433da2cbc90ec292d?utm_campaign=1079&utm_source=git"
+},
+"uhs|analyst application behavioral business health systems": {
+"company": "UHS",
+"degrees": [],
+"found": 20797,
+"loc": "Brentwood, TN, United States",
+"posted": 20797,
+"role": "Application Analyst Intern - Behavioral Health Business Systems",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1abf1b49662caa721ad2f4?utm_campaign=1079&utm_source=git"
+},
+"uhs|analyst application documentation imaging": {
+"company": "UHS",
+"degrees": [],
+"found": 20797,
+"loc": "King of Prussia, PA, United States",
+"posted": 20797,
+"role": "Application Analyst Intern - Imaging and Documentation*",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1abf2d8bc4b81ca059c62c?utm_campaign=1079&utm_source=git"
 },
 "uline|analyst operations": {
 "company": "Uline",
