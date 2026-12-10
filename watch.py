@@ -56,6 +56,7 @@ import http.cookiejar
 import urllib.error
 import urllib.parse
 import urllib.request
+import zlib
 
 STATE = os.environ.get("STATE_FILE", "state.json")
 BOARDS_FILE = os.environ.get("BOARDS_FILE", "boards.json")
@@ -88,6 +89,11 @@ EXCLUDE_ACADEMIC = os.environ.get("EXCLUDE_ACADEMIC", "1") != "0"
 WD_PAGES = int(os.environ.get("WD_PAGES", "10"))
 WD_LIMIT = 20                      # Workday caps a page at 20
 WD_QUERY = os.environ.get("WD_QUERY", "intern")
+# Each Workday board is polled every WD_EVERY-th run (staggered, so a share
+# of them runs every time). Polling ~100 tenants x 10 pages every 30 minutes
+# drew persistent HTTP 429s that silenced most Workday boards; the
+# aggregator sources still cover them in between.
+WD_EVERY = max(1, int(os.environ.get("WD_EVERY", "4")))
 SR_MAX = int(os.environ.get("SR_MAX", "600"))
 AMZN_MAX = int(os.environ.get("AMZN_MAX", "400"))
 
@@ -1532,6 +1538,15 @@ ATS = {"greenhouse": board_greenhouse,
 ATS_OK_BOARDS = set()
 
 
+def _short_board(slug):
+    """'https://intel.wd1.myworkdayjobs.com/External' -> 'intel/External'."""
+    m = _WD_URL.match(slug)
+    if m:
+        return f"{m.group(1)}/{m.group(3)}"
+    m = _EF_URL.match(slug)
+    return m.group(1).split(".")[0] if m else slug
+
+
 def source_ats(boards):
     targets = []
     for kind, entry in boards.items():
@@ -1553,6 +1568,13 @@ def source_ats(boards):
     targets = uniq
     if not targets:
         raise RuntimeError("no ATS boards configured")
+    slot = int(time.time() // 1800)              # one per 30-minute run
+    wd_all = [t for t in targets if t[0] == "workday"]
+    targets = [t for t in targets if t[0] != "workday" or
+               (zlib.crc32(t[1].lower().encode()) + slot) % WD_EVERY == 0]
+    if WD_EVERY > 1:
+        print(f"[ats] workday: {len(wd_all) - (len(uniq) - len(targets))} of "
+              f"{len(wd_all)} boards this run (each every {WD_EVERY} runs)")
 
     def one(t):
         kind, slug, name = t
@@ -1565,13 +1587,23 @@ def source_ats(boards):
         results = list(ex.map(one, targets))
 
     failed = [f"{k}/{s} ({e})" for k, s, _, _, e in results if e]
+    by_err = {}
+    for k, s, _, _, e in results:
+        if e:
+            code = re.search(r"HTTP Error (\d+)", e)
+            by_err.setdefault(code.group(1) if code else e.split(":")[0],
+                              []).append(f"{k}/{_short_board(s)}")
     # Every board that answered, whether or not it has a relevant listing
     # today, so its first internship later is recognised as news.
     ATS_OK_BOARDS.clear()
     ATS_OK_BOARDS.update(f"{k}:{s}" for k, s, _, _, e in results if not e)
     if failed:
-        print(f"[ats] {len(failed)} board(s) unreachable: "
-              f"{', '.join(failed[:6])}", file=sys.stderr)
+        # Every failing board, grouped by error, so dead slugs (404) and
+        # throttling (429) are both visible.
+        print(f"[ats] {len(failed)} board(s) unreachable:", file=sys.stderr)
+        for err, names in sorted(by_err.items(), key=lambda x: -len(x[1])):
+            print(f"[ats]   {err} x{len(names)}: {', '.join(sorted(names))}",
+                  file=sys.stderr)
     # A network blip must not look like "every posting disappeared" and then
     # re-notify everything next run. Bail out and keep the previous state.
     if len(failed) > len(targets) // 2:

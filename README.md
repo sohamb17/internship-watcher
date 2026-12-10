@@ -2166,6 +2166,14 @@ them). At most `WD_PER_HOST` (5) requests run against one host at a time, and
 HTTP 429 is retried with backoff. Unthrottled, the expansion drew 429s from
 `wd1`; at 5 per host it draws none and the whole ATS pass takes ~75 s.
 
+**Workday throttling.** By December, ~70 of the 96 Workday boards were
+failing every run (they answer normally from a browser), consistent with
+tenants rate-limiting ~10 pages every 30 minutes from GitHub's IPs. Each
+Workday board is now polled every `WD_EVERY` (4) runs, staggered so about a
+quarter run each time; the aggregator sources still report those companies in
+between. Every failing board is logged, grouped by HTTP status, so a 404 (the
+company moved boards) and a 429 (throttled) are easy to tell apart.
+
 ### Title filter
 
 Polling whole company boards exposes every engineering discipline a company
