@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 14:31 UTC · 0 new listings_
+_Updated 2026-12-10 15:02 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Baker Hughes** | Intern – System Engineering – 2027 (M/F/D) | Celle, DE | zapplyjobs | [apply](https://www.google.com/search?q=Baker+Hughes+%22Intern+%E2%80%93+System+Engineering+%E2%80%93+2027+%28M%2FF%2FD%29%22+R174771) |
+| today | **RTX** | Trident General Engineering Intern | MA-PITTSFIELD | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22Trident+General+Engineering+Intern%22+01893871) |
+| today | **TAIRC** | Director of Engineering | Indiana, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a97de33da2cbc90ec1cf1?utm_campaign=1079&utm_source=git) |
+| today | **Walmart** | Summer 2027 Corporate Intern: APD Automation Engineer - Masters | Bentonville, AR | Company portals | [apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213) |
+| 1d ago | **Sequoia** | Full Stack AI Developer Intern | Alexandria, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a9a0db24cbc6d683291d1?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
