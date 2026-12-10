@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 05:01 UTC · 3 new listings_
+_Updated 2026-12-10 05:31 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Magna International** | AI & Business Process Improvement Intern | Highland Park, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a0b50b5b265c4efdb9949?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Swimmingly®** | Development Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a14dd04b7a4c0cd6a28fa?utm_campaign=1079&utm_source=git) |
-| 2d ago | **Intuitive Machines** | Intern, Flight Software Integrated Computer Unit (ICU) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a1a25cb7d2a9b3f64d7ae?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
