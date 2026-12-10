@@ -1,18 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 18:02 UTC · 7 new listings_
+_Updated 2026-12-10 18:31 UTC · 2 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Contoro Robotics** | Robotics Engineer Intern, Mechanical | Austin, TX | zapplyjobs | [apply](https://jobs.ashbyhq.com/contoro/64b2ecb3-4136-47a1-af89-5a3b984d6645) |
-| today | **Genentech** | 2027 Summer Intern - Clinical AI   AI for Biology & Translation (AIBT) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+Clinical+AI+++AI+for+Biology+%26+Translation+%28AIBT%29%22+131156) |
-| today | **General Dynamics Information Technology** | Summer 2027 Cloud Developer Intern | USA VA Falls Church | Company portals | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) |
-| today | **Lockheed Martin** | Software Engineer (Simulation) - Intern | Orlando, FL | zapplyjobs | [apply](https://www.google.com/search?q=Lockheed+Martin+%22Software+Engineer+%28Simulation%29+-+Intern%22+996478289395) |
-| today | **Micron Technology** | Intern - DRAM Product Engineer | Boise, ID - Main Site (+1 more) | zapplyjobs | [apply](https://www.google.com/search?q=Micron+Technology+%22Intern+-+DRAM+Product+Engineer%22+JR119794) |
-| today | **RTX** | Factory Enablement Engineering Intern (Summer 2027) | IA-CEDAR RAPIDS | zapplyjobs | [apply](https://www.google.com/search?q=RTX+%22Factory+Enablement+Engineering+Intern+%28Summer+2027%29%22+01893911) |
-| today | **State of North Carolina** | From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction | United States | vanshb03 | [apply](https://go.vansh.nyc/1X1) |
+| today | **Sphere Entertainment Co.** | Technology Operations - Summer 2027 Graduate Student Associate | Los Angeles metropolitan area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ad29c49662caa721adba4?utm_campaign=1079&utm_source=git) |
+| today | **Winklevoss Capital** | Software Engineering Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1acd05c431073053251c7d?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
