@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 03:31 UTC · 1 new listing_
+_Updated 2026-12-10 04:01 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **Mass General Brigham** | Digital Research AI Co-op | Somerville, MA | SimplifyJobs | [apply](https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Digital-Research-AI-Co-op_RQ4083676) |
+| 1d ago | **M.C. Dean, Inc.** | Software Engineer Intern 2026 - 2027 (Tysons, VA) | McLean, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a0162832888fd5e0e9281?utm_campaign=1079&utm_source=git) |
+| 2d ago | **Intuitive Machines** | Intern, 300 Flight Software Engineering | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a0358ba4cadcc5a6afd38?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
