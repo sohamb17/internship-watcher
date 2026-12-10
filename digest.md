@@ -1,26 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 00:02 UTC · 15 new listings_
+_Updated 2026-12-10 00:31 UTC · 8 new listings_
 
-## New listings (15) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AstraZeneca** | Summer 2027 Research Assistant – AI Drug Discovery in Preclinical Hematology | Cambridge Kendall SQ - MA | zapplyjobs | [apply](https://www.google.com/search?q=AstraZeneca+%22Summer+2027+Research+Assistant+%E2%80%93+AI+Drug+Discovery+in+Preclinical+Hematology%22+266232) |
-| today | **International** | Engineer Intern | Lisle, IL | SimplifyJobs | [apply](https://careers.international.com/jobs/62132?icims=1&lang=en-us) |
-| today | **Post Holdings** | Applied Analytics Intern | St. Louis, MO | SimplifyJobs | [apply](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us) |
-| today | **Redapt, Inc.** | Artificial Intelligence (AI) Intern | Las Vegas, NV | vanshb03 | [apply](https://go.vansh.nyc/1Wh) |
-| today | **Samsung Research America** | 2027 Summer Intern, Wireless Connectivity & AI Incubation Research | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | zshah101 | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) |
-| today | **Westinghouse Electric Company** | Summer Intern - Reporting & Analytics | Cranberry Township, PA | SimplifyJobs | [apply](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
-| 1d ago | **Genentech** | 2027 Fall Intern - Multiple Teams | South SF | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225) |
-| 1d ago | **Goaly** | AI Research Scientist Intern<br>Master's/PhD | Palo Alto, CA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true) |
-| 1d ago | **Hypercubic** | Software Engineer Intern - Backend | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f/application?embed=true) |
-| 1d ago | **Lowes Foods Grocery Stores** | Data Analytics & Analytics Intern | Winston-Salem, NC | SimplifyJobs | [apply](https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false) |
-| 1d ago | **Lowes Foods Grocery Stores** | Data Analytics Intern - Merchandising - Trend Development | Winston-Salem, NC | SimplifyJobs | [apply](https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false) |
-| 1d ago | **Marvell** | Legal AI Enablement Intern | Santa Clara, CA | SimplifyJobs | [apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582) |
-| 1d ago | **Roche** | RDS Sequencing Network Intern - Sequencing Software Chapter | Santa Clara, CA | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) |
-| 1d ago | **Stifel** | Data Analyst Intern | St. Louis, MO (+1 more) | SimplifyJobs | [apply](https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false) |
-| 86d ago | **QTS** | Tableau Analytics and Business Intelligence Intern | Overland Park, KS | SimplifyJobs | [apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Overland-Park-KS/Summer-2027-Internship--Tableau-Analytics-and-Business-Intelligence_R2026-2090) |
+| today | **Emerson Collective** | Data Intern | Chicago, IL | SimplifyJobs | [apply](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
+| today | **Forward Networks** | Productivity Engineering Intern | Santa Clara, CA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) |
+| today | **M.C. Dean** | Software Engineer Intern | Tysons, VA (+1 more) | SimplifyJobs | [apply](https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us) |
+| today | **nLIGHT** | Software Engineer Intern | Camas, WA | vanshb03 | [apply](https://go.vansh.nyc/1Wl) |
+| 1d ago | **Baird** | Finance Data & Analytics Intern | Milwaukee, WI | SimplifyJobs | [apply](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) |
+| 1d ago | **Callaway Golf** | Business Data Reporting and Analytics Intern | Carlsbad, CA | SimplifyJobs | [apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) |
+| 92d ago | **The Aerospace Corporation** | Machine Learning Engineering Intern<br>Master's/PhD | Colorado Springs, CO / El Segundo, CA | SimplifyJobs | [apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432) |
+| 124d ago | **Axon** | Software Engineer Intern | Boston, MA / Seattle, WA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003) |
 
 ## Watched company portals
 

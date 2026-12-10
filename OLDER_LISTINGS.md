@@ -1032,6 +1032,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Squarepoint Capital** | Intern Quant Researcher | London, Paris, New York, Singapore, Hong Kong | [Apply](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) | seen 92d |
 | **Talos** | Software Engineer Intern - Dealer | NYC | [Apply](https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977/application?embed=true) | 92d |
 | ↳ | Software Engineer Intern - RFQ | NYC | [Apply](https://jobs.ashbyhq.com/Talos-Trading/2c833180-484f-4657-80e3-f822cf1a0285/application?embed=true) | 92d |
+| **The Aerospace Corporation** | Machine Learning Engineering Intern 🎓 | Colorado Springs, CO / El Segundo, CA | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432) | 92d |
 | **TruStage** | Information Technology Development and Infrastructure Intern | Madison, WI | [Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155) | 92d |
 | **Vertiv** | Data and Analytics Intern - Summer 2027 | Westerville, OH | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280588) | 92d |
 | **Viam** | Software Engineer Intern | NYC | [Apply](https://job-boards.greenhouse.io/viamrobotics/jobs/6185046004) | 92d |
@@ -1195,6 +1196,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **OpenMind** | Engineering Intern | SF | [Apply](https://jobs.ashbyhq.com/openmind/7367a37a-37d9-42d8-91d4-f4d3e42f3e29/application?embed=true) | 121d |
 | **LPL Financial Holdings** | Data Engineer Intern - Data | Austin, TX / Fort Mill, SC / Charlotte, NC | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914) | 122d |
 | ↳ | Software Engineer Intern | Austin, TX / Fort Mill, SC / Charlotte, NC | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921) | 122d |
+| **Axon** | Software Engineer Intern | Boston, MA / Seattle, WA | [Apply](https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003) | 124d |
 | **Atoms** | Software Engineer Intern - Summer 2027 | Seattle, WA / SF / LA / NYC / Mountain View, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8687896002) | 125d |
 | **Mercor** | Software Engineer Intern | San Francisco | [Apply](https://jobs.ashbyhq.com/mercor/de3025e5-10ca-4d55-b688-eff0e647ac8d) | 128d |
 | **Netsmart** | Software Engineer Intern | Overland Park, KS | [Apply](https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667) | 129d |

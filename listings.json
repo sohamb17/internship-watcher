@@ -3297,6 +3297,18 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/axiommath/bc494f2d-64d0-4f8e-a18a-3c9059d5940e/application?embed=true"
 },
+"axon|engineer software": {
+"company": "Axon",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "Boston, MA / Seattle, WA",
+"posted": 20673,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003"
+},
 "badgermeter|engineer firmware test": {
 "company": "Badger Meter",
 "degrees": [],
@@ -3366,6 +3378,18 @@
 "role": "Automation & AI Solutions Intern",
 "src": "simplify",
 "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Automation---AI-Solutions--Milwaukee--WI-_R20261262-1"
+},
+"baird|analytics data finance": {
+"company": "Baird",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "Milwaukee, WI",
+"posted": 20796,
+"role": "Finance Data & Analytics Intern",
+"src": "simplify",
+"url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2"
 },
 "baird|analytics data it": {
 "company": "Baird",
@@ -5286,6 +5310,18 @@
 "role": "Machine Learning and Genomics Intern",
 "src": "simplify",
 "url": "https://www.calicolabs.com/careers/?gh_jid=8967953002"
+},
+"callawaygolf|analytics business data reporting": {
+"company": "Callaway Golf",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "Carlsbad, CA",
+"posted": 20796,
+"role": "Business Data Reporting and Analytics Intern",
+"src": "simplify",
+"url": "https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991"
 },
 "calpionplutushealth|agentic ai engineering python": {
 "company": "Calpion/Plutus Health",
@@ -8306,6 +8342,18 @@
 "src": "simplify",
 "url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15065"
 },
+"emersoncollective|data": {
+"company": "Emerson Collective",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "Chicago, IL",
+"posted": 20797,
+"role": "Data Intern",
+"src": "simplify",
+"url": "https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply"
+},
 "emersonelectric|cloud engineering software": {
 "company": "Emerson Electric",
 "degrees": [],
@@ -9540,6 +9588,18 @@
 "role": "Software Engineer Intern, Java Apps Team",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1W1"
+},
+"forwardnetworks|engineering productivity": {
+"company": "Forward Networks",
+"degrees": [
+"Bachelor's"
+],
+"found": 20797,
+"loc": "Santa Clara, CA",
+"posted": 20797,
+"role": "Productivity Engineering Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003"
 },
 "foundenergy|data engineer": {
 "company": "Found Energy",
@@ -16576,6 +16636,20 @@
 "src": "simplify",
 "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190"
 },
+"mcdean|engineer software": {
+"company": "M.C. Dean",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20797,
+"loc": "Tysons, VA",
+"posted": 20797,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us"
+},
 "mckesson|analyst data": {
 "company": "McKesson",
 "degrees": [],
@@ -19550,6 +19624,16 @@
 "role": "IT Workday Technical Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Mh"
+},
+"nlight|engineer software": {
+"company": "nLIGHT",
+"degrees": [],
+"found": 20797,
+"loc": "Camas, WA",
+"posted": 20797,
+"role": "Software Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1Wl"
 },
 "noblis|data innovation science": {
 "company": "Noblis",
@@ -26977,6 +27061,19 @@
 "role": "Data Engineer Intern",
 "src": "simplify",
 "url": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343"
+},
+"theaerospace|engineering learning machine": {
+"company": "The Aerospace Corporation",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20797,
+"loc": "Colorado Springs, CO / El Segundo, CA",
+"posted": 20705,
+"role": "Machine Learning Engineering Intern",
+"src": "simplify",
+"url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432"
 },
 "theaerospace|engineering software": {
 "company": "The Aerospace Corporation",
