@@ -610,6 +610,20 @@
 "sk": "https://zapply.jobs/l/d/phenom-bae-systems-131390BR",
 "src": "zapply",
 "url": "https://www.google.com/search?q=BAE+Systems+%22Research+Engineering+Intern+IV%2C+Summer+2027+%28Onsite%29%22+131390BR"
+},
+{
+"company": "Morgan Street",
+"degrees": [],
+"dk": "morganstreet|security",
+"found": 20797,
+"loc": "Chicago, IL",
+"more": null,
+"night": true,
+"posted": 20795,
+"role": "Security Intern",
+"sk": "39f121f5-59bc-4da3-bf85-c6b47dece1bb",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1WQ"
 }
 ],
 "roles": {
@@ -6347,6 +6361,7 @@
 "moog|engineering project": 20793,
 "moog|engineering software": 20797,
 "moog|engineering systems": 20770,
+"morganstreet|security": 20797,
 "morph|research": 20797,
 "morse|aerospace algorithms engineer": 20797,
 "morse|cloud engineer software": 20797,
@@ -16239,7 +16254,7 @@
 "jobright:6b186902a54f2b9c74e6718d": 20797,
 "jobright:6b186c02cba916cb1a6372db": 20797,
 "jobright:6b186c299ba6f7c1231d51db": 20797,
-"jobright:6b186c9fcba916cb1a63736e": 20796,
+"jobright:6b186c9fcba916cb1a63736e": 20797,
 "jobright:6b186cb0a54f2b9c74e674ec": 20797,
 "jobright:6b186f8d2577beec1bc17306": 20796,
 "jobright:6b187010a54f2b9c74e67884": 20797,
@@ -16282,7 +16297,12 @@
 "jobright:6b1a34b347779124769ae47c": 20797,
 "jobright:6b1a34bbacbb325ef72084c1": 20797,
 "jobright:6b1a3504509662e9fafe105f": 20797,
-"jobright:6b1a3df6acbb325ef72087b4": 20797
+"jobright:6b1a3df6acbb325ef72087b4": 20797,
+"jobright:6b1a4932b93830dd5493653f": 20797,
+"jobright:6b1a506d509662e9fafe14ea": 20797,
+"jobright:6b1a5076cb7d2a9b3f64e898": 20797,
+"jobright:6b1a507a18e1c1bd2ce4c605": 20797,
+"jobright:6b1a5080cb7d2a9b3f64e89a": 20797
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -23728,6 +23748,7 @@
 "39e7bbde-6814-4f57-bbc6-9bb62e4c8078": 20767,
 "39ea91a3-58c8-45ba-9095-0947dff1dc8c": 20759,
 "39f0c00e-e4b7-4ced-92ff-e5f60c0a4ad4": 20797,
+"39f121f5-59bc-4da3-bf85-c6b47dece1bb": 20797,
 "39f337bc-9c01-4e0c-8744-37c2b46683bb": 20797,
 "39fbe3f7-d3bc-4f8e-b5eb-e70dac0cdc76": 20797,
 "39fbf266-3c1e-41c7-b071-cdcf4b41a54e": 20797,
