@@ -526,6 +526,20 @@
 "sk": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263120",
 "src": "zapply",
 "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120"
+},
+{
+"company": "Bohr Systems",
+"degrees": [],
+"dk": "bohr|embedded engineering software",
+"found": 20797,
+"loc": "Hawthorne, CA, United States",
+"more": null,
+"night": true,
+"posted": 20796,
+"role": "Embedded Software Engineering Intern",
+"sk": "jobright:6b1a2674acbb325ef7207f68",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1a2674acbb325ef7207f68?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -1169,7 +1183,7 @@
 "appliedmaterials|agentic ai college computational degree doctorate engineer physics": 20759,
 "appliedmaterials|albany analyst bachelor center data global learning master ny s technical": 20797,
 "appliedmaterials|analyst bachelor ca clara data finance s santa": 20775,
-"appliedmaterials|analyst bachelor ca clara data s santa": 20796,
+"appliedmaterials|analyst bachelor ca clara data s santa": 20797,
 "appliedmaterials|analyst bs dynamics gloucester ma ms or structural": 20759,
 "appliedmaterials|analyst business ca clara intelligence master s santa": 20773,
 "appliedmaterials|analyst business intelligence": 20789,
@@ -1831,6 +1845,7 @@
 "bobcat|embedded engineer experience software": 20787,
 "bobyard|computer engineer research vision": 20797,
 "boehringeringelheim|2 advanced ai applications it roles": 20796,
+"bohr|embedded engineering software": 20797,
 "bollbranch|ai automation qa": 20783,
 "bombardier|engineering round software year": 20777,
 "bombardier|engineering software": 20797,
@@ -16178,7 +16193,12 @@
 "jobright:6b1a17467404ccda68b5d7ae": 20797,
 "jobright:6b1a1a2082dc2339512e323c": 20797,
 "jobright:6b1a1a25cb7d2a9b3f64d7ae": 20797,
-"jobright:6b1a1ca982dc2339512e341c": 20797
+"jobright:6b1a1ca982dc2339512e341c": 20797,
+"jobright:6b1a2529cb7d2a9b3f64de26": 20797,
+"jobright:6b1a2674acbb325ef7207f68": 20797,
+"jobright:6b1a277f63a63eb5748eca9f": 20797,
+"jobright:6b1a2c5063a63eb5748ecc98": 20797,
+"jobright:6b1a2c6218e1c1bd2ce4be99": 20797
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -26855,7 +26875,7 @@
 "https://zapply.jobs/l/d/workday-allisontransmission-ati-external-R008414": 20773,
 "https://zapply.jobs/l/d/workday-allstate-allstate-careers-R36103": 20797,
 "https://zapply.jobs/l/d/workday-altera-altera-R03581": 20792,
-"https://zapply.jobs/l/d/workday-amat-external-R2626652": 20796,
+"https://zapply.jobs/l/d/workday-amat-external-R2626652": 20797,
 "https://zapply.jobs/l/d/workday-amat-external-R2627409": 20766,
 "https://zapply.jobs/l/d/workday-amat-external-R2627411": 20766,
 "https://zapply.jobs/l/d/workday-amat-external-R2627525": 20765,
@@ -28287,7 +28307,7 @@
 "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-7606": 20794,
 "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-8542": 20759,
 "https://zapply.jobs/l/d/workday-transunion-transunion-19042654": 20775,
-"https://zapply.jobs/l/d/workday-transunion-transunion-19043450": 20796,
+"https://zapply.jobs/l/d/workday-transunion-transunion-19043450": 20797,
 "https://zapply.jobs/l/d/workday-travelers-external-R-52304": 20793,
 "https://zapply.jobs/l/d/workday-travelers-external-R-52305": 20794,
 "https://zapply.jobs/l/d/workday-travelers-external-R-52990": 20787,

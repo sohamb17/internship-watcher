@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 06:01 UTC · 2 new listings_
+_Updated 2026-12-10 06:31 UTC · 3 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Northrop Grumman** | 2027 H/W Electronics Engineering Intern – Apopka FL | United States-Florida-Apopka | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) |
 | today | **Northrop Grumman** | 2027 Systems Engineering Intern – Apopka FL | United States-Florida-Apopka | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Apopka/XMLNAME-2027-Systems-Engineering-Intern---Apopka-FL_R10263128-1) |
+| 1d ago | **Bohr Systems** | Embedded Software Engineering Intern | Hawthorne, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a2674acbb325ef7207f68?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
