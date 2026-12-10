@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 02:01 UTC · 0 new listings_
+_Updated 2026-12-10 02:31 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Aerospace Corporation** | 2027 Surface Decontamination Research Undergraduate Intern | El Segundo, CA | zapplyjobs | [apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Surface+Decontamination+Research+Undergraduate+Intern%22+R017451) |
 
 ## Watched company portals
 
