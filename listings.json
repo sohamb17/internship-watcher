@@ -7110,6 +7110,26 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Crane+Co.+%22Software+Engineering+Intern%22+JR103036"
 },
+"crane|engineering systems": {
+"company": "Crane Co.",
+"degrees": [],
+"found": 20797,
+"loc": "Lynnwood, Washington",
+"posted": 20797,
+"role": "Systems Engineering Intern",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Crane+Co.+%22Systems+Engineering+Intern%22+JR103033"
+},
+"crane|engineering test": {
+"company": "Crane Co.",
+"degrees": [],
+"found": 20797,
+"loc": "Lynnwood, Washington",
+"posted": 20797,
+"role": "Test Engineering Intern",
+"src": "zapply",
+"url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024"
+},
 "creativeartistsagency|analytics data": {
 "company": "Creative Artists Agency",
 "degrees": [],
@@ -17930,6 +17950,16 @@
 "role": "Software Engineer Intern - CoreAI",
 "src": "simplify",
 "url": "https://apply.careers.microsoft.com/careers/job/1970393556951950"
+},
+"microsoft|correction error quantum research": {
+"company": "Microsoft",
+"degrees": [],
+"found": 20797,
+"loc": "Redmond, Washington, United States",
+"posted": 20797,
+"role": "Research Intern - Quantum Error Correction",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Quantum+Error+Correction%22+200070649"
 },
 "microsoft|cryptography research": {
 "company": "Microsoft",

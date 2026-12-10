@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 01:01 UTC · 4 new listings_
+_Updated 2026-12-10 01:32 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 42d ago | ⭐ **Adobe** | Technical Support Consultant Intern | San Jose, CA | SimplifyJobs | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785) |
-| today | **ViaSat** | Full-Stack Software Engineer Intern | Carlsbad, CA (+1 more) | SimplifyJobs | [apply](https://careers.viasat.com/jobs/13019?icims=1&lang=en-us) |
-| 1d ago | **Herzog** | Software Intern | St. Joseph, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa02fb0500b01124c777326?utm_campaign=1079&utm_source=git) |
-| 15d ago | **Emerson Collective** | Technology Intern, Cyber Operations | Washington, DC | vanshb03 | [apply](https://go.vansh.nyc/1Ww) |
+| today | 🔥 **Microsoft** | Research Intern - Quantum Error Correction | Redmond, Washington, United States | zapplyjobs | [apply](https://www.google.com/search?q=Microsoft+%22Research+Intern+-+Quantum+Error+Correction%22+200070649) |
+| today | **Crane Co.** | Systems Engineering Intern | Lynnwood, Washington | zapplyjobs | [apply](https://www.google.com/search?q=Crane+Co.+%22Systems+Engineering+Intern%22+JR103033) |
+| today | **Crane Co.** | Test Engineering Intern | Lynnwood, Washington | zapplyjobs | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) |
 
 ## Watched company portals
 
