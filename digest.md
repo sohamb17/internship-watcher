@@ -1,13 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 18:30 UTC · 2 new listings_
+_Updated 2026-12-11 19:00 UTC · 6 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CVS Health** | Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate) | CT - Hartford | zapplyjobs | [apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers?q=R1052378) |
-| today | **Redwood Materials** | Power Systems Intern | San Francisco, California,... | zapplyjobs | [apply](https://job-boards.greenhouse.io/redwoodmaterials/jobs/6285969004) |
+| today | ⭐ **Intel** | RTL Design Engineer Intern | US, Texas, Austin | zapplyjobs | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external?q=JR0286697) |
+| today | **HP Inc** | Intern - Personal Systems Trends & CMF | Palo Alto, California, United... | zapplyjobs | [apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite?q=3171770) |
+| today | **Monolithic Power Systems** | Field Applications Engineer Intern | San Jose, CA | zapplyjobs | [apply](https://monolithicpower.wd12.myworkdayjobs.com/en-US/mps_careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192) |
+| today | **RE/SPEC Inc.** | Student Geology/Engineering Intern | Cheyenne, WY | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RESPECInc/744000166718589) |
+| today | **Vizo Financial Corporate CU** | PAID Software Development Intern - Summer 2027 - REMOTE - MUST RESIDE IN PA | Middletown, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c30ba2e69ff207dfba80a?utm_campaign=1079&utm_source=git) |
+| 1d ago | **CarMax** | Software Engineering Intern - Pay Platform | Richmond, Virginia, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c2b655ce7b69084d9c9c7?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
