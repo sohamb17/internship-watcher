@@ -18,7 +18,7 @@ library, no dependencies, runs free on GitHub Actions.
 
 ## Open internships (3084)
 
-_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-11 09:30 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
+_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-11 10:00 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
 
 ### FAANG+ (381)
 
@@ -921,7 +921,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **First Financial Bank** | Advanced Analytics & Product Delivery Intern | Cincinnati, OH | [Apply](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461) | 7d |
 | **Gelber Group** | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago, IL | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) | 7d |
 | **General Motors** | 2027 Summer Intern - AI Acceleration Engineering | Warren, Michigan, United States... | [Apply](https://www.google.com/search?q=General+Motors+%222027+Summer+Intern+-+AI+Acceleration+Engineering%22+202625048) | 7d |
-| **GlobalFoundries** | Commercial Systems & Automation Intern (Summer 2027) | USA - Texas - Austin | [Apply](https://www.google.com/search?q=GlobalFoundries+%22Commercial+Systems+%26+Automation+Intern+%28Summer+2027%29%22+2604231) | 7d |
+| **GlobalFoundries** | Commercial Systems & Automation Intern (Summer 2027) | USA - Texas - Austin | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/External?q=JR-2604231) | 7d |
 | **Honeywell** | Full Stack Data Engineer (Masters Coop) | Atlanta, GA, United States | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) | 7d |
 | **Hyundai Motor Company** | ADAS Software Engineer Intern | Superior Township, MI | [Apply](https://go.vansh.nyc/1RV) | 7d |
 | **Impulse Space** | Materials Engineering Internship (Summer 2027) | Redondo Beach, California | [Apply](https://www.google.com/search?q=Impulse+Space+%22Materials+Engineering+Internship+%28Summer+2027%29%22+631939) | seen 7d |
