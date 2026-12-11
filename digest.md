@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 02:30 UTC · 1 new listing_
+_Updated 2026-12-11 03:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Amazon** | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | Redmond, Washington, USA | Company portals | [apply](https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
+| today | ⭐ **Adobe** | 2027 Intern - Design Engineer | San Jose | zapplyjobs | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced?q=R173616) |
 
 ## Watched company portals
 
