@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 05:30 UTC · 2 new listings_
+_Updated 2026-12-11 05:59 UTC · 5 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Hologic** | Co-op, Software Engineer | Marlborough, MA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Hologic+Co-op%2C+Software+Engineer+12957) |
-| 8d ago | **Emerson Collective** | Summer Intern, XQ Institute: Education Programming | Oakland, CA | zshah101 | [apply](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e) |
+| today | **Samsung AI Research Center** | 2027 Summer Intern - Software Engineer - Knox Security | Mountain View, CA | speedyapply | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) |
+| 1d ago | **GDIT** | Summer 2027 Cloud Developer Intern | Falls Church, VA (+1 more) | speedyapply | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797) |
+| 1d ago | **Home Depot** | 2027 Summer Internship - Software Engineering | Atlanta, GA | speedyapply | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Software-Engineering_Req191937) |
+| 1d ago | **Until** | Robotics & Software Intern | San Francisco, CA | speedyapply | [apply](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c) |
+| 2d ago | **Cross Insurance** | Software Development Intern | Boston, MA | speedyapply | [apply](https://crossagency.wd1.myworkdayjobs.com/en-US/crossfinancialcareers/job/MA---Boston---99-High-Street/Software-Development-Intern_JR1477) |
 
 ## Watched company portals
 
