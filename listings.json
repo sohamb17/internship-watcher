@@ -3291,6 +3291,16 @@
 "src": "ats",
 "url": "https://job-boards.greenhouse.io/co-op_intern/jobs/4517174009"
 },
+"atsg|data": {
+"company": "ATSG",
+"degrees": [],
+"found": 20798,
+"loc": "United States",
+"posted": 20796,
+"role": "Data Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1Yg"
+},
 "attainpartners|analytics data": {
 "company": "Attain Partners",
 "degrees": [],
@@ -4950,6 +4960,16 @@
 "role": "R&D Research Data Science Intern",
 "src": "simplify",
 "url": "https://bostonscientific.eightfold.ai/careers/job/563602813667382"
+},
+"bostonscientific|d electrophysiology engineering r": {
+"company": "Boston Scientific",
+"degrees": [],
+"found": 20798,
+"loc": "Arden Hills, MN, US",
+"posted": 20798,
+"role": "Electrophysiology R&D Engineering Intern",
+"src": "ats",
+"url": "https://bostonscientific.eightfold.ai/careers/job/563602813639456"
 },
 "bostonscientific|d engineer r software": {
 "company": "Boston Scientific",
@@ -20213,6 +20233,16 @@
 "src": "zapply",
 "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/36549"
 },
+"nokia|dev hardware optical sensing": {
+"company": "Nokia",
+"degrees": [],
+"found": 20798,
+"loc": "United States",
+"posted": 20798,
+"role": "Optical Sensing Hardware Dev Co-Op",
+"src": "zapply",
+"url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217"
+},
 "nokia|documentation technical writer": {
 "company": "Nokia",
 "degrees": [],
@@ -24748,6 +24778,16 @@
 "role": "Operational Excellence Digital Analytics Co-op",
 "src": "simplify",
 "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1"
+},
+"sanofi|ma platform virology waltham": {
+"company": "Sanofi",
+"degrees": [],
+"found": 20798,
+"loc": "Waltham, Massachusetts",
+"posted": 20798,
+"role": "2027 Summer Intern Virology Platform Waltham MA",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Sanofi+2027+Summer+Intern+Virology+Platform+Waltham+MA+47686167488"
 },
 "saronic|deployed engineer forward": {
 "company": "Saronic",

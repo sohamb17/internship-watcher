@@ -1,15 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 17:00 UTC · 4 new listings_
+_Updated 2026-12-11 17:30 UTC · 4 new listings_
 
 ## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **GE Vernova** | GE Vernova - Power Systems Intern - Summer 2027 | Bellevue | zapplyjobs | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite?q=R5050148) |
-| today | **Nokia** | Mobile Network System Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689) |
-| today | **PTC** | Strategic Technology Alliances Intern (Summer 2027) | Boston, MA, USA | zapplyjobs | [apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc?q=JR113179) |
-| 1d ago | **Universal Health Services** | Information Security Analyst Intern | Tredyffrin, PA | vanshb03 | [apply](https://go.vansh.nyc/1Yf) |
+| today | **Boston Scientific** | Electrophysiology R&D Engineering Intern | Arden Hills, MN, US (+1 more) | Company portals | [apply](https://bostonscientific.eightfold.ai/careers/job/563602813639456) |
+| today | **Nokia** | Optical Sensing Hardware Dev Co-Op | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
+| today | **Sanofi** | 2027 Summer Intern Virology Platform Waltham MA | Waltham, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+2027+Summer+Intern+Virology+Platform+Waltham+MA+47686167488) |
+| 2d ago | **ATSG** | Data Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/1Yg) |
 
 ## Watched company portals
 
