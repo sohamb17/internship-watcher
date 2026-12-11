@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 04:00 UTC · 0 new listings_
+_Updated 2026-12-11 04:30 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | ⭐ **TikTok** | Machine Learning Engineer Intern, Global Monetization Product and Technology | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/1XH) |
+| 1d ago | **Anderon** | Quantum Foundry Software Engineer Intern 2027 | Albany, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b598a8a4d453428b01a71?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
