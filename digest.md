@@ -1,17 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 03:30 UTC · 6 new listings_
+_Updated 2026-12-11 04:00 UTC · 0 new listings_
 
-## New listings (6) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **BioMarin** | Data Management Science Intern | Remote in USA | SimplifyJobs | [apply](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) |
-| 1d ago | **ARA** | Software Engineer Intern | Baton Rouge, LA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aab41024be87a72913a3ec6?utm_campaign=1079&utm_source=git) |
-| 1d ago | **ARA** | Software Quality Assurance Intern | Baton Rouge, LA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aab41064be87a72913a3ec7?utm_campaign=1079&utm_source=git) |
-| 1d ago | **AV** | Software Quality Assurance Engineering Intern | Melbourne, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1afb1c1cfd1407e7fdf8de?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Cinnamon Entertainment Group LLC** | WordPress Job Board & Digital Platforms Engineer Intern (USA Only) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b470549662caa721b10f6?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Sage** | Software Engineering Intern - San Jose | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1732dabacfefb9f725d6f1?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
