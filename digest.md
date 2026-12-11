@@ -1,15 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 17:30 UTC · 4 new listings_
+_Updated 2026-12-11 18:00 UTC · 8 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Boston Scientific** | Electrophysiology R&D Engineering Intern | Arden Hills, MN, US (+1 more) | Company portals | [apply](https://bostonscientific.eightfold.ai/careers/job/563602813639456) |
-| today | **Nokia** | Optical Sensing Hardware Dev Co-Op | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) |
-| today | **Sanofi** | 2027 Summer Intern Virology Platform Waltham MA | Waltham, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+2027+Summer+Intern+Virology+Platform+Waltham+MA+47686167488) |
-| 2d ago | **ATSG** | Data Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/1Yg) |
+| today | **Belanger Laminates** | Software QA Intern | Holstein, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c20f82e69ff207dfba219?utm_campaign=1079&utm_source=git) |
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Engineering and Computer Science Focus | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Engineering+and+Computer+Science+Focus+131522) |
+| today | **JLL** | Reliability Facility Summer 2027 Internship - St. Louis, MO | Chesterfield, MO | zapplyjobs | [apply](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers?q=REQ553351) |
+| today | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship - Software Development - Multi-Mission Planning Development | Laurel, MD, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c1c8a49b4975ff6bdd239?utm_campaign=1079&utm_source=git) |
+| today | **Space Kinetic Corp.** | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c212675a7562d0085b692?utm_campaign=1079&utm_source=git) |
+| today | **Space Kinetic Corp.** | Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c2127ca2a1f46a5943280?utm_campaign=1079&utm_source=git) |
+| today | **The Port Authority of New York & New Jersey** | Summer Intern, Engineering Technology Solutions | Jersey City, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c1f8c4818b9566e3187a6?utm_campaign=1079&utm_source=git) |
+| today | **VT Industries** | Software QA Intern | Holstein, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c22035ce7b69084d9c516?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
