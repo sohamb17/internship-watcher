@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 21:30 UTC · 3 new listings_
+_Updated 2026-12-11 22:00 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Cisco** | Firmware Engineer II (Co-op) - United States | Maynard, Massachusetts, US | zapplyjobs | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers?q=2026913) |
-| today | **Genentech** | 2027 Summer Intern - Generative AI & Scientific Reasoning   AI for Biology Translation (AIBT) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Generative+AI+%26+Scientific+Reasoning+++AI+for+Biology+Translation+%28AIBT%29+131185) |
-| today | **Moderna** | 2027 Co-Op, Technical Development | Norwood, Massachusetts,... | zapplyjobs | [apply](https://modernatx.wd1.myworkdayjobs.com/en-US/m_tx?q=R20391) |
+| today | **ASML** | Internship-EUV Software Engineer | San Diego, CA, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00359439) |
+| today | **CliquePrize - Local Giveaway Marketing for Small Businesses** | Swift iPhone Mobile (Non Paid Academic Credit Only) Developer Internship - USA Interns only | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c528cca2a1f46a5944258?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
