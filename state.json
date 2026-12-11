@@ -531,6 +531,54 @@
 "sk": "jobright:6b1b976de958dcd03488a94b",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b1b976de958dcd03488a94b?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "TikTok",
+"degrees": [
+"Bachelor's"
+],
+"dk": "tiktok|engineer global learning machine monetization product project technology",
+"found": 20798,
+"loc": "San Jose, CA",
+"more": null,
+"night": true,
+"posted": 20798,
+"role": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
+"sk": "f644a733-2af7-4cd0-9f5d-a5c4cf759466",
+"src": "simplify",
+"url": "https://lifeattiktok.com/search/7716921021072296245"
+},
+{
+"company": "TikTok",
+"degrees": [
+"Master's"
+],
+"dk": "tiktok|engineer learning machine privacy security tiktok",
+"found": 20798,
+"loc": "San Jose, CA",
+"more": null,
+"night": true,
+"posted": 20798,
+"role": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+"sk": "b19bf617-b366-4afb-8982-916f11242630",
+"src": "simplify",
+"url": "https://lifeattiktok.com/search/7717552744619428101"
+},
+{
+"company": "BNSF Railway",
+"degrees": [
+"Bachelor's"
+],
+"dk": "bnsfrailway|tech",
+"found": 20798,
+"loc": "Remote in USA / Fort Worth, TX",
+"more": null,
+"night": true,
+"posted": 20798,
+"role": "Tech Intern",
+"sk": "cfb124ef-fcaf-413e-9659-e14ec78a9ee1",
+"src": "simplify",
+"url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors"
 }
 ],
 "roles": {
@@ -1848,6 +1896,7 @@
 "bmw|engineering software": 20794,
 "bmw|innovation it research": 20795,
 "bnpparibas|analyst corporate functions operations": 20798,
+"bnsfrailway|tech": 20798,
 "bny|bny city data engineering jersey nj science": 20798,
 "bny|bny city developer engineering jersey nj": 20798,
 "bny|bny data engineering fl lake mary science": 20798,
@@ -9504,6 +9553,7 @@
 "tiktok|engineer friending social software tiktok": 20795,
 "tiktok|engineer frontend open platform": 20798,
 "tiktok|engineer frontend open platform tiktok": 20798,
+"tiktok|engineer global learning machine monetization product project technology": 20798,
 "tiktok|engineer global learning machine monetization product technology": 20798,
 "tiktok|engineer global reliability site sre": 20798,
 "tiktok|engineer growth innovation software": 20795,
@@ -9513,6 +9563,7 @@
 "tiktok|engineer learning machine": 20798,
 "tiktok|engineer learning machine monetization performance": 20798,
 "tiktok|engineer learning machine phd": 20783,
+"tiktok|engineer learning machine privacy security tiktok": 20798,
 "tiktok|engineer learning machine quality search": 20798,
 "tiktok|engineer learning machine recommendation": 20798,
 "tiktok|engineer learning machine safety trust": 20798,
@@ -20469,6 +20520,7 @@
 "b1897deb-37b0-4282-a948-8d6248118a62": 20798,
 "b18a5562-25bb-4955-af90-8975c5252b03": 20798,
 "b18ff132-aa14-44b4-be12-11abaa64b110": 20798,
+"b19bf617-b366-4afb-8982-916f11242630": 20798,
 "b19d849d-2c0b-485c-8b92-497c59451a5f": 20798,
 "b19ed1eb-aa8f-4af1-a327-0008140019c7": 20798,
 "b1a212f9-bfdc-4a20-bc91-e34800cb57f6": 20798,
@@ -20970,6 +21022,7 @@
 "cf9aa52c-1827-49f3-89d2-fe905ccfb66f": 20798,
 "cf9b9985-c85c-40db-86bb-428737c72eed": 20798,
 "cfa7b300-9e9b-4998-8b65-1c07bef7e8a5": 20798,
+"cfb124ef-fcaf-413e-9659-e14ec78a9ee1": 20798,
 "cfd26574-5efc-4bbd-b6de-4bb2f99e75dd": 20789,
 "cfdccbd3-a69e-4b33-a025-344e263dac2d": 20798,
 "d0242b0d-eda0-4a81-b130-d0719520e546": 20791,
@@ -21614,6 +21667,7 @@
 "f633b964-2b4e-4cc9-909b-0de4e42c4cc6": 20781,
 "f634ba6c-43d0-4af8-9a2c-a7301b0b3296": 20792,
 "f63f86a8-6588-455c-9bd5-0fb7c154c1e7": 20798,
+"f644a733-2af7-4cd0-9f5d-a5c4cf759466": 20798,
 "f65fae53-12fa-41c7-8b16-6ac0f05a0256": 20776,
 "f682356d-55da-4f90-987d-77f140cc652d": 20798,
 "f6922c6c-c6de-4955-8617-ed66b1eea2a6": 20798,

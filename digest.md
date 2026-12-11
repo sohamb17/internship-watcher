@@ -1,11 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 08:30 UTC · 2 new listings_
+_Updated 2026-12-11 09:00 UTC · 5 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | ⭐ **TikTok** | Machine Learning Engineer Intern - TikTok Privacy and Security<br>Master's | San Jose, CA | SimplifyJobs | [apply](https://lifeattiktok.com/search/7717552744619428101) |
+| today | ⭐ **TikTok** | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | SimplifyJobs | [apply](https://lifeattiktok.com/search/7716921021072296245) |
+| today | **BNSF Railway** | Tech Intern | Remote in USA / Fort Worth, TX | SimplifyJobs | [apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) |
 | 1d ago | **Lucas James Talent Partners** | Data Science Intern | Columbia, SC | vanshb03 | [apply](https://go.vansh.nyc/1XP) |
 | 1d ago | **Siemens EDA (Siemens Digital Industries Software)** | Strategic Student Program: Software & Quality Assurance Intern (Summer 2027; EBS) | Huntsville, AL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b976de958dcd03488a94b?utm_campaign=1079&utm_source=git) |
 
