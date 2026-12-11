@@ -1,15 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 16:30 UTC · 4 new listings_
+_Updated 2026-12-11 17:00 UTC · 4 new listings_
 
 ## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy Process Development | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+and+Gene+Therapy+Process+Development+131874) |
-| today | **Genius Sports** | Engineering Intern | NYC | SimplifyJobs | [apply](https://boards.greenhouse.io/geniussports/jobs/7988854003) |
-| today | **KLA** | Reliability Intern | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search?q=2642011) |
-| today | **Passive Logic** | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT | vanshb03 | [apply](https://go.vansh.nyc/1Yc) |
+| today | **GE Vernova** | GE Vernova - Power Systems Intern - Summer 2027 | Bellevue | zapplyjobs | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite?q=R5050148) |
+| today | **Nokia** | Mobile Network System Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42689) |
+| today | **PTC** | Strategic Technology Alliances Intern (Summer 2027) | Boston, MA, USA | zapplyjobs | [apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc?q=JR113179) |
+| 1d ago | **Universal Health Services** | Information Security Analyst Intern | Tredyffrin, PA | vanshb03 | [apply](https://go.vansh.nyc/1Yf) |
 
 ## Watched company portals
 
