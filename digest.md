@@ -1,15 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 19:30 UTC · 4 new listings_
+_Updated 2026-12-11 20:00 UTC · 10 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern - CS-CoE CBM-Ophthamology | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+CS-CoE+CBM-Ophthamology+131033) |
-| today | **Generac** | Operations Engineering Intern | Trenton, SC - USA | zapplyjobs | [apply](https://generac.wd5.myworkdayjobs.com/en-US/external?q=JR19046) |
-| today | **The Clearing House** | Data & AI Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Yk) |
-| today | **The Clearing House** | Technology DevOps Intern | New York, NY / Winston-Salem, NC | vanshb03 | [apply](https://go.vansh.nyc/1Yj) |
+| today | **AstraZeneca** | Biologics Engineering Intern – Multispecific Antibody Design and Characterization | Gaithersburg - MD | zapplyjobs | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern---Multispecific-Antibody-Design-and-Characterization_R-266439) |
+| today | **Carrier Global** | Building Automation Systems Engineer Intern - Summer | CAI26: ALC - Chicago, 2400... | zapplyjobs | [apply](https://www.google.com/search?q=Carrier+Global+Building+Automation+Systems+Engineer+Intern+-+Summer+30222065) |
+| today | **CME Group** | Applied AI Research Internship - Year Round | Chicago | zapplyjobs | [apply](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121) |
+| no date · seen today | **Eulerity** | Web Development Engineer Intern | New York, New York | Company portals | [apply](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) |
+| today | **Micron** | Intern - DRAM Test Structure Design and Layout Engineering | Boise, ID, US (+1 more) | Company portals | [apply](https://micron.eightfold.ai/careers/job/44332522) |
+| today | **Rescale** | Intern - Software Engineer, Agent Platform | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c325bca2a1f46a5943897?utm_campaign=1079&utm_source=git) |
+| today | **Robynex Automation** | Firmware and Software Test Intern | Mequon, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c3fb7f37a0e9d31bf69b6?utm_campaign=1079&utm_source=git) |
+| today | **T-Mobile** | Summer 2027 Network Build Standards & Vendor Management Internship | Frisco Texas | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External?q=REQ385246) |
+| today | **T-Mobile** | Summer 2027 Project Manager, Development Internship | Norton, Massachusetts | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External?q=REQ385506) |
+| today | **The Clearing House** | Infrastructure Intern, Windows & Unix Security Vulnerability Management | Winston-Salem, NC | vanshb03 | [apply](https://go.vansh.nyc/1Yl) |
 
 ## Watched company portals
 
