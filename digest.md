@@ -1,21 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 00:30 UTC · 10 new listings_
+_Updated 2026-12-11 01:00 UTC · 2 new listings_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Ascension** | Data Science Intern | Remote in USA | SimplifyJobs | [apply](https://jobs.ascension.org/us/en/job/38800) |
-| today | **Bosch Home Comfort** | AI Integration Intern | Albion, IN | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
-| today | **Hyundai Motor Company** | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI (+1 more) | SimplifyJobs | [apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
-| today | **Lucid Motors** | Intern, ADAS Product Benchmarking & Analytics, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290782007) |
-| today | **Proofpoint** | AI Intern — Education | Draper, UT | zapplyjobs | [apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers?q=R15115) |
-| today | **Richmond National** | Data Intern - IT Department | Glen Allen, VA | SimplifyJobs | [apply](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship) |
-| today | **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
-| 1d ago | **Basecamp Research** | AI for Biology Fellow | Boston, MA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true) |
-| 1d ago | **Ensign-Bickford Industries** | Data and Analytics Intern | Simsbury, CT | SimplifyJobs | [apply](https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687) |
-| 1d ago | **Mouser** | Software Engineer Intern | Mansfield, TX | vanshb03 | [apply](https://go.vansh.nyc/1Xm) |
+| 1d ago | **FormFactor** | Automation Software Engineer Intern | Livermore, CA | SimplifyJobs | [apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588) |
+| 60d ago | **General Dynamics Information Technology** | Defense Agencies Intern - AI/ML | Falls Church, VA | SimplifyJobs | [apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275) |
 
 ## Watched company portals
 

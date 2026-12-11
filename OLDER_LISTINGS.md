@@ -661,6 +661,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Unity** | Machine Learning Engineer Intern | Washington / Mountain View, CA | [Apply](https://unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/XMLNAME--Req-6087--Software-Developer_JOBREQ-2615965) | 59d |
 | **AtkinsRéalis** | Software Developer Intern | Denver, CO | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/USCODenver/Software-Developer-Intern---Summer-2027_R-161580-1) | 60d |
 | **Bosch Home Comfort** | Robotics Research Intern 🎓 | Sunnyvale, CA | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000154911489) | 60d |
+| **General Dynamics Information Technology** | Defense Agencies Intern - AI/ML | Falls Church, VA | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275) | 60d |
 | **KLA** | AI/ML Software Engineer - Intern | Ann Arbor, MI | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701) | 60d |
 | ↳ | Algorithm Engineer Intern - GPU/CUDA 🎓 | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2) | 60d |
 | ↳ | Algorithm Engineering Intern (GPU/CUDA) | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2) | 60d |
