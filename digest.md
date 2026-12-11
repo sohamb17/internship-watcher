@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 10:30 UTC · 7 new listings_
+_Updated 2026-12-11 11:00 UTC · 9 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | ⭐ **TikTok** | Machine Learning Engineer Intern - TikTok Privacy and Security<br>Master's | San Jose, CA | SimplifyJobs | [apply](https://lifeattiktok.com/search/7717552744619428101) |
 | today | ⭐ **TikTok** | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | SimplifyJobs | [apply](https://lifeattiktok.com/search/7716921021072296245) |
+| today | **Atlas Copco Group** | Applications Engineer Intern - AI | Houston, TX | SimplifyJobs | [apply](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) |
+| today | **Atlas Copco Group** | Business Intelligence Intern | Rock Hill, SC | SimplifyJobs | [apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) |
 | today | **BNSF Railway** | Tech Intern | Remote in USA / Fort Worth, TX | SimplifyJobs | [apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) |
 | 1d ago | **AMETEK** | San Diego Engineering Automation and AI Intern CA 92121 | San Diego, US | zapplyjobs | [apply](https://www.google.com/search?q=AMETEK+San+Diego+Engineering+Automation+and+AI+Intern+CA+92121+1457438800) |
 | 1d ago | **AMETEK** | San Diego FPGA Engineering Intern CA 92121 | San Diego, US | zapplyjobs | [apply](https://www.google.com/search?q=AMETEK+San+Diego+FPGA+Engineering+Intern+CA+92121+1457438700) |
