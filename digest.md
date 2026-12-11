@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 22:00 UTC · 2 new listings_
+_Updated 2026-12-11 22:30 UTC · 1 new listing_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship-EUV Software Engineer | San Diego, CA, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00359439) |
-| today | **CliquePrize - Local Giveaway Marketing for Small Businesses** | Swift iPhone Mobile (Non Paid Academic Credit Only) Developer Internship - USA Interns only | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c528cca2a1f46a5944258?utm_campaign=1079&utm_source=git) |
+| today | **Daimler Truck** | Technical Business Analyst Intern | Portland, OR US | zapplyjobs | [apply](https://www.google.com/search?q=Daimler+Truck+Technical+Business+Analyst+Intern+DT-21076) |
 
 ## Watched company portals
 
