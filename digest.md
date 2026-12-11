@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 05:00 UTC · 0 new listings_
+_Updated 2026-12-11 05:30 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Hologic** | Co-op, Software Engineer | Marlborough, MA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Hologic+Co-op%2C+Software+Engineer+12957) |
+| 8d ago | **Emerson Collective** | Summer Intern, XQ Institute: Education Programming | Oakland, CA | zshah101 | [apply](https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e) |
 
 ## Watched company portals
 
