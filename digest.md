@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 16:00 UTC · 0 new listings_
+_Updated 2026-12-11 16:30 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy Process Development | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+and+Gene+Therapy+Process+Development+131874) |
+| today | **Genius Sports** | Engineering Intern | NYC | SimplifyJobs | [apply](https://boards.greenhouse.io/geniussports/jobs/7988854003) |
+| today | **KLA** | Reliability Intern | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search?q=2642011) |
+| today | **Passive Logic** | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT | vanshb03 | [apply](https://go.vansh.nyc/1Yc) |
 
 ## Watched company portals
 
