@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 08:00 UTC · 0 new listings_
+_Updated 2026-12-11 08:30 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **Lucas James Talent Partners** | Data Science Intern | Columbia, SC | vanshb03 | [apply](https://go.vansh.nyc/1XP) |
+| 1d ago | **Siemens EDA (Siemens Digital Industries Software)** | Strategic Student Program: Software & Quality Assurance Intern (Summer 2027; EBS) | Huntsville, AL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b976de958dcd03488a94b?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
