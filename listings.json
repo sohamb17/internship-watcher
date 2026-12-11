@@ -2218,6 +2218,26 @@
 "src": "simplify",
 "url": "https://aramcoservices.applytojob.com/apply/rnpFdnTdYb/Research-And-Development-Boston-Research-Center-2027-Summer-Student-Program"
 },
+"ara|assurance quality software": {
+"company": "ARA",
+"degrees": [],
+"found": 20798,
+"loc": "Baton Rouge, LA, United States",
+"posted": 20797,
+"role": "Software Quality Assurance Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6aab41064be87a72913a3ec7?utm_campaign=1079&utm_source=git"
+},
+"ara|engineer software": {
+"company": "ARA",
+"degrees": [],
+"found": 20798,
+"loc": "Baton Rouge, LA, United States",
+"posted": 20797,
+"role": "Software Engineer Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6aab41024be87a72913a3ec6?utm_campaign=1079&utm_source=git"
+},
 "arcesium|operations technology": {
 "company": "Arcesium",
 "degrees": [],
@@ -3277,6 +3297,16 @@
 "src": "simplify",
 "url": "https://recruiting2.ultipro.com/avi1000amast/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/OpportunityDetail?opportunityId=99b68bca-853c-4512-a758-80fa46bf30b5"
 },
+"av|assurance engineering quality software": {
+"company": "AV",
+"degrees": [],
+"found": 20798,
+"loc": "Melbourne, FL, United States",
+"posted": 20797,
+"role": "Software Quality Assurance Engineering Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1afb1c1cfd1407e7fdf8de?utm_campaign=1079&utm_source=git"
+},
 "awardco|back end engineer software": {
 "company": "Awardco",
 "degrees": [],
@@ -4025,6 +4055,19 @@
 "role": "Software Development Intern",
 "src": "simplify",
 "url": "https://www.biodesix.com/careers/current-openings?gh_jid=4485410009"
+},
+"biomarin|data management science": {
+"company": "BioMarin",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20798,
+"loc": "Remote in USA",
+"posted": 20798,
+"role": "Data Management Science Intern",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false"
 },
 "birdseyesecuritysolutions|ai systems": {
 "company": "Birdseye Security Solutions",
@@ -6121,6 +6164,16 @@
 "role": "Software Engineer Co-op",
 "src": "simplify",
 "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Spring-Term-Software-Engineer-Co-op---Chicago--Northeastern-University-_2617782-1"
+},
+"cinnamonentertainment|board digital engineer job only platforms usa wordpress": {
+"company": "Cinnamon Entertainment Group LLC",
+"degrees": [],
+"found": 20798,
+"loc": "United States",
+"posted": 20797,
+"role": "WordPress Job Board & Digital Platforms Engineer Intern (USA Only)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1b470549662caa721b10f6?utm_campaign=1079&utm_source=git"
 },
 "cintas|engineer it ot software": {
 "company": "Cintas",
@@ -23729,6 +23782,16 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719536006"
+},
+"sage|engineering jose san software": {
+"company": "Sage",
+"degrees": [],
+"found": 20798,
+"loc": "San Jose, CA, United States",
+"posted": 20797,
+"role": "Software Engineering Intern - San Jose",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1732dabacfefb9f725d6f1?utm_campaign=1079&utm_source=git"
 },
 "salesforce|ai research": {
 "company": "Salesforce",
