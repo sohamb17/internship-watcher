@@ -1,27 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 14:00 UTC · 16 new listings_
+_Updated 2026-12-11 14:30 UTC · 0 new listings_
 
-## New listings (16) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | ⭐ **TikTok** | Machine Learning Engineer Intern - TikTok Privacy and Security<br>Master's | San Jose, CA | SimplifyJobs | [apply](https://lifeattiktok.com/search/7717552744619428101) |
-| today | ⭐ **TikTok** | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | SimplifyJobs | [apply](https://lifeattiktok.com/search/7716921021072296245) |
-| today | **Allianz** | AIM Investment Systems Analyst Intern | Minneapolis, MN | SimplifyJobs | [apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) |
-| today | **Allianz** | Business Analyst Intern | Richmond, VA | SimplifyJobs | [apply](https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors) |
-| today | **Allianz** | Graduate Data Science Intern<br>Master's/PhD | Minneapolis, MN (+1 more) | SimplifyJobs | [apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors) |
-| today | **Allianz** | Performance Analyst Intern | Richmond, VA | SimplifyJobs | [apply](https://internal-careers.allianz.com/job/Richmond-Performance-Analyst-Intern-VA-23233/1460035833/?ats=successfactors) |
-| today | **Atlas Copco Group** | Applications Engineer Intern - AI | Houston, TX | SimplifyJobs | [apply](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) |
-| today | **Atlas Copco Group** | Business Intelligence Intern | Rock Hill, SC | SimplifyJobs | [apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) |
-| today | **BNSF Railway** | Tech Intern | Remote in USA / Fort Worth, TX | SimplifyJobs | [apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) |
-| today | **Komatsu** | Data Science Intern<br>Master's/PhD | Warrendale, PA | SimplifyJobs | [apply](https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors) |
-| today | **Komatsu** | Robotics Intern | Warrendale, PA | SimplifyJobs | [apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
-| today | **Mott MacDonald** | GIS Intern | Charleston, WV | SimplifyJobs | [apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) |
-| 1d ago | **AMETEK** | San Diego Engineering Automation and AI Intern CA 92121 | San Diego, US | zapplyjobs | [apply](https://www.google.com/search?q=AMETEK+San+Diego+Engineering+Automation+and+AI+Intern+CA+92121+1457438800) |
-| 1d ago | **AMETEK** | San Diego FPGA Engineering Intern CA 92121 | San Diego, US | zapplyjobs | [apply](https://www.google.com/search?q=AMETEK+San+Diego+FPGA+Engineering+Intern+CA+92121+1457438700) |
-| 1d ago | **Lucas James Talent Partners** | Data Science Intern | Columbia, SC | vanshb03 | [apply](https://go.vansh.nyc/1XP) |
-| 1d ago | **Siemens EDA (Siemens Digital Industries Software)** | Strategic Student Program: Software & Quality Assurance Intern (Summer 2027; EBS) | Huntsville, AL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b976de958dcd03488a94b?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
