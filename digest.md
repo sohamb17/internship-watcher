@@ -1,19 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 18:00 UTC · 8 new listings_
+_Updated 2026-12-11 18:30 UTC · 2 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Belanger Laminates** | Software QA Intern | Holstein, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c20f82e69ff207dfba219?utm_campaign=1079&utm_source=git) |
-| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Engineering and Computer Science Focus | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Engineering+and+Computer+Science+Focus+131522) |
-| today | **JLL** | Reliability Facility Summer 2027 Internship - St. Louis, MO | Chesterfield, MO | zapplyjobs | [apply](https://jll.wd1.myworkdayjobs.com/en-US/jllcareers?q=REQ553351) |
-| today | **Johns Hopkins Applied Physics Laboratory** | 2027 Internship - Software Development - Multi-Mission Planning Development | Laurel, MD, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c1c8a49b4975ff6bdd239?utm_campaign=1079&utm_source=git) |
-| today | **Space Kinetic Corp.** | Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c212675a7562d0085b692?utm_campaign=1079&utm_source=git) |
-| today | **Space Kinetic Corp.** | Summer 2027 Software Engineering Development Program (3 Months - Path to Hire) | El Segundo, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c2127ca2a1f46a5943280?utm_campaign=1079&utm_source=git) |
-| today | **The Port Authority of New York & New Jersey** | Summer Intern, Engineering Technology Solutions | Jersey City, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c1f8c4818b9566e3187a6?utm_campaign=1079&utm_source=git) |
-| today | **VT Industries** | Software QA Intern | Holstein, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c22035ce7b69084d9c516?utm_campaign=1079&utm_source=git) |
+| today | **CVS Health** | Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate) | CT - Hartford | zapplyjobs | [apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers?q=R1052378) |
+| today | **Redwood Materials** | Power Systems Intern | San Francisco, California,... | zapplyjobs | [apply](https://job-boards.greenhouse.io/redwoodmaterials/jobs/6285969004) |
 
 ## Watched company portals
 
