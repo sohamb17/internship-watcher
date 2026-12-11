@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 01:30 UTC · 4 new listings_
+_Updated 2026-12-11 02:00 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Hologic** | Co-Op, New Product Development Engineer | Marlborough, MA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Hologic+Co-Op%2C+New+Product+Development+Engineer+12916) |
-| today | **Lockheed Martin** | Classified Cyber Security Intern | Orlando, FL | vanshb03 | [apply](https://go.vansh.nyc/1Xx) |
-| today | **Seagate Technology** | Software Engineering Intern, Edge Engineering Client Software | Fremont, CA | vanshb03 | [apply](https://go.vansh.nyc/1Xy) |
-| today | **Synopsys** | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | vanshb03 | [apply](https://go.vansh.nyc/1Xw) |
+| today | 🔥 **NVIDIA** | Research Intern, AI Agent Evaluation and Generation - Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2030956) |
+| today | **GE Vernova** | GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027 | Atlanta | zapplyjobs | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite?q=R5049907) |
+| today | **Planet** | Intern, Software Engineer - Enterprise AI | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) |
 
 ## Watched company portals
 
