@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 11:30 UTC · 15 new listings_
+_Updated 2026-12-11 12:00 UTC · 16 new listings_
 
-## New listings (15) — FAANG+ first, then newest
+## New listings (16) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ _Updated 2026-12-11 11:30 UTC · 15 new listings_
 | today | **BNSF Railway** | Tech Intern | Remote in USA / Fort Worth, TX | SimplifyJobs | [apply](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) |
 | today | **Komatsu** | Data Science Intern<br>Master's/PhD | Warrendale, PA | SimplifyJobs | [apply](https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors) |
 | today | **Komatsu** | Robotics Intern | Warrendale, PA | SimplifyJobs | [apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) |
+| today | **Mott MacDonald** | GIS Intern | Charleston, WV | SimplifyJobs | [apply](https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors) |
 | 1d ago | **AMETEK** | San Diego Engineering Automation and AI Intern CA 92121 | San Diego, US | zapplyjobs | [apply](https://www.google.com/search?q=AMETEK+San+Diego+Engineering+Automation+and+AI+Intern+CA+92121+1457438800) |
 | 1d ago | **AMETEK** | San Diego FPGA Engineering Intern CA 92121 | San Diego, US | zapplyjobs | [apply](https://www.google.com/search?q=AMETEK+San+Diego+FPGA+Engineering+Intern+CA+92121+1457438700) |
 | 1d ago | **Lucas James Talent Partners** | Data Science Intern | Columbia, SC | vanshb03 | [apply](https://go.vansh.nyc/1XP) |
