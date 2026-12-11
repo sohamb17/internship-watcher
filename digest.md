@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 14:30 UTC · 0 new listings_
+_Updated 2026-12-11 15:00 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Eversource Energy** | 2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer) | Berlin, CT | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032896) |
+| today | **Northrop Grumman** | 2027  Software Engineer Intern - Chantilly VA | United States-Virginia-Chantilly | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site?q=R10263870) |
+| today | **Oshkosh Corporation** | Test & Development Engineering Intern | Orrville, Ohio, United States | zapplyjobs | [apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh?q=R49472) |
 
 ## Watched company portals
 
