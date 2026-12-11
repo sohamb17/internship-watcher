@@ -1,14 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 15:00 UTC · 3 new listings_
+_Updated 2026-12-11 15:30 UTC · 6 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Eversource Energy** | 2027 Intern, Financial Analyst - Transmission Rates (Spring & Summer) | Berlin, CT | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032896) |
-| today | **Northrop Grumman** | 2027  Software Engineer Intern - Chantilly VA | United States-Virginia-Chantilly | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site?q=R10263870) |
-| today | **Oshkosh Corporation** | Test & Development Engineering Intern | Orrville, Ohio, United States | zapplyjobs | [apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh?q=R49472) |
+| today | **Alfa Insurance** | Future Opening:  Technology Intern | Montgomery, AL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa9eef209ae03adcace0514?utm_campaign=1079&utm_source=git) |
+| today | **Applied Optimization** | Computer Science/Computer Engineering Intern | Fairborn, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1a63a447779124769aef36?utm_campaign=1079&utm_source=git) |
+| today | **AstraZeneca** | Oncology Assay Development (3D Tumor Models & T-cell Engagers) Summer Intern | Gaithersburg - MD | zapplyjobs | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers?q=R-266400) |
+| today | **Baxter International** | Research and Development Co-op | Batesville, Indiana | zapplyjobs | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-212689) |
+| today | **Clarios** | Engineering Intern - St Joseph, MO DC (Summer 2027) | MO | zapplyjobs | [apply](https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers?q=WD51695) |
+| today | **Toyota Research Institute** | Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA | Company portals | [apply](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) |
 
 ## Watched company portals
 
