@@ -1,14 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-10 23:31 UTC · 3 new listings_
+_Updated 2026-12-11 00:00 UTC · 7 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern - Agentic AI   AI for Drug Discovery | New York | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Agentic+AI+++AI+for+Drug+Discovery+131324) |
-| today | **Trimble** | DevOps Engineering Intern | OR, Lake Oswego | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/DevOps-Engineering-Intern_R57844) |
-| today | **Trimble** | Software Testing Engineer Intern | CO, Westminster | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077) |
+| today | **Samsung Research America** | Software Engineer Intern - Knox Security<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) |
+| today | **Southwest Power Pool** | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | SimplifyJobs | [apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
+| 1d ago | **General Dynamics Information Technology** | Artificial Intelligence/Machine Learning Intern - Defense Agencies | Falls Church, VA | SimplifyJobs | [apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3) |
+| 1d ago | **General Dynamics Mission Systems** | Systems Engineer Intern | Dedham, MA | SimplifyJobs | [apply](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) |
+| 1d ago | **PACCAR** | Summer Internship 2027 - Vehicle Software and Diagnostics Engineer | Mount Vernon, WA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b160462673928271bc073?utm_campaign=1079&utm_source=git) |
+| 1d ago | **State of North Carolina** | Advancing GIS-Based Natural Resource Management for NC State Parks Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1) |
+| 102d ago | **The Home Depot** | Software Engineer Intern | Atlanta, GA | SimplifyJobs | [apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Software-Engineering_Req191937) |
 
 ## Watched company portals
 
