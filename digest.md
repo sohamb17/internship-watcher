@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 22:30 UTC · 1 new listing_
+_Updated 2026-12-11 23:00 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Daimler Truck** | Technical Business Analyst Intern | Portland, OR US | zapplyjobs | [apply](https://www.google.com/search?q=Daimler+Truck+Technical+Business+Analyst+Intern+DT-21076) |
+| today | **Boston Scientific** | Product Performance Engineering Intern/Co-op | Mississauga, ON, CA | Company portals | [apply](https://bostonscientific.eightfold.ai/careers/job/563602814061948) |
+| today | **SAIC** | SOC AI Cybersecurity Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/1Yt) |
+| today | **Vital Lyfe** | Membrane Science Internship - Summer 2027 | Los Angeles - Greater Area (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2) |
 
 ## Watched company portals
 
