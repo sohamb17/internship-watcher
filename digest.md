@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 01:00 UTC · 2 new listings_
+_Updated 2026-12-11 01:30 UTC · 4 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **FormFactor** | Automation Software Engineer Intern | Livermore, CA | SimplifyJobs | [apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588) |
-| 60d ago | **General Dynamics Information Technology** | Defense Agencies Intern - AI/ML | Falls Church, VA | SimplifyJobs | [apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275) |
+| today | **Hologic** | Co-Op, New Product Development Engineer | Marlborough, MA, United States | zapplyjobs | [apply](https://www.google.com/search?q=Hologic+Co-Op%2C+New+Product+Development+Engineer+12916) |
+| today | **Lockheed Martin** | Classified Cyber Security Intern | Orlando, FL | vanshb03 | [apply](https://go.vansh.nyc/1Xx) |
+| today | **Seagate Technology** | Software Engineering Intern, Edge Engineering Client Software | Fremont, CA | vanshb03 | [apply](https://go.vansh.nyc/1Xy) |
+| today | **Synopsys** | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | vanshb03 | [apply](https://go.vansh.nyc/1Xw) |
 
 ## Watched company portals
 
