@@ -1439,15 +1439,22 @@ WD_PER_HOST = int(os.environ.get("WD_PER_HOST", "5"))
 _wd_gates, _wd_gates_lock = {}, threading.Lock()
 
 
+# Workday answers GitHub's runners with HTTP 429 for nearly every tenant,
+# whatever the request rate (Dec 2026), so by default a 429 fails at once
+# instead of retrying with backoff; that only made runs slower. Set
+# WD_RETRY_429=3 to retry again if this is run from an unblocked machine.
+WD_RETRY_429 = int(os.environ.get("WD_RETRY_429", "0"))
+
+
 def _wd_post(host, url, body):
     with _wd_gates_lock:
         gate = _wd_gates.setdefault(host, threading.Semaphore(WD_PER_HOST))
-    for attempt in range(4):
+    for attempt in range(WD_RETRY_429 + 1):
         with gate:
             try:
                 return post_json(url, body, timeout=25)
             except urllib.error.HTTPError as e:
-                if e.code != 429 or attempt == 3:
+                if e.code != 429 or attempt == WD_RETRY_429:
                     raise
                 wait = e.headers.get("Retry-After")
                 wait = float(wait) if wait and wait.isdigit() else 2 ** attempt * 1.5
