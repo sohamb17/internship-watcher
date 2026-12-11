@@ -1,18 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 00:00 UTC · 7 new listings_
+_Updated 2026-12-11 00:30 UTC · 10 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Samsung Research America** | Software Engineer Intern - Knox Security<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) |
-| today | **Southwest Power Pool** | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | SimplifyJobs | [apply](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) |
-| 1d ago | **General Dynamics Information Technology** | Artificial Intelligence/Machine Learning Intern - Defense Agencies | Falls Church, VA | SimplifyJobs | [apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3) |
-| 1d ago | **General Dynamics Mission Systems** | Systems Engineer Intern | Dedham, MA | SimplifyJobs | [apply](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) |
-| 1d ago | **PACCAR** | Summer Internship 2027 - Vehicle Software and Diagnostics Engineer | Mount Vernon, WA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b160462673928271bc073?utm_campaign=1079&utm_source=git) |
-| 1d ago | **State of North Carolina** | Advancing GIS-Based Natural Resource Management for NC State Parks Intern | North Carolina | SimplifyJobs | [apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1) |
-| 102d ago | **The Home Depot** | Software Engineer Intern | Atlanta, GA | SimplifyJobs | [apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Software-Engineering_Req191937) |
+| today | **Ascension** | Data Science Intern | Remote in USA | SimplifyJobs | [apply](https://jobs.ascension.org/us/en/job/38800) |
+| today | **Bosch Home Comfort** | AI Integration Intern | Albion, IN | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000166533729) |
+| today | **Hyundai Motor Company** | ADAS Perception & Machine Learning Engineering Intern | Superior Township, MI (+1 more) | SimplifyJobs | [apply](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) |
+| today | **Lucid Motors** | Intern, ADAS Product Benchmarking & Analytics, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290782007) |
+| today | **Proofpoint** | AI Intern — Education | Draper, UT | zapplyjobs | [apply](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers?q=R15115) |
+| today | **Richmond National** | Data Intern - IT Department | Glen Allen, VA | SimplifyJobs | [apply](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship) |
+| today | **Tactile Medical** | Integration Engineer Intern | Minneapolis, MN (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) |
+| 1d ago | **Basecamp Research** | AI for Biology Fellow | Boston, MA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true) |
+| 1d ago | **Ensign-Bickford Industries** | Data and Analytics Intern | Simsbury, CT | SimplifyJobs | [apply](https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687) |
+| 1d ago | **Mouser** | Software Engineer Intern | Mansfield, TX | vanshb03 | [apply](https://go.vansh.nyc/1Xm) |
 
 ## Watched company portals
 

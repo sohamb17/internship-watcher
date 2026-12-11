@@ -2428,6 +2428,16 @@
 "src": "simplify",
 "url": "https://jobs.ascension.org/us/en/job/33927"
 },
+"ascension|data science": {
+"company": "Ascension",
+"degrees": [],
+"found": 20798,
+"loc": "Remote in USA",
+"posted": 20798,
+"role": "Data Science Intern",
+"src": "simplify",
+"url": "https://jobs.ascension.org/us/en/job/38800"
+},
 "asminternational|ai engineering intelligence ml product": {
 "company": "ASM International",
 "degrees": [],
@@ -3553,6 +3563,16 @@
 "src": "zapply",
 "url": "https://barrywehmiller.wd1.myworkdayjobs.com/en-US/bwcareers/job/Green-Bay-WI/Industrial-Engineering-Intern_R023522"
 },
+"basecampresearch|ai biology fellow": {
+"company": "Basecamp Research",
+"degrees": [],
+"found": 20798,
+"loc": "Boston, MA",
+"posted": 20797,
+"role": "AI for Biology Fellow",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/basecamp-research/7b7c6a81-2b85-44a4-94a3-0898f742f89f/application?embed=true"
+},
 "basepower|engineering industrialization supplier": {
 "company": "Base Power Company",
 "degrees": [],
@@ -3721,7 +3741,7 @@
 "posted": 20796,
 "role": "Intern, Digital Applications SW-Systems",
 "src": "zapply",
-"url": "https://www.google.com/search?q=Baxter+International+%22Intern%2C+Digital+Applications+SW-Systems%22+214575"
+"url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-214575"
 },
 "baxterinternational|associate data scientist": {
 "company": "Baxter International",
@@ -3761,7 +3781,7 @@
 "posted": 20796,
 "role": "Intern - Product Development Engineering",
 "src": "zapply",
-"url": "https://www.google.com/search?q=Baxter+International+%22Intern+-+Product+Development+Engineering%22+214585"
+"url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Product-Development-Engineering_JR-214585-1"
 },
 "baycenterfoods|digital engineer software technology transformation": {
 "company": "Bay Center Foods",
@@ -4397,6 +4417,16 @@
 "role": "Software Test Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1jb"
+},
+"boschhomecomfort|ai integration": {
+"company": "Bosch Home Comfort",
+"degrees": [],
+"found": 20798,
+"loc": "Albion, IN",
+"posted": 20798,
+"role": "AI Integration Intern",
+"src": "simplify",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000166533729"
 },
 "boschhomecomfort|ai research": {
 "company": "Bosch Home Comfort",
@@ -8426,6 +8456,18 @@
 "src": "ats",
 "url": "https://job-boards.greenhouse.io/enova/jobs/8366036"
 },
+"ensignbickfordindustries|analytics data": {
+"company": "Ensign-Bickford Industries",
+"degrees": [
+"Bachelor's"
+],
+"found": 20798,
+"loc": "Simsbury, CT",
+"posted": 20797,
+"role": "Data and Analytics Intern",
+"src": "simplify",
+"url": "https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687"
+},
 "entegris|ai copilot platform power studio": {
 "company": "Entegris",
 "degrees": [],
@@ -12114,6 +12156,18 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1RV"
 },
+"hyundaimotor|adas engineering learning machine perception": {
+"company": "Hyundai Motor Company",
+"degrees": [
+"Bachelor's"
+],
+"found": 20798,
+"loc": "Superior Township, MI",
+"posted": 20798,
+"role": "ADAS Perception & Machine Learning Engineering Intern",
+"src": "simplify",
+"url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors"
+},
 "hyundaimotor|prototype ux": {
 "company": "Hyundai Motor Company",
 "degrees": [],
@@ -15700,6 +15754,16 @@
 "src": "simplify",
 "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Software-Engineer_R0124266-1"
 },
+"lucidmotors|adas analytics benchmarking product": {
+"company": "Lucid Motors",
+"degrees": [],
+"found": 20798,
+"loc": "Newark, CA",
+"posted": 20798,
+"role": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/lucidmotors/jobs/5290782007"
+},
 "lucidmotors|adas platform tools": {
 "company": "Lucid Motors",
 "degrees": [],
@@ -16805,7 +16869,7 @@
 "posted": 20796,
 "role": "2027 Future Talent Program – Quantitative Pharmacology & Pharmacometrics – Intern",
 "src": "zapply",
-"url": "https://www.google.com/search?q=Merck+%26+Co.+%222027+Future+Talent+Program+%E2%80%93+Quantitative+Pharmacology+%26+Pharmacometrics+%E2%80%93+Intern%22+R412399"
+"url": "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Quantitative-Pharmacology---Pharmacometrics---Intern_R412399"
 },
 "mercor|benchmarking engineer research": {
 "company": "Mercor",
@@ -18561,6 +18625,16 @@
 "role": "Software Engineering Co-op Intern",
 "src": "simplify",
 "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-Remote-Work/Software-Engineer-Co-op-Intern---2026-2027_R69641"
+},
+"mouser|engineer software": {
+"company": "Mouser",
+"degrees": [],
+"found": 20798,
+"loc": "Mansfield, TX",
+"posted": 20797,
+"role": "Software Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1Xm"
 },
 "mtbank|api development engineering enterprise services software team technology": {
 "company": "M&T Bank",
@@ -21928,6 +22002,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Proofpoint+%22AI+Program+Intern%22+R15095"
 },
+"proofpoint|ai education": {
+"company": "Proofpoint",
+"degrees": [],
+"found": 20798,
+"loc": "Draper, UT",
+"posted": 20798,
+"role": "AI Intern — Education",
+"src": "zapply",
+"url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers?q=R15115"
+},
 "proofpoint|ai enablement engineer enterprise platform": {
 "company": "Proofpoint",
 "degrees": [],
@@ -22896,6 +22980,18 @@
 "role": "Cyber Security Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Lu"
+},
+"richmondnational|data department it": {
+"company": "Richmond National",
+"degrees": [
+"Bachelor's"
+],
+"found": 20798,
+"loc": "Glen Allen, VA",
+"posted": 20798,
+"role": "Data Intern - IT Department",
+"src": "simplify",
+"url": "https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship"
 },
 "riotgames|analyst insights league legends": {
 "company": "Riot Games",
@@ -26395,6 +26491,18 @@
 "role": "Digital Firmware Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1SK"
+},
+"tactilemedical|engineer integration": {
+"company": "Tactile Medical",
+"degrees": [
+"Bachelor's"
+],
+"found": 20798,
+"loc": "Minneapolis, MN",
+"posted": 20798,
+"role": "Integration Engineer Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009"
 },
 "tactilemedical|engineer salesforce software": {
 "company": "Tactile Medical",
