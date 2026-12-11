@@ -10232,6 +10232,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Genentech+%222027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+Culture+%26+Bioprocess+Operations%2C+Cell+Banking%22+130730"
 },
+"genentech|cbm coe cs ophthamology": {
+"company": "Genentech",
+"degrees": [],
+"found": 20798,
+"loc": "South San Francisco",
+"posted": 20798,
+"role": "2027 Summer Intern - CS-CoE CBM-Ophthamology",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+CS-CoE+CBM-Ophthamology+131033"
+},
 "genentech|cell development gene pharma process technical therapy": {
 "company": "Genentech",
 "degrees": [],
@@ -10316,6 +10326,16 @@
 "role": "AI Engineering Intern",
 "src": "simplify",
 "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Waukesha-WI---USA/Intern-AI-Engineering_JR17736"
+},
+"generac|engineering operations": {
+"company": "Generac",
+"degrees": [],
+"found": 20798,
+"loc": "Trenton, SC - USA",
+"posted": 20798,
+"role": "Operations Engineering Intern",
+"src": "zapply",
+"url": "https://generac.wd5.myworkdayjobs.com/en-US/external?q=JR19046"
 },
 "generalatomics|aerospace engineering systems": {
 "company": "General Atomics",
@@ -27997,6 +28017,26 @@
 "role": "AI / Automation Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1ig"
+},
+"theclearinghouse|ai data": {
+"company": "The Clearing House",
+"degrees": [],
+"found": 20798,
+"loc": "New York, NY",
+"posted": 20798,
+"role": "Data & AI Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1Yk"
+},
+"theclearinghouse|devops technology": {
+"company": "The Clearing House",
+"degrees": [],
+"found": 20798,
+"loc": "New York, NY / Winston-Salem, NC",
+"posted": 20798,
+"role": "Technology DevOps Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1Yj"
 },
 "thedaveytreeexpert|engineering software": {
 "company": "The Davey Tree Expert Company",

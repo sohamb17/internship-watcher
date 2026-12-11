@@ -1,17 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 19:00 UTC · 6 new listings_
+_Updated 2026-12-11 19:30 UTC · 4 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **Intel** | RTL Design Engineer Intern | US, Texas, Austin | zapplyjobs | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external?q=JR0286697) |
-| today | **HP Inc** | Intern - Personal Systems Trends & CMF | Palo Alto, California, United... | zapplyjobs | [apply](https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite?q=3171770) |
-| today | **Monolithic Power Systems** | Field Applications Engineer Intern | San Jose, CA | zapplyjobs | [apply](https://monolithicpower.wd12.myworkdayjobs.com/en-US/mps_careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192) |
-| today | **RE/SPEC Inc.** | Student Geology/Engineering Intern | Cheyenne, WY | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RESPECInc/744000166718589) |
-| today | **Vizo Financial Corporate CU** | PAID Software Development Intern - Summer 2027 - REMOTE - MUST RESIDE IN PA | Middletown, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c30ba2e69ff207dfba80a?utm_campaign=1079&utm_source=git) |
-| 1d ago | **CarMax** | Software Engineering Intern - Pay Platform | Richmond, Virginia, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c2b655ce7b69084d9c9c7?utm_campaign=1079&utm_source=git) |
+| today | **Genentech** | 2027 Summer Intern - CS-CoE CBM-Ophthamology | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+CS-CoE+CBM-Ophthamology+131033) |
+| today | **Generac** | Operations Engineering Intern | Trenton, SC - USA | zapplyjobs | [apply](https://generac.wd5.myworkdayjobs.com/en-US/external?q=JR19046) |
+| today | **The Clearing House** | Data & AI Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1Yk) |
+| today | **The Clearing House** | Technology DevOps Intern | New York, NY / Winston-Salem, NC | vanshb03 | [apply](https://go.vansh.nyc/1Yj) |
 
 ## Watched company portals
 
