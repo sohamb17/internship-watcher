@@ -184,6 +184,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Constellation Brands** | AI Innovation Intern | Rochester, NY / Chicago, IL | [Apply](https://go.vansh.nyc/1iF) | 36d |
 | **Constellation Energy** | Renewable Energy Intern | Houston, TX | [Apply](https://jobs.constellationenergy.com/jobs/141851?icims=1&lang=en-us) | 36d |
 | **Copart** | Strategic Analyst Intern | Dallas, TX - Headquarters | [Apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1) | 36d |
+| **Cotiviti** | Generative AI/Agentic AI/Research Intern | Remote in USA | [Apply](https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false) | 36d |
 | **Daikin Comfort** | Programmer Analyst Intern, Summer 2027 | Waller, TX, United States | [Apply](https://jobright.ai/jobs/info/6a98478d11f73b6462c8d988?utm_campaign=1079&utm_source=git) | 36d |
 | **DwyerOmega** | Cyber Resilience & Product Security Intern | Michigan City, IN | [Apply](https://go.vansh.nyc/1kY) | 36d |
 | ↳ | Software Engineer Intern | Westerville, OH | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640548) | 36d |

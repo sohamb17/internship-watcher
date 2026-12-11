@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 23:00 UTC · 3 new listings_
+_Updated 2026-12-11 23:30 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Boston Scientific** | Product Performance Engineering Intern/Co-op | Mississauga, ON, CA | Company portals | [apply](https://bostonscientific.eightfold.ai/careers/job/563602814061948) |
-| today | **SAIC** | SOC AI Cybersecurity Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/1Yt) |
-| today | **Vital Lyfe** | Membrane Science Internship - Summer 2027 | Los Angeles - Greater Area (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/vital-lyfe/04fa8f15-e129-4cf0-8c2a-af9c773d51d2) |
+| today | 🔥 **Microsoft** | Research Intern - OneDrive and SharePoint | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557136624) |
+| today | **Gemaire Distributors** | Software Engineering Intern | Deerfield Beach, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c617e49b4975ff6bde917?utm_campaign=1079&utm_source=git) |
+| 36d ago | **Cotiviti** | Generative AI/Agentic AI/Research Intern | Remote in USA | SimplifyJobs | [apply](https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false) |
 
 ## Watched company portals
 
