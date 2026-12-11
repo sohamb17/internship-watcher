@@ -3787,6 +3787,19 @@
 "src": "simplify",
 "url": "https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f"
 },
+"barrywehmiller|data market product value": {
+"company": "Barry-Wehmiller",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20798,
+"loc": "Green Bay, WI",
+"posted": 20798,
+"role": "Market Data and Product Value Intern",
+"src": "simplify",
+"url": "https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447"
+},
 "barrywehmiller|engineering industrial": {
 "company": "Barry-Wehmiller",
 "degrees": [],
@@ -6727,6 +6740,19 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=CME+Group+%22Quantitative+Data+%26+AI+Analytics+Intern+-+Year+Round%22+35061"
 },
+"cme|ai applied research": {
+"company": "CME Group",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20798,
+"loc": "Chicago, IL",
+"posted": 20798,
+"role": "Applied AI Research Intern",
+"src": "simplify",
+"url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121"
+},
 "cme|ai applied research round year": {
 "company": "CME Group",
 "degrees": [],
@@ -7666,7 +7692,7 @@
 "posted": 20798,
 "role": "Technical Business Analyst Intern",
 "src": "zapply",
-"url": "https://www.google.com/search?q=Daimler+Truck+Technical+Business+Analyst+Intern+DT-21076"
+"url": "https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Portland-OR-US/Technical-Business-Analyst-Intern_DT-21076"
 },
 "daimlertruck|analyst developer it": {
 "company": "Daimler Truck",
@@ -22286,6 +22312,18 @@
 "src": "simplify",
 "url": "https://careers-pgworks.icims.com/jobs/2160/job?in_iframe=1&mobile=true&needsRedirect=false"
 },
+"philadelphiagasworks|data engineering science services": {
+"company": "Philadelphia Gas Works",
+"degrees": [
+"Bachelor's"
+],
+"found": 20798,
+"loc": "Philadelphia, PA",
+"posted": 20798,
+"role": "Data Science Intern - Engineering Services",
+"src": "simplify",
+"url": "https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false"
+},
 "philadelphiagasworks|field operations protection revenue unit": {
 "company": "Philadelphia Gas Works",
 "degrees": [],
@@ -27333,6 +27371,19 @@
 "src": "simplify",
 "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/University/job/Stamford-Hub/UConn-Stamford-Digital-Technology-Center-Intern---Summer-2027_2602661"
 },
+"synopsys|agentic ai": {
+"company": "Synopsys",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20798,
+"loc": "Sunnyvale, CA",
+"posted": 20798,
+"role": "Agentic AI Intern",
+"src": "simplify",
+"url": "https://synopsys.avature.net/careers/JobDetail/20082"
+},
 "synopsys|agentic ai assisted hardware verification": {
 "company": "Synopsys",
 "degrees": [],
@@ -28987,6 +29038,19 @@
 "role": "Summer 2027 Project Manager, Development Internship",
 "src": "zapply",
 "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External?q=REQ385506"
+},
+"tmobile|engineer fintech platforms software": {
+"company": "T-Mobile",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20798,
+"loc": "Frisco, TX",
+"posted": 20798,
+"role": "Fintech Platforms Software Engineer Intern",
+"src": "simplify",
+"url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594"
 },
 "tmobile|engineer software": {
 "company": "T-Mobile",
@@ -31965,6 +32029,16 @@
 "role": "Research Scientist Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/xterra%20ai/bc481f5a-3365-4048-8533-0c7728db512b/application?embed=true"
+},
+"zayo|engineering operations technology": {
+"company": "Zayo",
+"degrees": [],
+"found": 20798,
+"loc": "CO - Denver",
+"posted": 20798,
+"role": "Summer 2027 Internship – Engineering, Technology & Operations",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Zayo+Summer+2027+Internship+%E2%80%93+Engineering%2C+Technology+%26+Operations+R0017870"
 },
 "zebra|application engineer machine us vision": {
 "company": "Zebra",

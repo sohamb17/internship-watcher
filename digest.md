@@ -1,14 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-11 23:30 UTC · 3 new listings_
+_Updated 2026-12-11 23:45 UTC · 6 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - OneDrive and SharePoint | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557136624) |
-| today | **Gemaire Distributors** | Software Engineering Intern | Deerfield Beach, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c617e49b4975ff6bde917?utm_campaign=1079&utm_source=git) |
-| 36d ago | **Cotiviti** | Generative AI/Agentic AI/Research Intern | Remote in USA | SimplifyJobs | [apply](https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false) |
+| today | **Barry-Wehmiller** | Market Data and Product Value Intern | Green Bay, WI | SimplifyJobs | [apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) |
+| today | **CME Group** | Applied AI Research Intern<br>Master's/PhD | Chicago, IL | SimplifyJobs | [apply](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121) |
+| today | **Philadelphia Gas Works** | Data Science Intern - Engineering Services | Philadelphia, PA | SimplifyJobs | [apply](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) |
+| today | **Synopsys** | Agentic AI Intern<br>Master's/PhD | Sunnyvale, CA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20082) |
+| today | **T-Mobile** | Fintech Platforms Software Engineer Intern | Frisco, TX | SimplifyJobs | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594) |
+| today | **Zayo** | Summer 2027 Internship – Engineering, Technology & Operations | CO - Denver | zapplyjobs | [apply](https://www.google.com/search?q=Zayo+Summer+2027+Internship+%E2%80%93+Engineering%2C+Technology+%26+Operations+R0017870) |
 
 ## Watched company portals
 
