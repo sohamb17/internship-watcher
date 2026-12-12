@@ -18,7 +18,7 @@ library, no dependencies, runs free on GitHub Actions.
 
 ## Open internships (3065)
 
-_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-12 02:01 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
+_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-12 02:30 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
 
 ### FAANG+ (370)
 
@@ -512,7 +512,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Vizo Financial Corporate CU** | PAID Software Development Intern - Summer 2027 - REMOTE - MUST RESIDE IN PA | Middletown, PA, United States | [Apply](https://jobright.ai/jobs/info/6b1c30ba2e69ff207dfba80a?utm_campaign=1079&utm_source=git) | 1d |
 | **VT Industries** | Software QA Intern | Holstein, IA, United States | [Apply](https://jobright.ai/jobs/info/6b1c22035ce7b69084d9c516?utm_campaign=1079&utm_source=git) | 1d |
 | **WG Business Enterprises, LLC** | Back-End WordPress Development Intern (Unpaid) | United States | [Apply](https://jobright.ai/jobs/info/6b1c8409be37db81c2bc8810?utm_campaign=1079&utm_source=git) | 1d |
-| **Zayo** | Summer 2027 Internship – Engineering, Technology & Operations | CO - Denver | [Apply](https://www.google.com/search?q=Zayo+Summer+2027+Internship+%E2%80%93+Engineering%2C+Technology+%26+Operations+R0017870) | 1d |
+| **Zayo** | Summer 2027 Internship – Engineering, Technology & Operations | CO - Denver | [Apply](https://zayo.wd1.myworkdayjobs.com/en-US/zayo_careers/job/CO---Denver/Summer-2027-Internship---Engineering--Technology---Operations_R0017870-1) | 1d |
 | **ABB** | Computer Engineering Intern - Summer 2027 | Greenville, South Carolina,... | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) | 2d |
 | **AECOM** | Dam Safety Engineering Intern | Germantown, MD, United States | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166520178) | 2d |
 | **Aerospace Corporation** | 2027 Surface Decontamination Research Undergraduate Intern | El Segundo, CA | [Apply](https://www.google.com/search?q=Aerospace+Corporation+%222027+Surface+Decontamination+Research+Undergraduate+Intern%22+R017451) | 2d |
