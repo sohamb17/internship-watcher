@@ -1,25 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-12 00:30 UTC · 14 new listings_
+_Updated 2026-12-12 01:00 UTC · 3 new listings_
 
-## New listings (14) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Meta** | Research Scientist Intern - Machine Perception for Input and Interaction | Burlingame, CA / Redmond, WA / Menlo Park, CA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1129574636745960) |
-| today | **Harbinger Motors** | Intern, Power Electronics Engineering | Garden Grove, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/harbingermotors/jobs/5277649007) |
-| today | **Port Authority NY NJ** | Summer Intern - Data Analysis & Performance Reporting | Jersey City, NJ | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false) |
-| today | **Space Kinetic** | Software Engineer Intern, Firmware | El Segundo, CA | vanshb03 | [apply](https://go.vansh.nyc/1Yz) |
-| today | **Space Kinetic** | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA | vanshb03 | [apply](https://go.vansh.nyc/1Yx) |
-| today | **Universal Health Services** | Intern | Champaign, IL | SimplifyJobs | [apply](https://jobs.uhsinc.com/jobs/400404?icims=1&lang=en-us) |
-| 1d ago | **ASML** | EUV End to End Industrialization Intern | Hillsboro, OR | SimplifyJobs | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929) |
-| 1d ago | **Barr** | GIS Intern - GIS | Minneapolis, MN | SimplifyJobs | [apply](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467) |
-| 1d ago | **CarMax** | Software Engineer Intern - HR Platform | Richmond, VA | SimplifyJobs | [apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462) |
-| 1d ago | **CarMax** | Software Engineering & AI Intern | Richmond, VA | SimplifyJobs | [apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) |
-| 1d ago | **CarMax** | Technology Intern | Atlanta, GA | SimplifyJobs | [apply](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466) |
-| 1d ago | **General Dynamics Information Technology** | Artificial Intelligence / Software Developer Intern | Sterling, VA | SimplifyJobs | [apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) |
-| 1d ago | **Nelson Tree Service, LLC** | Intern - Software Engineering | Des Moines, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6ad22c53c4290cef14128b6c?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Textron Aviation** | 2027 Intern - Information Technology - Hunt Valley, MD | Hunt Valley, MD, United States | Jobright | [apply](https://jobright.ai/jobs/info/6abb683a1acb8fc6f09c5a9a?utm_campaign=1079&utm_source=git) |
+| today | **Bloom Energy** | Data Center Operations Intern (Business Operations and Strategy) | San Jose, California | zapplyjobs | [apply](https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers?q=JR-25478) |
+| 1d ago | **The Clearing House** | Chips Tech Intern | Winston-Salem, NC / NYC | SimplifyJobs | [apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) |
+| 1d ago | **The Clearing House** | Real-Time Payments Intern | Winston-Salem, NC / NYC | SimplifyJobs | [apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259) |
 
 ## Watched company portals
 
