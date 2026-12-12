@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-12 13:00 UTC · 9 new listings_
+_Updated 2026-12-12 13:30 UTC · 11 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (11) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | no date · seen today | ⭐ **Oracle** | Intern Conversion - Application Software Engineer | United States | zshah101 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769) |
 | no date · seen today | ⭐ **Oracle** | Intern Conversion - Platform Software Engineer | United States | zshah101 | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) |
+| today | **Synopsys Inc** | Summer 2027: R&D Software Engineering (GPU) Internship | Sunnyvale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1b62348bc4b81ca05a0c09?utm_campaign=1079&utm_source=git) |
 | today | **Tiffany & Co.** | Digital Product Analytics Intern | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) |
 | today | **Tiffany & Co.** | MBA Internship - Global Pricing & Product Reporting Analytics | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210) |
 | 1d ago | **CarMax** | CarMax Auto Finance, Technology Intern | Atlanta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c616c5ce7b69084d9daa3?utm_campaign=1079&utm_source=git) |
@@ -15,6 +16,7 @@ _Updated 2026-12-12 13:00 UTC · 9 new listings_
 | 1d ago | **Johns Hopkins Applied Physics Laboratory** | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States | vanshb03 | [apply](https://go.vansh.nyc/1YK) |
 | 1d ago | **NirApad9** | Front End Developer \- Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6a51252402522b5b722e7f0c?utm_campaign=1079&utm_source=git) |
 | 2d ago | **American Family Insurance** | Summer 2027 Intern - Software Engineering - Hybrid | Madison, WI +1 | speedyapply | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666) |
+| 8d ago | **Cantor Fitzgerald** | FPGA Technology Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1YL) |
 
 ## Watched company portals
 
