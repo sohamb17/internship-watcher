@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-12 01:00 UTC · 3 new listings_
+_Updated 2026-12-12 01:30 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bloom Energy** | Data Center Operations Intern (Business Operations and Strategy) | San Jose, California | zapplyjobs | [apply](https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers?q=JR-25478) |
-| 1d ago | **The Clearing House** | Chips Tech Intern | Winston-Salem, NC / NYC | SimplifyJobs | [apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) |
-| 1d ago | **The Clearing House** | Real-Time Payments Intern | Winston-Salem, NC / NYC | SimplifyJobs | [apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259) |
+| 1d ago | **Five Star Bank** | Summer Associate - Information Technology | Rochester, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b126c4ad9699dd7c0d93851?utm_campaign=1079&utm_source=git) |
+| 1d ago | **TAIRC** | DevOps / Infrastructure Engineer | Indiana, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c815575a7562d0085d439?utm_campaign=1079&utm_source=git) |
+| 1d ago | **WG Business Enterprises, LLC** | Back-End WordPress Development Intern (Unpaid) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c8409be37db81c2bc8810?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
