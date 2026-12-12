@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-12 16:30 UTC · 1 new listing_
+_Updated 2026-12-12 17:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Marvell** | Test Engineering Intern, BS - Summer 2027 | Santa Clara CA | Company portals | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537) |
+Nothing new this run.
 
 ## Watched company portals
 
