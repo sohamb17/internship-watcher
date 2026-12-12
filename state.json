@@ -2550,7 +2550,7 @@
 "cfsenergy|d multiphysics or r simulation": 20761,
 "cfsenergy|electrical electromechanical engineer": 20759,
 "cfsenergy|engineer software": 20762,
-"cgi|developer software": 20775,
+"cgi|developer software": 20799,
 "chainlink|research": 20761,
 "champ|backend engineering": 20769,
 "champ|engineer frontend": 20769,
@@ -16725,6 +16725,7 @@
 "jobright:6b1a99ad5eb9f35750a96719": 20797,
 "jobright:6b1a9a0db24cbc6d683291d1": 20797,
 "jobright:6b1ab5998a4d453428afc8b8": 20799,
+"jobright:6b1ab722cff1146cbfb46f9b": 20799,
 "jobright:6b1ab77e8bc4b81ca059c30e": 20798,
 "jobright:6b1abe308a4d453428afcbf6": 20798,
 "jobright:6b1abf1b49662caa721ad2f4": 20798,
@@ -16824,7 +16825,8 @@
 "jobright:6b1c8409be37db81c2bc8810": 20799,
 "jobright:6b1c8c752e69ff207dfbc18f": 20799,
 "jobright:6b1c8d9449b4975ff6bdf4b7": 20799,
-"jobright:6b1ca31749b4975ff6bdf9b6": 20799
+"jobright:6b1ca31749b4975ff6bdf9b6": 20799,
+"jobright:6b1ce8f9ca2a1f46a594627c": 20799
 },
 "nointernship": {
 "nointernship:50673": 20760,
