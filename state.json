@@ -7135,6 +7135,7 @@
 "olsson|engineering wastewater water": 20770,
 "olsson|infrastructure network server": 20791,
 "omnicom|analytics": 20799,
+"omnidya|engineer full software stack": 20799,
 "omnixm|engineer software": 20769,
 "oneamericafinancial|cyber security": 20799,
 "oneethos|development research": 20799,
@@ -10015,6 +10016,7 @@
 "veoliaenvironnementsa|engineering projects": 20795,
 "veolia|energy management": 20799,
 "veolia|engineer manufacturing software": 20797,
+"veradigm|development software": 20799,
 "vercel|27 engineering software": 20771,
 "verisk|ai data science": 20779,
 "verisk|engineer software": 20759,
@@ -14691,7 +14693,7 @@
 "jobright:6ad190a5304865221f2f3cad": 20774,
 "jobright:6ad22c53c4290cef14128b6c": 20799,
 "jobright:6ad241b05290d4375c4518ef": 20788,
-"jobright:6ad258adf04335fc70ed4f8b": 20787,
+"jobright:6ad258adf04335fc70ed4f8b": 20799,
 "jobright:6ad26b445290d4375c452e5b": 20765,
 "jobright:6ad26d645290d4375c452f86": 20787,
 "jobright:6ad26fbc83ada13a9da05da9": 20761,
@@ -16784,7 +16786,9 @@
 "jobright:6b1c6b9990b92e4d0cd57641": 20799,
 "jobright:6b1c815575a7562d0085d439": 20799,
 "jobright:6b1c8409be37db81c2bc8810": 20799,
-"jobright:6b1c8c752e69ff207dfbc18f": 20799
+"jobright:6b1c8c752e69ff207dfbc18f": 20799,
+"jobright:6b1c8d9449b4975ff6bdf4b7": 20799,
+"jobright:6b1ca31749b4975ff6bdf9b6": 20799
 },
 "nointernship": {
 "nointernship:50673": 20760,
