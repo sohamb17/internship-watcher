@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-12 09:00 UTC · 5 new listings_
+_Updated 2026-12-12 09:30 UTC · 6 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@ _Updated 2026-12-12 09:00 UTC · 5 new listings_
 | today | **Tiffany & Co.** | MBA Internship - Global Pricing & Product Reporting Analytics | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210) |
 | 1d ago | **CarMax** | CarMax Auto Finance, Technology Intern | Atlanta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c616c5ce7b69084d9daa3?utm_campaign=1079&utm_source=git) |
 | 1d ago | **City of New York** | Business Analyst Intern, QA College Aide | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/1YJ) |
+| 1d ago | **Johns Hopkins Applied Physics Laboratory** | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States | vanshb03 | [apply](https://go.vansh.nyc/1YK) |
 | 2d ago | **American Family Insurance** | Summer 2027 Intern - Software Engineering - Hybrid | Madison, WI +1 | speedyapply | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666) |
 
 ## Watched company portals

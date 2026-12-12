@@ -578,6 +578,20 @@
 "sk": "7f62be33-43b9-4e2a-864c-0e4b6fb3be30",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1YJ"
+},
+{
+"company": "Johns Hopkins Applied Physics Laboratory",
+"degrees": [],
+"dk": "johnshopkinsappliedphysicslaboratory|computer device electrical engineer miniature technologies",
+"found": 20799,
+"loc": "United States",
+"more": null,
+"night": true,
+"posted": 20798,
+"role": "Electrical & Computer Engineer Intern, Miniature Device Technologies",
+"sk": "9816fe1f-5e51-4175-a69e-52c194a5ab8e",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1YK"
 }
 ],
 "roles": {
@@ -5260,6 +5274,7 @@
 "johnshopkinsappliedphysicslaboratory|artificial fusion information intelligence": 20799,
 "johnshopkinsappliedphysicslaboratory|awareness decision distributed group making tactical": 20798,
 "johnshopkinsappliedphysicslaboratory|capabilities cyber engineer offensive reverse": 20789,
+"johnshopkinsappliedphysicslaboratory|computer device electrical engineer miniature technologies": 20799,
 "johnshopkinsappliedphysicslaboratory|constrained cyber cybersecurity engineer mathematician solutions": 20759,
 "johnshopkinsappliedphysicslaboratory|control weapon": 20799,
 "johnshopkinsappliedphysicslaboratory|critical cybersecurity engineer infrastructure protection": 20759,
@@ -25581,6 +25596,7 @@
 "97bcc94a-7aeb-4470-ad6a-ba58dfa438cf": 20799,
 "97cb1d5a-0449-4275-8a17-8e06e9051c75": 20799,
 "97d8e36c-86c8-4cd9-b606-cffef9a3e89d": 20781,
+"9816fe1f-5e51-4175-a69e-52c194a5ab8e": 20799,
 "982b4a35-a723-4d4c-9258-56549a8eabf5": 20799,
 "9835db48-92e8-44b1-af8b-d324cf16e3bf": 20767,
 "983b3726-cedc-4c9f-aa37-6488ad69842c": 20759,
