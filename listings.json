@@ -15018,6 +15018,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b186902a54f2b9c74e6718d?utm_campaign=1079&utm_source=git"
 },
+"l3harris|details dow engineer integration job l3hhcm20 skillbridge specialist test": {
+"company": "L3Harris Technologies",
+"degrees": [],
+"found": 20799,
+"loc": "Herndon, VA, United States",
+"posted": 20799,
+"role": "(DoW SkillBridge), Specialist, Integration & Test Engineer Job Details / L3HHCM20",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b140b1a77e3753873e20447?utm_campaign=1079&utm_source=git"
+},
 "l3harris|details engineer job l3hhcm20 software": {
 "company": "L3Harris Technologies",
 "degrees": [],
@@ -15037,6 +15047,16 @@
 "role": "Software Engineering Intern (Melbourne, FL) Job Details / L3HHCM20",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6adffa0f5dc7953215a44d88?utm_campaign=1079&utm_source=git"
+},
+"l3harris|dow engineer integration skillbridge specialist test": {
+"company": "L3Harris Technologies",
+"degrees": [],
+"found": 20799,
+"loc": "Herndon, VA, United States",
+"posted": 20799,
+"role": "(DoW SkillBridge), Specialist, Integration & Test Engineer",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b033515f4f339a8f62b3db1?utm_campaign=1079&utm_source=git"
 },
 "l3harris|engineer image processing": {
 "company": "L3Harris Technologies",
@@ -16500,6 +16520,26 @@
 "src": "zshah",
 "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/Intern---AI-Technology-Solutions_JR0000046903"
 },
+"marmon|analyst business": {
+"company": "Marmon Holdings",
+"degrees": [],
+"found": 20799,
+"loc": "Chicago, IL",
+"posted": 20794,
+"role": "Business Analyst Intern",
+"src": "zapply",
+"url": "https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Chicago-IL/Business-Analyst-Intern_JR0000047446"
+},
+"marmon|analytics business data science": {
+"company": "Marmon Holdings",
+"degrees": [],
+"found": 20799,
+"loc": "Manchester, NH",
+"posted": 20792,
+"role": "Data Science and Business Analytics Intern",
+"src": "zapply",
+"url": "https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415"
+},
 "marmon|data erp reporting": {
 "company": "Marmon Holdings",
 "degrees": [
@@ -16512,6 +16552,36 @@
 "role": "ERP Data Reporting Intern",
 "src": "simplify",
 "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1"
+},
+"marmon|data scientist": {
+"company": "Marmon Holdings",
+"degrees": [],
+"found": 20799,
+"loc": "Hartselle, AL",
+"posted": 20792,
+"role": "Data Scientist Intern",
+"src": "zapply",
+"url": "https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387"
+},
+"marmon|development hr learning": {
+"company": "Marmon Holdings",
+"degrees": [],
+"found": 20799,
+"loc": "Hartselle, AL",
+"posted": 20794,
+"role": "HR Intern (Learning & Development)",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Marmon+Holdings+HR+Intern+%28Learning+%26+Development%29+JR0000047376"
+},
+"marmon|market research": {
+"company": "Marmon Holdings",
+"degrees": [],
+"found": 20799,
+"loc": "Hartselle, AL",
+"posted": 20792,
+"role": "Market Research Intern",
+"src": "zapply",
+"url": "https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Hartselle-AL/Market-Research-Intern_JR0000047396"
 },
 "marshberry|analyst data": {
 "company": "MarshBerry",

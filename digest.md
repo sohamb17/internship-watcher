@@ -1,8 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-12 19:30 UTC · 0 new listings_
+_Updated 2026-12-12 20:00 UTC · 7 new listings_
 
-Nothing new this run.
+## New listings (7) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **L3Harris Technologies** | (DoW SkillBridge), Specialist, Integration & Test Engineer | Herndon, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b033515f4f339a8f62b3db1?utm_campaign=1079&utm_source=git) |
+| today | **L3Harris Technologies** | (DoW SkillBridge), Specialist, Integration & Test Engineer Job Details / L3HHCM20 | Herndon, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b140b1a77e3753873e20447?utm_campaign=1079&utm_source=git) |
+| 5d ago | **Marmon Holdings** | Business Analyst Intern | Chicago, IL | zapplyjobs | [apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Chicago-IL/Business-Analyst-Intern_JR0000047446) |
+| 5d ago | **Marmon Holdings** | HR Intern (Learning & Development) | Hartselle, AL | zapplyjobs | [apply](https://www.google.com/search?q=Marmon+Holdings+HR+Intern+%28Learning+%26+Development%29+JR0000047376) |
+| 7d ago | **Marmon Holdings** | Data Science and Business Analytics Intern | Manchester, NH | zapplyjobs | [apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415) |
+| 7d ago | **Marmon Holdings** | Data Scientist Intern | Hartselle, AL | zapplyjobs | [apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387) |
+| 7d ago | **Marmon Holdings** | Market Research Intern | Hartselle, AL | zapplyjobs | [apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Hartselle-AL/Market-Research-Intern_JR0000047396) |
 
 ## Watched company portals
 
