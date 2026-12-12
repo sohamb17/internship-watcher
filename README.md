@@ -18,7 +18,7 @@ library, no dependencies, runs free on GitHub Actions.
 
 ## Open internships (3090)
 
-_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-12 20:00 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
+_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-12 20:30 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
 
 ### FAANG+ (372)
 
@@ -897,7 +897,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **KLA** | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389) | 5d |
 | ↳ | AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1) | 5d |
 | **Marmon Holdings** | Business Analyst Intern | Chicago, IL | [Apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Chicago-IL/Business-Analyst-Intern_JR0000047446) | 5d |
-| ↳ | HR Intern (Learning & Development) | Hartselle, AL | [Apply](https://www.google.com/search?q=Marmon+Holdings+HR+Intern+%28Learning+%26+Development%29+JR0000047376) | 5d |
+| ↳ | HR Intern (Learning & Development) | Hartselle, AL | [Apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Hartselle-AL/HR-Intern--Learning---Development-_JR0000047376-1) | 5d |
 | **National Laboratory of the Rockies** | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | Golden, CO | [Apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) | 5d |
 | **Nebo** | Full Stack Engineering Intern | Atlanta, GA | [Apply](https://go.vansh.nyc/1Uf) | 5d |
 | **Nebo Agency** | Full Stack Engineering Intern | Atlanta, GA | [Apply](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) | 5d |
