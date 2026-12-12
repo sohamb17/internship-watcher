@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-12 21:00 UTC · 1 new listing_
+_Updated 2026-12-12 21:30 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Mission Technologies, a division of HII** | Software Engineer, Intern - Summer 2027 - 30942 Job Details / HII's Mission Technologies division | Crane, IN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1247d1ceef8eadd2d73c93?utm_campaign=1079&utm_source=git) |
+| today | **Genuine Parts Company** | Technology Intern, Cybersecurity | United States | vanshb03 | [apply](https://go.vansh.nyc/1YS) |
 
 ## Watched company portals
 
