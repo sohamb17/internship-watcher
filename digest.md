@@ -1,11 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-12 06:30 UTC · 1 new listing_
+_Updated 2026-12-12 07:00 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| 1d ago | **CarMax** | CarMax Auto Finance, Technology Intern | Atlanta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c616c5ce7b69084d9daa3?utm_campaign=1079&utm_source=git) |
 | 2d ago | **American Family Insurance** | Summer 2027 Intern - Software Engineering - Hybrid | Madison, WI +1 | speedyapply | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666) |
 
 ## Watched company portals

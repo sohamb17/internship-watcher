@@ -517,6 +517,20 @@
 "sk": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666",
 "src": "speedy",
 "url": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666"
+},
+{
+"company": "CarMax",
+"degrees": [],
+"dk": "carmax|auto carmax finance technology",
+"found": 20799,
+"loc": "Atlanta, GA, United States",
+"more": null,
+"night": true,
+"posted": 20798,
+"role": "CarMax Auto Finance, Technology Intern",
+"sk": "jobright:6b1c616c5ce7b69084d9daa3",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1c616c5ce7b69084d9daa3?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -2427,6 +2441,7 @@
 "carlislecompanies|ai data science": 20791,
 "carmax|ai engineering software": 20799,
 "carmax|auto carmax credit finance technology": 20799,
+"carmax|auto carmax finance technology": 20799,
 "carmax|engineer hr platform software": 20799,
 "carmax|engineer pay platform software": 20799,
 "carmax|engineering hr platform software": 20799,
@@ -5363,7 +5378,7 @@
 "kion|ai engineer": 20770,
 "kion|analytics software": 20798,
 "kion|controls engineering": 20799,
-"kion|delivery engineering optimization": 20780,
+"kion|delivery engineering optimization": 20799,
 "kion|engineer real software time": 20759,
 "kion|engineering i": 20775,
 "kiterealty|application development": 20763,
@@ -16801,6 +16816,7 @@
 "jobright:6b1c573e5ce7b69084d9d5d8": 20799,
 "jobright:6b1c614e75a7562d0085cb49": 20799,
 "jobright:6b1c61645ce7b69084d9da9e": 20799,
+"jobright:6b1c616c5ce7b69084d9daa3": 20799,
 "jobright:6b1c617e49b4975ff6bde917": 20799,
 "jobright:6b1c657ebe37db81c2bc7fc7": 20799,
 "jobright:6b1c6b9990b92e4d0cd57641": 20799,
@@ -28618,6 +28634,7 @@
 "https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0098732": 20796,
 "https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0098968": 20793,
 "https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100104": 20799,
+"https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100355": 20799,
 "https://zapply.jobs/l/d/workday-kla-search-2641389": 20799,
 "https://zapply.jobs/l/d/workday-kla-search-2641512": 20766,
 "https://zapply.jobs/l/d/workday-kla-search-2641562": 20773,
