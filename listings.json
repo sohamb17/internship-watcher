@@ -5683,6 +5683,16 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4408725009"
 },
+"castelion|development engineering test": {
+"company": "Castelion",
+"degrees": [],
+"found": 20800,
+"loc": "Torrance, CA",
+"posted": 20797,
+"role": "Development Test Engineering Intern",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009"
+},
 "cas|ai analytics business data focus ml": {
 "company": "CAS",
 "degrees": [],
@@ -26287,6 +26297,16 @@
 "role": "AI Intern",
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942"
+},
+"terranova|embedded engineer systems": {
+"company": "Terranova",
+"degrees": [],
+"found": 20800,
+"loc": "Berkeley, CA",
+"posted": 20799,
+"role": "Embedded Systems Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1YW"
 },
 "terrapower|ai developer finance": {
 "company": "TerraPower",
