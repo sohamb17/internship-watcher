@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-13 17:00 UTC · 1 new listing_
+_Updated 2026-12-13 17:30 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **TJX** | Product Development Business Internship | Framingham, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=TJX+Product+Development+Business+Internship+REQ180683) |
+| today | **Siemens Digital Industries Software** | Strategic Student Program Software Development Intern, Eda Hav | Burlington, MA | vanshb03 | [apply](https://go.vansh.nyc/1Zh) |
+| today | **Siemens Digital Industries Software** | Strategic Student Program Software Quality Assurance Intern, Ebs | Huntsville, AL | vanshb03 | [apply](https://go.vansh.nyc/1Zl) |
+| today | **United Imaging** | AI Engineer Intern | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/1Zg) |
 
 ## Watched company portals
 
