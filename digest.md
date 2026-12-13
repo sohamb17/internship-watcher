@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-13 05:00 UTC · 0 new listings_
+_Updated 2026-12-13 05:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **Port Authority NY NJ** | Engineering Technology Solutions Intern | Jersey City, NJ | vanshb03 | [apply](https://go.vansh.nyc/1YZ) |
 
 ## Watched company portals
 
