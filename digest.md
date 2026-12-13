@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-13 01:30 UTC · 2 new listings_
+_Updated 2026-12-13 02:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Terranova** | Embedded Systems Engineer Intern | Berkeley, CA | vanshb03 | [apply](https://go.vansh.nyc/1YW) |
-| 3d ago | **Castelion** | Development Test Engineering Intern | Torrance, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4545121009) |
+Nothing new this run.
 
 ## Watched company portals
 
