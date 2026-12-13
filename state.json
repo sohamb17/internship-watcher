@@ -503,50 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20799
 },
-"held": [
-{
-"company": "Hyundai Motor Company",
-"degrees": [],
-"dk": "hyundaimotor|adas engineering ml perception",
-"found": 20800,
-"loc": "Superior Charter Township, MI",
-"more": null,
-"night": true,
-"posted": 20798,
-"role": "ADAS Perception & ML Engineering Intern",
-"sk": "6141be70-4fe7-44f7-a6cd-46afd3c5b5df",
-"src": "vansh",
-"url": "https://go.vansh.nyc/1Z4"
-},
-{
-"company": "B. Braun Group",
-"degrees": [],
-"dk": "bbraun|engineering software",
-"found": 20800,
-"loc": "Allentown, PA",
-"more": null,
-"night": true,
-"posted": 20798,
-"role": "Software Engineering Intern",
-"sk": "ccce11cc-c4de-40a9-b2a2-d656f1a356a3",
-"src": "vansh",
-"url": "https://go.vansh.nyc/1Z5"
-},
-{
-"company": "Crocs and HEYDUDE",
-"degrees": [],
-"dk": "crocsandheydude|business intelligence",
-"found": 20800,
-"loc": "Broomfield, CO",
-"more": null,
-"night": true,
-"posted": 20799,
-"role": "Business Intelligence Intern",
-"sk": "19311521-584c-4db1-a597-22af50cf233c",
-"src": "vansh",
-"url": "https://go.vansh.nyc/1Z9"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
