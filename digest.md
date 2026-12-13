@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-13 14:00 UTC · 3 new listings_
+_Updated 2026-12-13 14:30 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Crocs and HEYDUDE** | Business Intelligence Intern | Broomfield, CO | vanshb03 | [apply](https://go.vansh.nyc/1Z9) |
-| 2d ago | **B. Braun Group** | Software Engineering Intern | Allentown, PA | vanshb03 | [apply](https://go.vansh.nyc/1Z5) |
-| 2d ago | **Hyundai Motor Company** | ADAS Perception & ML Engineering Intern | Superior Charter Township, MI | vanshb03 | [apply](https://go.vansh.nyc/1Z4) |
+Nothing new this run.
 
 ## Watched company portals
 
