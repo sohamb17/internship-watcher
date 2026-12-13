@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-13 04:30 UTC · 1 new listing_
+_Updated 2026-12-13 05:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 2d ago | **GDIT** | Summer 2027 Artificial Intelligence / Software Developer Internship | Sterling, VA | speedyapply | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1) |
+Nothing new this run.
 
 ## Watched company portals
 
