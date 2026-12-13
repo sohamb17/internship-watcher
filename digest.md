@@ -1,8 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-13 02:00 UTC · 0 new listings_
+_Updated 2026-12-13 02:30 UTC · 6 new listings_
 
-Nothing new this run.
+## New listings (6) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **Amway** | Software Engineer Intern – MAGIC Bonus Calc, Summer 2027 (REQ#43437) | Ada, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6ae38836c3139b475b5aded5?utm_campaign=1079&utm_source=git) |
+| 2d ago | **HPE** | AI Efficiency Intern | San Jose, California, United... | zapplyjobs | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1216068) |
+| 2d ago | **HPE** | Automation Engineering Intern | Chippewa Falls, Wisconsin,... | zapplyjobs | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1213075) |
+| 2d ago | **HPE** | Cloud Developer Intern | Sunnyvale, California, United... | zapplyjobs | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1214074) |
+| 4d ago | **HPE** | Supply Planning & Analytics Intern | Sunnyvale, California, United... | zapplyjobs | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1213085) |
+| 5d ago | **HPE** | Systems Engineering Intern | Houston, Texas, United States... | zapplyjobs | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1213649) |
 
 ## Watched company portals
 
