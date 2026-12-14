@@ -1,17 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 03:00 UTC · 6 new listings_
+_Updated 2026-12-14 03:24 UTC · 3 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Lattice Semiconductor** | Intern - Product Engineering | Hillsboro, OR (+1 more) | zapplyjobs | [apply](https://www.google.com/search?q=Lattice+Semiconductor+Intern+-+Product+Engineering+R-103601) |
-| 2d ago | **SAIC** | Technical Intern | Reston, VA, United States | zapplyjobs | [apply](https://www.google.com/search?q=SAIC+Technical+Intern+2619147) |
-| 3d ago | **SAIC** | Aerospace Engineering Intern | El Segundo, CA, United States | zapplyjobs | [apply](https://www.google.com/search?q=SAIC+Aerospace+Engineering+Intern+2619791) |
-| 4d ago | **Legrand** | Copper Engineering Intern | New London, CT, United States | zapplyjobs | [apply](https://www.google.com/search?q=Legrand+Copper+Engineering+Intern+2224) |
-| 4d ago | **Ralliant** | Quantum Sensing Engineering Intern (Summer 2027) | Boulder, CO, United States | zapplyjobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) |
-| 4d ago | **Ralliant** | Silicon Photonics Engineering Intern (Summer 2027) | Beaverton, OR, United States | zapplyjobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
+| 2d ago | **Renesas Electronics** | Field Applications Engineer Intern | Bridgewater, NJ | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166683439) |
+| 4d ago | **Renesas Electronics** | Failure Analysis Engineering Intern | Palm Bay, Florida | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909) |
+| 4d ago | **Renesas Electronics** | Reliability Stress Lab Engineering Intern | Palm Bay, Florida | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190) |
 
 ## Watched company portals
 
