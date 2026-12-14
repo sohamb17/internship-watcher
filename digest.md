@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 01:00 UTC · 0 new listings_
+_Updated 2026-12-14 01:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 2d ago | **M&T Bank** | 2027 Summer High School Technology Internship Program | Buffalo, NY | zapplyjobs | [apply](https://mtb.wd5.myworkdayjobs.com/en-US/Campus?q=R92856) |
 
 ## Watched company portals
 
