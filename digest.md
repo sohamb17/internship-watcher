@@ -1,18 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 16:30 UTC · 7 new listings_
+_Updated 2026-12-14 17:00 UTC · 0 new listings_
 
-## New listings (7) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | 🔥 **Amazon** | Marketing Intern - Fauna Robotics, Summer 2027 | New York, New York, USA | Company portals | [apply](https://www.amazon.jobs/en/jobs/10628252/marketing-intern-fauna-robotics-summer-2027) |
-| today | **BioMarin** | AI Data Scientist Intern | Remote in USA (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false) |
-| today | **Genentech** | Computational Sciences Intern - Center of Excellence<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742) |
-| today | **Global Partners** | Data Science Intern | Newton, MA | SimplifyJobs | [apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
-| today | **Johns Hopkins Applied Physics Laboratory** | Quantum Computing Research Intern | Laurel, MD | SimplifyJobs | [apply](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) |
-| today | **Lockheed Martin** | Multifunctional IS Analyst - Intern | Eielson AFB, AK, US (+1 more) | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477501057) |
-| 4d ago | **Aevius Labs** | Research Intern - Applied Clinical Intelligence | Boston, MA / SF / NYC | SimplifyJobs | [apply](https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true) |
+Nothing new this run.
 
 ## Watched company portals
 
