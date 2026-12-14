@@ -1,14 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 21:30 UTC · 3 new listings_
+_Updated 2026-12-14 22:00 UTC · 4 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **Salesforce** | Summer 2027 Intern - AI Builder | New York - New York | zapplyjobs | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site?q=JR372293) |
-| today | **Navy Federal** | Intern - Year Round (HR Data Risk Governance) | Vienna, VA, United States | zapplyjobs | [apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35253) |
-| 1d ago | **Baxter - Made in Italy** | Intern, R&D Software | Raleigh, NC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b203fdb22255db1d5b2a94c?utm_campaign=1079&utm_source=git) |
+| today | 🔥 **Microsoft** | Research Intern - Data Accelerator Pathfinding | Hillsboro, OR, US / Mountain View, CA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557138196) |
+| today | **ASML** | Internship - CS EUV Sustaining | Austin, TX, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00360153) |
+| today | **Heron Power** | Intern, Software Engineering, Connected Systems | Scotts Valley | Company portals | [apply](https://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f) |
+| today | **Keyfactor** | Software Development Intern, Analytics & AI | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/207) |
 
 ## Watched company portals
 
