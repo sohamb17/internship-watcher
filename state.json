@@ -503,7 +503,22 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20801
 },
-"held": [],
+"held": [
+{
+"company": "Medical Associates",
+"degrees": [],
+"dk": "medicalassociates|ai development it",
+"found": 20801,
+"loc": "Dubuque, IA",
+"more": null,
+"night": true,
+"posted": 20801,
+"role": "IT AI Development Intern",
+"sk": "b1828e7c-9213-4cec-815f-52248f52c1b1",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1Zu"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -6033,6 +6048,7 @@
 "mckesson|technology": 20761,
 "mckinstry|ai": 20801,
 "mckinstry|ai development software": 20797,
+"medicalassociates|ai development it": 20801,
 "medpace|business engineer intelligence junior": 20801,
 "medpace|clinical informatics": 20801,
 "medpace|clinical intelligence": 20801,
@@ -25947,6 +25963,7 @@
 "b112d39a-3e59-4af5-8635-86047986d60e": 20801,
 "b159d740-5a42-44ca-af73-9528d1b4b623": 20801,
 "b168acf6-a5d5-43f8-b979-cbe943b6ee35": 20790,
+"b1828e7c-9213-4cec-815f-52248f52c1b1": 20801,
 "b182c7a7-e103-4555-8a5e-deb496dbe785": 20801,
 "b185c015-cd0f-432c-93b4-58369f200416": 20768,
 "b19a3079-188c-40e9-be64-17bc7d8f08e4": 20759,
