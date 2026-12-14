@@ -18,7 +18,7 @@ library, no dependencies, runs free on GitHub Actions.
 
 ## Open internships (2912)
 
-_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-14 09:01 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
+_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-14 09:30 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
 
 ### FAANG+ (354)
 
@@ -390,7 +390,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Innovative Defense Technologies** | IT Security Engineer Intern - JobID-0297 | San Diego, Suite 200, California | [Apply](https://www.google.com/search?q=Innovative+Defense+Technologies+IT+Security+Engineer+Intern+-+JobID-0297+588043) | 0d |
 | **Invenergy** | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | 0d |
 | ↳ | Data Engineer Intern - Operations Engineering | Chicago, IL | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) | 0d |
-| **Lattice Semiconductor** | Intern - Product Engineering | Hillsboro, OR | [Apply](https://www.google.com/search?q=Lattice+Semiconductor+Intern+-+Product+Engineering+R-103601) | 0d |
+| **Lattice Semiconductor** | Intern - Product Engineering | Hillsboro, OR | [Apply](https://latticesemi.wd5.myworkdayjobs.com/en-US/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103602) | 0d |
 | **Lunar Outpost** | Crew Systems Intern - Summer 2027 | Golden, Colorado | [Apply](https://www.google.com/search?q=Lunar+Outpost+Crew+Systems+Intern+-+Summer+2027+419) | 0d |
 | ↳ | DevOps Intern - Summer 2027 | Golden, Colorado | [Apply](https://www.google.com/search?q=Lunar+Outpost+DevOps+Intern+-+Summer+2027+420) | 0d |
 | ↳ | Test Engineering Intern - Summer 2027 | Golden, Colorado | [Apply](https://www.google.com/search?q=Lunar+Outpost+Test+Engineering+Intern+-+Summer+2027+399) | 0d |
