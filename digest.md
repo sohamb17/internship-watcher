@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 03:24 UTC · 3 new listings_
+_Updated 2026-12-14 03:30 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 2d ago | **Renesas Electronics** | Field Applications Engineer Intern | Bridgewater, NJ | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166683439) |
-| 4d ago | **Renesas Electronics** | Failure Analysis Engineering Intern | Palm Bay, Florida | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909) |
-| 4d ago | **Renesas Electronics** | Reliability Stress Lab Engineering Intern | Palm Bay, Florida | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190) |
+Nothing new this run.
 
 ## Watched company portals
 

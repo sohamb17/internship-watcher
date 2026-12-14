@@ -18,7 +18,7 @@ library, no dependencies, runs free on GitHub Actions.
 
 ## Open internships (2905)
 
-_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-14 03:24 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
+_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-14 03:30 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
 
 ### FAANG+ (354)
 
