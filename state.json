@@ -534,6 +534,55 @@
 "sk": "2074752d-1b8d-48fd-ad70-5c0f295423ea",
 "src": "simplify",
 "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174"
+},
+{
+"company": "Invenergy",
+"degrees": [
+"Bachelor's"
+],
+"dk": "invenergy|data engineer engineering operations",
+"found": 20801,
+"loc": "Chicago, IL",
+"more": null,
+"night": true,
+"posted": 20801,
+"role": "Data Engineer Intern - Operations Engineering",
+"sk": "8912f875-586b-4416-9d66-bf20d4607d35",
+"src": "simplify",
+"url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1"
+},
+{
+"company": "Invenergy",
+"degrees": [
+"Bachelor's"
+],
+"dk": "invenergy|ai analytics applied enterprise",
+"found": 20801,
+"loc": "Chicago, IL",
+"more": null,
+"night": true,
+"posted": 20801,
+"role": "Applied AI Intern - Enterprise Analytics & AI",
+"sk": "6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
+"src": "simplify",
+"url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1"
+},
+{
+"company": "HoYoverse",
+"degrees": [
+"Master's",
+"PhD"
+],
+"dk": "hoyoverse|infrastructure pretraining researcher",
+"found": 20801,
+"loc": "Mountain View, CA",
+"more": null,
+"night": true,
+"posted": 20801,
+"role": "Pretraining Infrastructure Researcher Intern",
+"sk": "3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true"
 }
 ],
 "roles": {
@@ -3535,7 +3584,7 @@
 "eversourceenergy|artificial intelligence it security": 20801,
 "eversourceenergy|automation ct distribution engineering hybrid ma modeling nh schedule system": 20762,
 "eversourceenergy|ct distribution engineering hybrid schedule": 20796,
-"eversourceenergy|design engineering substation": 20800,
+"eversourceenergy|design engineering substation": 20801,
 "eversourceenergy|distribution dorchester engineering hybrid ma schedule": 20781,
 "eversourceenergy|distribution engineering": 20769,
 "eversourceenergy|distribution engineering hooksett hybrid nh schedule": 20774,
@@ -4590,6 +4639,7 @@
 "horizonlane|engineering firmware": 20776,
 "horizonlane|firmware software test": 20780,
 "hoyoverse|generation research scientist video": 20801,
+"hoyoverse|infrastructure pretraining researcher": 20801,
 "hpe|ai efficiency": 20800,
 "hpe|analytics planning supply": 20801,
 "hpe|automation engineering": 20801,
@@ -5071,6 +5121,8 @@
 "intuit|cybersecurity engineering software": 20797,
 "intuit|engineer full software stack": 20801,
 "intuit|engineering full software stack": 20801,
+"invenergy|ai analytics applied enterprise": 20801,
+"invenergy|data engineer engineering operations": 20801,
 "inversionspace|ai engineer internal software tools": 20790,
 "inversionspace|avionics embedded engineer software": 20801,
 "inversionspace|engineer rf": 20801,
@@ -18889,6 +18941,7 @@
 "3f608301-24e9-44cc-a414-5e9d5f26a2d3": 20759,
 "3f7978bc-c83d-4088-abff-540cb9036839": 20801,
 "3faacf4c-c5be-4b5e-80fc-22e6a10c8888": 20759,
+"3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3": 20801,
 "3fb3fe3f-5c74-4b1d-9353-c79b6d570a33": 20801,
 "3fb8b7bd-86cb-4d5f-ab4d-109326b3686b": 20801,
 "3fbfec6a-6a08-4eb5-af05-582e9d6c9f63": 20760,
@@ -19672,6 +19725,7 @@
 "6e6e8a0d-abd2-4f63-a9c0-d64af46f366d": 20767,
 "6e8e76d7-e340-4d9d-b76e-cd1cf74434d1": 20801,
 "6ea63dd4-4190-48d9-ae8a-c266e90f3449": 20801,
+"6ebfbc0e-b927-485a-a78e-033f9f5e92bf": 20801,
 "6ec1e81b-4fcc-4f96-8e08-01f231df526c": 20801,
 "6ee86cce-994f-4bd6-84a4-30d100dce5fc": 20797,
 "6ef197b4-1ae6-4a42-a81e-80e6283959fd": 20801,
@@ -20118,6 +20172,7 @@
 "88e64909-beb5-453a-9302-f6fdac50ae46": 20801,
 "88eaf5f9-1259-44ff-ab84-75c4d2d6eb63": 20801,
 "88ee222e-f092-4c2a-ad37-b63eb0445010": 20801,
+"8912f875-586b-4416-9d66-bf20d4607d35": 20801,
 "892a9689-16bc-4820-974a-056fab823d5f": 20801,
 "8934c44e-851a-402c-8f79-742fdfd6e34c": 20797,
 "89458fa4-671a-4f16-80d0-b17bfb3af74d": 20801,
@@ -24633,6 +24688,7 @@
 "3d9c16fc-fa44-4e3d-8878-0b56ec2375ea": 20801,
 "3dadd197-a1aa-43f3-91fb-6f4a0be42d59": 20801,
 "3dcc8f0b-f7f0-49db-800f-487fa5be8b4f": 20801,
+"3de31b06-0252-48b4-a128-e4218545cd6e": 20801,
 "3df2980e-71c4-4513-8796-afe84af6cd44": 20801,
 "3df3fa97-cc21-4b42-bb84-2e49ae47e2c5": 20780,
 "3df5246e-9e3d-4faf-82ec-52c58610f5cd": 20769,
@@ -28489,7 +28545,7 @@
 "https://zapply.jobs/l/d/workday-entrust-entrustcareers-R004397": 20760,
 "https://zapply.jobs/l/d/workday-envista-envistacareers-R5027774": 20762,
 "https://zapply.jobs/l/d/workday-equifax-ur-external-J00171081": 20794,
-"https://zapply.jobs/l/d/workday-eversource-externalsite-R-031701": 20800,
+"https://zapply.jobs/l/d/workday-eversource-externalsite-R-031701": 20801,
 "https://zapply.jobs/l/d/workday-eversource-externalsite-R-031906": 20763,
 "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032197": 20790,
 "https://zapply.jobs/l/d/workday-eversource-externalsite-R-032401": 20769,
