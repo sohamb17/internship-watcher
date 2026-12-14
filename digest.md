@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 00:30 UTC · 1 new listing_
+_Updated 2026-12-14 01:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Connelly Partners** | Data & Analytics Intern | Boston, MA | SimplifyJobs | [apply](https://connellypartners.bamboohr.com/careers/223/) |
+Nothing new this run.
 
 ## Watched company portals
 
