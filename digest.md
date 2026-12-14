@@ -1,19 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 13:30 UTC · 8 new listings_
+_Updated 2026-12-14 14:00 UTC · 10 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **HoYoverse** | Pretraining Infrastructure Researcher Intern<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true) |
 | today | **Invenergy** | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | SimplifyJobs | [apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) |
 | today | **Invenergy** | Data Engineer Intern - Operations Engineering | Chicago, IL | SimplifyJobs | [apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) |
+| today | **IPConfigure** | Software Technical Support Engineer Intern | Norfolk, Virginia | zapplyjobs | [apply](https://www.google.com/search?q=IPConfigure+Software+Technical+Support+Engineer+Intern+76) |
 | today | **Medical Associates** | IT AI Development Intern | Dubuque, IA | vanshb03 | [apply](https://go.vansh.nyc/1Zu) |
 | today | **Motorola Solutions** | Cyber Security Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/1ZA) |
 | today | **Tiffany & Co.** | Global Retail Client Experience Intern | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 | today | **Veris Global** | Software Developer Intern | Lafayette, LA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1fcdb6e8907145b65b4288?utm_campaign=1079&utm_source=git) |
 | today | **Windpop, LLC** | Software Eng Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1fbddc999440b862fd9944?utm_campaign=1079&utm_source=git) |
+| 7d ago | **SageSure** | UX Research Intern | Jersey City, New Jersey, United... | zapplyjobs | [apply](https://job-boards.greenhouse.io/sagesure/jobs/4728685006) |
 
 ## Watched company portals
 
