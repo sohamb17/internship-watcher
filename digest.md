@@ -1,17 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 18:00 UTC · 6 new listings_
+_Updated 2026-12-14 18:30 UTC · 5 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Amgen** | Grad Intern Regulatory Science (Summer 2027) | United States - Remote | zapplyjobs | [apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers?q=R-263714) |
-| today | **CIBC** | 2027 Summer Intern  Data Science and Reporting | Chicago, IL | zapplyjobs | [apply](https://cibc.wd3.myworkdayjobs.com/en-US/search?q=2620124) |
-| today | **CohnReznick** | Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL | Boca Raton, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5?utm_campaign=1079&utm_source=git) |
-| today | **CohnReznick** | Front-End Developer Summer 2027 Internship – Austin or Dallas, TX | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b20129e999440b862fda626?utm_campaign=1079&utm_source=git) |
-| today | **RTX** | Plant Engineering Intern (Summer 2027) | CT-WINDSOR LOCKS-B1 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway?q=01893041) |
-| today | **Xcimer Energy** | Summer 2027 Internship - Systems Engineering | Denver, CO | Company portals | [apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84) |
+| today | **Danaher** | Computer Systems Validation Intern | Fargo, North Dakota, United States | zapplyjobs | [apply](https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs?q=R1316905) |
+| today | **Entegris** | AI Continuous Improvement Co-Op | Decatur, TX | zapplyjobs | [apply](https://entegris.wd1.myworkdayjobs.com/en-US/entegriscareers?q=REQ-14509) |
+| today | **Genentech** | 2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+AIBT+CsCoE+%28Agentic+AI+for+Drug+Discovery%29+131832) |
+| today | **Johnson Controls** | Air Cooled Chiller Engineering Intern | New Freedom-Pennsylvania-United... | zapplyjobs | [apply](https://jci.wd5.myworkdayjobs.com/en-US/jci?q=WD30287314) |
+| today | **Lockheed Martin** | Classified Cyber Security Intern- Grand Prairie, TX | Grand Prairie, TX, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478364978) |
 
 ## Watched company portals
 
