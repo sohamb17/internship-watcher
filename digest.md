@@ -1,29 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 19:00 UTC · 18 new listings_
+_Updated 2026-12-14 19:30 UTC · 5 new listings_
 
-## New listings (18) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **IBM** | Back End Developer Intern 2027 | Poughkeepsie, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa874bf3a9f0a4fe6f196bb?utm_campaign=1079&utm_source=git) |
-| today | ⭐ **Intel** | Firmware Development Undergraduate Engineer | Santa Clara, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2018df999440b862fda860?utm_campaign=1079&utm_source=git) |
-| today | **Eurofins** | Chemistry Method Development & Validation Intern | Lancaster, PA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/Eurofins/744000167013696) |
-| today | **Mistral AI** | Applied Scientist  (Internship) | San Francisco | zapplyjobs | [apply](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) |
-| today | **NetJets** | Software Engineer Intern | Columbus, OH (+1 more) | SimplifyJobs | [apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) |
-| today | **Viavi Solutions** | Engineering Intern - MS Level | Bothell, WA USA | zapplyjobs | [apply](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers?q=260005459) |
-| today | **Warp Sciences** | Member of Technical Staff Intern, Post-Training | South San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/1ZP) |
-| 3d ago | **Indianapolis Colts** | Business Analytics Intern | Indianapolis, IN | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) |
-| 4d ago | **Landmark Credit Union** | Data Analytics Intern | Brookfield, WI | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382) |
-| 6d ago | **Interactive Brokers** | Marketing Data Analytics and Automation Intern | Greenwich, CT | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025) |
-| 7d ago | **ArchWell Health** | Medical Economics Intern | Nashville, TN | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583) |
-| 13d ago | **Interactive Brokers** | Web Applications Intern | Greenwich, CT | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2977) |
-| 20d ago | **ASRC Federal** | Business Systems Development & Data Integration Intern | Aberdeen Proving Ground, MD | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059) |
-| 20d ago | **HighTower Advisors** | Enterprise Data Governance and Operations Intern | Chicago, IL | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) |
-| 21d ago | **ASRC Federal** | Knowledge Management Intern | Aberdeen Proving Ground, MD | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982) |
-| 21d ago | **ASRC Federal** | Software Development Intern - Data Applications | Aberdeen Proving Ground, MD | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986) |
-| 21d ago | **ASRC Federal** | Super Intelligence Engineering Intern | Aberdeen Proving Ground, MD | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988) |
-| 53d ago | **Legence** | Software Development Intern - Summer 2027 | Long Beach, CA | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127) |
+| today | **Ascend Learning** | Software Engineer Intern | Leawood, KS (+1 more) | SimplifyJobs | [apply](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) |
+| no date · seen today | **FightCamp** | Systems Integration Engineer Intern | San Jose, CA | Company portals | [apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
+| today | **Figure AI** | Systems Integration Engineer Intern | San Jose, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
+| today | **Micron** | Intern - Compute System Compatibility Engineer | Boise, ID, US (+1 more) | Company portals | [apply](https://micron.eightfold.ai/careers/job/44751869) |
+| today | **Skydio** | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California, United States (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) |
 
 ## Watched company portals
 

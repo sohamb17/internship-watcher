@@ -2331,6 +2331,18 @@
 "src": "simplify",
 "url": "https://jobs.ajg.com/jobs/57701?icims=1"
 },
+"ascendlearning|engineer software": {
+"company": "Ascend Learning",
+"degrees": [
+"Bachelor's"
+],
+"found": 20801,
+"loc": "Leawood, KS",
+"posted": 20801,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors"
+},
 "ascension|analyst technology": {
 "company": "Ascension",
 "degrees": [],
@@ -9002,6 +9014,16 @@
 "src": "simplify",
 "url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Software-Engineer-Co-Op---Enterprise-Finance-Applications---Summer-2027_R71588"
 },
+"fightcamp|engineer integration systems": {
+"company": "FightCamp",
+"degrees": [],
+"found": 20801,
+"loc": "San Jose, CA",
+"posted": null,
+"role": "Systems Integration Engineer Intern",
+"src": "ats",
+"url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006"
+},
 "figma|engineer software": {
 "company": "Figma",
 "degrees": [],
@@ -9011,6 +9033,16 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://boards.greenhouse.io/figma/jobs/6143238004"
+},
+"figureai|engineer integration systems": {
+"company": "Figure AI",
+"degrees": [],
+"found": 20801,
+"loc": "San Jose, CA",
+"posted": 20801,
+"role": "Systems Integration Engineer Intern",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006"
 },
 "firework|data engineer": {
 "company": "Firework",
@@ -17421,6 +17453,16 @@
 "src": "ats",
 "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Longmont-MAX--Office-CO/Intern---SSD-Firmware---CICD_JR114542"
 },
+"micron|compatibility compute engineer system": {
+"company": "Micron",
+"degrees": [],
+"found": 20801,
+"loc": "Boise, ID, US",
+"posted": 20801,
+"role": "Intern - Compute System Compatibility Engineer",
+"src": "ats",
+"url": "https://micron.eightfold.ai/careers/job/44751869"
+},
 "micron|data hbm scientist": {
 "company": "Micron Technology",
 "degrees": [],
@@ -24510,6 +24552,16 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c/application?embed=true"
+},
+"skydio|engineer software wireless": {
+"company": "Skydio",
+"degrees": [],
+"found": 20801,
+"loc": "San Mateo, California, United States",
+"posted": 20801,
+"role": "Wireless Software Engineer Intern - Summer 2027",
+"src": "ats",
+"url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"
 },
 "skydio|engineering systems": {
 "company": "Skydio",
