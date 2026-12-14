@@ -1,13 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 02:00 UTC · 2 new listings_
+_Updated 2026-12-14 02:30 UTC · 6 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 6d ago | **Austin Sensing Company** | Digital Signal Processing (DSP) Engineering Intern | Austin, TX | zapplyjobs | [apply](https://jobs.ashbyhq.com/austinsensing/6b2029ad-8cbd-45ab-a614-0c53b8192a3d) |
-| 6d ago | **Austin Sensing Company** | R&D Special Projects Engineering Intern | Austin, TX | zapplyjobs | [apply](https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6) |
+| today | **APEX Analytix** | IT & Cloud Intern (Summer 2027) | Greensboro, NC | zapplyjobs | [apply](https://ats.rippling.com/apexanalytix-careers/jobs/c2519ae5-9e05-4182-a4ea-7c4cfae6840a) |
+| today | **Canyon AeroConnect** | Test Engineering Intern | Prescott, Arizona | zapplyjobs | [apply](https://www.google.com/search?q=Canyon+AeroConnect+Test+Engineering+Intern+166) |
+| today | **Innovative Defense Technologies** | IT Security Engineer Intern - JobID-0297 | San Diego, Suite 200, California | zapplyjobs | [apply](https://www.google.com/search?q=Innovative+Defense+Technologies+IT+Security+Engineer+Intern+-+JobID-0297+588043) |
+| today | **Lunar Outpost** | Crew Systems Intern - Summer 2027 | Golden, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=Lunar+Outpost+Crew+Systems+Intern+-+Summer+2027+419) |
+| today | **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=Lunar+Outpost+DevOps+Intern+-+Summer+2027+420) |
+| today | **Lunar Outpost** | Test Engineering Intern - Summer 2027 | Golden, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=Lunar+Outpost+Test+Engineering+Intern+-+Summer+2027+399) |
 
 ## Watched company portals
 
