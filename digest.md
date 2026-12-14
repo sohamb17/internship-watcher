@@ -1,16 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 19:30 UTC · 5 new listings_
+_Updated 2026-12-14 20:00 UTC · 8 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Ascend Learning** | Software Engineer Intern | Leawood, KS (+1 more) | SimplifyJobs | [apply](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) |
-| no date · seen today | **FightCamp** | Systems Integration Engineer Intern | San Jose, CA | Company portals | [apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
-| today | **Figure AI** | Systems Integration Engineer Intern | San Jose, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) |
-| today | **Micron** | Intern - Compute System Compatibility Engineer | Boise, ID, US (+1 more) | Company portals | [apply](https://micron.eightfold.ai/careers/job/44751869) |
-| today | **Skydio** | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California, United States (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) |
+| no date · seen today | ⭐ **Robinhood** | Software Engineering Intern, Android (Summer 2027) | Menlo Park, CA; New York, NY | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) |
+| today | **Lawrence Livermore National Laboratory (LLNL)** | Non-Destructive Assay Scientist - Academic Graduate Appointee | Livermore, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/LLNL/3743990017435527) |
+| today | **Trimble** | Hardware/Software Test Engineer Intern | OH, Dayton | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers?q=R58763) |
+| 5d ago | **Propio Language Services** | Data Analytics Intern | Overland Park, KS | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158) |
+| 10d ago | **Alexander Group** | Associate Commercial Data Scientist Intern | NYC (+1 more) | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194) |
+| 13d ago | **Aptima** | Research Engineer Intern - Human-AI Systems<br>Master's/PhD | Woburn, MA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641) |
+| 54d ago | **Propio Language Services** | AI Engineering Intern | Overland Park, KS | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542) |
+| 101d ago | **Aspida** | IT Intern | Durham, NC | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111) |
 
 ## Watched company portals
 

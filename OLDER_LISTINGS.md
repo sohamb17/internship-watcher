@@ -674,6 +674,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **KeyBank** | Marketing Analytics Intern | Brooklyn, OH | [Apply](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-Summer-Marketing-Analytics-Internship---Cleveland_R-42822) | 54d |
 | **Metamorphic** | Research and Engineering Intern (Summer 2027) | Palo Alto | [Apply](https://jobs.ashbyhq.com/metamorphic/cf518648-4e65-4f7d-aa05-f01066d8bd8a) | 54d |
 | **Minerals Technologies** | Geographic Information Science Intern | Belle Fourche, SD | [Apply](https://careers-mineralstech.icims.com/jobs/4903/job?mobile=true&needsRedirect=false) | 54d |
+| **Propio Language Services** | AI Engineering Intern | Overland Park, KS | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542) | 54d |
 | **Rhoda AI** | Software Engineer Intern - Inference | Mountain View, CA | [Apply](https://jobs.ashbyhq.com/rhoda-ai/2de33083-782f-489e-9b91-f40761a36bf4/application?embed=true) | 54d |
 | **RoboForce** | AI Resident | Milpitas, CA | [Apply](https://job-boards.greenhouse.io/roboforce/jobs/5459229008) | 54d |
 | **Uline** | Operations Analyst Intern | Pleasant Prairie, WI | [Apply](https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Operations-Analyst-Internship---Summer-2027_R268435) | 54d |
@@ -1175,6 +1176,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | ↳ | Machine Learning Engineer Intern | Boston, MA | [Apply](https://jobs.ashbyhq.com/powertown/754a7189-5505-459d-a7d3-dda2e0eaf38b/application?embed=true) | 100d |
 | **Apex** | Ground Software Intern - Spring or Summer 2027 | LA | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/2d5ad921-241f-4e7a-b9ff-9d01763da88c/application?embed=true) | 101d |
 | **Applied Materials** | Summer 2027 Global Technical Learning Center Data Analyst Intern- Bachelor's/Master's (Albany, NY) | Albany,NY | [Apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/AlbanyNY/Summer-2027-Global-Technical-Learning-Center-Data-Analyst-Intern--Bachelor-s-Master-s--Albany--NY-_R2627551) | 101d |
+| **Aspida** | IT Intern | Durham, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111) | 101d |
 | **ENFOS** | Software Engineer Intern - Summer 2027 | Durham, NC | [Apply](https://apply.workable.com/enfos-inc/j/CA15908E0A/apply) | 101d |
 | **Ernst & Young** | Artificial Intelligence Intern - Tax - Tax Technology and Transformation | Dallas, TX / NYC | [Apply](https://eyglobal.yello.co/jobs/LGUG7W08QqkVXWnuqFB0TA?job_board_id=c1riT--B2O-KySgYWsZO1Q) | 101d |
 | ↳ | Data and Technology Intern - Multiple Teams | Miami, FL / Dallas, TX / Chicago, IL / NYC | [Apply](https://eyglobal.yello.co/jobs/gqy0pJfAkXrlECgDBjqcIw?job_board_id=c1riT--B2O-KySgYWsZO1Q) | 101d |
