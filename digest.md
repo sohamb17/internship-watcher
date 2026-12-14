@@ -1,15 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 17:30 UTC · 4 new listings_
+_Updated 2026-12-14 18:00 UTC · 6 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AstraZeneca** | Biochemistry & Protein Science Summer Intern | Gaithersburg - MD | zapplyjobs | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers?q=R-266434) |
-| today | **Constellation Brands** | Engineering Intern | San Antonio, TX | SimplifyJobs | [apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) |
-| today | **T-Mobile** | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | SimplifyJobs | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
-| today | **Tiffany & Co.** | Retail Performance Intern - Retail Excellence - North America | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64115) |
+| today | **Amgen** | Grad Intern Regulatory Science (Summer 2027) | United States - Remote | zapplyjobs | [apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers?q=R-263714) |
+| today | **CIBC** | 2027 Summer Intern  Data Science and Reporting | Chicago, IL | zapplyjobs | [apply](https://cibc.wd3.myworkdayjobs.com/en-US/search?q=2620124) |
+| today | **CohnReznick** | Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL | Boca Raton, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5?utm_campaign=1079&utm_source=git) |
+| today | **CohnReznick** | Front-End Developer Summer 2027 Internship – Austin or Dallas, TX | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b20129e999440b862fda626?utm_campaign=1079&utm_source=git) |
+| today | **RTX** | Plant Engineering Intern (Summer 2027) | CT-WINDSOR LOCKS-B1 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway?q=01893041) |
+| today | **Xcimer Energy** | Summer 2027 Internship - Systems Engineering | Denver, CO | Company portals | [apply](https://jobs.lever.co/xcimer/90cbe0ea-243b-452a-b132-5806fdcf0e84) |
 
 ## Watched company portals
 
