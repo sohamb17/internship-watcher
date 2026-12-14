@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 14:32 UTC · 0 new listings_
+_Updated 2026-12-14 15:00 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Northrop Grumman** | 2027 Software Engineer Intern - Baltimore MD | United States-Maryland-Linthicum | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site?q=R10264008) |
+| today | **Sanofi** | 2027 Summer Co-op Large Molecule Research, Cambridge, MA | Cambridge, Massachusetts | zapplyjobs | [apply](https://www.google.com/search?q=Sanofi+2027+Summer+Co-op+Large+Molecule+Research%2C+Cambridge%2C+MA+47765000960) |
+| today | **Thornton Tomasetti** | Structrual Engineer Intern | Boston, MA, USA | zapplyjobs | [apply](https://www.google.com/search?q=Thornton+Tomasetti+Structrual+Engineer+Intern+R7629) |
 
 ## Watched company portals
 
