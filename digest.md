@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 23:00 UTC · 1 new listing_
+_Updated 2026-12-14 23:30 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Toll Brothers** | Applied AI Engineering Intern | Fort Washington, PA | vanshb03 | [apply](https://go.vansh.nyc/20g) |
+| today | **Genentech** | 2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development... | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Translational+Pharmacokinetics+%26+Pharmacodynamics+%28tPKPD%29+-+Development...+131359) |
+| today | **Johnson Controls** | Compressor Design Engineer Intern | New Freedom-Pennsylvania-United... | zapplyjobs | [apply](https://jci.wd5.myworkdayjobs.com/en-US/jci?q=WD30287752) |
 
 ## Watched company portals
 
