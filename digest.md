@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 21:00 UTC · 3 new listings_
+_Updated 2026-12-14 21:30 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Northrop Grumman** | 2027 Guidance Navigation Control Engineer Intern - Gilbert AZ | United States-Arizona-Gilbert | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104) |
-| today | **Parsons** | Computer Engineer Internship (Summer 2027) | AL, Huntsville, R189637 | zapplyjobs | [apply](https://parsons.wd5.myworkdayjobs.com/en-US/search?q=R189637) |
-| today | **The Travelers Companies** | Business Insurance Intern: Underwriting Professional Development Program (UPDP) | IL - Downers Grove | zapplyjobs | [apply](https://travelers.wd5.myworkdayjobs.com/en-US/External?q=R-53086) |
+| today | ⭐ **Salesforce** | Summer 2027 Intern - AI Builder | New York - New York | zapplyjobs | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site?q=JR372293) |
+| today | **Navy Federal** | Intern - Year Round (HR Data Risk Governance) | Vienna, VA, United States | zapplyjobs | [apply](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35253) |
+| 1d ago | **Baxter - Made in Italy** | Intern, R&D Software | Raleigh, NC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b203fdb22255db1d5b2a94c?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
