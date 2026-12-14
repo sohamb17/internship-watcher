@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 01:30 UTC · 1 new listing_
+_Updated 2026-12-14 02:00 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 2d ago | **M&T Bank** | 2027 Summer High School Technology Internship Program | Buffalo, NY | zapplyjobs | [apply](https://mtb.wd5.myworkdayjobs.com/en-US/Campus?q=R92856) |
+| 6d ago | **Austin Sensing Company** | Digital Signal Processing (DSP) Engineering Intern | Austin, TX | zapplyjobs | [apply](https://jobs.ashbyhq.com/austinsensing/6b2029ad-8cbd-45ab-a614-0c53b8192a3d) |
+| 6d ago | **Austin Sensing Company** | R&D Special Projects Engineering Intern | Austin, TX | zapplyjobs | [apply](https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6) |
 
 ## Watched company portals
 
