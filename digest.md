@@ -1,21 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 16:00 UTC · 10 new listings_
+_Updated 2026-12-14 16:30 UTC · 7 new listings_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Baxter International** | Intern - Commercial Analytics | Deerfield, Illinois | zapplyjobs | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-214598) |
-| today | **Baxter International** | Intern - Software Systems Engineer | Raleigh, North Carolina | zapplyjobs | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-214592) |
-| today | **Centene** | Quality Improvement Undergraduate Intern | North Carolina | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-NC/Quality-Improvement-Undergraduate-Summer-Intern_1667788-1) |
-| today | **City of Greeley** | AI Development and Testing Intern | Greeley, CO | vanshb03 | [apply](https://go.vansh.nyc/1ZK) |
-| today | **Freddie Mac** | Software Engineering and Data Intern | McLean, VA (+1 more) | SimplifyJobs | [apply](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
-| today | **GAI Consultants** | Project Analyst Intern - Data and Research | Orlando, FL | SimplifyJobs | [apply](https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=f253244d-4834-4a22-a36d-b39154c76a15) |
-| today | **Genentech** | 2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Machine+Learning+Scientist+Intern+-+AI+for+Drug+Discovery+%28AIDD%29+130852) |
-| today | **Newmar Corporation** | Computer Science/Software Engineering Intern | Largo, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1feafd4ae9a950287bae33?utm_campaign=1079&utm_source=git) |
-| today | **Quest Analytics** | Data Engineer Intern - Summer 2027 | Overland Park, KS | SimplifyJobs | [apply](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply) |
-| today | **Tampa International Forest Products** | AI & Business Systems Development Intern | Tampa, FL (+2 more) | SimplifyJobs | [apply](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) |
+| today | 🔥 **Amazon** | Marketing Intern - Fauna Robotics, Summer 2027 | New York, New York, USA | Company portals | [apply](https://www.amazon.jobs/en/jobs/10628252/marketing-intern-fauna-robotics-summer-2027) |
+| today | **BioMarin** | AI Data Scientist Intern | Remote in USA (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false) |
+| today | **Genentech** | Computational Sciences Intern - Center of Excellence<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742) |
+| today | **Global Partners** | Data Science Intern | Newton, MA | SimplifyJobs | [apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) |
+| today | **Johns Hopkins Applied Physics Laboratory** | Quantum Computing Research Intern | Laurel, MD | SimplifyJobs | [apply](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) |
+| today | **Lockheed Martin** | Multifunctional IS Analyst - Intern | Eielson AFB, AK, US (+1 more) | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477501057) |
+| 4d ago | **Aevius Labs** | Research Intern - Applied Clinical Intelligence | Boston, MA / SF / NYC | SimplifyJobs | [apply](https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true) |
 
 ## Watched company portals
 

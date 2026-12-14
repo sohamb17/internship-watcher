@@ -497,6 +497,16 @@
 "src": "simplify",
 "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Minneapolis-MN/Summer-2027-Machine-Learning-Intern_8389"
 },
+"aevius|applied clinical intelligence research": {
+"company": "Aevius Labs",
+"degrees": [],
+"found": 20801,
+"loc": "Boston, MA / SF / NYC",
+"posted": 20797,
+"role": "Research Intern - Applied Clinical Intelligence",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true"
+},
 "affirm|careers early engineer it": {
 "company": "Affirm",
 "degrees": [],
@@ -1148,6 +1158,16 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc"
+},
+"amazon|fauna marketing robotics": {
+"company": "Amazon",
+"degrees": [],
+"found": 20801,
+"loc": "New York, New York, USA",
+"posted": 20801,
+"role": "Marketing Intern - Fauna Robotics, Summer 2027",
+"src": "ats",
+"url": "https://www.amazon.jobs/en/jobs/10628252/marketing-intern-fauna-robotics-summer-2027"
 },
 "amendconsulting|analyst assurance quality": {
 "company": "AMEND Consulting",
@@ -3960,6 +3980,19 @@
 "role": "Software Development Intern",
 "src": "simplify",
 "url": "https://www.biodesix.com/careers/current-openings?gh_jid=4485410009"
+},
+"biomarin|ai data scientist": {
+"company": "BioMarin",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20801,
+"loc": "Remote in USA",
+"posted": 20801,
+"role": "AI Data Scientist Intern",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false"
 },
 "biomarin|data management science": {
 "company": "BioMarin",
@@ -9570,6 +9603,19 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+and+Gene+Therapy+Process+Development+131874"
 },
+"genentech|center computational excellence sciences": {
+"company": "Genentech",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20801,
+"loc": "South SF",
+"posted": 20801,
+"role": "Computational Sciences Intern - Center of Excellence",
+"src": "simplify",
+"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742"
+},
 "genentech|computer development engineering focus pharma science technical": {
 "company": "Genentech",
 "degrees": [],
@@ -10458,6 +10504,19 @@
 "role": "Fab Systems Setup & Routing Intern (Summer 2027)",
 "src": "ats",
 "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Vermont---Essex-Junction/Fab-Systems-Setup---Routing-Intern--Summer-2027-_JR-2604640"
+},
+"globalpartners|data science": {
+"company": "Global Partners",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20801,
+"loc": "Newton, MA",
+"posted": 20801,
+"role": "Data Science Intern",
+"src": "simplify",
+"url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284"
 },
 "globusmedical|software": {
 "company": "Globus Medical",
@@ -13229,6 +13288,20 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1YK"
 },
+"johnshopkinsappliedphysicslaboratory|computing quantum research": {
+"company": "Johns Hopkins Applied Physics Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20801,
+"loc": "Laurel, MD",
+"posted": 20801,
+"role": "Quantum Computing Research Intern",
+"src": "simplify",
+"url": "https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us"
+},
 "johnshopkinsappliedphysicslaboratory|control weapon": {
 "company": "Johns Hopkins Applied Physics Laboratory",
 "degrees": [],
@@ -14919,6 +14992,16 @@
 "role": "IT Health Digital Solutions / AI Intern",
 "src": "zapply",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996477363194"
+},
+"lockheedmartin|analyst is multifunctional": {
+"company": "Lockheed Martin",
+"degrees": [],
+"found": 20801,
+"loc": "Eielson AFB, AK, US",
+"posted": 20801,
+"role": "Multifunctional IS Analyst - Intern",
+"src": "ats",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057"
 },
 "lockheedmartin|classified cyber fl orlando security": {
 "company": "Lockheed Martin",
