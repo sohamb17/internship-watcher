@@ -1,13 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 15:30 UTC · 2 new listings_
+_Updated 2026-12-14 16:00 UTC · 10 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Baxter International** | Intern, R&D Software | Raleigh, North Carolina | zapplyjobs | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-214588) |
-| today | **State Street** | State Street Enterprise Risk Management - AI Risk Governance - Summer Internship 2027 | Boston, Massachusetts | zapplyjobs | [apply](https://statestreet.wd1.myworkdayjobs.com/en-US/Global?q=R-802324) |
+| today | **Baxter International** | Intern - Commercial Analytics | Deerfield, Illinois | zapplyjobs | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-214598) |
+| today | **Baxter International** | Intern - Software Systems Engineer | Raleigh, North Carolina | zapplyjobs | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-214592) |
+| today | **Centene** | Quality Improvement Undergraduate Intern | North Carolina | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-NC/Quality-Improvement-Undergraduate-Summer-Intern_1667788-1) |
+| today | **City of Greeley** | AI Development and Testing Intern | Greeley, CO | vanshb03 | [apply](https://go.vansh.nyc/1ZK) |
+| today | **Freddie Mac** | Software Engineering and Data Intern | McLean, VA (+1 more) | SimplifyJobs | [apply](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
+| today | **GAI Consultants** | Project Analyst Intern - Data and Research | Orlando, FL | SimplifyJobs | [apply](https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=f253244d-4834-4a22-a36d-b39154c76a15) |
+| today | **Genentech** | 2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Machine+Learning+Scientist+Intern+-+AI+for+Drug+Discovery+%28AIDD%29+130852) |
+| today | **Newmar Corporation** | Computer Science/Software Engineering Intern | Largo, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1feafd4ae9a950287bae33?utm_campaign=1079&utm_source=git) |
+| today | **Quest Analytics** | Data Engineer Intern - Summer 2027 | Overland Park, KS | SimplifyJobs | [apply](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply) |
+| today | **Tampa International Forest Products** | AI & Business Systems Development Intern | Tampa, FL (+2 more) | SimplifyJobs | [apply](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) |
 
 ## Watched company portals
 
