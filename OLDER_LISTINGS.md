@@ -649,6 +649,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Keysight Technologies** | Software Engineer Intern | Calabasas, CA | [Apply](https://jobs.keysight.com/jobs/55115?icims=1) | 53d |
 | **KION Group** | Software Analytics Co-op | Grand Rapids, MI | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Software-Analytics-Co-op_JR-0096723-1) | 53d |
 | **L3Harris Technologies** | Image Processing Engineer Intern | Tulsa, OK | [Apply](https://jobs.l3harris.com/job/Tulsa-Image-Processing-Engineer-Intern-OK-74115/1442671200/?ats=successfactors) | 53d |
+| **Legence** | Software Development Intern - Summer 2027 | Long Beach, CA | [Apply](https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127) | 53d |
 | **M&T Bank** | Technology Intern - Software Engineering - Enterprise API Services Development Team | Buffalo, NY | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Software-Engineering--Enterprise-API-Services-Development-Team-_R90812) | 53d |
 | **Metalenz** | Camera Software Intern | Boston, MA | [Apply](https://jobs.ashbyhq.com/metalenz/979c12dd-e71a-41b5-9c5f-a0d7204a22f6/application?embed=true) | 53d |
 | **Morph Labs** | Research Intern | NYC | [Apply](https://job-boards.greenhouse.io/morph/jobs/4463089009) | 53d |

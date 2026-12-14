@@ -2148,6 +2148,19 @@
 "src": "zapply",
 "url": "https://archgroup.wd1.myworkdayjobs.com/en-US/careers/job/Greensboro-NC-United-States-of-America/Security-Operations-Intern_R26_1016"
 },
+"archwellhealth|economics medical": {
+"company": "ArchWell Health",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20801,
+"loc": "Nashville, TN",
+"posted": 20794,
+"role": "Medical Economics Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583"
+},
 "arc|engineer software": {
 "company": "Arc",
 "degrees": [],
@@ -2632,6 +2645,56 @@
 "role": "Software Development Intern",
 "src": "simplify",
 "url": "https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Medina-Minnesota/Software-Development-Intern---Digital-Grid-Management---Summer-2027_R9456"
+},
+"asrcfederal|applications data development software": {
+"company": "ASRC Federal",
+"degrees": [
+"Bachelor's"
+],
+"found": 20801,
+"loc": "Aberdeen Proving Ground, MD",
+"posted": 20780,
+"role": "Software Development Intern - Data Applications",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986"
+},
+"asrcfederal|business data development integration systems": {
+"company": "ASRC Federal",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20801,
+"loc": "Aberdeen Proving Ground, MD",
+"posted": 20781,
+"role": "Business Systems Development & Data Integration Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059"
+},
+"asrcfederal|engineering intelligence super": {
+"company": "ASRC Federal",
+"degrees": [
+"Bachelor's"
+],
+"found": 20801,
+"loc": "Aberdeen Proving Ground, MD",
+"posted": 20780,
+"role": "Super Intelligence Engineering Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988"
+},
+"asrcfederal|knowledge management": {
+"company": "ASRC Federal",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20801,
+"loc": "Aberdeen Proving Ground, MD",
+"posted": 20780,
+"role": "Knowledge Management Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982"
 },
 "assurant|ai data science": {
 "company": "Assurant",
@@ -8634,6 +8697,16 @@
 "src": "ats",
 "url": "https://job-boards.greenhouse.io/eulerity/jobs/4735861006"
 },
+"eurofins|chemistry development method validation": {
+"company": "Eurofins",
+"degrees": [],
+"found": 20801,
+"loc": "Lancaster, PA",
+"posted": 20801,
+"role": "Chemistry Method Development & Validation Intern",
+"src": "zapply",
+"url": "https://jobs.smartrecruiters.com/Eurofins/744000167013696"
+},
 "eversourceenergy|analyst financial rates transmission": {
 "company": "Eversource Energy",
 "degrees": [],
@@ -11451,6 +11524,18 @@
 "src": "simplify",
 "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Software-Engineer-enGen-Undergraduate-Intern_J289812"
 },
+"hightoweradvisors|data enterprise governance operations": {
+"company": "HighTower Advisors",
+"degrees": [
+"Bachelor's"
+],
+"found": 20801,
+"loc": "Chicago, IL",
+"posted": 20781,
+"role": "Enterprise Data Governance and Operations Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329"
+},
 "hilb|analytics benefits": {
 "company": "Hilb Group",
 "degrees": [],
@@ -12039,6 +12124,16 @@
 "src": "simplify",
 "url": "https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Milwaukee-WI/Data---Integration-Internship_JR100404"
 },
+"ibm|back developer end": {
+"company": "IBM",
+"degrees": [],
+"found": 20801,
+"loc": "Poughkeepsie, NY, United States",
+"posted": 20801,
+"role": "Back End Developer Intern 2027",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6aa874bf3a9f0a4fe6f196bb?utm_campaign=1079&utm_source=git"
+},
 "ibm|development engineering research silicon software technology": {
 "company": "IBM",
 "degrees": [],
@@ -12479,6 +12574,18 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Impulse+Space+%22Materials+Engineering+Internship+%28Summer+2027%29%22+631939"
 },
+"indianapoliscolts|analytics business": {
+"company": "Indianapolis Colts",
+"degrees": [
+"Bachelor's"
+],
+"found": 20801,
+"loc": "Indianapolis, IN",
+"posted": 20798,
+"role": "Business Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221"
+},
 "indie|applications developer software": {
 "company": "Indie",
 "degrees": [],
@@ -12665,6 +12772,38 @@
 "role": "Design Verification Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1M3"
+},
+"intel|development engineer firmware": {
+"company": "Intel",
+"degrees": [],
+"found": 20801,
+"loc": "Santa Clara, CA, United States",
+"posted": 20801,
+"role": "Firmware Development Undergraduate Engineer",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2018df999440b862fda860?utm_campaign=1079&utm_source=git"
+},
+"interactivebrokers|analytics automation data marketing": {
+"company": "Interactive Brokers",
+"degrees": [],
+"found": 20801,
+"loc": "Greenwich, CT",
+"posted": 20795,
+"role": "Marketing Data Analytics and Automation Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025"
+},
+"interactivebrokers|applications web": {
+"company": "Interactive Brokers",
+"degrees": [
+"Bachelor's"
+],
+"found": 20801,
+"loc": "Greenwich, CT",
+"posted": 20788,
+"role": "Web Applications Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2977"
 },
 "intercontinentalexchange|agentic ai data science": {
 "company": "Intercontinental Exchange",
@@ -14418,6 +14557,18 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/laminar-jobs/b8bf92af-a213-4f50-a22c-4a2413c4ab87/application?embed=true"
 },
+"landmarkcreditunion|analytics data": {
+"company": "Landmark Credit Union",
+"degrees": [
+"Bachelor's"
+],
+"found": 20801,
+"loc": "Brookfield, WI",
+"posted": 20797,
+"role": "Data Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382"
+},
 "langanengineeringenvironmentalservices|gis": {
 "company": "Langan Engineering & Environmental Services",
 "degrees": [],
@@ -14539,6 +14690,16 @@
 "role": "Data Governance Intern",
 "src": "simplify",
 "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894"
+},
+"legence|development software": {
+"company": "Legence",
+"degrees": [],
+"found": 20801,
+"loc": "Long Beach, CA",
+"posted": 20748,
+"role": "Software Development Intern - Summer 2027",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127"
 },
 "legendbiotech|analyst data process": {
 "company": "Legend Biotech",
@@ -17733,6 +17894,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b1247d1ceef8eadd2d73c93?utm_campaign=1079&utm_source=git"
 },
+"mistralai|applied scientist": {
+"company": "Mistral AI",
+"degrees": [],
+"found": 20801,
+"loc": "San Francisco",
+"posted": 20801,
+"role": "Applied Scientist  (Internship)",
+"src": "zapply",
+"url": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e"
+},
 "mitre|cyber engineer operations": {
 "company": "MITRE",
 "degrees": [],
@@ -18640,6 +18811,18 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://explore.jobs.netflix.net/careers/job/790318904468"
+},
+"netjets|engineer software": {
+"company": "NetJets",
+"degrees": [
+"Bachelor's"
+],
+"found": 20801,
+"loc": "Columbus, OH",
+"posted": 20801,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors"
 },
 "netsmart|engineer software": {
 "company": "Netsmart",
@@ -28703,6 +28886,16 @@
 "src": "zapply",
 "url": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN-USA/Summer-Intern--Software-Engineer--Full-Time-_260005464"
 },
+"viavisolutions|engineering level ms": {
+"company": "Viavi Solutions",
+"degrees": [],
+"found": 20801,
+"loc": "Bothell, WA USA",
+"posted": 20801,
+"role": "Engineering Intern - MS Level",
+"src": "zapply",
+"url": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers?q=260005459"
+},
 "viavisolutions|engineering software": {
 "company": "Viavi Solutions",
 "degrees": [],
@@ -29157,6 +29350,16 @@
 "role": "Robot Learning Intern - Robotics Learning",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9/application?embed=true"
+},
+"warpsciences|member post staff technical training": {
+"company": "Warp Sciences",
+"degrees": [],
+"found": 20801,
+"loc": "South San Francisco, CA",
+"posted": 20801,
+"role": "Member of Technical Staff Intern, Post-Training",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1ZP"
 },
 "waters|ai center excellence it": {
 "company": "Waters",
