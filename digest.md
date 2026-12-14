@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 05:00 UTC · 0 new listings_
+_Updated 2026-12-14 05:30 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **Vizo Financial Corporate Credit Union** | Software Development Intern | Middletown, PA / Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/1Zt) |
+| 2d ago | **WITF** | Data Analytics Intern | Harrisburg, PA | vanshb03 | [apply](https://go.vansh.nyc/1Zq) |
 
 ## Watched company portals
 
