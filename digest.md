@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 10:00 UTC · 5 new listings_
+_Updated 2026-12-14 10:30 UTC · 6 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@ _Updated 2026-12-14 10:00 UTC · 5 new listings_
 | today | **Invenergy** | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | SimplifyJobs | [apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) |
 | today | **Invenergy** | Data Engineer Intern - Operations Engineering | Chicago, IL | SimplifyJobs | [apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) |
 | today | **Medical Associates** | IT AI Development Intern | Dubuque, IA | vanshb03 | [apply](https://go.vansh.nyc/1Zu) |
+| today | **Motorola Solutions** | Cyber Security Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/1ZA) |
 | today | **Tiffany & Co.** | Global Retail Client Experience Intern | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 
 ## Watched company portals

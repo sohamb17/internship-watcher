@@ -583,6 +583,20 @@
 "sk": "3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true"
+},
+{
+"company": "Motorola Solutions",
+"degrees": [],
+"dk": "motorolasolutions|cyber security",
+"found": 20801,
+"loc": "Chicago, IL",
+"more": null,
+"night": true,
+"posted": 20801,
+"role": "Cyber Security Intern",
+"sk": "c8469e20-cf0d-4a48-a0cf-43334111c13c",
+"src": "vansh",
+"url": "https://go.vansh.nyc/1ZA"
 }
 ],
 "roles": {
@@ -6598,6 +6612,7 @@
 "motorolasolutions|coee engineer presales system": 20775,
 "motorolasolutions|critical engineer mission networks software": 20792,
 "motorolasolutions|customer data global management": 20794,
+"motorolasolutions|cyber security": 20801,
 "motorolasolutions|cybersecurity engineer services software": 20801,
 "motorolasolutions|data scientist": 20801,
 "motorolasolutions|design engineer rfic": 20793,
@@ -25426,6 +25441,7 @@
 "7c6cb84c-1fcc-4634-b671-50e75e7dbcac": 20773,
 "7c71dc9a-4e4c-4d27-8b54-6f1a758c3ecb": 20801,
 "7c7f1bb6-c0a0-4187-acf8-32ac98907ddb": 20801,
+"7c7f5bff-4a65-48c7-9deb-bb542b378e4e": 20801,
 "7c991b44-b282-4532-b738-2c4850cfb75a": 20801,
 "7cb36837-b519-40c5-aab9-99a9ebb2ba9b": 20801,
 "7cc3221f-7db3-4ab6-8897-e0b946c27a7e": 20768,
@@ -26313,6 +26329,7 @@
 "c81adab2-2ec1-4ef2-8111-c625f1922323": 20801,
 "c81be192-aa12-4a7c-bcfb-0c29b79d282e": 20801,
 "c82f4ef1-8277-4f3e-9e78-85f8ab6c9895": 20801,
+"c8469e20-cf0d-4a48-a0cf-43334111c13c": 20801,
 "c85021f5-8cea-4ac8-b4bf-568ef07eee36": 20801,
 "c85e2d00-62d3-4fa1-b5e1-051c585a4b61": 20801,
 "c85e9796-d07b-43aa-9688-934176295c81": 20801,
