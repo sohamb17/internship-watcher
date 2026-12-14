@@ -1,19 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 20:30 UTC · 8 new listings_
+_Updated 2026-12-14 21:00 UTC · 3 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Baxter International** | Intern - Process Development Engineering | Round Lake, Illinois | zapplyjobs | [apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-213711) |
-| today | **Eversource Energy** | 2027 Summer P&C Engineering Intern (CT) | Berlin, CT | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032773) |
-| today | **Guardify** | Software Engineering Intern | Omaha, NE, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b203081a3e8a71b2c7defe7?utm_campaign=1079&utm_source=git) |
-| today | **Ralliant** | Firmware Engineering Co-Op (Fall 2027) | Solon, OH, United States | zapplyjobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) |
-| today | **State Bar of California** | Summer Internship in the Office of Information Technology | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b202d5522255db1d5b2a2ec?utm_campaign=1079&utm_source=git) |
-| today | **WG Business Enterprises, LLC** | Back-End WordPress Development Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2033a5e336e7f922a2bc7f?utm_campaign=1079&utm_source=git) |
-| today | **Winnebago Industries** | Computer Science/Software Engineering Intern | Largo, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2026f0e8907145b65b554f?utm_campaign=1079&utm_source=git) |
-| today | **Xscape Photonics Inc** | Firmware Development Internship | Santa Clara, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b202b7c0f54700d3388dac3?utm_campaign=1079&utm_source=git) |
+| today | **Northrop Grumman** | 2027 Guidance Navigation Control Engineer Intern - Gilbert AZ | United States-Arizona-Gilbert | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104) |
+| today | **Parsons** | Computer Engineer Internship (Summer 2027) | AL, Huntsville, R189637 | zapplyjobs | [apply](https://parsons.wd5.myworkdayjobs.com/en-US/search?q=R189637) |
+| today | **The Travelers Companies** | Business Insurance Intern: Underwriting Professional Development Program (UPDP) | IL - Downers Grove | zapplyjobs | [apply](https://travelers.wd5.myworkdayjobs.com/en-US/External?q=R-53086) |
 
 ## Watched company portals
 
