@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 17:00 UTC · 0 new listings_
+_Updated 2026-12-14 17:30 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **AstraZeneca** | Biochemistry & Protein Science Summer Intern | Gaithersburg - MD | zapplyjobs | [apply](https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers?q=R-266434) |
+| today | **Constellation Brands** | Engineering Intern | San Antonio, TX | SimplifyJobs | [apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) |
+| today | **T-Mobile** | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | SimplifyJobs | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639) |
+| today | **Tiffany & Co.** | Retail Performance Intern - Retail Excellence - North America | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64115) |
 
 ## Watched company portals
 
