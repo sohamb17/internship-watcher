@@ -1,17 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 02:30 UTC · 6 new listings_
+_Updated 2026-12-14 03:00 UTC · 6 new listings_
 
 ## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **APEX Analytix** | IT & Cloud Intern (Summer 2027) | Greensboro, NC | zapplyjobs | [apply](https://ats.rippling.com/apexanalytix-careers/jobs/c2519ae5-9e05-4182-a4ea-7c4cfae6840a) |
-| today | **Canyon AeroConnect** | Test Engineering Intern | Prescott, Arizona | zapplyjobs | [apply](https://www.google.com/search?q=Canyon+AeroConnect+Test+Engineering+Intern+166) |
-| today | **Innovative Defense Technologies** | IT Security Engineer Intern - JobID-0297 | San Diego, Suite 200, California | zapplyjobs | [apply](https://www.google.com/search?q=Innovative+Defense+Technologies+IT+Security+Engineer+Intern+-+JobID-0297+588043) |
-| today | **Lunar Outpost** | Crew Systems Intern - Summer 2027 | Golden, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=Lunar+Outpost+Crew+Systems+Intern+-+Summer+2027+419) |
-| today | **Lunar Outpost** | DevOps Intern - Summer 2027 | Golden, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=Lunar+Outpost+DevOps+Intern+-+Summer+2027+420) |
-| today | **Lunar Outpost** | Test Engineering Intern - Summer 2027 | Golden, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=Lunar+Outpost+Test+Engineering+Intern+-+Summer+2027+399) |
+| today | **Lattice Semiconductor** | Intern - Product Engineering | Hillsboro, OR (+1 more) | zapplyjobs | [apply](https://www.google.com/search?q=Lattice+Semiconductor+Intern+-+Product+Engineering+R-103601) |
+| 2d ago | **SAIC** | Technical Intern | Reston, VA, United States | zapplyjobs | [apply](https://www.google.com/search?q=SAIC+Technical+Intern+2619147) |
+| 3d ago | **SAIC** | Aerospace Engineering Intern | El Segundo, CA, United States | zapplyjobs | [apply](https://www.google.com/search?q=SAIC+Aerospace+Engineering+Intern+2619791) |
+| 4d ago | **Legrand** | Copper Engineering Intern | New London, CT, United States | zapplyjobs | [apply](https://www.google.com/search?q=Legrand+Copper+Engineering+Intern+2224) |
+| 4d ago | **Ralliant** | Quantum Sensing Engineering Intern (Summer 2027) | Boulder, CO, United States | zapplyjobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) |
+| 4d ago | **Ralliant** | Silicon Photonics Engineering Intern (Summer 2027) | Beaverton, OR, United States | zapplyjobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) |
 
 ## Watched company portals
 
