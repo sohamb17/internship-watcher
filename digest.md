@@ -1,15 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 22:00 UTC · 4 new listings_
+_Updated 2026-12-14 22:30 UTC · 4 new listings_
 
 ## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - Data Accelerator Pathfinding | Hillsboro, OR, US / Mountain View, CA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557138196) |
-| today | **ASML** | Internship - CS EUV Sustaining | Austin, TX, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00360153) |
-| today | **Heron Power** | Intern, Software Engineering, Connected Systems | Scotts Valley | Company portals | [apply](https://jobs.ashbyhq.com/heron-power/db650c10-6375-4fdf-a246-6e32f47c819f) |
-| today | **Keyfactor** | Software Development Intern, Analytics & AI | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/207) |
+| today | **Generac** | 2027 Summer Operations Training & Development Intern | Trenton, SC - USA | zapplyjobs | [apply](https://generac.wd5.myworkdayjobs.com/en-US/external?q=JR19048) |
+| today | **KLA** | Software Engineering Intern – Tooling Analytics & Automation | Ann Arbor, MI | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search?q=2643517) |
+| today | **Sierra Nevada Corporation** | Aerodynamics Engineer Intern - Summer 2027 | Lone Tree, CO | zapplyjobs | [apply](https://snc.wd1.myworkdayjobs.com/en-US/snc_external_career_site?q=R0031131) |
+| today | **Toll Brothers** | 2027 Internship Program: Software Engineering Intern | Fort Washington, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2050e34ae9a950287bcb5d?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
