@@ -1,15 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 22:30 UTC · 4 new listings_
+_Updated 2026-12-14 23:00 UTC · 1 new listing_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Generac** | 2027 Summer Operations Training & Development Intern | Trenton, SC - USA | zapplyjobs | [apply](https://generac.wd5.myworkdayjobs.com/en-US/external?q=JR19048) |
-| today | **KLA** | Software Engineering Intern – Tooling Analytics & Automation | Ann Arbor, MI | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search?q=2643517) |
-| today | **Sierra Nevada Corporation** | Aerodynamics Engineer Intern - Summer 2027 | Lone Tree, CO | zapplyjobs | [apply](https://snc.wd1.myworkdayjobs.com/en-US/snc_external_career_site?q=R0031131) |
-| today | **Toll Brothers** | 2027 Internship Program: Software Engineering Intern | Fort Washington, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2050e34ae9a950287bcb5d?utm_campaign=1079&utm_source=git) |
+| today | **Toll Brothers** | Applied AI Engineering Intern | Fort Washington, PA | vanshb03 | [apply](https://go.vansh.nyc/20g) |
 
 ## Watched company portals
 
