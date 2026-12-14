@@ -611,6 +611,20 @@
 "sk": "jobright:6b1fbddc999440b862fd9944",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b1fbddc999440b862fd9944?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "Veris Global",
+"degrees": [],
+"dk": "verisglobal|developer software",
+"found": 20801,
+"loc": "Lafayette, LA, United States",
+"more": null,
+"night": true,
+"posted": 20801,
+"role": "Software Developer Intern",
+"sk": "jobright:6b1fcdb6e8907145b65b4288",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1fcdb6e8907145b65b4288?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -1994,7 +2008,7 @@
 "boozallenhamilton|annapolis data games junction md scientist": 20766,
 "boozallenhamilton|annapolis developer games junction md software": 20771,
 "boozallenhamilton|annapolis engineer games junction md systems": 20801,
-"boozallenhamilton|atlanta developer ga games software": 20800,
+"boozallenhamilton|atlanta developer ga games software": 20801,
 "boozallenhamilton|beach data fl ft games scientist walton": 20766,
 "boozallenhamilton|beach data ft games scientist walton": 20791,
 "boozallenhamilton|beach developer fl ft games software walton": 20760,
@@ -10208,6 +10222,7 @@
 "veolia|engineer manufacturing software": 20797,
 "veradigm|development software": 20801,
 "vercel|27 engineering software": 20771,
+"verisglobal|developer software": 20801,
 "verisk|ai data science": 20779,
 "verisk|engineer software": 20759,
 "veritionfundmanagement|engineer software": 20801,
@@ -14756,7 +14771,7 @@
 "jobright:6ac0262f8ff3fb9b3bc7b04a": 20796,
 "jobright:6ac027434ac55253f5d67ef1": 20790,
 "jobright:6ac028e90e027c0f3b3a02a9": 20795,
-"jobright:6ac05ffa4ac55253f5d68e5d": 20781,
+"jobright:6ac05ffa4ac55253f5d68e5d": 20801,
 "jobright:6ac0d7a5064da25272e09bd3": 20795,
 "jobright:6ac12f568ff3fb9b3bc7d2ce": 20794,
 "jobright:6ac130518ff3fb9b3bc7d303": 20775,
@@ -14838,7 +14853,7 @@
 "jobright:6ac9309cd4a5a0370741136c": 20801,
 "jobright:6ac931c9fcdafb60c6a4b458": 20801,
 "jobright:6ac95420af788e6ad3b5b12e": 20794,
-"jobright:6ac9612b6355f8776ff18d8a": 20780,
+"jobright:6ac9612b6355f8776ff18d8a": 20801,
 "jobright:6ac96b386355f8776ff18f4c": 20780,
 "jobright:6ac96b61d4a5a037074124b2": 20801,
 "jobright:6ac96b62fe8f33a85d503cfc": 20773,
@@ -17030,7 +17045,8 @@
 "jobright:6b1fc7dde336e7f922a2a480": 20801,
 "jobright:6b1fc7e4a3e8a71b2c7dd8df": 20801,
 "jobright:6b1fc7e6e8907145b65b4225": 20801,
-"jobright:6b1fc7fb5db7d5b781939911": 20801
+"jobright:6b1fc7fb5db7d5b781939911": 20801,
+"jobright:6b1fcdb6e8907145b65b4288": 20801
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -28265,7 +28281,7 @@
 "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248050": 20766,
 "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248134": 20760,
 "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248137": 20760,
-"https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248138": 20800,
+"https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248138": 20801,
 "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248143": 20762,
 "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248214": 20768,
 "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248361": 20801,

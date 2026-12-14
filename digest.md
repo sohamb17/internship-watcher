@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 13:01 UTC · 7 new listings_
+_Updated 2026-12-14 13:30 UTC · 8 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@ _Updated 2026-12-14 13:01 UTC · 7 new listings_
 | today | **Medical Associates** | IT AI Development Intern | Dubuque, IA | vanshb03 | [apply](https://go.vansh.nyc/1Zu) |
 | today | **Motorola Solutions** | Cyber Security Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/1ZA) |
 | today | **Tiffany & Co.** | Global Retail Client Experience Intern | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
+| today | **Veris Global** | Software Developer Intern | Lafayette, LA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1fcdb6e8907145b65b4288?utm_campaign=1079&utm_source=git) |
 | today | **Windpop, LLC** | Software Eng Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1fbddc999440b862fd9944?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
