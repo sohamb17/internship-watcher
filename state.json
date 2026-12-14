@@ -517,6 +517,23 @@
 "sk": "b1828e7c-9213-4cec-815f-52248f52c1b1",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Zu"
+},
+{
+"company": "Tiffany & Co.",
+"degrees": [
+"Bachelor's",
+"Bachelor's"
+],
+"dk": "tiffany|client experience global retail",
+"found": 20801,
+"loc": "NYC",
+"more": null,
+"night": true,
+"posted": 20801,
+"role": "Global Retail Client Experience Intern",
+"sk": "2074752d-1b8d-48fd-ad70-5c0f295423ea",
+"src": "simplify",
+"url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174"
 }
 ],
 "roles": {
@@ -9523,6 +9540,7 @@
 "tiaa|credit energy infrastructure": 20762,
 "tiffany|analytics digital product": 20801,
 "tiffany|analytics global mba pricing product reporting": 20801,
+"tiffany|client experience global retail": 20801,
 "tihinsurance|engineering software": 20779,
 "tiktokusdsjointventure|ads engineer software": 20801,
 "tiktokusdsjointventure|agentic engineer platform software": 20797,
@@ -18358,6 +18376,7 @@
 "202659ad-f0b5-439c-b21e-caa711b9c30d": 20770,
 "203557a8-5675-4c1a-b21c-82306b96d11f": 20786,
 "206b933c-d14d-4bf7-952c-895af8edc9ac": 20789,
+"2074752d-1b8d-48fd-ad70-5c0f295423ea": 20801,
 "20754e5e-e165-40e6-b859-c1dca81f7bdf": 20801,
 "20866878-0b2e-4166-9222-2aed6563e8e7": 20801,
 "20898b37-1e46-4759-b318-1a51ae4d1200": 20801,

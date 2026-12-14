@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 07:30 UTC · 1 new listing_
+_Updated 2026-12-14 08:00 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Medical Associates** | IT AI Development Intern | Dubuque, IA | vanshb03 | [apply](https://go.vansh.nyc/1Zu) |
+| today | **Tiffany & Co.** | Global Retail Client Experience Intern | NYC | SimplifyJobs | [apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) |
 
 ## Watched company portals
 
