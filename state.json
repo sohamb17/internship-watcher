@@ -597,6 +597,20 @@
 "sk": "c8469e20-cf0d-4a48-a0cf-43334111c13c",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1ZA"
+},
+{
+"company": "Windpop, LLC",
+"degrees": [],
+"dk": "windpop|eng software",
+"found": 20801,
+"loc": "United States",
+"more": null,
+"night": true,
+"posted": 20801,
+"role": "Software Eng Intern",
+"sk": "jobright:6b1fbddc999440b862fd9944",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b1fbddc999440b862fd9944?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -1387,7 +1401,7 @@
 "armadin|engineer frontend member staff technical": 20801,
 "armadin|frontend member staff technical": 20801,
 "arondite|engineer software": 20759,
-"arrowstreetcapitallimitedpartnership|engineer software": 20761,
+"arrowstreetcapitallimitedpartnership|engineer software": 20801,
 "arrowstreetcapital|developer quantitative": 20801,
 "arrowstreetcapital|engineer software": 20801,
 "arrowstreetcapital|quantitative researcher": 20801,
@@ -2297,7 +2311,7 @@
 "bytedance|aml ark engineer evaluation generation learning machine multimodal visual": 20801,
 "bytedance|aml engine engineer learning machine orchestration": 20801,
 "bytedance|aml engine engineer orchestration software": 20801,
-"bytedance|aml engine engineer orchestration software start": 20794,
+"bytedance|aml engine engineer orchestration software start": 20801,
 "bytedance|analyst hrop mobility operation project start": 20794,
 "bytedance|analytics applied ark data engineer infrastructure lake learning machine research": 20781,
 "bytedance|applied engineer learning machine production": 20801,
@@ -10554,6 +10568,7 @@
 "williamsinternational|developer full stack": 20801,
 "willkiefarrgallagherllp|application developer": 20775,
 "windpop|dev software": 20794,
+"windpop|eng software": 20801,
 "windstarcruises|analytics data revenue": 20797,
 "wing|data engineering infra software": 20789,
 "wing|data engineering infrastructure software": 20787,
@@ -15258,7 +15273,7 @@
 "jobright:6aea10ea897466e69e31b258": 20760,
 "jobright:6aea121d1ba298c77776f150": 20761,
 "jobright:6aea121d4f991d64376ca536": 20761,
-"jobright:6aea14a1fc85f3a39433010c": 20761,
+"jobright:6aea14a1fc85f3a39433010c": 20801,
 "jobright:6aea162efc85f3a39433022e": 20761,
 "jobright:6aea16d41ba298c77776f4a5": 20761,
 "jobright:6aea1f38fc85f3a394330879": 20762,
@@ -17010,7 +17025,12 @@
 "jobright:6b1e306a2e69ff207dfbe4f7": 20801,
 "jobright:6b1e3e1f49b4975ff6be1809": 20801,
 "jobright:6b1eae9e8765b02ed79ba719": 20801,
-"jobright:6b1ee6d9959ce4f699bfebf2": 20801
+"jobright:6b1ee6d9959ce4f699bfebf2": 20801,
+"jobright:6b1fbddc999440b862fd9944": 20801,
+"jobright:6b1fc7dde336e7f922a2a480": 20801,
+"jobright:6b1fc7e4a3e8a71b2c7dd8df": 20801,
+"jobright:6b1fc7e6e8907145b65b4225": 20801,
+"jobright:6b1fc7fb5db7d5b781939911": 20801
 },
 "nointernship": {
 "nointernship:50673": 20760,
