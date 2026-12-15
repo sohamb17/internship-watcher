@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 02:30 UTC · 0 new listings_
+_Updated 2026-12-15 03:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Carnival Corporation** | Casino Marketing Analytics & AI Automation Intern | Seattle, WA / Miami, FL / Doral, FL / Fort Lauderdale, FL | SimplifyJobs | [apply](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) |
+| 1d ago | **Airbus** | Engineering Applications Developer Intern | Wichita, KS | SimplifyJobs | [apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) |
 
 ## Watched company portals
 
