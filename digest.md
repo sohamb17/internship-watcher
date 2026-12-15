@@ -1,19 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 03:30 UTC · 8 new listings_
+_Updated 2026-12-15 04:00 UTC · 0 new listings_
 
-## New listings (8) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **AMETEK** | AI & Analytics Intern<br>Master's | Houston, TX | SimplifyJobs | [apply](https://jobs.ametek.com/job/Houston-AI-&-Analytics-Intern-TX-77064/1454377600/?ats=successfactors) |
-| today | **AMETEK** | AI Automation Intern | Orange, CA / Irvine, CA (+1 more) | SimplifyJobs | [apply](https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors) |
-| today | **AMETEK** | Engineering Automation and AI Intern | San Diego, CA (+1 more) | SimplifyJobs | [apply](https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors) |
-| today | **AMETEK** | FPGA Engineer Intern | San Diego, CA | vanshb03 | [apply](https://go.vansh.nyc/20W) |
-| today | **Tahoe Therapeutics** | Machine Learning Research Intern | South SF | SimplifyJobs | [apply](https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply) |
-| today | **WSP** | Advanced Energy Intern | Clifton Park, NY | SimplifyJobs | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952) |
-| today | **WSP** | Data Science Intern | Exton, PA | SimplifyJobs | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074) |
-| today | **WSP** | GIS Intern | Lakewood, CO (+1 more) | SimplifyJobs | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961) |
+Nothing new this run.
 
 ## Watched company portals
 
