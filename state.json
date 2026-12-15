@@ -865,6 +865,7 @@
 "agzen|development engineering research": 20773,
 "agzen|engineer software": 20759,
 "agzen|engineering software": 20791,
+"aholddelhaizeusa|distribution engineer software transportation": 20802,
 "aholddelhaize|distribution engineer software transportation": 20802,
 "aidashinc|backend engineering software": 20787,
 "aidash|backend engineer software": 20802,
@@ -15007,7 +15008,7 @@
 "jobright:6ac39b12d9621c5b2839cf22": 20774,
 "jobright:6ac3d3460e027c0f3b3a7a40": 20792,
 "jobright:6ac3ef520e027c0f3b3a8471": 20778,
-"jobright:6ac3f148d9621c5b2839ebb2": 20789,
+"jobright:6ac3f148d9621c5b2839ebb2": 20802,
 "jobright:6ac3fbc08ff3fb9b3bc834dd": 20799,
 "jobright:6ac40b78372c01f6cd7339d1": 20770,
 "jobright:6ac40b82d9621c5b2839f4b8": 20767,
@@ -16428,6 +16429,7 @@
 "jobright:6b045fef21f0a1e0c849a54b": 20780,
 "jobright:6b0460fca72582cade08cd8a": 20781,
 "jobright:6b0465bfa72582cade08cfd5": 20781,
+"jobright:6b04671f566251ad7b8616a2": 20802,
 "jobright:6b04674b566251ad7b8616c5": 20781,
 "jobright:6b04716621f0a1e0c849b0ce": 20781,
 "jobright:6b04717021f0a1e0c849b0d4": 20781,
@@ -16915,6 +16917,7 @@
 "jobright:6b12ca0ddf06825c356f60a5": 20792,
 "jobright:6b12ca66b7f88d2004a89fab": 20792,
 "jobright:6b12cb65b7f88d2004a8a048": 20791,
+"jobright:6b12d8637a4d7d5d6e9197c6": 20802,
 "jobright:6b12e309593d8542eff51d48": 20792,
 "jobright:6b12e3d47a4d7d5d6e91a195": 20792,
 "jobright:6b12e66964a918e3999f6194": 20792,
@@ -17317,7 +17320,8 @@
 "jobright:6b20c470b60c288f0739e07f": 20802,
 "jobright:6b20c481b60c288f0739e083": 20802,
 "jobright:6b20d438999440b862fddc0c": 20802,
-"jobright:6b20fc0e5db7d5b78193de28": 20802
+"jobright:6b20fc0e5db7d5b78193de28": 20802,
+"jobright:6b2114f1232bf49fe2e6f2ad": 20802
 },
 "nointernship": {
 "nointernship:50673": 20760,
