@@ -1,15 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 17:30 UTC · 4 new listings_
+_Updated 2026-12-15 18:00 UTC · 5 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ATSG** | Enterprise Data Analytics Intern, ATG | Wilmington, OH | vanshb03 | [apply](https://go.vansh.nyc/21s) |
-| today | **Bristol Myers Squibb** | Reference Standard and Critical Reagents Scientist Co-Op | New Brunswick - NJ - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms?q=R1609598) |
-| today | **Nemours** | Information Security Intern | Jacksonville, FL | vanshb03 | [apply](https://go.vansh.nyc/21p) |
-| today | **Pilot Company** | Program Intern, Network Operations | Knoxville, TN, United States | Company portals | [apply](https://jobs.smartrecruiters.com/PilotCompany/744000167272299) |
+| today | **Clarios** | Product Engineering: Modeling Intern (Summer 2027) | WI | zapplyjobs | [apply](https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers?q=WD49904) |
+| today | **Lands' End** | IT Security and AI Intern | Dodgeville, WI | vanshb03 | [apply](https://go.vansh.nyc/21u) |
+| today | **Shield AI** | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Seattle, WA, US | zapplyjobs | [apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) |
+| today | **Siemens** | Strategic Student Program: Graduate Research and Software Development Intern (OPS-SW, Summer 2027) | Livonia, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b215f14f16ddea9fb4bde95?utm_campaign=1079&utm_source=git) |
+| today | **Woven by Toyota** | Machine Learning Platform Engineer Intern | Palo Alto, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/21t) |
 
 ## Watched company portals
 
