@@ -1,19 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 20:30 UTC · 8 new listings_
+_Updated 2026-12-15 21:00 UTC · 4 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **CrowdStrike** | Rev Ops Launch Intern - Summer 2027 | Sunnyvale, CA | SimplifyJobs | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) |
-| today | **Air Space Intelligence** | Software Engineer Intern | Boston, MA (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true) |
-| today | **Businessolver** | Software Engineer Intern | Remote in USA (+1 more) | SimplifyJobs | [apply](https://www.businessolver.com/careers/openings/?gh_jid=8487756) |
-| today | **Corcept Therapeutics** | Data Science & Engineering Intern - Market Planning & Operations | Redwood City, CA (+1 more) | SimplifyJobs | [apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
-| today | **Metropolitan Transportation Authority** | Open Data Engineer Intern | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false) |
-| today | **Motorola Solutions** | Upgrade Operations Engineering 2027 Intern | Greater Chicago Area, More... | zapplyjobs | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-2027-Intern_R71544-1) |
-| today | **Shield AI** | Software Engineer Co-op - Hardware Test | Seattle, WA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true) |
-| today | **Trinzic** | Planetary Sampling Automation Development Internship | Moffett Field, California | zapplyjobs | [apply](https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers?q=R3002285) |
+| today | **CACI International Inc** | Application Developer Intern - Summer 2027 | King George, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2193231622c669628fc23d?utm_campaign=1079&utm_source=git) |
+| today | **Ralliant** | AI Product Quality & Innovation Intern (Summer 2027) | Beaverton, OR, United States | zapplyjobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) |
+| today | **The Aerospace Corporation** | Sensor Modeling and Simulation Engineer Intern<br>Master's/PhD | Chantilly, VA | SimplifyJobs | [apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482) |
+| 1d ago | **Moody's Corporation** | Software Engineering Summer Intern | Newark, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21854b3313803f2057e158?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

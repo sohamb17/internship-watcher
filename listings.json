@@ -5158,6 +5158,16 @@
 "src": "simplify",
 "url": "https://c3.ai/job-description/8739037002?gh_jid=8739037002"
 },
+"caciinternational|application developer": {
+"company": "CACI International Inc",
+"degrees": [],
+"found": 20802,
+"loc": "King George, VA, United States",
+"posted": 20802,
+"role": "Application Developer Intern - Summer 2027",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2193231622c669628fc23d?utm_campaign=1079&utm_source=git"
+},
 "caciinternational|development engineer software": {
 "company": "CACI International Inc",
 "degrees": [],
@@ -18393,6 +18403,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1mn"
 },
+"moodys|engineering software": {
+"company": "Moody's Corporation",
+"degrees": [],
+"found": 20802,
+"loc": "Newark, CA, United States",
+"posted": 20801,
+"role": "Software Engineering Summer Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b21854b3313803f2057e158?utm_campaign=1079&utm_source=git"
+},
 "moog|analytics computer data it science": {
 "company": "Moog",
 "degrees": [],
@@ -22268,6 +22288,16 @@
 "role": "Software Engineering Intern, AI Building",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1EU"
+},
+"ralliant|ai innovation product quality": {
+"company": "Ralliant",
+"degrees": [],
+"found": 20802,
+"loc": "Beaverton, OR, United States",
+"posted": 20802,
+"role": "AI Product Quality & Innovation Intern (Summer 2027)",
+"src": "zapply",
+"url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"
 },
 "ralliant|analyst marketing": {
 "company": "Ralliant",
@@ -27001,6 +27031,19 @@
 "role": "Data Engineer Intern",
 "src": "simplify",
 "url": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343"
+},
+"theaerospace|engineer modeling sensor simulation": {
+"company": "The Aerospace Corporation",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20802,
+"loc": "Chantilly, VA",
+"posted": 20802,
+"role": "Sensor Modeling and Simulation Engineer Intern",
+"src": "simplify",
+"url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482"
 },
 "theaerospace|engineering learning machine": {
 "company": "The Aerospace Corporation",
