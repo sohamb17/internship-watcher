@@ -1,16 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 18:00 UTC · 5 new listings_
+_Updated 2026-12-15 18:30 UTC · 4 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Clarios** | Product Engineering: Modeling Intern (Summer 2027) | WI | zapplyjobs | [apply](https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers?q=WD49904) |
-| today | **Lands' End** | IT Security and AI Intern | Dodgeville, WI | vanshb03 | [apply](https://go.vansh.nyc/21u) |
-| today | **Shield AI** | June 2027 Co-Op Software Engineer - Hardware Test - 6381 | Seattle, WA, US | zapplyjobs | [apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) |
-| today | **Siemens** | Strategic Student Program: Graduate Research and Software Development Intern (OPS-SW, Summer 2027) | Livonia, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b215f14f16ddea9fb4bde95?utm_campaign=1079&utm_source=git) |
-| today | **Woven by Toyota** | Machine Learning Platform Engineer Intern | Palo Alto, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/21t) |
+| today | 🔥 **Microsoft** | Research Intern - AI GPU Optimization for Inference | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557138831) |
+| today | **Lockheed Martin** | Flight Test Engineering Intern | MD,US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477358272) |
+| today | **RAVE Aerospace** | Intern - Manufacturing Software Engineering | Brea, California | zapplyjobs | [apply](https://www.google.com/search?q=RAVE+Aerospace+Intern+-+Manufacturing+Software+Engineering+D583C1C288) |
+| today | **The Toro Company** | Test Engineering Intern - Ditch Witch | Perry, OK | zapplyjobs | [apply](https://ttc.wd1.myworkdayjobs.com/en-US/Toro_External_Careers?q=JR17320) |
 
 ## Watched company portals
 
