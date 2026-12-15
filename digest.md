@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 23:00 UTC · 2 new listings_
+_Updated 2026-12-15 23:30 UTC · 2 new listings_
 
 ## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **NVIDIA** | Developer Relations Intern, Physical AI - Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031603) |
-| today | **Nokia** | TRX Engineer Co-op | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) |
+| today | **Marmon Holdings** | Process Engineering Intern | Mt. Pleasant, TX | zapplyjobs | [apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Mt-Pleasant-TX/Process-Engineering-Intern_JR0000047380) |
+| today | **Powerus** | Software Engineering Intern | Rock Hill, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21af9e7f1a1669054d2474?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
