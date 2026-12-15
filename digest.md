@@ -1,15 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 21:00 UTC · 4 new listings_
+_Updated 2026-12-15 21:30 UTC · 1 new listing_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CACI International Inc** | Application Developer Intern - Summer 2027 | King George, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2193231622c669628fc23d?utm_campaign=1079&utm_source=git) |
-| today | **Ralliant** | AI Product Quality & Innovation Intern (Summer 2027) | Beaverton, OR, United States | zapplyjobs | [apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) |
-| today | **The Aerospace Corporation** | Sensor Modeling and Simulation Engineer Intern<br>Master's/PhD | Chantilly, VA | SimplifyJobs | [apply](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482) |
-| 1d ago | **Moody's Corporation** | Software Engineering Summer Intern | Newark, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21854b3313803f2057e158?utm_campaign=1079&utm_source=git) |
+| today | **onsemi** | Summer 2027 - Device and Layout Engineering Intern | Scottsdale, AZ, United States | zapplyjobs | [apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
 
 ## Watched company portals
 
