@@ -3984,6 +3984,7 @@
 "generaldynamicsmission|developer network": 20802,
 "generaldynamicsmission|development software systems": 20802,
 "generaldynamicsmission|devops engineer": 20768,
+"generaldynamicsmission|digital engineering": 20802,
 "generaldynamicsmission|electrical engineer manufacturing mechanical other software systems": 20768,
 "generaldynamicsmission|engineer": 20802,
 "generaldynamicsmission|engineer fpga": 20790,
@@ -17134,7 +17135,9 @@
 "jobright:6b206a15cc9b43b09beb56e1": 20802,
 "jobright:6b206b82b60c288f0739ce96": 20802,
 "jobright:6b207020999440b862fdc6c3": 20802,
-"jobright:6b207415a3e8a71b2c7e08ba": 20802
+"jobright:6b207415a3e8a71b2c7e08ba": 20802,
+"jobright:6b207a038c0267a494464976": 20802,
+"jobright:6b207d8d4ae9a950287bdaba": 20802
 },
 "nointernship": {
 "nointernship:50673": 20760,

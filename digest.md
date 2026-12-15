@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 01:30 UTC · 1 new listing_
+_Updated 2026-12-15 02:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 29d ago | **OneDigital** | Retirement Operations Intern | Orlando, FL | SimplifyJobs | [apply](https://onedigital.wd504.myworkdayjobs.com/OneDigital/job/Orlando-FL/Retirement-Intern---Hybrid--Orlando--FL-_R9686) |
+Nothing new this run.
 
 ## Watched company portals
 
