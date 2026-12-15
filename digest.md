@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 05:30 UTC · 1 new listing_
+_Updated 2026-12-15 06:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Infleqtion** | Embedded Systems Intern, Time-Sensitive Networks | Madison, WI / Chicago, IL / Louisville, CO | vanshb03 | [apply](https://go.vansh.nyc/214) |
+Nothing new this run.
 
 ## Watched company portals
 
