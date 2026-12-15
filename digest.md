@@ -1,12 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 21:30 UTC · 1 new listing_
+_Updated 2026-12-15 22:00 UTC · 7 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **onsemi** | Summer 2027 - Device and Layout Engineering Intern | Scottsdale, AZ, United States | zapplyjobs | [apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
+| today | 🔥 **NVIDIA** | Applied Physics ML Research Intern - Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031239) |
+| today | ⭐ **Adobe** | 2027 Intern - Research Scientist/Engineer | Seattle | zapplyjobs | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced?q=R173210) |
+| today | ⭐ **Intel** | Agentic AI - Data Science & Analytics (Graduate Intern) | US, Oregon, Hillsboro | zapplyjobs | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external?q=JR0290044) |
+| today | **CoBot** | SWE Intern, Platform | Santa Clara | zapplyjobs | [apply](https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a) |
+| today | **Keysight Technologies** | Software Verification Engineering Intern | Santa Rosa, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/21G) |
+| today | **Meridian** | Software Engineer Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b219b5af16ddea9fb4c0cae?utm_campaign=1079&utm_source=git) |
+| today | **NREL** | Graduate Year Round Intern : Bulk Grid Monitoring and Dynamic Security Assessment | Golden, CO | zapplyjobs | [apply](https://nrel.wd5.myworkdayjobs.com/en-US/NLR?q=R14673) |
 
 ## Watched company portals
 

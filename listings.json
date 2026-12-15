@@ -358,6 +358,16 @@
 "src": "ats",
 "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519"
 },
+"adobe|engineer research scientist": {
+"company": "Adobe",
+"degrees": [],
+"found": 20802,
+"loc": "Seattle",
+"posted": 20802,
+"role": "2027 Intern - Research Scientist/Engineer",
+"src": "zapply",
+"url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced?q=R173210"
+},
 "adobe|engineer security": {
 "company": "Adobe",
 "degrees": [],
@@ -6556,6 +6566,16 @@
 "role": "AI Intern",
 "src": "simplify",
 "url": "https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630"
+},
+"cobot|platform swe": {
+"company": "CoBot",
+"degrees": [],
+"found": 20802,
+"loc": "Santa Clara",
+"posted": 20802,
+"role": "SWE Intern, Platform",
+"src": "zapply",
+"url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a"
 },
 "cocorobotics|engineer ml": {
 "company": "Coco Robotics",
@@ -13089,6 +13109,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1AB"
 },
+"intel|agentic ai analytics data science": {
+"company": "Intel",
+"degrees": [],
+"found": 20802,
+"loc": "US, Oregon, Hillsboro",
+"posted": 20802,
+"role": "Agentic AI - Data Science & Analytics (Graduate Intern)",
+"src": "zapply",
+"url": "https://intel.wd1.myworkdayjobs.com/en-US/external?q=JR0290044"
+},
 "intel|design engineer rtl": {
 "company": "Intel",
 "degrees": [],
@@ -14312,6 +14342,16 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.keysight.com/jobs/55115?icims=1"
+},
+"keysight|engineering software verification": {
+"company": "Keysight Technologies",
+"degrees": [],
+"found": 20802,
+"loc": "Santa Rosa, CA",
+"posted": 20802,
+"role": "Software Verification Engineering Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/21G"
 },
 "keysight|intelligence monitoring signal": {
 "company": "Keysight Technologies",
@@ -16951,6 +16991,16 @@
 "role": "Software Engineering Intern - Summer 2027",
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004"
+},
+"meridian|engineer software": {
+"company": "Meridian",
+"degrees": [],
+"found": 20802,
+"loc": "New York, NY, United States",
+"posted": 20802,
+"role": "Software Engineer Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b219b5af16ddea9fb4c0cae?utm_campaign=1079&utm_source=git"
 },
 "merqube|engineering financial": {
 "company": "MerQube",
@@ -19859,6 +19909,16 @@
 "src": "simplify",
 "url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917"
 },
+"nrel|assessment bulk dynamic grid monitoring round security year": {
+"company": "NREL",
+"degrees": [],
+"found": 20802,
+"loc": "Golden, CO",
+"posted": 20802,
+"role": "Graduate Year Round Intern : Bulk Grid Monitoring and Dynamic Security Assessment",
+"src": "zapply",
+"url": "https://nrel.wd5.myworkdayjobs.com/en-US/NLR?q=R14673"
+},
 "nvidia|accounting ai engineer solution": {
 "company": "NVIDIA",
 "degrees": [],
@@ -20004,6 +20064,16 @@
 "role": "Sparse Linear Algebra Libraries Intern",
 "src": "simplify",
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429"
+},
+"nvidia|applied ml physics research": {
+"company": "NVIDIA",
+"degrees": [],
+"found": 20802,
+"loc": "US, CA, Santa Clara",
+"posted": 20802,
+"role": "Applied Physics ML Research Intern - Summer 2027",
+"src": "zapply",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031239"
 },
 "nvidia|architecture computer deep learning": {
 "company": "NVIDIA",
