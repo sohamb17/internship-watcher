@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 15:30 UTC · 1 new listing_
+_Updated 2026-12-15 16:00 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Texas Instruments** | Applications Engineering Intern | Dallas, TX, United States | zapplyjobs | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017537) |
+| today | **Genentech** | 2027 Summer Intern - AI Biology & Translation, Data Science & Statistics | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+AI+Biology+%26+Translation%2C+Data+Science+%26+Statistics+131986) |
+| today | **Siemens** | Graduate Research and Software Development Intern - Ops-Sw<br>Master's/PhD | Livonia, MI | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027) |
+| today | **Whisker** | Machine Learning Engineer Intern | Auburn Hills, MI (+1 more) | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) |
 
 ## Watched company portals
 

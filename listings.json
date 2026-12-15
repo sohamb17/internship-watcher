@@ -9819,6 +9819,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+Multimodal+AI+-+Lab+Automation%22+130830"
 },
+"genentech|ai biology data science statistics translation": {
+"company": "Genentech",
+"degrees": [],
+"found": 20802,
+"loc": "South San Francisco",
+"posted": 20802,
+"role": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+AI+Biology+%26+Translation%2C+Data+Science+%26+Statistics+131986"
+},
 "genentech|ai discovery drug": {
 "company": "Genentech",
 "degrees": [],
@@ -24239,6 +24249,19 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b1b976de958dcd03488a94b?utm_campaign=1079&utm_source=git"
 },
+"siemens|development ops research software sw": {
+"company": "Siemens",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20802,
+"loc": "Livonia, MI",
+"posted": 20802,
+"role": "Graduate Research and Software Development Intern - Ops-Sw",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027"
+},
 "sierranevada|aerodynamics engineer": {
 "company": "Sierra Nevada Corporation",
 "degrees": [],
@@ -29936,6 +29959,19 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd/application?embed=true"
+},
+"whisker|engineer learning machine": {
+"company": "Whisker",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20802,
+"loc": "Auburn Hills, MI",
+"posted": 20802,
+"role": "Machine Learning Engineer Intern",
+"src": "simplify",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206"
 },
 "whitecapsupply|corporate information security": {
 "company": "White Cap Supply Holdings",
