@@ -1,24 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 00:30 UTC · 13 new listings_
+_Updated 2026-12-15 01:00 UTC · 5 new listings_
 
-## New listings (13) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Atlas Copco Group** | Data Analytics Intern | Rock Hill, SC (+1 more) | SimplifyJobs | [apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Data-Analytics-Intern-Rock-Hill,-SC-Sout/1466037633/?ats=successfactors) |
-| today | **Bombardier** | Strategy & Data Analyst Intern | Wichita, KS | SimplifyJobs | [apply](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) |
-| today | **Crocs** | Applied AI Intern | Broomfield, CO (+1 more) | SimplifyJobs | [apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors) |
-| today | **Crocs** | Business Intelligence Intern | Broomfield, CO | SimplifyJobs | [apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors) |
-| today | **Farm Credit Bank of Texas** | Data Engineer Intern - Cloud Data Platform - ML & AI<br>Master's | Austin, TX | SimplifyJobs | [apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) |
-| today | **Staples** | Marketing Technology Software Engineer Intern | Framingham, MA | SimplifyJobs | [apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) |
-| today | **Synopsys** | AI Engineer Intern | Sunnyvale, CA (+1 more) | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20050) |
-| 1d ago | **Analog Devices** | AI/ML Research Intern<br>Master's/PhD | Boston, MA / San Jose, CA | SimplifyJobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-ML-Research-Intern--Physical-Intelligence--PhD-_R269545) |
-| 1d ago | **Bloom Energy** | Procurement Data Analyst Intern | San Jose, CA | SimplifyJobs | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
-| 1d ago | **Global Partners** | IT Retail Level 2 Support Intern | Newton, MA | SimplifyJobs | [apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
-| 1d ago | **Warp Sciences** | Post-Training Intern | South SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/warp-sciences/a84447d0-7c08-4000-a019-d6703ffbb2e9/application?embed=true) |
-| 7d ago | **CNX Resources** | AI Intern | Canonsburg, PA | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630) |
-| 15d ago | **Rambus** | System Validation Engineering Intern | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/20z) |
+| today | **Commonwealth of Massachusetts** | AI Engineering Co-op Intern | Boston, MA | SimplifyJobs | [apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) |
+| today | **Panasonic Holdings** | Data Analytics Intern | Newark, NJ | SimplifyJobs | [apply](https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us) |
+| today | **Skydio** | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United States (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52) |
+| 1d ago | **Workday** | Data Scientist Intern | Pleasanton, CA | SimplifyJobs | [apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541) |
+| 2d ago | **Tektronix** | Firmware Engineering Co-Op (Fall 2027) | Solon, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b207020999440b862fdc6c3?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

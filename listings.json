@@ -6479,6 +6479,18 @@
 "src": "simplify",
 "url": "https://jobs.lever.co/cfsenergy/32987ab7-59ed-4364-a012-91cbece8877a/apply"
 },
+"commonwealthofmassachusetts|ai engineering": {
+"company": "Commonwealth of Massachusetts",
+"degrees": [
+"Bachelor's"
+],
+"found": 20802,
+"loc": "Boston, MA",
+"posted": 20802,
+"role": "AI Engineering Co-op Intern",
+"src": "simplify",
+"url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1"
+},
 "compassioninternational|data engineering software": {
 "company": "Compassion International",
 "degrees": [],
@@ -20234,6 +20246,18 @@
 "src": "simplify",
 "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3/apply"
 },
+"panasonic|analytics data": {
+"company": "Panasonic Holdings",
+"degrees": [
+"Bachelor's"
+],
+"found": 20802,
+"loc": "Newark, NJ",
+"posted": 20802,
+"role": "Data Analytics Intern",
+"src": "simplify",
+"url": "https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us"
+},
 "panasonic|group panasonic transformation": {
 "company": "Panasonic Holdings",
 "degrees": [],
@@ -24157,6 +24181,16 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b/application?embed=true"
 },
+"skydio|camera engineering systems": {
+"company": "Skydio",
+"degrees": [],
+"found": 20802,
+"loc": "San Mateo, California, United States",
+"posted": 20802,
+"role": "Camera Systems Engineering Intern - Summer 2027",
+"src": "ats",
+"url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52"
+},
 "skydio|engineer frontend software": {
 "company": "Skydio",
 "degrees": [],
@@ -25694,6 +25728,16 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://tdwilliamson.wd1.myworkdayjobs.com/en-US/TDWCareers/job/USA-OK-Tulsa/Engineering-Intern---Summer-2027_REQ-04014"
+},
+"tektronix|engineering firmware": {
+"company": "Tektronix",
+"degrees": [],
+"found": 20802,
+"loc": "Solon, OH, United States",
+"posted": 20800,
+"role": "Firmware Engineering Co-Op (Fall 2027)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b207020999440b862fdc6c3?utm_campaign=1079&utm_source=git"
 },
 "teledyne|engineer software": {
 "company": "Teledyne",
@@ -29687,6 +29731,18 @@
 "role": "Aviation Modeling & Simulation Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/woolpert/jobs/4430700009"
+},
+"workday|data scientist": {
+"company": "Workday",
+"degrees": [
+"Bachelor's"
+],
+"found": 20802,
+"loc": "Pleasanton, CA",
+"posted": 20801,
+"role": "Data Scientist Intern",
+"src": "simplify",
+"url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541"
 },
 "workshop|engineer software": {
 "company": "Workshop",
