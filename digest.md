@@ -1,13 +1,27 @@
 # Internship watcher — latest
 
-_Updated 2026-12-14 23:30 UTC · 2 new listings_
+_Updated 2026-12-15 00:00 UTC · 16 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (16) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development... | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Translational+Pharmacokinetics+%26+Pharmacodynamics+%28tPKPD%29+-+Development...+131359) |
-| today | **Johnson Controls** | Compressor Design Engineer Intern | New Freedom-Pennsylvania-United... | zapplyjobs | [apply](https://jci.wd5.myworkdayjobs.com/en-US/jci?q=WD30287752) |
+| today | **7-Eleven** | Robotics Engineer Intern | Irving, TX | SimplifyJobs | [apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) |
+| today | **CoServ** | Software Engineer Intern | Corinth, TX (+1 more) | SimplifyJobs | [apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
+| today | **CVS Health** | Data Engineer Intern | Hartford, CT / NYC / Woonsocket, RI / Wellesley, MA | SimplifyJobs | [apply](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224) |
+| today | **Foot Locker** | GenAI & Automation Intern | NYC | SimplifyJobs | [apply](https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us) |
+| today | **Foot Locker** | Technology Intern - iOS Mobile Engineering | NYC (+2 more) | SimplifyJobs | [apply](https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us) |
+| today | **Foot Locker** | Technology Intern - Merchandising | NYC (+1 more) | SimplifyJobs | [apply](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) |
+| today | **The State Bar of California** | Office of Research & Statistics Intern | SF (+1 more) | SimplifyJobs | [apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159) |
+| 1d ago | **7-Eleven** | Software Engineer Intern<br>Master's | Irving, TX | SimplifyJobs | [apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510) |
+| 1d ago | **Costco** | Costco Digital Services Intern - Payment Services | Issaquah, WA | SimplifyJobs | [apply](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) |
+| 1d ago | **Ewing Marion Kauffman Foundation** | Data & AI Analyst Intern | Kansas City, MO | SimplifyJobs | [apply](https://kauffman.wd1.myworkdayjobs.com/External/job/Headquarters/Data---AI-Analyst-Intern_R215) |
+| 1d ago | **First Horizon Bank** | Information Technology Intern | Memphis, TN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b205385cc9b43b09beb4ec0?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Genentech** | Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences | South SF | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359) |
+| 1d ago | **General Dynamics** | Digital Engineering Intern | Canonsburg, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b205b678c0267a49446403e?utm_campaign=1079&utm_source=git) |
+| 1d ago | **HERE Technologies** | Physical-AI Research Intern<br>Master's/PhD | Chicago, IL | SimplifyJobs | [apply](https://careers-here.icims.com/jobs/85991/job?mobile=true&needsRedirect=false) |
+| 1d ago | **KION Group** | Quality Intern | Grand Rapids, MI (+1 more) | SimplifyJobs | [apply](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334) |
+| 1d ago | **Staples** | MarTech Software Engineer Intern | Framingham, MA (+2 more) | vanshb03 | [apply](https://go.vansh.nyc/20s) |
 
 ## Watched company portals
 
