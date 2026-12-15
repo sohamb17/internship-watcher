@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 17:00 UTC · 2 new listings_
+_Updated 2026-12-15 17:30 UTC · 4 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Aerospace Corporation** | 2027 Sensor Modeling and Simulation Engineer Grad Intern | Chantilly, VA | zapplyjobs | [apply](https://aero.wd5.myworkdayjobs.com/en-US/external?q=R017482) |
-| today | **Lands' End** | Master's Level Intern - Data Science & AI<br>Master's | Dodgeville, WI | SimplifyJobs | [apply](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e) |
+| today | **ATSG** | Enterprise Data Analytics Intern, ATG | Wilmington, OH | vanshb03 | [apply](https://go.vansh.nyc/21s) |
+| today | **Bristol Myers Squibb** | Reference Standard and Critical Reagents Scientist Co-Op | New Brunswick - NJ - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms?q=R1609598) |
+| today | **Nemours** | Information Security Intern | Jacksonville, FL | vanshb03 | [apply](https://go.vansh.nyc/21p) |
+| today | **Pilot Company** | Program Intern, Network Operations | Knoxville, TN, United States | Company portals | [apply](https://jobs.smartrecruiters.com/PilotCompany/744000167272299) |
 
 ## Watched company portals
 
