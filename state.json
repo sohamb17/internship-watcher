@@ -501,7 +501,7 @@
 "workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": 20802,
 "workday:https://zendesk.wd1.myworkdayjobs.com/zendesk": 20797,
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
-"workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20801
+"workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20802
 },
 "held": [],
 "roles": {
@@ -2796,6 +2796,9 @@
 "coinbase|engineer security": 20802,
 "coinbase|engineer software": 20802,
 "coinbase|research user": 20762,
+"coldquanta|acceleration embedded hardware qec systems": 20802,
+"coldquanta|decoders distributed embedded online systems": 20802,
+"coldquanta|embedded networks sensitive systems time": 20802,
 "colgatepalmolive|analyst center customer experience service": 20802,
 "colgatepalmolive|analyst cx measurement": 20802,
 "colgatepalmolive|development software": 20759,
@@ -28290,6 +28293,9 @@
 "https://zapply.jobs/l/d/successfactors-ametek-1457438700": 20798,
 "https://zapply.jobs/l/d/successfactors-ametek-1457438800": 20798,
 "https://zapply.jobs/l/d/workable-amax-1-19B39953E1": 20775,
+"https://zapply.jobs/l/d/workable-coldquanta-08C5925B21": 20802,
+"https://zapply.jobs/l/d/workable-coldquanta-27D1E1EC6A": 20802,
+"https://zapply.jobs/l/d/workable-coldquanta-588EF5FDD7": 20802,
 "https://zapply.jobs/l/d/workable-raveaerospace-0BCE5B00A6": 20801,
 "https://zapply.jobs/l/d/workable-raveaerospace-181611F66A": 20802,
 "https://zapply.jobs/l/d/workable-raveaerospace-CB75F1E391": 20801,

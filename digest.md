@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 04:00 UTC · 0 new listings_
+_Updated 2026-12-15 04:30 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=ColdQuanta+Summer+2027+Embedded+Systems+Intern+-+Distributed+Online+Decoders+27D1E1EC6A) |
+| today | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | Louisville, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=ColdQuanta+Summer+2027+Embedded+Systems+Intern+-+Hardware+Acceleration+for+QEC+588EF5FDD7) |
+| today | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | Louisville, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=ColdQuanta+Summer+2027+Embedded+Systems+Intern+-+Time-Sensitive+Networks+08C5925B21) |
 
 ## Watched company portals
 
