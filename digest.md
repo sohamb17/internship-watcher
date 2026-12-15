@@ -1,14 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 16:00 UTC · 3 new listings_
+_Updated 2026-12-15 16:30 UTC · 8 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern - AI Biology & Translation, Data Science & Statistics | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+AI+Biology+%26+Translation%2C+Data+Science+%26+Statistics+131986) |
-| today | **Siemens** | Graduate Research and Software Development Intern - Ops-Sw<br>Master's/PhD | Livonia, MI | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027) |
-| today | **Whisker** | Machine Learning Engineer Intern | Auburn Hills, MI (+1 more) | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) |
+| today | **Avis Budget Group** | Ecommerce Intern | Parsippany-Troy Hills, NJ | SimplifyJobs | [apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
+| today | **Boston Scientific** | Data Science Engineering Intern | Arden Hills, MN, US | Company portals | [apply](https://bostonscientific.eightfold.ai/careers/job/563602813638090) |
+| today | **Cleveland Metroparks** | Information Technology Rotational Intern (On-Site) | Cleveland, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b215479232bf49fe2e70817?utm_campaign=1079&utm_source=git) |
+| today | **IoT Venture GmbH** | Initiativbewerbung (all genders) – Praktikum & Abschlussarbeit Backend Development | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b214bbe232bf49fe2e7031e?utm_campaign=1079&utm_source=git) |
+| today | **Motorola Solutions** | Software Developer Intern | Utah | SimplifyJobs | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) |
+| today | **Motorola Solutions** | Software Development Intern - Summer 2027 Internship | Utah Remote Work | zapplyjobs | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers?q=R70446) |
+| today | **Ribbon** | Software Engineering Co-op - Cloud SaaS Applications | Westford, MA | SimplifyJobs | [apply](https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090) |
+| today | **Trane Technologies** | Controls Engineer Co-op | Grand Rapids, Michigan | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+Controls+Engineer+Co-op+JR-21542) |
 
 ## Watched company portals
 

@@ -3238,6 +3238,16 @@
 "src": "simplify",
 "url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---Data-Analytics-Intern-Summer-2027_R0190389"
 },
+"avisbudget|ecommerce": {
+"company": "Avis Budget Group",
+"degrees": [],
+"found": 20802,
+"loc": "Parsippany-Troy Hills, NJ",
+"posted": 20802,
+"role": "Ecommerce Intern",
+"src": "simplify",
+"url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1"
+},
 "avista|data fleet multiple operations teams": {
 "company": "Avista",
 "degrees": [],
@@ -4717,6 +4727,16 @@
 "role": "Software Engineer Intern - R&D",
 "src": "simplify",
 "url": "https://bostonscientific.eightfold.ai/careers/job/563602813542900"
+},
+"bostonscientific|data engineering science": {
+"company": "Boston Scientific",
+"degrees": [],
+"found": 20802,
+"loc": "Arden Hills, MN, US",
+"posted": 20802,
+"role": "Data Science Engineering Intern",
+"src": "ats",
+"url": "https://bostonscientific.eightfold.ai/careers/job/563602813638090"
 },
 "bostonscientific|engineer software": {
 "company": "Boston Scientific",
@@ -6238,6 +6258,16 @@
 "role": "Software & Field Technology Intern IS",
 "src": "simplify",
 "url": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/167672"
+},
+"clevelandmetroparks|information on rotational site technology": {
+"company": "Cleveland Metroparks",
+"degrees": [],
+"found": 20802,
+"loc": "Cleveland, OH, United States",
+"posted": 20802,
+"role": "Information Technology Rotational Intern (On-Site)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b215479232bf49fe2e70817?utm_campaign=1079&utm_source=git"
 },
 "clickhouse|clickhouse labs research": {
 "company": "ClickHouse",
@@ -13198,6 +13228,16 @@
 "src": "speedy",
 "url": "https://invitationhomes.wd503.myworkdayjobs.com/en-US/invh/job/Dallas-TX--HQ/Intern-Software-Engineering_R5984"
 },
+"iotventuregmbh|abschlussarbeit all backend development genders initiativbewerbung praktikum": {
+"company": "IoT Venture GmbH",
+"degrees": [],
+"found": 20802,
+"loc": "United States",
+"posted": 20802,
+"role": "Initiativbewerbung (all genders) – Praktikum & Abschlussarbeit Backend Development",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b214bbe232bf49fe2e7031e?utm_campaign=1079&utm_source=git"
+},
 "ipconfigure|development software surveillance video": {
 "company": "IPConfigure Inc.",
 "degrees": [],
@@ -18129,6 +18169,30 @@
 "src": "zapply",
 "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024"
 },
+"motorolasolutions|developer software": {
+"company": "Motorola Solutions",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20802,
+"loc": "Utah",
+"posted": 20802,
+"role": "Software Developer Intern",
+"src": "simplify",
+"url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446"
+},
+"motorolasolutions|development software": {
+"company": "Motorola Solutions",
+"degrees": [],
+"found": 20802,
+"loc": "Utah Remote Work",
+"posted": 20802,
+"role": "Software Development Intern - Summer 2027 Internship",
+"src": "zapply",
+"url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers?q=R70446"
+},
 "motorolasolutions|embedded software": {
 "company": "Motorola Solutions",
 "degrees": [],
@@ -22403,6 +22467,18 @@
 "role": "Research Intern",
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599"
+},
+"ribbon|applications cloud engineering saas software": {
+"company": "Ribbon",
+"degrees": [
+"Bachelor's"
+],
+"found": 20802,
+"loc": "Westford, MA",
+"posted": 20802,
+"role": "Software Engineering Co-op - Cloud SaaS Applications",
+"src": "simplify",
+"url": "https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090"
 },
 "richmondnational|cyber security": {
 "company": "Richmond National",
@@ -27909,6 +27985,16 @@
 "role": "Member of Technical Staff Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1jK"
+},
+"trane|controls engineer": {
+"company": "Trane Technologies",
+"degrees": [],
+"found": 20802,
+"loc": "Grand Rapids, Michigan",
+"posted": 20802,
+"role": "Controls Engineer Co-op",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Trane+Technologies+Controls+Engineer+Co-op+JR-21542"
 },
 "transcardpayments|artificial intelligence": {
 "company": "Transcard Payments",
