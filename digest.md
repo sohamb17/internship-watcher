@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 15:00 UTC · 2 new listings_
+_Updated 2026-12-15 15:30 UTC · 1 new listing_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Lockheed Martin** | Data Engineer- Intern | Colorado Springs, CO, US / virtual two, co | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) |
-| 1d ago | **Innovative Defense Technologies** | IT Security Engineer Intern | San Diego, CA | vanshb03 | [apply](https://go.vansh.nyc/21i) |
+| today | **Texas Instruments** | Applications Engineering Intern | Dallas, TX, United States | zapplyjobs | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017537) |
 
 ## Watched company portals
 
