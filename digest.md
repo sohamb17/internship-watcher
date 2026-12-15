@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 10:30 UTC · 8 new listings_
+_Updated 2026-12-15 11:00 UTC · 9 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@ _Updated 2026-12-15 10:30 UTC · 8 new listings_
 | 1d ago | ⭐ **Snap** | Software Engineer Intern - Summer 2027 | LA / NYC / Bellevue, WA / Sunnyvale, CA | SimplifyJobs | [apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
 | today | **Infleqtion** | Software Engineer Intern | Madison, WI (+3 more) | SimplifyJobs | [apply](https://apply.workable.com/coldquanta/j/762CA7A812/apply) |
 | today | **Red Bull** | 2027 Internship, Summer - Data Science | Morristown, NJ | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
+| today | **Seven Research** | Algorithmic Developer - Summer Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6a45726148d2f00f2a86d969?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Airbus** | Long-term Internship - Engineering Applications Developer | Wichita, KS | speedyapply | [apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) |
 | 1d ago | **Octaura** | Intern, Software Engineering | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6afacc8c08edce8b5f75ae51?utm_campaign=1079&utm_source=git) |
 | 1d ago | **SEPHORA** | Intern, eCommerce Engineering | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b203e2f22255db1d5b2a8be?utm_campaign=1079&utm_source=git) |

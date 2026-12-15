@@ -620,6 +620,20 @@
 "sk": "jobright:6afacc8c08edce8b5f75ae51",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6afacc8c08edce8b5f75ae51?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "Seven Research",
+"degrees": [],
+"dk": "sevenresearch|algorithmic developer",
+"found": 20802,
+"loc": "New York, NY, United States",
+"more": null,
+"night": true,
+"posted": 20802,
+"role": "Algorithmic Developer - Summer Intern",
+"sk": "jobright:6a45726148d2f00f2a86d969",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6a45726148d2f00f2a86d969?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -8714,6 +8728,7 @@
 "servicenow|product security": 20790,
 "servicenow|research scientist staff": 20775,
 "sesco|quantitative research trading": 20802,
+"sevenresearch|algorithmic developer": 20802,
 "sevenresearch|engineer learning machine": 20802,
 "sezzle|engineering i": 20787,
 "shamrockfoods|analytics business commercial sales": 20802,
@@ -14398,6 +14413,7 @@
 "jobright:6a42d0df6a9c2774b3fa7686": 20795,
 "jobright:6a432cbdb0f2553559ece38b": 20774,
 "jobright:6a4556f04f64ba41dcb4d0e2": 20761,
+"jobright:6a45726148d2f00f2a86d969": 20802,
 "jobright:6a4b615b6189f64e437eec95": 20795,
 "jobright:6a4fe2e1fc327f422fef6e39": 20795,
 "jobright:6a50aa075165966a1161a9b2": 20795,
@@ -14835,6 +14851,7 @@
 "jobright:6ab14d88d2a93d5a97eb9b0f": 20789,
 "jobright:6ab14d88f9692ca98b0489cf": 20789,
 "jobright:6ab161a3f9692ca98b0493dd": 20788,
+"jobright:6ab18f1c191d8c340dbdb658": 20802,
 "jobright:6ab197da23005eee3545b68a": 20787,
 "jobright:6ab197dfd2a93d5a97ebbb5f": 20784,
 "jobright:6ab1d19032552369083e45f3": 20783,
@@ -17299,7 +17316,8 @@
 "jobright:6b20c467b85f755e2216fd44": 20802,
 "jobright:6b20c470b60c288f0739e07f": 20802,
 "jobright:6b20c481b60c288f0739e083": 20802,
-"jobright:6b20d438999440b862fddc0c": 20802
+"jobright:6b20d438999440b862fddc0c": 20802,
+"jobright:6b20fc0e5db7d5b78193de28": 20802
 },
 "nointernship": {
 "nointernship:50673": 20760,
