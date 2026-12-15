@@ -644,6 +644,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6a908282d96ad228f1261a18?utm_campaign=1079&utm_source=git"
 },
+"airspaceintelligence|engineer software": {
+"company": "Air Space Intelligence",
+"degrees": [],
+"found": 20802,
+"loc": "Boston, MA",
+"posted": 20802,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true"
+},
 "alexander|associate commercial data scientist": {
 "company": "Alexander Group",
 "degrees": [
@@ -4991,6 +5001,16 @@
 "src": "simplify",
 "url": "https://www.burns-group.com/careers/current-openings/?gh_jid=4467848009"
 },
+"businessolver|engineer software": {
+"company": "Businessolver",
+"degrees": [],
+"found": 20802,
+"loc": "Remote in USA",
+"posted": 20802,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://www.businessolver.com/careers/openings/?gh_jid=8487756"
+},
 "businessolver|engineering from home java software work": {
 "company": "Businessolver",
 "degrees": [],
@@ -7103,6 +7123,19 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Ri"
 },
+"corcepttherapeutics|data engineering market operations planning science": {
+"company": "Corcept Therapeutics",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20802,
+"loc": "Redwood City, CA",
+"posted": 20802,
+"role": "Data Science & Engineering Intern - Market Planning & Operations",
+"src": "simplify",
+"url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004"
+},
 "corgan|development software": {
 "company": "Corgan",
 "degrees": [],
@@ -7321,6 +7354,18 @@
 "role": "Software Development Intern",
 "src": "speedy",
 "url": "https://crossagency.wd1.myworkdayjobs.com/en-US/crossfinancialcareers/job/MA---Boston---99-High-Street/Software-Development-Intern_JR1477"
+},
+"crowdstrike|launch ops rev": {
+"company": "CrowdStrike",
+"degrees": [
+"Bachelor's"
+],
+"found": 20802,
+"loc": "Sunnyvale, CA",
+"posted": 20802,
+"role": "Rev Ops Launch Intern - Summer 2027",
+"src": "simplify",
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625"
 },
 "crowe|ai engineering": {
 "company": "Crowe",
@@ -17547,6 +17592,18 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/method/jobs/8208724003"
 },
+"metropolitantransportationauthority|data engineer open": {
+"company": "Metropolitan Transportation Authority",
+"degrees": [
+"Bachelor's"
+],
+"found": 20802,
+"loc": "NYC",
+"posted": 20802,
+"role": "Open Data Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false"
+},
 "michaelsstores|digital engineer software": {
 "company": "Michaels Stores",
 "degrees": [],
@@ -18459,6 +18516,16 @@
 "role": "Software Engineer - Summer 2027 Internship",
 "src": "ats",
 "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Westminster-CO/Software-Engineer---Summer-2027-Internship_R68997"
+},
+"motorolasolutions|engineering operations upgrade": {
+"company": "Motorola Solutions",
+"degrees": [],
+"found": 20802,
+"loc": "Greater Chicago Area, More...",
+"posted": 20802,
+"role": "Upgrade Operations Engineering 2027 Intern",
+"src": "zapply",
+"url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Greater-Chicago-Area/Upgrade-Operations-Engineering-2027-Intern_R71544-1"
 },
 "motorolasolutions|engineering systems": {
 "company": "Motorola Solutions",
@@ -24479,6 +24546,19 @@
 "src": "zapply",
 "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"
 },
+"shieldai|engineer hardware software test": {
+"company": "Shield AI",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20802,
+"loc": "Seattle, WA",
+"posted": 20802,
+"role": "Software Engineer Co-op - Hardware Test",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true"
+},
 "shieldai|engineer june software": {
 "company": "Shield AI",
 "degrees": [],
@@ -28585,6 +28665,16 @@
 "role": "Research Intern",
 "src": "simplify",
 "url": "https://recruiting.ultipro.com/TRI1039TRES/JobBoard/551314d5-926b-4475-808f-39d0e0248aed/OpportunityDetail?opportunityId=d8a1f727-d49d-4e7c-b75b-cc27c1f105e8"
+},
+"trinzic|automation development planetary sampling": {
+"company": "Trinzic",
+"degrees": [],
+"found": 20802,
+"loc": "Moffett Field, California",
+"posted": 20802,
+"role": "Planetary Sampling Automation Development Internship",
+"src": "zapply",
+"url": "https://trinzic.wd115.myworkdayjobs.com/en-US/Trinzic_Careers?q=R3002285"
 },
 "trinzic|computer defense intel science": {
 "company": "Trinzic",
