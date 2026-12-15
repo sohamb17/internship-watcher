@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 22:30 UTC · 0 new listings_
+_Updated 2026-12-15 23:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | 🔥 **NVIDIA** | Developer Relations Intern, Physical AI - Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031603) |
+| today | **Nokia** | TRX Engineer Co-op | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) |
 
 ## Watched company portals
 

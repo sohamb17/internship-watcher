@@ -19692,6 +19692,16 @@
 "src": "simplify",
 "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41339"
 },
+"nokia|engineer trx": {
+"company": "Nokia",
+"degrees": [],
+"found": 20802,
+"loc": "United States",
+"posted": 20802,
+"role": "TRX Engineer Co-op",
+"src": "zapply",
+"url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616"
+},
 "nokia|information quantum research": {
 "company": "Nokia",
 "degrees": [
@@ -20011,6 +20021,16 @@
 "role": "Go-to-Market Strategy Intern, NPN AI Consulting - Summer 2027",
 "src": "ats",
 "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Go-to-Market-Strategy-Intern--NPN-AI-Consulting---Summer-2027_JR2028642"
+},
+"nvidia|ai developer physical relations": {
+"company": "NVIDIA",
+"degrees": [],
+"found": 20802,
+"loc": "US, CA, Santa Clara",
+"posted": 20802,
+"role": "Developer Relations Intern, Physical AI - Summer 2027",
+"src": "zapply",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031603"
 },
 "nvidia|ai developer technology": {
 "company": "NVIDIA",
