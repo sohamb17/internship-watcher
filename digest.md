@@ -1,20 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 14:00 UTC · 9 new listings_
+_Updated 2026-12-15 14:30 UTC · 2 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | ⭐ **Snap** | Machine Learning Engineer Intern | LA / Bellevue, WA / Sunnyvale, CA | SimplifyJobs | [apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) |
-| 1d ago | ⭐ **Snap** | Software Engineer Intern - Summer 2027 | LA / NYC / Bellevue, WA / Sunnyvale, CA | SimplifyJobs | [apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
-| today | **Infleqtion** | Software Engineer Intern | Madison, WI (+3 more) | SimplifyJobs | [apply](https://apply.workable.com/coldquanta/j/762CA7A812/apply) |
-| today | **Red Bull** | 2027 Internship, Summer - Data Science | Morristown, NJ | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
-| today | **Seven Research** | Algorithmic Developer - Summer Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6a45726148d2f00f2a86d969?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Airbus** | Long-term Internship - Engineering Applications Developer | Wichita, KS | speedyapply | [apply](https://ag.wd3.myworkdayjobs.com/en-US/airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) |
-| 1d ago | **Octaura** | Intern, Software Engineering | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6afacc8c08edce8b5f75ae51?utm_campaign=1079&utm_source=git) |
-| 1d ago | **SEPHORA** | Intern, eCommerce Engineering | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b203e2f22255db1d5b2a8be?utm_campaign=1079&utm_source=git) |
-| 28d ago | **TP-ICAP** | Business Management & Analytics Intern | NYC | SimplifyJobs | [apply](https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Business-Management---Analytics-Summer-Internship_R6050) |
+| today | **ASML** | Internship - Sequence Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00360399) |
+| today | **M&T Bank** | 2027 Corporate Summer Internship Program- Mortgage Servicing Analytics | Amherst, NY | zapplyjobs | [apply](https://mtb.wd5.myworkdayjobs.com/en-US/Campus?q=R92326) |
 
 ## Watched company portals
 
