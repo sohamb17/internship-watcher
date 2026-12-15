@@ -1,19 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 19:00 UTC · 8 new listings_
+_Updated 2026-12-15 19:30 UTC · 1 new listing_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Antunes** | Firmware Engineering Intern | Carol Stream, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b216f58232bf49fe2e71967?utm_campaign=1079&utm_source=git) |
-| today | **BorgWarner** | Engineering Intern - Powdered Metal Manfacturing | Livonia - Michigan - USA | zapplyjobs | [apply](https://borgwarner.wd5.myworkdayjobs.com/en-US/BorgWarner_Careers?q=R2026-4874) |
-| today | **Businessolver** | Software Engineering Internship - Java (Work-from-Home) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b216d66f16ddea9fb4be795?utm_campaign=1079&utm_source=git) |
-| today | **Clarity Innovations** | VR/RE Engineer Intern | Herndon, VA | zapplyjobs | [apply](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007) |
-| today | **Genentech** | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+CSCoE+-+AI+for+Drug+Discovery+-+Machine+Learning+Infrastructure+130847) |
-| today | **Savannah River National Laboratory** | ASPIRE Software Developer Undergraduate Intern | Aiken, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2169d23e9ec7da83109ce3?utm_campaign=1079&utm_source=git) |
-| today | **The Travelers Companies** | Claim Professional Development Program Internship (CPDP Intern) | NV - Las Vegas (+1 more) | zapplyjobs | [apply](https://travelers.wd5.myworkdayjobs.com/en-US/External?q=R-52831) |
-| 1d ago | **CACI International Inc** | Software Development/Engineer Intern - Summer 2027 | Northern Virginia, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b216ee21622c669628fa48d?utm_campaign=1079&utm_source=git) |
+| today | **AbbVie** | 2027 Combination Product Development Lab and Verification Intern | North Chicago, IL, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017461776) |
 
 ## Watched company portals
 
