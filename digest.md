@@ -1,16 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 01:00 UTC · 5 new listings_
+_Updated 2026-12-15 01:30 UTC · 1 new listing_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Commonwealth of Massachusetts** | AI Engineering Co-op Intern | Boston, MA | SimplifyJobs | [apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) |
-| today | **Panasonic Holdings** | Data Analytics Intern | Newark, NJ | SimplifyJobs | [apply](https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us) |
-| today | **Skydio** | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United States (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52) |
-| 1d ago | **Workday** | Data Scientist Intern | Pleasanton, CA | SimplifyJobs | [apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541) |
-| 2d ago | **Tektronix** | Firmware Engineering Co-Op (Fall 2027) | Solon, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b207020999440b862fdc6c3?utm_campaign=1079&utm_source=git) |
+| 29d ago | **OneDigital** | Retirement Operations Intern | Orlando, FL | SimplifyJobs | [apply](https://onedigital.wd504.myworkdayjobs.com/OneDigital/job/Orlando-FL/Retirement-Intern---Hybrid--Orlando--FL-_R9686) |
 
 ## Watched company portals
 
