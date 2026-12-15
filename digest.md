@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 04:30 UTC · 3 new listings_
+_Updated 2026-12-15 05:00 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=ColdQuanta+Summer+2027+Embedded+Systems+Intern+-+Distributed+Online+Decoders+27D1E1EC6A) |
-| today | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | Louisville, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=ColdQuanta+Summer+2027+Embedded+Systems+Intern+-+Hardware+Acceleration+for+QEC+588EF5FDD7) |
-| today | **ColdQuanta** | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | Louisville, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=ColdQuanta+Summer+2027+Embedded+Systems+Intern+-+Time-Sensitive+Networks+08C5925B21) |
+| today | **ColdQuanta** | Summer 2027 Software Engineering Intern | Boulder, Colorado (+1 more) | zapplyjobs | [apply](https://www.google.com/search?q=ColdQuanta+Summer+2027+Software+Engineering+Intern+C9C9A6A200) |
+| today | **ColdQuanta** | Summer 2027 Test Automation Engineering Intern | Louisville, Colorado | zapplyjobs | [apply](https://www.google.com/search?q=ColdQuanta+Summer+2027+Test+Automation+Engineering+Intern+22DA2E4F8D) |
 
 ## Watched company portals
 
