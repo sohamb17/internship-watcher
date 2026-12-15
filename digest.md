@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 06:00 UTC · 0 new listings_
+_Updated 2026-12-15 06:30 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | ⭐ **Snap** | Machine Learning Engineer Intern | LA / Bellevue, WA / Sunnyvale, CA | SimplifyJobs | [apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) |
+| 1d ago | ⭐ **Snap** | Software Engineer Intern - Summer 2027 | LA / NYC / Bellevue, WA / Sunnyvale, CA | SimplifyJobs | [apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) |
+| today | **Infleqtion** | Software Engineer Intern | Madison, WI (+3 more) | SimplifyJobs | [apply](https://apply.workable.com/coldquanta/j/762CA7A812/apply) |
+| today | **Red Bull** | 2027 Internship, Summer - Data Science | Morristown, NJ | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) |
+| 28d ago | **TP-ICAP** | Business Management & Analytics Intern | NYC | SimplifyJobs | [apply](https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Business-Management---Analytics-Summer-Internship_R6050) |
 
 ## Watched company portals
 

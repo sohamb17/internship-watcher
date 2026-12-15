@@ -12674,6 +12674,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/214"
 },
+"infleqtion|engineer software": {
+"company": "Infleqtion",
+"degrees": [],
+"found": 20802,
+"loc": "Madison, WI",
+"posted": 20802,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply"
+},
 "ingersollrand|ai engineer": {
 "company": "Ingersoll Rand",
 "degrees": [],
@@ -22011,6 +22021,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Wh"
 },
+"redbull|data science": {
+"company": "Red Bull",
+"degrees": [],
+"found": 20802,
+"loc": "Morristown, NJ",
+"posted": 20802,
+"role": "2027 Internship, Summer - Data Science",
+"src": "zapply",
+"url": "https://jobs.smartrecruiters.com/RedBull/744000167090889"
+},
 "redwoodmaterials|power systems": {
 "company": "Redwood Materials",
 "degrees": [],
@@ -24595,6 +24615,29 @@
 "role": "Research Engineer Intern",
 "src": "simplify",
 "url": "https://smule.bamboohr.com/careers/30/"
+},
+"snap|engineer learning machine": {
+"company": "Snap",
+"degrees": [],
+"found": 20802,
+"loc": "LA / Bellevue, WA / Sunnyvale, CA",
+"posted": 20801,
+"role": "Machine Learning Engineer Intern",
+"src": "simplify",
+"url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI"
+},
+"snap|engineer software": {
+"company": "Snap",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20802,
+"loc": "LA / NYC / Bellevue, WA / Sunnyvale, CA",
+"posted": 20801,
+"role": "Software Engineer Intern - Summer 2027",
+"src": "simplify",
+"url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI"
 },
 "snap|generative media research": {
 "company": "Snap",
@@ -27658,6 +27701,18 @@
 "role": "Robotics Intern, Tactile Sensing",
 "src": "ats",
 "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149"
+},
+"tpicap|analytics business management": {
+"company": "TP-ICAP",
+"degrees": [
+"Bachelor's"
+],
+"found": 20802,
+"loc": "NYC",
+"posted": 20774,
+"role": "Business Management & Analytics Intern",
+"src": "simplify",
+"url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Business-Management---Analytics-Summer-Internship_R6050"
 },
 "trace3|engineer software": {
 "company": "Trace3",
