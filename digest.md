@@ -1,27 +1,24 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 00:00 UTC · 16 new listings_
+_Updated 2026-12-15 00:30 UTC · 13 new listings_
 
-## New listings (16) — FAANG+ first, then newest
+## New listings (13) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **7-Eleven** | Robotics Engineer Intern | Irving, TX | SimplifyJobs | [apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) |
-| today | **CoServ** | Software Engineer Intern | Corinth, TX (+1 more) | SimplifyJobs | [apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) |
-| today | **CVS Health** | Data Engineer Intern | Hartford, CT / NYC / Woonsocket, RI / Wellesley, MA | SimplifyJobs | [apply](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224) |
-| today | **Foot Locker** | GenAI & Automation Intern | NYC | SimplifyJobs | [apply](https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us) |
-| today | **Foot Locker** | Technology Intern - iOS Mobile Engineering | NYC (+2 more) | SimplifyJobs | [apply](https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us) |
-| today | **Foot Locker** | Technology Intern - Merchandising | NYC (+1 more) | SimplifyJobs | [apply](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) |
-| today | **The State Bar of California** | Office of Research & Statistics Intern | SF (+1 more) | SimplifyJobs | [apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159) |
-| 1d ago | **7-Eleven** | Software Engineer Intern<br>Master's | Irving, TX | SimplifyJobs | [apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510) |
-| 1d ago | **Costco** | Costco Digital Services Intern - Payment Services | Issaquah, WA | SimplifyJobs | [apply](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) |
-| 1d ago | **Ewing Marion Kauffman Foundation** | Data & AI Analyst Intern | Kansas City, MO | SimplifyJobs | [apply](https://kauffman.wd1.myworkdayjobs.com/External/job/Headquarters/Data---AI-Analyst-Intern_R215) |
-| 1d ago | **First Horizon Bank** | Information Technology Intern | Memphis, TN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b205385cc9b43b09beb4ec0?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Genentech** | Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences | South SF | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359) |
-| 1d ago | **General Dynamics** | Digital Engineering Intern | Canonsburg, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b205b678c0267a49446403e?utm_campaign=1079&utm_source=git) |
-| 1d ago | **HERE Technologies** | Physical-AI Research Intern<br>Master's/PhD | Chicago, IL | SimplifyJobs | [apply](https://careers-here.icims.com/jobs/85991/job?mobile=true&needsRedirect=false) |
-| 1d ago | **KION Group** | Quality Intern | Grand Rapids, MI (+1 more) | SimplifyJobs | [apply](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334) |
-| 1d ago | **Staples** | MarTech Software Engineer Intern | Framingham, MA (+2 more) | vanshb03 | [apply](https://go.vansh.nyc/20s) |
+| today | **Atlas Copco Group** | Data Analytics Intern | Rock Hill, SC (+1 more) | SimplifyJobs | [apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Data-Analytics-Intern-Rock-Hill,-SC-Sout/1466037633/?ats=successfactors) |
+| today | **Bombardier** | Strategy & Data Analyst Intern | Wichita, KS | SimplifyJobs | [apply](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) |
+| today | **Crocs** | Applied AI Intern | Broomfield, CO (+1 more) | SimplifyJobs | [apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors) |
+| today | **Crocs** | Business Intelligence Intern | Broomfield, CO | SimplifyJobs | [apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors) |
+| today | **Farm Credit Bank of Texas** | Data Engineer Intern - Cloud Data Platform - ML & AI<br>Master's | Austin, TX | SimplifyJobs | [apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) |
+| today | **Staples** | Marketing Technology Software Engineer Intern | Framingham, MA | SimplifyJobs | [apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) |
+| today | **Synopsys** | AI Engineer Intern | Sunnyvale, CA (+1 more) | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20050) |
+| 1d ago | **Analog Devices** | AI/ML Research Intern<br>Master's/PhD | Boston, MA / San Jose, CA | SimplifyJobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-ML-Research-Intern--Physical-Intelligence--PhD-_R269545) |
+| 1d ago | **Bloom Energy** | Procurement Data Analyst Intern | San Jose, CA | SimplifyJobs | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
+| 1d ago | **Global Partners** | IT Retail Level 2 Support Intern | Newton, MA | SimplifyJobs | [apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) |
+| 1d ago | **Warp Sciences** | Post-Training Intern | South SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/warp-sciences/a84447d0-7c08-4000-a019-d6703ffbb2e9/application?embed=true) |
+| 7d ago | **CNX Resources** | AI Intern | Canonsburg, PA | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630) |
+| 15d ago | **Rambus** | System Validation Engineering Intern | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/20z) |
 
 ## Watched company portals
 
