@@ -1291,6 +1291,51 @@
 "src": "speedy",
 "url": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666"
 },
+"ametek|ai analytics": {
+"company": "AMETEK",
+"degrees": [
+"Master's"
+],
+"found": 20802,
+"loc": "Houston, TX",
+"posted": 20802,
+"role": "AI & Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.ametek.com/job/Houston-AI-&-Analytics-Intern-TX-77064/1454377600/?ats=successfactors"
+},
+"ametek|ai automation": {
+"company": "AMETEK",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20802,
+"loc": "Orange, CA / Irvine, CA",
+"posted": 20802,
+"role": "AI Automation Intern",
+"src": "simplify",
+"url": "https://jobs.ametek.com/job/Orange-AI-Automation-Intern-CA-92865/1420689600/?ats=successfactors"
+},
+"ametek|ai automation engineering": {
+"company": "AMETEK",
+"degrees": [],
+"found": 20802,
+"loc": "San Diego, CA",
+"posted": 20802,
+"role": "Engineering Automation and AI Intern",
+"src": "simplify",
+"url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors"
+},
+"ametek|engineer fpga": {
+"company": "AMETEK",
+"degrees": [],
+"found": 20802,
+"loc": "San Diego, CA",
+"posted": 20802,
+"role": "FPGA Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/20W"
+},
 "amgen|": {
 "company": "Amgen",
 "degrees": [],
@@ -25589,6 +25634,20 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"
 },
+"tahoetherapeutics|learning machine research": {
+"company": "Tahoe Therapeutics",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20802,
+"loc": "South SF",
+"posted": 20802,
+"role": "Machine Learning Research Intern",
+"src": "simplify",
+"url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply"
+},
 "tairc|devops engineer infrastructure": {
 "company": "TAIRC",
 "degrees": [],
@@ -29867,6 +29926,35 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1k4"
 },
+"wsp|advanced energy": {
+"company": "WSP",
+"degrees": [
+"Bachelor's",
+"Master's",
+"Associate's"
+],
+"found": 20802,
+"loc": "Clifton Park, NY",
+"posted": 20802,
+"role": "Advanced Energy Intern",
+"src": "simplify",
+"url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952"
+},
+"wsp|data science": {
+"company": "WSP",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD",
+"Associate's"
+],
+"found": 20802,
+"loc": "Exton, PA",
+"posted": 20802,
+"role": "Data Science Intern",
+"src": "simplify",
+"url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27074"
+},
 "wsp|geographic information science systems": {
 "company": "WSP",
 "degrees": [],
@@ -29876,6 +29964,22 @@
 "role": "Geographic Information Systems Science Intern",
 "src": "simplify",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99829"
+},
+"wsp|gis": {
+"company": "WSP",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD",
+"Associate's",
+"Certificate"
+],
+"found": 20802,
+"loc": "Lakewood, CO",
+"posted": 20802,
+"role": "GIS Intern",
+"src": "simplify",
+"url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961"
 },
 "wurl|data engineering remote": {
 "company": "Wurl",
