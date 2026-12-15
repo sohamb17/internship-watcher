@@ -1,19 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 16:30 UTC · 8 new listings_
+_Updated 2026-12-15 17:00 UTC · 2 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Avis Budget Group** | Ecommerce Intern | Parsippany-Troy Hills, NJ | SimplifyJobs | [apply](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) |
-| today | **Boston Scientific** | Data Science Engineering Intern | Arden Hills, MN, US | Company portals | [apply](https://bostonscientific.eightfold.ai/careers/job/563602813638090) |
-| today | **Cleveland Metroparks** | Information Technology Rotational Intern (On-Site) | Cleveland, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b215479232bf49fe2e70817?utm_campaign=1079&utm_source=git) |
-| today | **IoT Venture GmbH** | Initiativbewerbung (all genders) – Praktikum & Abschlussarbeit Backend Development | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b214bbe232bf49fe2e7031e?utm_campaign=1079&utm_source=git) |
-| today | **Motorola Solutions** | Software Developer Intern | Utah | SimplifyJobs | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) |
-| today | **Motorola Solutions** | Software Development Intern - Summer 2027 Internship | Utah Remote Work | zapplyjobs | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers?q=R70446) |
-| today | **Ribbon** | Software Engineering Co-op - Cloud SaaS Applications | Westford, MA | SimplifyJobs | [apply](https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090) |
-| today | **Trane Technologies** | Controls Engineer Co-op | Grand Rapids, Michigan | zapplyjobs | [apply](https://www.google.com/search?q=Trane+Technologies+Controls+Engineer+Co-op+JR-21542) |
+| today | **Aerospace Corporation** | 2027 Sensor Modeling and Simulation Engineer Grad Intern | Chantilly, VA | zapplyjobs | [apply](https://aero.wd5.myworkdayjobs.com/en-US/external?q=R017482) |
+| today | **Lands' End** | Master's Level Intern - Data Science & AI<br>Master's | Dodgeville, WI | SimplifyJobs | [apply](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e) |
 
 ## Watched company portals
 
