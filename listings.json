@@ -878,6 +878,16 @@
 "src": "ats",
 "url": "https://www.amazon.jobs/en/jobs/10591833/2027-applied-science-internship-robotics-united-states"
 },
+"amazon|arlington developer development engineer herndon jr software va": {
+"company": "Amazon",
+"degrees": [],
+"found": 20802,
+"loc": "Arlington, VA, United States",
+"posted": 20801,
+"role": "Jr. Software Development Engineer - Arlington/Herndon, VA, Jr. Developer Program",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2183383313803f2057df75?utm_campaign=1079&utm_source=git"
+},
 "amazon|artificial development engineer general intelligence software": {
 "company": "Amazon",
 "degrees": [],
@@ -1751,6 +1761,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1fA"
 },
+"apexanalytix|ai engineer": {
+"company": "APEX Analytix",
+"degrees": [],
+"found": 20802,
+"loc": "Greensboro, NC",
+"posted": 20802,
+"role": "AI Engineer Intern",
+"src": "zapply",
+"url": "https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7"
+},
 "apexanalytix|analyst data": {
 "company": "APEX Analytix",
 "degrees": [],
@@ -2350,6 +2370,16 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors"
+},
+"asi|engineer software": {
+"company": "ASI",
+"degrees": [],
+"found": 20802,
+"loc": "Boston, MA, United States",
+"posted": 20802,
+"role": "Software Engineer Intern (Summer '27)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b217e311622c669628fb0a1?utm_campaign=1079&utm_source=git"
 },
 "asminternational|ai engineering intelligence ml product": {
 "company": "ASM International",
@@ -5137,6 +5167,16 @@
 "role": "AI Prompt Engineer Intern",
 "src": "simplify",
 "url": "https://caci.wd1.myworkdayjobs.com/external/job/Ashburn-VA-US/AI-Prompt-Engineer-High-School-Intern---Summer-2027_332816-1"
+},
+"caci|application developer": {
+"company": "CACI",
+"degrees": [],
+"found": 20802,
+"loc": "King George, VA, US",
+"posted": 20802,
+"role": "Application Developer Intern - Summer 2027",
+"src": "zapply",
+"url": "https://caci.wd1.myworkdayjobs.com/en-US/external?q=336149"
 },
 "caci|development embedded software": {
 "company": "CACI",
@@ -9051,6 +9091,19 @@
 "role": "People Intelligence Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009"
+},
+"fanniemae|analytics data modeling science": {
+"company": "Fannie Mae",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20802,
+"loc": "Washington, DC",
+"posted": 20685,
+"role": "Data Science Intern - Analytics & Modeling Program",
+"src": "simplify",
+"url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815"
 },
 "farmcreditbankoftexas|ai cloud data engineer ml platform": {
 "company": "Farm Credit Bank of Texas",
@@ -14723,6 +14776,18 @@
 "src": "simplify",
 "url": "https://jobs.l3harris.com/job/Tulsa-Image-Processing-Engineer-Intern-OK-74115/1442671200/?ats=successfactors"
 },
+"lactalis|assets digital": {
+"company": "Lactalis",
+"degrees": [
+"Bachelor's"
+],
+"found": 20802,
+"loc": "Buffalo, NY",
+"posted": 20802,
+"role": "Digital Assets Intern",
+"src": "simplify",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679"
+},
 "laminar|technical": {
 "company": "Laminar",
 "degrees": [],
@@ -15613,6 +15678,16 @@
 "role": "Project Engineering Intern",
 "src": "zapply",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478363429"
+},
+"lockheedmartin|engineering technical": {
+"company": "Lockheed Martin",
+"degrees": [],
+"found": 20802,
+"loc": "Beaufort, SC, US",
+"posted": 20802,
+"role": "Technical Engineering - Intern",
+"src": "ats",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477103414"
 },
 "losalamosnationallaboratory|analyst data earth modeling system": {
 "company": "Los Alamos National Laboratory",
@@ -17292,6 +17367,16 @@
 "src": "simplify",
 "url": "https://www.metacareers.com/jobs/1435245618154892"
 },
+"meta|foundational model physical research scientist": {
+"company": "Meta",
+"degrees": [],
+"found": 20802,
+"loc": "Redmond, WA",
+"posted": 20802,
+"role": "Research Scientist Intern - Physical Foundational Model",
+"src": "simplify",
+"url": "https://www.metacareers.com/jobs/2220426085498247"
+},
 "meta|genai research safety scientist": {
 "company": "Meta",
 "degrees": [],
@@ -17371,6 +17456,16 @@
 "role": "Research Scientist Intern - Spatial Reasoning & Localization",
 "src": "simplify",
 "url": "https://www.metacareers.com/jobs/1218542847568705"
+},
+"meta|ml optimization research science": {
+"company": "Meta",
+"degrees": [],
+"found": 20802,
+"loc": "Redmond, WA",
+"posted": 20802,
+"role": "Research Science Intern - Optimization and ML",
+"src": "simplify",
+"url": "https://www.metacareers.com/jobs/1209043004893414"
 },
 "meta|model omni post research scientist training vlm": {
 "company": "Meta",
@@ -24497,6 +24592,16 @@
 "src": "simplify",
 "url": "https://careersus-shure.icims.com/jobs/4979/job?mobile=true&needsRedirect=false"
 },
+"siemensdigitalindustriessoftware|ai development i software strategic t": {
+"company": "Siemens Digital Industries Software",
+"degrees": [],
+"found": 20802,
+"loc": "Mason, OH, United States",
+"posted": 20802,
+"role": "Strategic Student Program: AI Software Development Intern (T&I, Summer 2027)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b217e87232bf49fe2e7254e?utm_campaign=1079&utm_source=git"
+},
 "siemensdigitalindustriessoftware|assurance ebs quality software strategic": {
 "company": "Siemens Digital Industries Software",
 "degrees": [],
@@ -24659,6 +24764,16 @@
 "role": "Information Security Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1MF"
+},
+"silnahealth|ai applied engineer": {
+"company": "Silna Health",
+"degrees": [],
+"found": 20802,
+"loc": "NYC",
+"posted": 20802,
+"role": "Applied AI Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true"
 },
 "simberobotics|ai applied computer vision": {
 "company": "Simbe Robotics",

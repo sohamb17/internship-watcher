@@ -1,12 +1,22 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 19:30 UTC · 1 new listing_
+_Updated 2026-12-15 20:00 UTC · 11 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (11) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AbbVie** | 2027 Combination Product Development Lab and Verification Intern | North Chicago, IL, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/AbbVie/3743990017461776) |
+| today | 🔥 **Meta** | Research Science Intern - Optimization and ML | Redmond, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1209043004893414) |
+| today | 🔥 **Meta** | Research Scientist Intern - Physical Foundational Model | Redmond, WA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/2220426085498247) |
+| 1d ago | 🔥 **Amazon** | Jr. Software Development Engineer - Arlington/Herndon, VA, Jr. Developer Program | Arlington, VA, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b2183383313803f2057df75?utm_campaign=1079&utm_source=git) |
+| today | **APEX Analytix** | AI Engineer Intern | Greensboro, NC | zapplyjobs | [apply](https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7) |
+| today | **ASI** | Software Engineer Intern (Summer '27) | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b217e311622c669628fb0a1?utm_campaign=1079&utm_source=git) |
+| today | **CACI** | Application Developer Intern - Summer 2027 | King George, VA, US | zapplyjobs | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external?q=336149) |
+| today | **Lactalis** | Digital Assets Intern | Buffalo, NY | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679) |
+| today | **Lockheed Martin** | Technical Engineering - Intern | Beaufort, SC, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477103414) |
+| today | **Siemens Digital Industries Software** | Strategic Student Program: AI Software Development Intern (T&I, Summer 2027) | Mason, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b217e87232bf49fe2e7254e?utm_campaign=1079&utm_source=git) |
+| today | **Silna Health** | Applied AI Engineer Intern | NYC | SimplifyJobs | [apply](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true) |
+| 117d ago | **Fannie Mae** | Data Science Intern - Analytics & Modeling Program | Washington, DC | SimplifyJobs | [apply](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815) |
 
 ## Watched company portals
 
