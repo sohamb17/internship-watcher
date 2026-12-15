@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 14:30 UTC · 2 new listings_
+_Updated 2026-12-15 15:00 UTC · 2 new listings_
 
 ## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ASML** | Internship - Sequence Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00360399) |
-| today | **M&T Bank** | 2027 Corporate Summer Internship Program- Mortgage Servicing Analytics | Amherst, NY | zapplyjobs | [apply](https://mtb.wd5.myworkdayjobs.com/en-US/Campus?q=R92326) |
+| today | **Lockheed Martin** | Data Engineer- Intern | Colorado Springs, CO, US / virtual two, co | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478360115) |
+| 1d ago | **Innovative Defense Technologies** | IT Security Engineer Intern | San Diego, CA | vanshb03 | [apply](https://go.vansh.nyc/21i) |
 
 ## Watched company portals
 
