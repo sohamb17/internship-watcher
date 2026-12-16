@@ -1,26 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 14:00 UTC · 15 new listings_
+_Updated 2026-12-16 14:30 UTC · 0 new listings_
 
-## New listings (15) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Catholic Charities Of The Archdiocese** | Development Analytics Intern, Fund Development | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/22k) |
-| today | **Collaborative Robotics** | SWE Intern - Platform | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a) |
-| today | **Crane Co.** | Test Engineering Intern (Electrical Test) | Burbank, California | zapplyjobs | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/careers?q=JR103012) |
-| today | **Foot Locker** | GenAI & Automation Intern, Technology | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/22m) |
-| today | **HUD** | Research Engineer Intern | SF / Singapore | SimplifyJobs | [apply](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true) |
-| today | **Johnson & Johnson** | Production Engineering Co-op | Danvers, Massachusetts, United... | zapplyjobs | [apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ?q=R-099226) |
-| today | **SPX Technologies** | Programmer Intern - Software Development Job Details / our team | East Stroudsburg, Pennsylvania, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ab5aa1cfd1407e7fdd8a3?utm_campaign=1079&utm_source=git) |
-| 1d ago | **FR8relay** | Software Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b221a31665b591caac38c8d?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Infleqtion** | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, CO +2 | speedyapply | [apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) |
-| 1d ago | **Infleqtion** | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | Louisville, CO +2 | speedyapply | [apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) |
-| 1d ago | **NXP Semiconductors** | AI/ML ASIC Design and Implementation Automation Intern - Summer 2027 | San Diego Metropolitan Area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b220cbc19685f257d0ac736?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Rockwell Automation** | Intern - AI Software Engineering - June-August 2027 | Mayfield Heights, OH +1 | speedyapply | [apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1) |
-| 1d ago | **Sephora** | AI Analyst Intern, Merchandising | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/22u) |
-| 1d ago | **Smartsheet Job Ads** | Revenue Operations Analytics Intern | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/22w) |
-| 8d ago | **Philo Labs** | Member of Technical Staff Intern | SF (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true) |
+Nothing new this run.
 
 ## Watched company portals
 
