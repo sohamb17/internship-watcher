@@ -1,16 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 16:30 UTC · 5 new listings_
+_Updated 2026-12-16 17:00 UTC · 5 new listings_
 
 ## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CareSource** | AI Healthcare Operations Intern | Remote in USA | SimplifyJobs | [apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) |
-| today | **Cencora** | IT Software Development Intern | Conshohocken, PA | SimplifyJobs | [apply](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
-| today | **Keysight Technologies** | Application Engineer Intern | Santa Rosa, CA | SimplifyJobs | [apply](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) |
-| today | **Lockheed Martin** | Reliability Engineer Intern - N5 | Orlando, FL, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477028575) |
-| today | **T-Mobile** | AI Product Innovation Intern<br>Master's/PhD | Bellevue, WA | SimplifyJobs | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135) |
+| today | ⭐ **Intel** | CPU Physical Design Engineering Intern | Texas Austin | zapplyjobs | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external?q=JR0287135) |
+| today | ⭐ **TikTok** | Software Engineer Intern, Video-on-Demand Algorithm | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/22F) |
+| today | **Arthrex** | 3D Application Developer Intern | Naples, FL (+1 more) | SimplifyJobs | [apply](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) |
+| today | **B. Braun Group** | Software Engineering Intern, Active Devices Pump | Allentown, PA | vanshb03 | [apply](https://go.vansh.nyc/22E) |
+| today | **Bristol Myers Squibb** | Devens Fall Co-op Program (Engineering) | Devens - MA - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms?q=R1609601) |
 
 ## Watched company portals
 

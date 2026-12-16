@@ -2337,6 +2337,18 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958074002"
 },
+"arthrex|3d application developer": {
+"company": "Arthrex",
+"degrees": [
+"Bachelor's"
+],
+"found": 20803,
+"loc": "Naples, FL",
+"posted": 20803,
+"role": "3D Application Developer Intern",
+"src": "simplify",
+"url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors"
+},
 "arthurjgallagher|analytics data": {
 "company": "Arthur J. Gallagher & Co.",
 "degrees": [],
@@ -3873,6 +3885,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1W6"
 },
+"bbraun|active devices engineering pump software": {
+"company": "B. Braun Group",
+"degrees": [],
+"found": 20803,
+"loc": "Allentown, PA",
+"posted": 20803,
+"role": "Software Engineering Intern, Active Devices Pump",
+"src": "vansh",
+"url": "https://go.vansh.nyc/22E"
+},
 "bbraun|engineering software": {
 "company": "B. Braun Group",
 "degrees": [],
@@ -4941,6 +4963,16 @@
 "role": "Radiopharmaceutical Engineering and Design - Fall Co-op",
 "src": "zapply",
 "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417"
+},
+"bristolmyerssquibb|devens engineering": {
+"company": "Bristol Myers Squibb",
+"degrees": [],
+"found": 20803,
+"loc": "Devens - MA - US",
+"posted": 20803,
+"role": "Devens Fall Co-op Program (Engineering)",
+"src": "zapply",
+"url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms?q=R1609601"
 },
 "brookfield|artificial intelligence power renewable transition": {
 "company": "Brookfield",
@@ -13260,6 +13292,16 @@
 "role": "Agentic AI - Data Science & Analytics (Graduate Intern)",
 "src": "zapply",
 "url": "https://intel.wd1.myworkdayjobs.com/en-US/external?q=JR0290044"
+},
+"intel|cpu design engineering physical": {
+"company": "Intel",
+"degrees": [],
+"found": 20803,
+"loc": "Texas Austin",
+"posted": 20803,
+"role": "CPU Physical Design Engineering Intern",
+"src": "zapply",
+"url": "https://intel.wd1.myworkdayjobs.com/en-US/external?q=JR0287135"
 },
 "intel|design engineer rtl": {
 "company": "Intel",
@@ -27862,6 +27904,16 @@
 "role": "AI Infrastructure Engineer Intern - Recommendation & LLM",
 "src": "simplify",
 "url": "https://lifeattiktok.com/search/7672671220798818613"
+},
+"tiktok|algorithm demand engineer on software video": {
+"company": "TikTok",
+"degrees": [],
+"found": 20803,
+"loc": "San Jose, CA",
+"posted": 20803,
+"role": "Software Engineer Intern, Video-on-Demand Algorithm",
+"src": "vansh",
+"url": "https://go.vansh.nyc/22F"
 },
 "tiktok|alliance commerce e engineer learning machine recommendation search": {
 "company": "TikTok",
