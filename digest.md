@@ -1,13 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 00:00 UTC · 2 new listings_
+_Updated 2026-12-16 00:30 UTC · 8 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **LLNL** | National Security Engineering Division (NSED) Graduate Intern - Summer 2027 | Livermore, CA (+1 more) | zapplyjobs | [apply](https://jobs.smartrecruiters.com/llnl/3743990017471956) |
-| 1d ago | **ORAU** | Applied Super Intelligence Intern - SI | Oak Ridge, TN | SimplifyJobs | [apply](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |
+| today | 🔥 **Meta** | Research Intern - Machine Perception for Input and Interaction | Sunnyvale, CA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/2621256928341063) |
+| today | **Allen Lund Company** | Data Integrity Intern | Orlando, FL | SimplifyJobs | [apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
+| today | **Bright Machines** | Robotics Engineer Intern | Burlingame, CA | SimplifyJobs | [apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
+| 1d ago | **CSL** | Data Engineering Co-op<br>Master's | King of Prussia, PA | SimplifyJobs | [apply](https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916) |
+| 1d ago | **Powerus** | Embedded Software Intern | Rock Hill, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21b65e3e9ec7da8310d766?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Testify Labs** | QA Automation Intern (Agentic AI Testing with Playwright) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21b9561622c669628fdb9a?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Vincir** | AI Intern | Orlando, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21b8a23e9ec7da8310d8d8?utm_campaign=1079&utm_source=git) |
+| 107d ago | **The Home Depot** | Data Science & Analytics Intern | Atlanta, GA | SimplifyJobs | [apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968) |
 
 ## Watched company portals
 

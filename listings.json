@@ -694,6 +694,18 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476/application?embed=true"
 },
+"allenlund|data integrity": {
+"company": "Allen Lund Company",
+"degrees": [
+"Bachelor's"
+],
+"found": 20803,
+"loc": "Orlando, FL",
+"posted": 20803,
+"role": "Data Integrity Intern",
+"src": "simplify",
+"url": "https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern"
+},
 "alliancelaundry|embedded firmware": {
 "company": "Alliance Laundry Systems",
 "degrees": [],
@@ -4834,6 +4846,19 @@
 "src": "simplify",
 "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597"
 },
+"brightmachines|engineer robotics": {
+"company": "Bright Machines",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20803,
+"loc": "Burlingame, CA",
+"posted": 20803,
+"role": "Robotics Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply"
+},
 "bristolmyerssquibb|agentic ai automation enterprise workflow": {
 "company": "Bristol Myers Squibb",
 "degrees": [],
@@ -7292,6 +7317,18 @@
 "role": "Machine Learning Intern",
 "src": "zapply",
 "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005"
+},
+"csl|data engineering": {
+"company": "CSL",
+"degrees": [
+"Master's"
+],
+"found": 20803,
+"loc": "King of Prussia, PA",
+"posted": 20802,
+"role": "Data Engineering Co-op",
+"src": "simplify",
+"url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916"
 },
 "ctgt|engineer software": {
 "company": "CTGT",
@@ -17348,6 +17385,16 @@
 "src": "simplify",
 "url": "https://www.metacareers.com/jobs/994911809842621"
 },
+"meta|input interaction machine perception research": {
+"company": "Meta",
+"degrees": [],
+"found": 20803,
+"loc": "Sunnyvale, CA",
+"posted": 20803,
+"role": "Research Intern - Machine Perception for Input and Interaction",
+"src": "simplify",
+"url": "https://www.metacareers.com/jobs/2621256928341063"
+},
 "meta|input interaction machine perception research scientist": {
 "company": "Meta",
 "degrees": [],
@@ -21565,6 +21612,16 @@
 "role": "Machine Learning Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/powertown/754a7189-5505-459d-a7d3-dda2e0eaf38b/application?embed=true"
+},
+"powerus|embedded software": {
+"company": "Powerus",
+"degrees": [],
+"found": 20803,
+"loc": "Rock Hill, SC, United States",
+"posted": 20802,
+"role": "Embedded Software Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b21b65e3e9ec7da8310d766?utm_campaign=1079&utm_source=git"
 },
 "powerus|engineering software": {
 "company": "Powerus",
@@ -26617,6 +26674,16 @@
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/284004"
 },
+"testify|agentic ai automation playwright qa testing with": {
+"company": "Testify Labs",
+"degrees": [],
+"found": 20803,
+"loc": "United States",
+"posted": 20802,
+"role": "QA Automation Intern (Agentic AI Testing with Playwright)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b21b9561622c669628fdb9a?utm_campaign=1079&utm_source=git"
+},
 "texascapitalbank|technology": {
 "company": "Texas Capital Bank",
 "degrees": [],
@@ -26984,6 +27051,16 @@
 "role": "Data Science Intern",
 "src": "simplify",
 "url": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern--PhD-Data-Science-or-Computer-Science_R-0000033634"
+},
+"thehomedepot|analytics data science": {
+"company": "The Home Depot",
+"degrees": [],
+"found": 20803,
+"loc": "Atlanta, GA",
+"posted": 20696,
+"role": "Data Science & Analytics Intern",
+"src": "simplify",
+"url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968"
 },
 "thehomedepot|engineer software": {
 "company": "The Home Depot",
@@ -29350,6 +29427,16 @@
 "role": "Business Analytics Intern - Trading Operations",
 "src": "simplify",
 "url": "https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern"
+},
+"vincir|ai": {
+"company": "Vincir",
+"degrees": [],
+"found": 20803,
+"loc": "Orlando, FL, United States",
+"posted": 20802,
+"role": "AI Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b21b8a23e9ec7da8310d8d8?utm_campaign=1079&utm_source=git"
 },
 "virginiagreen|analytics applications": {
 "company": "Virginia Green",
