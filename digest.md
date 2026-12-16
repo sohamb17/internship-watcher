@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 12:00 UTC · 14 new listings_
+_Updated 2026-12-16 12:30 UTC · 15 new listings_
 
-## New listings (14) — FAANG+ first, then newest
+## New listings (15) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@ _Updated 2026-12-16 12:00 UTC · 14 new listings_
 | today | **Foot Locker** | GenAI & Automation Intern, Technology | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/22m) |
 | today | **HUD** | Research Engineer Intern | SF / Singapore | SimplifyJobs | [apply](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true) |
 | today | **Johnson & Johnson** | Production Engineering Co-op | Danvers, Massachusetts, United... | zapplyjobs | [apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ?q=R-099226) |
+| today | **SPX Technologies** | Programmer Intern - Software Development Job Details / our team | East Stroudsburg, Pennsylvania, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1ab5aa1cfd1407e7fdd8a3?utm_campaign=1079&utm_source=git) |
 | 1d ago | **FR8relay** | Software Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b221a31665b591caac38c8d?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Infleqtion** | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, CO +2 | speedyapply | [apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) |
 | 1d ago | **Infleqtion** | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | Louisville, CO +2 | speedyapply | [apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) |
