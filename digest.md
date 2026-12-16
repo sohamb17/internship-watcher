@@ -1,19 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 00:30 UTC · 8 new listings_
+_Updated 2026-12-16 01:00 UTC · 9 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Meta** | Research Intern - Machine Perception for Input and Interaction | Sunnyvale, CA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/2621256928341063) |
-| today | **Allen Lund Company** | Data Integrity Intern | Orlando, FL | SimplifyJobs | [apply](https://allenlundcompany.applytojob.com/apply/S220lDsYIg/Data-Integrity-Intern) |
-| today | **Bright Machines** | Robotics Engineer Intern | Burlingame, CA | SimplifyJobs | [apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) |
-| 1d ago | **CSL** | Data Engineering Co-op<br>Master's | King of Prussia, PA | SimplifyJobs | [apply](https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916) |
-| 1d ago | **Powerus** | Embedded Software Intern | Rock Hill, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21b65e3e9ec7da8310d766?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Testify Labs** | QA Automation Intern (Agentic AI Testing with Playwright) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21b9561622c669628fdb9a?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Vincir** | AI Intern | Orlando, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21b8a23e9ec7da8310d8d8?utm_campaign=1079&utm_source=git) |
-| 107d ago | **The Home Depot** | Data Science & Analytics Intern | Atlanta, GA | SimplifyJobs | [apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968) |
+| today | 🔥 **NVIDIA** | Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031622) |
+| today | **ASML** | Internship - Diagnostics and Data Intelligence | Austin, TX, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00361195) |
+| today | **CoBot** | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara | zapplyjobs | [apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686) |
+| today | **CoBot** | SWE Intern, Autonomy | Santa Clara | zapplyjobs | [apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56) |
+| today | **CoBot** | SWE Intern, Autonomy - Rising Senior | Santa Clara | zapplyjobs | [apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0) |
+| today | **Empire State Realty Trust** | AI Intern | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) |
+| today | **WPS Health Solutions** | Data Analyst Intern | Madison, WI | SimplifyJobs | [apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
+| 1d ago | **M&T Bank** | Mortgage Servicing Analytics Intern | Amherst, NY | vanshb03 | [apply](https://go.vansh.nyc/21V) |
+| 8d ago | **GEICO** | Software and AI Intern | Palo Alto, CA / New York, NY / Bethesda, MD | vanshb03 | [apply](https://go.vansh.nyc/222) |
 
 ## Watched company portals
 

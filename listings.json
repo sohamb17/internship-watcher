@@ -2489,6 +2489,16 @@
 "src": "zapply",
 "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00360153"
 },
+"asml|data diagnostics intelligence": {
+"company": "ASML",
+"degrees": [],
+"found": 20803,
+"loc": "Austin, TX, USA",
+"posted": 20803,
+"role": "Internship - Diagnostics and Data Intelligence",
+"src": "zapply",
+"url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00361195"
+},
 "asml|data engineer": {
 "company": "ASML",
 "degrees": [],
@@ -6478,6 +6488,36 @@
 "src": "simplify",
 "url": "https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630"
 },
+"cobot|agentic rising robotics senior swe": {
+"company": "CoBot",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara",
+"posted": 20803,
+"role": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+"src": "zapply",
+"url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686"
+},
+"cobot|autonomy rising senior swe": {
+"company": "CoBot",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara",
+"posted": 20803,
+"role": "SWE Intern, Autonomy - Rising Senior",
+"src": "zapply",
+"url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0"
+},
+"cobot|autonomy swe": {
+"company": "CoBot",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara",
+"posted": 20803,
+"role": "SWE Intern, Autonomy",
+"src": "zapply",
+"url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56"
+},
 "cobot|platform swe": {
 "company": "CoBot",
 "degrees": [],
@@ -8414,6 +8454,19 @@
 "src": "simplify",
 "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010170"
 },
+"empirestaterealtytrust|ai": {
+"company": "Empire State Realty Trust",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20803,
+"loc": "NYC",
+"posted": 20803,
+"role": "AI Intern",
+"src": "simplify",
+"url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply"
+},
 "empirestaterealtytrust|infrastructure network": {
 "company": "Empire State Realty Trust",
 "degrees": [],
@@ -9893,6 +9946,16 @@
 "role": "Full Stack Software Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082/application?embed=true"
+},
+"geico|ai software": {
+"company": "GEICO",
+"degrees": [],
+"found": 20803,
+"loc": "Palo Alto, CA / New York, NY / Bethesda, MD",
+"posted": 20795,
+"role": "Software and AI Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/222"
 },
 "geico|ai software tdp": {
 "company": "GEICO",
@@ -18523,6 +18586,16 @@
 "src": "zapply",
 "url": "https://mtb.wd5.myworkdayjobs.com/en-US/Campus?q=R92326"
 },
+"mtbank|analytics mortgage servicing": {
+"company": "M&T Bank",
+"degrees": [],
+"found": 20803,
+"loc": "Amherst, NY",
+"posted": 20802,
+"role": "Mortgage Servicing Analytics Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/21V"
+},
 "mtbank|api development engineering enterprise services software team technology": {
 "company": "M&T Bank",
 "degrees": [],
@@ -19960,6 +20033,16 @@
 "role": "Autonomous Vehicles and Robotics Intern",
 "src": "simplify",
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496"
+},
+"nvidia|cfd digital flow heat modeling network rejection twins": {
+"company": "NVIDIA",
+"degrees": [],
+"found": 20803,
+"loc": "CA Santa Clara",
+"posted": 20803,
+"role": "Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection",
+"src": "zapply",
+"url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031622"
 },
 "nvidia|compiler engineer software": {
 "company": "NVIDIA",
@@ -30520,6 +30603,18 @@
 "role": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
 "src": "zshah",
 "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
+},
+"wpshealthsolutions|analyst data": {
+"company": "WPS Health Solutions",
+"degrees": [
+"Bachelor's"
+],
+"found": 20803,
+"loc": "Madison, WI",
+"posted": 20803,
+"role": "Data Analyst Intern",
+"src": "simplify",
+"url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8"
 },
 "wrberkley|data science": {
 "company": "W.R. Berkley",
