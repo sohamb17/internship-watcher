@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 05:30 UTC · 0 new listings_
+_Updated 2026-12-16 06:00 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Collaborative Robotics** | SWE Intern - Platform | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a) |
+| 1d ago | **Infleqtion** | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, CO +2 | speedyapply | [apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) |
+| 1d ago | **Infleqtion** | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC | Louisville, CO +2 | speedyapply | [apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) |
+| 1d ago | **NXP Semiconductors** | AI/ML ASIC Design and Implementation Automation Intern - Summer 2027 | San Diego Metropolitan Area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b220cbc19685f257d0ac736?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Rockwell Automation** | Intern - AI Software Engineering - June-August 2027 | Mayfield Heights, OH +1 | speedyapply | [apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1) |
 
 ## Watched company portals
 
