@@ -7342,6 +7342,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1NJ"
 },
+"crane|electrical engineering test": {
+"company": "Crane Co.",
+"degrees": [],
+"found": 20803,
+"loc": "Burbank, California",
+"posted": 20803,
+"role": "Test Engineering Intern (Electrical Test)",
+"src": "zapply",
+"url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/careers?q=JR103012"
+},
 "crane|engineering software": {
 "company": "Crane Co.",
 "degrees": [],
@@ -24577,6 +24587,16 @@
 "role": "Data Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1rv"
+},
+"sephora|ai analyst merchandising": {
+"company": "Sephora",
+"degrees": [],
+"found": 20803,
+"loc": "San Francisco, CA",
+"posted": 20802,
+"role": "AI Analyst Intern, Merchandising",
+"src": "vansh",
+"url": "https://go.vansh.nyc/22u"
 },
 "sephora|ecommerce engineering": {
 "company": "SEPHORA",
