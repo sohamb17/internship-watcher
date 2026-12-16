@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 23:00 UTC · 3 new listings_
+_Updated 2026-12-16 23:30 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Analog Devices** | Corporate Development Intern (M&A) | US, MA, Wilmington | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External?q=R2610080) |
-| today | **Copart** | AI Engineer Intern | Dallas, TX - Headquarters | zapplyjobs | [apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) |
-| today | **Planet** | Intern, Machine Learning & AI | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) |
+| today | **RTX** | IMAT Systems Engineering Co-op (Summer/Fall 2027) | IA-CEDAR RAPIDS | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway?q=01895078) |
+| 1d ago | **Murata** | Intern, Test Engineering Software Development | Nashua, NH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22f7b2714c4b0694cf0b98?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
