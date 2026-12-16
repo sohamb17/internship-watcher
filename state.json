@@ -601,6 +601,34 @@
 "sk": "f0e41c35-e3a9-4e11-b458-f8996387cbe7",
 "src": "vansh",
 "url": "https://go.vansh.nyc/22m"
+},
+{
+"company": "Johnson & Johnson",
+"degrees": [],
+"dk": "johnsonjohnson|engineering production",
+"found": 20803,
+"loc": "Danvers, Massachusetts, United...",
+"more": null,
+"night": true,
+"posted": 20803,
+"role": "Production Engineering Co-op",
+"sk": "https://zapply.jobs/l/d/workday-jj-jj-R-099226",
+"src": "zapply",
+"url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ?q=R-099226"
+},
+{
+"company": "FR8relay",
+"degrees": [],
+"dk": "fr8relay|engineer software",
+"found": 20803,
+"loc": "United States",
+"more": null,
+"night": true,
+"posted": 20802,
+"role": "Software Engineer Intern",
+"sk": "jobright:6b221a31665b591caac38c8d",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b221a31665b591caac38c8d?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -3950,6 +3978,7 @@
 "fox|big chicago fox il network sports ten": 20770,
 "fox|technology": 20803,
 "fpwa|data fiscal policy": 20788,
+"fr8relay|engineer software": 20803,
 "framatome|ai innovation software": 20789,
 "franklinelectric|business development global strategy": 20803,
 "franklinelectric|electrical engineering software": 20803,
@@ -5513,6 +5542,7 @@
 "johnsonjohnson|ease idar": 20767,
 "johnsonjohnson|engineer medtech software": 20759,
 "johnsonjohnson|engineer software": 20777,
+"johnsonjohnson|engineering production": 20803,
 "johnsonjohnson|engineering rlm software test": 20773,
 "johnsonjohnson|engineering software": 20777,
 "johnsonjohnson|oncology scientist tr": 20775,
@@ -17486,7 +17516,8 @@
 "jobright:6b21dd003e9ec7da8310ee0b": 20803,
 "jobright:6b21df697f1a1669054d40a6": 20803,
 "jobright:6b21e895232bf49fe2e76975": 20803,
-"jobright:6b220cbc19685f257d0ac736": 20803
+"jobright:6b220cbc19685f257d0ac736": 20803,
+"jobright:6b221a31665b591caac38c8d": 20803
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -29784,6 +29815,7 @@
 "https://zapply.jobs/l/d/workday-jci-jci-WD30287752": 20803,
 "https://zapply.jobs/l/d/workday-jj-jj-R-098277": 20774,
 "https://zapply.jobs/l/d/workday-jj-jj-R-098669": 20771,
+"https://zapply.jobs/l/d/workday-jj-jj-R-099226": 20803,
 "https://zapply.jobs/l/d/workday-jj-jj-R-099626": 20762,
 "https://zapply.jobs/l/d/workday-jj-jj-R-099831": 20762,
 "https://zapply.jobs/l/d/workday-jj-jj-R-099892": 20773,
