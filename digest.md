@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 18:31 UTC · 4 new listings_
+_Updated 2026-12-16 18:59 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CGI** | Software Developer Intern – AI Forward Team – Summer Internship Program | New Brunswick, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22bd96a6f00505d4e61823?utm_campaign=1079&utm_source=git) |
-| today | **PACCAR** | 2027 Summer Internship - Advanced Mobility Tech Engineering | Sunnyvale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22b9131088b4cc18e428e7?utm_campaign=1079&utm_source=git) |
-| today | **Standard Aero** | Engineering Intern (Metallurgical Engineering) | Dallas, TX, United States | zapplyjobs | [apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10734) |
-| 1d ago | **Kenworth Truck Co.** | 2027 Summer Internship - Advanced Mobility Tech Engineering | Sunnyvale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22bf7b665b591caac3bd79?utm_campaign=1079&utm_source=git) |
+| today | **Johnson & Johnson** | Materials Engineering Co-Op Summer 2027 | Jacksonville, Florida, United... | zapplyjobs | [apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ?q=R-101488) |
+| today | **Johnson Controls** | Hardware Lab Engineering Intern | Glendale-Wisconsin-United... | zapplyjobs | [apply](https://jci.wd5.myworkdayjobs.com/en-US/jci?q=WD30287969) |
+| today | **Target** | Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027) | Minneapolis, MN | zapplyjobs | [apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers?q=R0000450965) |
 
 ## Watched company portals
 
