@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 22:30 UTC · 1 new listing_
+_Updated 2026-12-16 23:00 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **PTC** | Onshape Security Engineering Intern (Summer 2027) | Boston, MA, USA | zapplyjobs | [apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc?q=JR113303) |
+| today | **Analog Devices** | Corporate Development Intern (M&A) | US, MA, Wilmington | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External?q=R2610080) |
+| today | **Copart** | AI Engineer Intern | Dallas, TX - Headquarters | zapplyjobs | [apply](https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/AI-Engineer-Intern_JR113247) |
+| today | **Planet** | Intern, Machine Learning & AI | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) |
 
 ## Watched company portals
 
