@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 04:00 UTC · 1 new listing_
+_Updated 2026-12-16 04:30 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Keurig Dr Pepper Inc.** | Fall 2027 Co-op - Mobile App Development | Burlington, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa015415b2d5633ef3bc4fc?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
