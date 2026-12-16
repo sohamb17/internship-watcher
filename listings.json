@@ -6728,6 +6728,56 @@
 "src": "simplify",
 "url": "https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors"
 },
+"collaborativerobotics|agentic engineer rising robotics senior software": {
+"company": "Collaborative Robotics",
+"degrees": [
+"Bachelor's"
+],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true"
+},
+"collaborativerobotics|agentic engineer robotics software": {
+"company": "Collaborative Robotics",
+"degrees": [
+"Master's",
+"PhD",
+"Master's"
+],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "Software Engineer Intern - Agentic Robotics",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true"
+},
+"collaborativerobotics|ai engineer research": {
+"company": "Collaborative Robotics",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20803,
+"loc": "Seattle, WA",
+"posted": 20803,
+"role": "AI Research Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true"
+},
+"collaborativerobotics|autonomy engineer software": {
+"company": "Collaborative Robotics",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "Software Engineer Intern - Autonomy",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true"
+},
 "colliers|application development information technology": {
 "company": "Colliers",
 "degrees": [],
@@ -7113,6 +7163,16 @@
 "role": "Information Technology Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Ri"
+},
+"corcepttherapeutics|data digital infrastructure oncology strategy": {
+"company": "Corcept Therapeutics",
+"degrees": [],
+"found": 20803,
+"loc": "Redwood City, California, United States",
+"posted": 20803,
+"role": "Oncology Data Strategy, Digital & Infrastructure Intern",
+"src": "zshah",
+"url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004"
 },
 "corcepttherapeutics|data engineering market operations planning science": {
 "company": "Corcept Therapeutics",
@@ -30653,6 +30713,16 @@
 "role": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
 "src": "zshah",
 "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd"
+},
+"woven|engineer learning machine platform": {
+"company": "Woven",
+"degrees": [],
+"found": 20803,
+"loc": "Palo Alto, CA",
+"posted": 20803,
+"role": "Machine Learning Platform Engineer (Internship)",
+"src": "zshah",
+"url": "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c"
 },
 "wpshealthsolutions|analyst data": {
 "company": "WPS Health Solutions",
