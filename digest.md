@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-15 23:30 UTC · 2 new listings_
+_Updated 2026-12-16 00:00 UTC · 2 new listings_
 
 ## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Marmon Holdings** | Process Engineering Intern | Mt. Pleasant, TX | zapplyjobs | [apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Mt-Pleasant-TX/Process-Engineering-Intern_JR0000047380) |
-| today | **Powerus** | Software Engineering Intern | Rock Hill, SC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21af9e7f1a1669054d2474?utm_campaign=1079&utm_source=git) |
+| today | **LLNL** | National Security Engineering Division (NSED) Graduate Intern - Summer 2027 | Livermore, CA (+1 more) | zapplyjobs | [apply](https://jobs.smartrecruiters.com/llnl/3743990017471956) |
+| 1d ago | **ORAU** | Applied Super Intelligence Intern - SI | Oak Ridge, TN | SimplifyJobs | [apply](https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false) |
 
 ## Watched company portals
 
