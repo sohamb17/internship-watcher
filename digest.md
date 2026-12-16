@@ -1,8 +1,24 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 19:30 UTC · 0 new listings_
+_Updated 2026-12-16 20:00 UTC · 13 new listings_
 
-Nothing new this run.
+## New listings (13) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | 🔥 **Meta** | Robotics Intern | Menlo Park, CA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1019098644606906) |
+| today | ⭐ **Salesforce** | Finance Intern - Finance Operations Associate | Indianapolis, IN / Atlanta, GA | SimplifyJobs | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
+| today | **Amtrak** | System Engineer Intern | Wilmington, DE (+1 more) | SimplifyJobs | [apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
+| today | **Barracuda Networks** | Data Engineer Intern | Campbell, CA | vanshb03 | [apply](https://go.vansh.nyc/22P) |
+| today | **Equinix** | Forward Deployment Engineering Intern | Redwood City, CA / Amsterdam, Netherlands / Chicago, IL | SimplifyJobs | [apply](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) |
+| today | **Nightwing Intelligence Solutions** | Software Developer Intern/Co-op | Huntsville, AL | SimplifyJobs | [apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
+| today | **PHI Air Medical** | Safety (HSEQ) Intern | Phoenix, AZ | SimplifyJobs | [apply](https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619) |
+| today | **Superhuman** | Machine Learning Research Intern | Toronto, ON, Canada / NYC (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) |
+| today | **Synopsys** | R&D Engineering Intern<br>Master's | Sunnyvale, CA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20028) |
+| today | **The Church of Jesus Christ of Latter-day Saints** | Data Scientist Intern | Salt Lake City, UT | vanshb03 | [apply](https://go.vansh.nyc/22N) |
+| today | **The Wonderful Company** | CSR Intern, Health and Wellness Data and Analytics | Los Angeles, CA | vanshb03 | [apply](https://go.vansh.nyc/22O) |
+| today | **Trimble** | Software Product Manager (Summer 2027) | CO, Westminster | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers?q=R58286) |
+| 1d ago | **Midwest Heritage, A Hy-Vee Company** | Applications Systems Internship Summer 2027 | West Des Moines, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22ce6f665b591caac3c8fa?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

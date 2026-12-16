@@ -1446,6 +1446,19 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/amplify/855d22a3-f15e-49f6-854c-29e505653efa/application?embed=true"
 },
+"amtrak|engineer system": {
+"company": "Amtrak",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20803,
+"loc": "Wilmington, DE",
+"posted": 20803,
+"role": "System Engineer Intern",
+"src": "simplify",
+"url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors"
+},
 "amway|43437 bonus calc engineer magic req software": {
 "company": "Amway",
 "degrees": [],
@@ -3551,6 +3564,16 @@
 "role": "Information Technology Data Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/barnes/1881dbc0-846e-4805-968f-4e27d663f7b0/application?embed=true"
+},
+"barracudanetworks|data engineer": {
+"company": "Barracuda Networks",
+"degrees": [],
+"found": 20803,
+"loc": "Campbell, CA",
+"posted": 20803,
+"role": "Data Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/22P"
 },
 "barrios|computer data engineering science": {
 "company": "Barrios",
@@ -8922,6 +8945,19 @@
 "role": "Midstream Services Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5459572008"
+},
+"equinix|deployment engineering forward": {
+"company": "Equinix",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20803,
+"loc": "Redwood City, CA / Amsterdam, Netherlands / Chicago, IL",
+"posted": 20803,
+"role": "Forward Deployment Engineering Intern",
+"src": "simplify",
+"url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1"
 },
 "ericsson|analyst security": {
 "company": "Ericsson",
@@ -17929,6 +17965,16 @@
 "src": "simplify",
 "url": "https://www.metacareers.com/jobs/2171476533578976"
 },
+"meta|robotics": {
+"company": "Meta",
+"degrees": [],
+"found": 20803,
+"loc": "Menlo Park, CA",
+"posted": 20803,
+"role": "Robotics Intern",
+"src": "simplify",
+"url": "https://www.metacareers.com/jobs/1019098644606906"
+},
 "method|engineering resident": {
 "company": "Method",
 "degrees": [],
@@ -18456,6 +18502,16 @@
 "role": "IT Cyber Security Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1zU"
+},
+"midwestheritageahyvee|applications systems": {
+"company": "Midwest Heritage, A Hy-Vee Company",
+"degrees": [],
+"found": 20803,
+"loc": "West Des Moines, IA, United States",
+"posted": 20802,
+"role": "Applications Systems Internship Summer 2027",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b22ce6f665b591caac3c8fa?utm_campaign=1079&utm_source=git"
 },
 "milliman|analytics data intelliscript": {
 "company": "Milliman",
@@ -19730,6 +19786,19 @@
 "role": "IT Security Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1KB"
+},
+"nightwingintelligencesolutions|developer software": {
+"company": "Nightwing Intelligence Solutions",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20803,
+"loc": "Huntsville, AL",
+"posted": 20803,
+"role": "Software Developer Intern/Co-op",
+"src": "simplify",
+"url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"
 },
 "nike|apparel computational innovation materials": {
 "company": "Nike",
@@ -21738,6 +21807,16 @@
 "role": "Humanoid Robotics Software Internship",
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/persona.ai/8a866ae6-613e-4d46-af2d-7dc13eb926bb"
+},
+"phiairmedical|hseq safety": {
+"company": "PHI Air Medical",
+"degrees": [],
+"found": 20803,
+"loc": "Phoenix, AZ",
+"posted": 20803,
+"role": "Safety (HSEQ) Intern",
+"src": "simplify",
+"url": "https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619"
 },
 "philadelphiagasworks|data engineering science services": {
 "company": "Philadelphia Gas Works",
@@ -24031,6 +24110,18 @@
 "role": "AI Research Intern",
 "src": "simplify",
 "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111"
+},
+"salesforce|associate finance operations": {
+"company": "Salesforce",
+"degrees": [
+"Bachelor's"
+],
+"found": 20803,
+"loc": "Indianapolis, IN / Atlanta, GA",
+"posted": 20803,
+"role": "Finance Intern - Finance Operations Associate",
+"src": "simplify",
+"url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1"
 },
 "salesforce|devops engineer government security": {
 "company": "Salesforce",
@@ -26604,6 +26695,20 @@
 "src": "speedy",
 "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/experienced/job/Milwaukee-Wisconsin/Business-Operations-Software-Engineer---2027-Co-op_JR00128846-2"
 },
+"superhuman|learning machine research": {
+"company": "Superhuman",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20803,
+"loc": "Toronto, ON, Canada / NYC",
+"posted": 20803,
+"role": "Machine Learning Research Intern",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true"
+},
 "susquehannainternationalsig|analyst electricity gas natural": {
 "company": "Susquehanna International Group (SIG)",
 "degrees": [],
@@ -26766,6 +26871,18 @@
 "role": "Summer 2027: R&D Software Engineering (GPU) Internship",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b1b62348bc4b81ca05a0c09?utm_campaign=1079&utm_source=git"
+},
+"synopsys|d engineering r": {
+"company": "Synopsys",
+"degrees": [
+"Master's"
+],
+"found": 20803,
+"loc": "Sunnyvale, CA",
+"posted": 20803,
+"role": "R&D Engineering Intern",
+"src": "simplify",
+"url": "https://synopsys.avature.net/careers/JobDetail/20028"
 },
 "synopsys|d hav r": {
 "company": "Synopsys",
@@ -27596,6 +27713,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1ig"
 },
+"thechurchofjesuschristoflatterdaysaints|data scientist": {
+"company": "The Church of Jesus Christ of Latter-day Saints",
+"degrees": [],
+"found": 20803,
+"loc": "Salt Lake City, UT",
+"posted": 20803,
+"role": "Data Scientist Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/22N"
+},
 "theclearinghouse|ai data": {
 "company": "The Clearing House",
 "degrees": [],
@@ -27854,6 +27981,16 @@
 "role": "Data Science Leadership Development Program (DSLDP) Intern",
 "src": "zapply",
 "url": "https://travelers.wd5.myworkdayjobs.com/en-US/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1"
+},
+"thewonderful|analytics csr data health wellness": {
+"company": "The Wonderful Company",
+"degrees": [],
+"found": 20803,
+"loc": "Los Angeles, CA",
+"posted": 20803,
+"role": "CSR Intern, Health and Wellness Data and Analytics",
+"src": "vansh",
+"url": "https://go.vansh.nyc/22O"
 },
 "thorntontomasetti|ai computer vision": {
 "company": "Thornton Tomasetti",
@@ -29217,6 +29354,16 @@
 "role": "Firmware Engineering Intern",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Trimble+%22Firmware+Engineering+Intern%22+R58163"
+},
+"trimble|manager product software": {
+"company": "Trimble",
+"degrees": [],
+"found": 20803,
+"loc": "CO, Westminster",
+"posted": 20803,
+"role": "Software Product Manager (Summer 2027)",
+"src": "zapply",
+"url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers?q=R58286"
 },
 "trimont|research": {
 "company": "Trimont",
