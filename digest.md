@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 18:00 UTC · 1 new listing_
+_Updated 2026-12-16 18:31 UTC · 4 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Nokia** | Bell Labs Machine Learning & AI Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732) |
+| today | **CGI** | Software Developer Intern – AI Forward Team – Summer Internship Program | New Brunswick, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22bd96a6f00505d4e61823?utm_campaign=1079&utm_source=git) |
+| today | **PACCAR** | 2027 Summer Internship - Advanced Mobility Tech Engineering | Sunnyvale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22b9131088b4cc18e428e7?utm_campaign=1079&utm_source=git) |
+| today | **Standard Aero** | Engineering Intern (Metallurgical Engineering) | Dallas, TX, United States | zapplyjobs | [apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10734) |
+| 1d ago | **Kenworth Truck Co.** | 2027 Summer Internship - Advanced Mobility Tech Engineering | Sunnyvale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22bf7b665b591caac3bd79?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
