@@ -1,20 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 01:00 UTC · 9 new listings_
+_Updated 2026-12-16 01:30 UTC · 5 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **NVIDIA** | Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 - Heat Rejection | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031622) |
-| today | **ASML** | Internship - Diagnostics and Data Intelligence | Austin, TX, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00361195) |
-| today | **CoBot** | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara | zapplyjobs | [apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686) |
-| today | **CoBot** | SWE Intern, Autonomy | Santa Clara | zapplyjobs | [apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56) |
-| today | **CoBot** | SWE Intern, Autonomy - Rising Senior | Santa Clara | zapplyjobs | [apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0) |
-| today | **Empire State Realty Trust** | AI Intern | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) |
-| today | **WPS Health Solutions** | Data Analyst Intern | Madison, WI | SimplifyJobs | [apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) |
-| 1d ago | **M&T Bank** | Mortgage Servicing Analytics Intern | Amherst, NY | vanshb03 | [apply](https://go.vansh.nyc/21V) |
-| 8d ago | **GEICO** | Software and AI Intern | Palo Alto, CA / New York, NY / Bethesda, MD | vanshb03 | [apply](https://go.vansh.nyc/222) |
+| today | **CoBot** | AI Research Engineer Intern | Santa Clara, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/229) |
+| today | **Lucid Motors** | Intern, IT Applications Engineering, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290760007) |
+| 1d ago | **Mouser** | Software Development Engineer Intern | Mansfield, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21c38f3e9ec7da8310e17b?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Neptune Medical** | FPGA & Embedded Vision Engineer Co-op | Burlingame, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21d38f3e9ec7da8310e9cd?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Stirista** | Software Engineering/PMO Intern | San Antonio, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa8595ca77a53f5a1578d17?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

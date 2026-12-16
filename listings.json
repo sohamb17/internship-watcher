@@ -6498,6 +6498,16 @@
 "src": "zapply",
 "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686"
 },
+"cobot|ai engineer research": {
+"company": "CoBot",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "AI Research Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/229"
+},
 "cobot|autonomy rising senior swe": {
 "company": "CoBot",
 "degrees": [],
@@ -15882,6 +15892,16 @@
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/lucidmotors/jobs/5290807007"
 },
+"lucidmotors|applications engineering it": {
+"company": "Lucid Motors",
+"degrees": [],
+"found": 20803,
+"loc": "Newark, CA",
+"posted": 20803,
+"role": "Intern, IT Applications Engineering, Summer 2027",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/lucidmotors/jobs/5290760007"
+},
 "lucidmotors|control development engineer motor software validation": {
 "company": "Lucid Motors",
 "degrees": [],
@@ -18566,6 +18586,16 @@
 "src": "simplify",
 "url": "https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors"
 },
+"mouser|development engineer software": {
+"company": "Mouser",
+"degrees": [],
+"found": 20803,
+"loc": "Mansfield, TX, United States",
+"posted": 20802,
+"role": "Software Development Engineer Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b21c38f3e9ec7da8310e17b?utm_campaign=1079&utm_source=git"
+},
 "mouser|engineer software": {
 "company": "Mouser",
 "degrees": [],
@@ -19064,6 +19094,16 @@
 "role": "Embedded Systems Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Gp"
+},
+"neptunemedical|embedded engineer fpga vision": {
+"company": "Neptune Medical",
+"degrees": [],
+"found": 20803,
+"loc": "Burlingame, CA, United States",
+"posted": 20802,
+"role": "FPGA & Embedded Vision Engineer Co-op",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b21d38f3e9ec7da8310e9cd?utm_campaign=1079&utm_source=git"
 },
 "netapp|analyst data": {
 "company": "NetApp",
@@ -25916,6 +25956,16 @@
 "role": "Data Analyst Intern",
 "src": "simplify",
 "url": "https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false"
+},
+"stirista|engineering pmo software": {
+"company": "Stirista",
+"degrees": [],
+"found": 20803,
+"loc": "San Antonio, TX, United States",
+"posted": 20802,
+"role": "Software Engineering/PMO Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6aa8595ca77a53f5a1578d17?utm_campaign=1079&utm_source=git"
 },
 "stokespace|software": {
 "company": "Stoke Space",
