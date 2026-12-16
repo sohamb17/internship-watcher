@@ -1,17 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 03:00 UTC · 6 new listings_
+_Updated 2026-12-16 03:30 UTC · 3 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Collaborative Robotics** | AI Research Engineer Intern | Seattle, WA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) |
-| today | **Collaborative Robotics** | Software Engineer Intern - Agentic Robotics<br>Master's/PhD/Master's | Santa Clara, CA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true) |
-| today | **Collaborative Robotics** | Software Engineer Intern - Autonomy | Santa Clara, CA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true) |
-| today | **Collaborative Robotics** | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | Santa Clara, CA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true) |
-| today | **Corcept Therapeutics** | Oncology Data Strategy, Digital & Infrastructure Intern | Redwood City, California, United States | zshah101 | [apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) |
-| today | **Woven** | Machine Learning Platform Engineer (Internship) | Palo Alto, CA | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c) |
+| today | **Invesco** | Early Career Intern – Offensive Security | Houston, Texas | zapplyjobs | [apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ?q=R-16145) |
+| 1d ago | **Mouser** | Artificial Intelligence Development Intern | Mansfield, TX | vanshb03 | [apply](https://go.vansh.nyc/22e) |
+| 1d ago | **Mouser** | Systems Engineer Intern | Mansfield, TX | vanshb03 | [apply](https://go.vansh.nyc/22d) |
 
 ## Watched company portals
 
