@@ -1,16 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 17:00 UTC · 5 new listings_
+_Updated 2026-12-16 17:30 UTC · 1 new listing_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **Intel** | CPU Physical Design Engineering Intern | Texas Austin | zapplyjobs | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external?q=JR0287135) |
-| today | ⭐ **TikTok** | Software Engineer Intern, Video-on-Demand Algorithm | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/22F) |
-| today | **Arthrex** | 3D Application Developer Intern | Naples, FL (+1 more) | SimplifyJobs | [apply](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) |
-| today | **B. Braun Group** | Software Engineering Intern, Active Devices Pump | Allentown, PA | vanshb03 | [apply](https://go.vansh.nyc/22E) |
-| today | **Bristol Myers Squibb** | Devens Fall Co-op Program (Engineering) | Devens - MA - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms?q=R1609601) |
+| today | 🔥 **Microsoft** | Research Intern - Efficient AI | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557139312) |
 
 ## Watched company portals
 
