@@ -1,24 +1,22 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 20:00 UTC · 13 new listings_
+_Updated 2026-12-16 20:30 UTC · 11 new listings_
 
-## New listings (13) — FAANG+ first, then newest
+## New listings (11) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Meta** | Robotics Intern | Menlo Park, CA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1019098644606906) |
-| today | ⭐ **Salesforce** | Finance Intern - Finance Operations Associate | Indianapolis, IN / Atlanta, GA | SimplifyJobs | [apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
-| today | **Amtrak** | System Engineer Intern | Wilmington, DE (+1 more) | SimplifyJobs | [apply](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) |
-| today | **Barracuda Networks** | Data Engineer Intern | Campbell, CA | vanshb03 | [apply](https://go.vansh.nyc/22P) |
-| today | **Equinix** | Forward Deployment Engineering Intern | Redwood City, CA / Amsterdam, Netherlands / Chicago, IL | SimplifyJobs | [apply](https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1) |
-| today | **Nightwing Intelligence Solutions** | Software Developer Intern/Co-op | Huntsville, AL | SimplifyJobs | [apply](https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348) |
-| today | **PHI Air Medical** | Safety (HSEQ) Intern | Phoenix, AZ | SimplifyJobs | [apply](https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619) |
-| today | **Superhuman** | Machine Learning Research Intern | Toronto, ON, Canada / NYC (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) |
-| today | **Synopsys** | R&D Engineering Intern<br>Master's | Sunnyvale, CA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20028) |
-| today | **The Church of Jesus Christ of Latter-day Saints** | Data Scientist Intern | Salt Lake City, UT | vanshb03 | [apply](https://go.vansh.nyc/22N) |
-| today | **The Wonderful Company** | CSR Intern, Health and Wellness Data and Analytics | Los Angeles, CA | vanshb03 | [apply](https://go.vansh.nyc/22O) |
-| today | **Trimble** | Software Product Manager (Summer 2027) | CO, Westminster | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers?q=R58286) |
-| 1d ago | **Midwest Heritage, A Hy-Vee Company** | Applications Systems Internship Summer 2027 | West Des Moines, IA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22ce6f665b591caac3c8fa?utm_campaign=1079&utm_source=git) |
+| today | 🔥 **Amazon** | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Boston, Massachusetts, USA | Company portals | [apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
+| today | ⭐ **CrowdStrike** | Marketing and Analytics Launch Intern | Redmond, WA / Sunnyvale, CA | SimplifyJobs | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600) |
+| today | **Alexion** | Statistical Programming Intern | Boston, MA | SimplifyJobs | [apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
+| today | **Genentech** | 2027 Summer Intern – Agentic AI & Digital Pathology | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+%E2%80%93+Agentic+AI+%26+Digital+Pathology+132323) |
+| today | **Jabil** | Automation Engineer (MDC) Intern | Clinton, MA | zapplyjobs | [apply](https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers?q=J2471651) |
+| no date · seen today | **National Life** | Actuarial Systems Intern - Summer 2027 | Addison, TX; Montpelier, VT | Company portals | [apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) |
+| today | **Port Authority NY NJ** | Summer Intern - Data Analytics & Digital Products | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false) |
+| today | **Roche** | Digital Pathology Intern<br>Master's/PhD | Santa Clara, CA | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718) |
+| today | **Samsung Research America** | Speech Research Intern - ASR Interpretability<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002) |
+| today | **The Wonderful Company** | Corporate Social Responsibility Intern - Health and Wellness Data and Analytics | Shafter, CA / LA | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518) |
+| today | **UTA** | Data Reporting and Analytics Intern | Salt Lake City, UT (+1 more) | SimplifyJobs | [apply](https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820) |
 
 ## Watched company portals
 

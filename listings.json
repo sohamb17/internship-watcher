@@ -674,6 +674,20 @@
 "src": "simplify",
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194"
 },
+"alexion|programming statistical": {
+"company": "Alexion",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20803,
+"loc": "Boston, MA",
+"posted": 20803,
+"role": "Statistical Programming Intern",
+"src": "simplify",
+"url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761"
+},
 "allegion|engineering software systems": {
 "company": "Allegion",
 "degrees": [],
@@ -905,6 +919,16 @@
 "role": "Software Development Engineer Intern, Artificial General Intelligence",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Bf"
+},
+"amazon|artificial engineer general intelligence nlp": {
+"company": "Amazon",
+"degrees": [],
+"found": 20803,
+"loc": "Boston, Massachusetts, USA",
+"posted": 20803,
+"role": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+"src": "ats",
+"url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence"
 },
 "amazon|asic engineer": {
 "company": "Amazon",
@@ -7523,6 +7547,18 @@
 "src": "simplify",
 "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors"
 },
+"crowdstrike|analytics launch marketing": {
+"company": "CrowdStrike",
+"degrees": [
+"Bachelor's"
+],
+"found": 20803,
+"loc": "Redmond, WA / Sunnyvale, CA",
+"posted": 20803,
+"role": "Marketing and Analytics Launch Intern",
+"src": "simplify",
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600"
+},
 "crowdstrike|launch ops rev": {
 "company": "CrowdStrike",
 "degrees": [
@@ -10242,6 +10278,16 @@
 "role": "2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery)",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+AIBT+CsCoE+%28Agentic+AI+for+Drug+Discovery%29+131832"
+},
+"genentech|agentic ai digital pathology": {
+"company": "Genentech",
+"degrees": [],
+"found": 20803,
+"loc": "South San Francisco",
+"posted": 20803,
+"role": "2027 Summer Intern – Agentic AI & Digital Pathology",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Genentech+2027+Summer+Intern+%E2%80%93+Agentic+AI+%26+Digital+Pathology+132323"
 },
 "genentech|ai aibt biology generative reasoning scientific translation": {
 "company": "Genentech",
@@ -13827,6 +13873,16 @@
 "role": "IT Programmer Analyst Intern",
 "src": "zapply",
 "url": "https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386"
+},
+"jabil|automation engineer mdc": {
+"company": "Jabil",
+"degrees": [],
+"found": 20803,
+"loc": "Clinton, MA",
+"posted": 20803,
+"role": "Automation Engineer (MDC) Intern",
+"src": "zapply",
+"url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers?q=J2471651"
 },
 "jabil|electronics engineer power software": {
 "company": "Jabil",
@@ -19263,6 +19319,16 @@
 "src": "simplify",
 "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/XMLNAME--Year-Round--Graduate-Intern---Marine-Hydrokinetic-Data-Curation_R14565"
 },
+"nationallife|actuarial systems": {
+"company": "National Life",
+"degrees": [],
+"found": 20803,
+"loc": "Addison, TX; Montpelier, VT",
+"posted": null,
+"role": "Actuarial Systems Intern - Summer 2027",
+"src": "ats",
+"url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009"
+},
 "nationallife|market research": {
 "company": "National Life",
 "degrees": [],
@@ -22208,6 +22274,19 @@
 "src": "simplify",
 "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false"
 },
+"portauthoritynynj|analytics data digital products": {
+"company": "Port Authority NY NJ",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20803,
+"loc": "NYC",
+"posted": 20803,
+"role": "Summer Intern - Data Analytics & Digital Products",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false"
+},
 "portauthoritynynj|engineering solutions technology": {
 "company": "Port Authority NY NJ",
 "degrees": [],
@@ -23788,6 +23867,19 @@
 "src": "nointernship",
 "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2"
 },
+"roche|digital pathology": {
+"company": "Roche",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "Digital Pathology Intern",
+"src": "simplify",
+"url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718"
+},
 "rocketcompanies|analyst data": {
 "company": "Rocket Companies",
 "degrees": [],
@@ -24369,6 +24461,19 @@
 "role": "2027 Summer Intern, Wireless Connectivity & AI Incubation Research",
 "src": "zshah",
 "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002"
+},
+"samsungresearchamerica|asr interpretability research speech": {
+"company": "Samsung Research America",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20803,
+"loc": "Mountain View, CA",
+"posted": 20803,
+"role": "Speech Research Intern - ASR Interpretability",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002"
 },
 "samsungresearchamerica|computational designer": {
 "company": "Samsung Research America",
@@ -27982,6 +28087,16 @@
 "src": "zapply",
 "url": "https://travelers.wd5.myworkdayjobs.com/en-US/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1"
 },
+"thewonderful|analytics corporate data health responsibility social wellness": {
+"company": "The Wonderful Company",
+"degrees": [],
+"found": 20803,
+"loc": "Shafter, CA / LA",
+"posted": 20803,
+"role": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
+"src": "simplify",
+"url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518"
+},
 "thewonderful|analytics csr data health wellness": {
 "company": "The Wonderful Company",
 "degrees": [],
@@ -29809,6 +29924,18 @@
 "role": "Application Developer Intern",
 "src": "simplify",
 "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447"
+},
+"uta|analytics data reporting": {
+"company": "UTA",
+"degrees": [
+"Bachelor's"
+],
+"found": 20803,
+"loc": "Salt Lake City, UT",
+"posted": 20803,
+"role": "Data Reporting and Analytics Intern",
+"src": "simplify",
+"url": "https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820"
 },
 "v2x|ai engineering": {
 "company": "V2X",
