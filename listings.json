@@ -1363,6 +1363,16 @@
 "src": "speedy",
 "url": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666"
 },
+"amerisourcebergen|development it software": {
+"company": "AmerisourceBergen",
+"degrees": [],
+"found": 20803,
+"loc": "Conshohocken, PA",
+"posted": 20803,
+"role": "IT Software Development Intern",
+"src": "speedy",
+"url": "https://myhrabc.wd5.myworkdayjobs.com/en-US/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039"
+},
 "ametek|ai analytics": {
 "company": "AMETEK",
 "degrees": [
@@ -6885,6 +6895,26 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true"
 },
+"collaborativerobotics|agentic rising robotics senior swe": {
+"company": "Collaborative Robotics",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "SWE Intern - Agentic Robotics - Rising Senior Undergraduate",
+"src": "speedy",
+"url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686"
+},
+"collaborativerobotics|agentic robotics swe": {
+"company": "Collaborative Robotics",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "SWE Intern - Agentic Robotics - Graduate",
+"src": "speedy",
+"url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5"
+},
 "collaborativerobotics|ai engineer research": {
 "company": "Collaborative Robotics",
 "degrees": [
@@ -6908,6 +6938,26 @@
 "role": "Software Engineer Intern - Autonomy",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true"
+},
+"collaborativerobotics|autonomy rising senior swe": {
+"company": "Collaborative Robotics",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "SWE Intern - Autonomy - Rising Senior",
+"src": "speedy",
+"url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0"
+},
+"collaborativerobotics|autonomy swe": {
+"company": "Collaborative Robotics",
+"degrees": [],
+"found": 20803,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "SWE Intern - Autonomy",
+"src": "speedy",
+"url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56"
 },
 "collaborativerobotics|platform swe": {
 "company": "Collaborative Robotics",
@@ -7369,6 +7419,19 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b"
+},
+"coserv|estate gis real": {
+"company": "CoServ",
+"degrees": [
+"Bachelor's",
+"Associate's"
+],
+"found": 20803,
+"loc": "Corinth, TX",
+"posted": 20803,
+"role": "GIS Real Estate Intern",
+"src": "simplify",
+"url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd"
 },
 "costco|ai digital infosec ml services": {
 "company": "Costco",
@@ -13571,6 +13634,16 @@
 "role": "Software Development Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Vi"
+},
+"intuitivemachines|infrastructure v": {
+"company": "Intuitive Machines",
+"degrees": [],
+"found": 20803,
+"loc": "San Jose, CA, United States",
+"posted": 20802,
+"role": "Intern, V&V Infrastructure",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b22e1211088b4cc18e4525c?utm_campaign=1079&utm_source=git"
 },
 "intuitivesurgical|ai engineering global operations solutions": {
 "company": "Intuitive Surgical",
@@ -23324,6 +23397,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1za"
 },
+"reliancematrix|engineering software": {
+"company": "Reliance Matrix",
+"degrees": [],
+"found": 20803,
+"loc": "Philadelphia, PA",
+"posted": 20802,
+"role": "Software Engineering Co-Op",
+"src": "speedy",
+"url": "https://rsli.wd503.myworkdayjobs.com/en-US/rsli-confidential/job/Philadelphia-PA/Software-Engineering-Co-Op_R6932"
+},
 "relling|engineer robotics software": {
 "company": "Relling",
 "degrees": [],
@@ -27373,6 +27456,16 @@
 "role": "Embedded Systems Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1YW"
+},
+"terrapower|ai developer": {
+"company": "TerraPower",
+"degrees": [],
+"found": 20803,
+"loc": "Bellevue, WA",
+"posted": 20803,
+"role": "AI Developer Intern",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009"
 },
 "terrapower|ai developer finance": {
 "company": "TerraPower",

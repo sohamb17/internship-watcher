@@ -1,22 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 20:30 UTC · 11 new listings_
+_Updated 2026-12-16 21:00 UTC · 9 new listings_
 
-## New listings (11) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Amazon** | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | Boston, Massachusetts, USA | Company portals | [apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
-| today | ⭐ **CrowdStrike** | Marketing and Analytics Launch Intern | Redmond, WA / Sunnyvale, CA | SimplifyJobs | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600) |
-| today | **Alexion** | Statistical Programming Intern | Boston, MA | SimplifyJobs | [apply](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761) |
-| today | **Genentech** | 2027 Summer Intern – Agentic AI & Digital Pathology | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+%E2%80%93+Agentic+AI+%26+Digital+Pathology+132323) |
-| today | **Jabil** | Automation Engineer (MDC) Intern | Clinton, MA | zapplyjobs | [apply](https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers?q=J2471651) |
-| no date · seen today | **National Life** | Actuarial Systems Intern - Summer 2027 | Addison, TX; Montpelier, VT | Company portals | [apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) |
-| today | **Port Authority NY NJ** | Summer Intern - Data Analytics & Digital Products | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false) |
-| today | **Roche** | Digital Pathology Intern<br>Master's/PhD | Santa Clara, CA | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718) |
-| today | **Samsung Research America** | Speech Research Intern - ASR Interpretability<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002) |
-| today | **The Wonderful Company** | Corporate Social Responsibility Intern - Health and Wellness Data and Analytics | Shafter, CA / LA | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518) |
-| today | **UTA** | Data Reporting and Analytics Intern | Salt Lake City, UT (+1 more) | SimplifyJobs | [apply](https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820) |
+| today | **AmerisourceBergen** | IT Software Development Intern | Conshohocken, PA | speedyapply | [apply](https://myhrabc.wd5.myworkdayjobs.com/en-US/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
+| today | **Collaborative Robotics** | SWE Intern - Agentic Robotics - Graduate | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5) |
+| today | **Collaborative Robotics** | SWE Intern - Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686) |
+| today | **Collaborative Robotics** | SWE Intern - Autonomy | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56) |
+| today | **Collaborative Robotics** | SWE Intern - Autonomy - Rising Senior | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0) |
+| today | **CoServ** | GIS Real Estate Intern | Corinth, TX | SimplifyJobs | [apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
+| today | **TerraPower** | AI Developer Intern | Bellevue, WA | zapplyjobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
+| 1d ago | **Intuitive Machines** | Intern, V&V Infrastructure | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22e1211088b4cc18e4525c?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Reliance Matrix** | Software Engineering Co-Op | Philadelphia, PA | speedyapply | [apply](https://rsli.wd503.myworkdayjobs.com/en-US/rsli-confidential/job/Philadelphia-PA/Software-Engineering-Co-Op_R6932) |
 
 ## Watched company portals
 
