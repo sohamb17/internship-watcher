@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 14:30 UTC · 0 new listings_
+_Updated 2026-12-16 15:00 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Johnson & Johnson** | Quality Data Science Co-Op , Summer 2027 | Cincinnati, Ohio, United States... | zapplyjobs | [apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629) |
 
 ## Watched company portals
 
