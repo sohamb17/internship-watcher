@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 15:00 UTC · 1 new listing_
+_Updated 2026-12-16 15:30 UTC · 4 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Johnson & Johnson** | Quality Data Science Co-Op , Summer 2027 | Cincinnati, Ohio, United States... | zapplyjobs | [apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629) |
+| today | **Micron** | Intern - TSE KEG Engineer | Boise, ID, US (+1 more) | Company portals | [apply](https://micron.eightfold.ai/careers/job/46134023) |
+| today | **Nokia** | Nokia Bell Labs RFIC Research Co-op | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879) |
+| today | **Nokia** | Nokia Bell Labs Thermal Research Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821) |
+| today | **Sherwin-Williams** | HR Co-Op - Learning  & Organizational Development | Cleveland, OH, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631289) |
 
 ## Watched company portals
 
