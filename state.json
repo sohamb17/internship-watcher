@@ -497,7 +497,7 @@
 "workday:https://vermeer.wd5.myworkdayjobs.com/externalcareersite": 20797,
 "workday:https://visa.wd5.myworkdayjobs.com/Visa": 20781,
 "workday:https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers": 20801,
-"workday:https://vsp.wd1.myworkdayjobs.com/vspvisioncareers": 20802,
+"workday:https://vsp.wd1.myworkdayjobs.com/vspvisioncareers": 20803,
 "workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": 20803,
 "workday:https://zendesk.wd1.myworkdayjobs.com/zendesk": 20797,
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
@@ -671,6 +671,24 @@
 "sk": "5674a273-c7d2-4343-b707-c12c54527c2a",
 "src": "vansh",
 "url": "https://go.vansh.nyc/22w"
+},
+{
+"company": "Philo Labs",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"dk": "philo|member staff technical",
+"found": 20803,
+"loc": "SF",
+"more": 1,
+"night": true,
+"posted": 20795,
+"role": "Member of Technical Staff Intern",
+"sk": "4369dfb3-d3ae-4686-b93d-79a09bcc5057",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true"
 }
 ],
 "roles": {
@@ -7857,6 +7875,7 @@
 "philips|operations service": 20799,
 "phillips66|analytical eri solutions": 20760,
 "philohomes|engineer full stack": 20795,
+"philo|member staff technical": 20803,
 "phoebe|engineer software": 20759,
 "phoebe|engineering software": 20803,
 "phonely|engineer software": 20803,
@@ -16366,7 +16385,7 @@
 "jobright:6afc87011e98d304ea7f18b5": 20796,
 "jobright:6afc8ab493c0a36328a8c82e": 20777,
 "jobright:6afc8c537df9c4ceafebafd2": 20775,
-"jobright:6afc8fb13786d28f2145a2eb": 20775,
+"jobright:6afc8fb13786d28f2145a2eb": 20803,
 "jobright:6afc903893c0a36328a8cabe": 20775,
 "jobright:6afc91ba3786d28f2145a40e": 20774,
 "jobright:6afc93256919d6792ef9f5ea": 20775,
@@ -19631,6 +19650,7 @@
 "431f434f-cadc-4e52-be89-6441e53f0c40": 20759,
 "432e60f0-f4e4-4063-bb04-172b596b03a8": 20789,
 "433f257b-7e1a-4be0-a120-7ade784bff78": 20759,
+"4369dfb3-d3ae-4686-b93d-79a09bcc5057": 20803,
 "436c4c36-f3de-487a-83b6-492a4266d8ff": 20803,
 "4374aa77-1cb7-43ac-b98c-61c5c9bc7f02": 20803,
 "4380e085-d294-474c-8406-d6adf347b44e": 20775,
@@ -25220,6 +25240,7 @@
 "28e0b616-5908-442e-9b2c-2f3a1e4b97f1": 20787,
 "291539c6-39c5-474b-a487-e3aa9c032f34": 20775,
 "29458634-8c95-4a28-93d4-c1f7e2a0545d": 20769,
+"296ac33f-b083-43ab-9089-f4c9cdd999f0": 20803,
 "296e2371-019d-4a3a-bcf0-9276f913e41e": 20784,
 "297cfb4c-c702-4688-be79-fbddabec45a0": 20759,
 "29ba1a98-6cc9-4375-94d7-4790902231b3": 20803,

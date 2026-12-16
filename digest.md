@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 11:00 UTC · 12 new listings_
+_Updated 2026-12-16 11:30 UTC · 13 new listings_
 
-## New listings (12) — FAANG+ first, then newest
+## New listings (13) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@ _Updated 2026-12-16 11:00 UTC · 12 new listings_
 | 1d ago | **Rockwell Automation** | Intern - AI Software Engineering - June-August 2027 | Mayfield Heights, OH +1 | speedyapply | [apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1) |
 | 1d ago | **Sephora** | AI Analyst Intern, Merchandising | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/22u) |
 | 1d ago | **Smartsheet Job Ads** | Revenue Operations Analytics Intern | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/22w) |
+| 8d ago | **Philo Labs** | Member of Technical Staff Intern | SF (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true) |
 
 ## Watched company portals
 
