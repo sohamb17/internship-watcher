@@ -689,6 +689,24 @@
 "sk": "4369dfb3-d3ae-4686-b93d-79a09bcc5057",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true"
+},
+{
+"company": "HUD",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"dk": "hud|engineer research",
+"found": 20803,
+"loc": "SF / Singapore",
+"more": null,
+"night": true,
+"posted": 20803,
+"role": "Research Engineer Intern",
+"sk": "bd255125-acbb-4157-9c7f-2c033888fa9e",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true"
 }
 ],
 "roles": {
@@ -4944,6 +4962,7 @@
 "hudsonrivertrading|developer fpga verification": 20803,
 "hudsonrivertrading|engineer software": 20803,
 "hudsonrivertrading|engineering software": 20803,
+"hud|engineer research": 20803,
 "hughes|engineering software": 20774,
 "humana|conference engineers society technology women": 20767,
 "humblerobotics|autonomy data engineer": 20803,
@@ -20471,6 +20490,7 @@
 "7358be13-bdfe-4e65-a931-2e842c76a8c3": 20768,
 "7384b9a6-dfcd-480e-8924-0f52cfbbbec8": 20788,
 "739ae24d-f265-4a6f-94a3-78e4e1ae573e": 20803,
+"739ce7ec-5c96-4160-adaf-15327740f727": 20803,
 "739eb688-a04e-4f00-8f2e-59c3116e0c56": 20803,
 "73aba348-3766-42da-95f5-af2bf255384f": 20759,
 "73b3f6a8-64fc-4121-9f03-57845bb24672": 20803,
@@ -21768,6 +21788,7 @@
 "bc95ef3d-75d4-459b-bd69-5d99d0e7f95c": 20803,
 "bcdcec45-2483-4ebd-8b02-b763219eecec": 20803,
 "bceab5b7-3998-40bc-a91d-81acecd26776": 20803,
+"bd255125-acbb-4157-9c7f-2c033888fa9e": 20803,
 "bd284fb3-53b0-4465-abd6-86445c4a9a0a": 20775,
 "bd2a3081-2f8c-4386-9a00-2cccf3b1ff43": 20797,
 "bd306e49-f421-4641-bfb3-23ea37ddb4e4": 20803,

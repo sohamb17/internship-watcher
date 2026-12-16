@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 11:30 UTC · 13 new listings_
+_Updated 2026-12-16 12:00 UTC · 14 new listings_
 
-## New listings (13) — FAANG+ first, then newest
+## New listings (14) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@ _Updated 2026-12-16 11:30 UTC · 13 new listings_
 | today | **Collaborative Robotics** | SWE Intern - Platform | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a) |
 | today | **Crane Co.** | Test Engineering Intern (Electrical Test) | Burbank, California | zapplyjobs | [apply](https://cranecompany.wd5.myworkdayjobs.com/en-US/careers?q=JR103012) |
 | today | **Foot Locker** | GenAI & Automation Intern, Technology | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/22m) |
+| today | **HUD** | Research Engineer Intern | SF / Singapore | SimplifyJobs | [apply](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true) |
 | today | **Johnson & Johnson** | Production Engineering Co-op | Danvers, Massachusetts, United... | zapplyjobs | [apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ?q=R-099226) |
 | 1d ago | **FR8relay** | Software Engineer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b221a31665b591caac38c8d?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Infleqtion** | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, CO +2 | speedyapply | [apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) |
