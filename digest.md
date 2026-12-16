@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 01:30 UTC · 5 new listings_
+_Updated 2026-12-16 02:00 UTC · 0 new listings_
 
-## New listings (5) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **CoBot** | AI Research Engineer Intern | Santa Clara, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/229) |
-| today | **Lucid Motors** | Intern, IT Applications Engineering, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290760007) |
-| 1d ago | **Mouser** | Software Development Engineer Intern | Mansfield, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21c38f3e9ec7da8310e17b?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Neptune Medical** | FPGA & Embedded Vision Engineer Co-op | Burlingame, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b21d38f3e9ec7da8310e9cd?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Stirista** | Software Engineering/PMO Intern | San Antonio, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa8595ca77a53f5a1578d17?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
