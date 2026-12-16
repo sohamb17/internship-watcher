@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 03:30 UTC · 3 new listings_
+_Updated 2026-12-16 04:00 UTC · 1 new listing_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Invesco** | Early Career Intern – Offensive Security | Houston, Texas | zapplyjobs | [apply](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ?q=R-16145) |
-| 1d ago | **Mouser** | Artificial Intelligence Development Intern | Mansfield, TX | vanshb03 | [apply](https://go.vansh.nyc/22e) |
-| 1d ago | **Mouser** | Systems Engineer Intern | Mansfield, TX | vanshb03 | [apply](https://go.vansh.nyc/22d) |
+| 1d ago | **Keurig Dr Pepper Inc.** | Fall 2027 Co-op - Mobile App Development | Burlington, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aa015415b2d5633ef3bc4fc?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
