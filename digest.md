@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 15:30 UTC · 4 new listings_
+_Updated 2026-12-16 16:00 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Micron** | Intern - TSE KEG Engineer | Boise, ID, US (+1 more) | Company portals | [apply](https://micron.eightfold.ai/careers/job/46134023) |
-| today | **Nokia** | Nokia Bell Labs RFIC Research Co-op | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879) |
-| today | **Nokia** | Nokia Bell Labs Thermal Research Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821) |
-| today | **Sherwin-Williams** | HR Co-Op - Learning  & Organizational Development | Cleveland, OH, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631289) |
+| today | **Aerospace Corporation** | 2027 Space Industry Market & Business Analyst Graduate Intern | El Segundo, CA | zapplyjobs | [apply](https://aero.wd5.myworkdayjobs.com/en-US/external?q=R017491) |
+| today | **Marmon Holdings** | Fleet Engineering Intern | Chicago, IL | zapplyjobs | [apply](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships?q=JR0000047571) |
+| today | **Mouser** | ERP Software Engineer Intern | Mansfield, TX | vanshb03 | [apply](https://go.vansh.nyc/22A) |
 
 ## Watched company portals
 
