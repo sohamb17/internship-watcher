@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 17:30 UTC · 1 new listing_
+_Updated 2026-12-16 18:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - Efficient AI | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557139312) |
+| today | **Nokia** | Bell Labs Machine Learning & AI Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732) |
 
 ## Watched company portals
 
