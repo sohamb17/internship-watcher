@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 09:00 UTC · 11 new listings_
+_Updated 2026-12-16 09:30 UTC · 12 new listings_
 
-## New listings (11) — FAANG+ first, then newest
+## New listings (12) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ _Updated 2026-12-16 09:00 UTC · 11 new listings_
 | 1d ago | **NXP Semiconductors** | AI/ML ASIC Design and Implementation Automation Intern - Summer 2027 | San Diego Metropolitan Area, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b220cbc19685f257d0ac736?utm_campaign=1079&utm_source=git) |
 | 1d ago | **Rockwell Automation** | Intern - AI Software Engineering - June-August 2027 | Mayfield Heights, OH +1 | speedyapply | [apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1) |
 | 1d ago | **Sephora** | AI Analyst Intern, Merchandising | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/22u) |
+| 1d ago | **Smartsheet Job Ads** | Revenue Operations Analytics Intern | Bellevue, WA | vanshb03 | [apply](https://go.vansh.nyc/22w) |
 
 ## Watched company portals
 

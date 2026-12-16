@@ -657,6 +657,20 @@
 "sk": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103012",
 "src": "zapply",
 "url": "https://cranecompany.wd5.myworkdayjobs.com/en-US/careers?q=JR103012"
+},
+{
+"company": "Smartsheet Job Ads",
+"degrees": [],
+"dk": "smartsheetjobads|analytics operations revenue",
+"found": 20803,
+"loc": "Bellevue, WA",
+"more": null,
+"night": true,
+"posted": 20802,
+"role": "Revenue Operations Analytics Intern",
+"sk": "5674a273-c7d2-4343-b707-c12c54527c2a",
+"src": "vansh",
+"url": "https://go.vansh.nyc/22w"
 }
 ],
 "roles": {
@@ -9080,6 +9094,7 @@
 "smartflowersolar|27 embedded engineering systems": 20759,
 "smartsheetjobads|agent engineering software": 20803,
 "smartsheetjobads|ai engineering experience software team": 20803,
+"smartsheetjobads|analytics operations revenue": 20803,
 "smartsheetjobads|engineer find software team": 20796,
 "smartsheetjobads|engineering graph knowledge software": 20803,
 "smartsheetjobads|engineering management resource software team": 20803,
@@ -25754,6 +25769,7 @@
 "55e3ad48-8d83-4e3a-956a-1102208121e8": 20803,
 "560aaccc-0957-423f-a3bb-7e8c748c2201": 20788,
 "56665406-eaf5-434c-a9f7-5cea36a92dfd": 20803,
+"5674a273-c7d2-4343-b707-c12c54527c2a": 20803,
 "5677a080-0063-4446-b45d-e009fcb9cc81": 20797,
 "569931ac-e0c8-437d-af92-78916b098651": 20803,
 "569be888-1e6f-493d-9835-5383206d3150": 20803,
@@ -28311,7 +28327,7 @@
 "https://zapply.jobs/l/d/greenhouse-waymo-8418200": 20787,
 "https://zapply.jobs/l/d/greenhouse-waymo-8458009": 20803,
 "https://zapply.jobs/l/d/greenhouse-waymo-8464008": 20803,
-"https://zapply.jobs/l/d/greenhouse-waymo-8465430": 20802,
+"https://zapply.jobs/l/d/greenhouse-waymo-8465430": 20803,
 "https://zapply.jobs/l/d/greenhouse-waymo-8471060": 20799,
 "https://zapply.jobs/l/d/greenhouse-xometry-5317293007": 20801,
 "https://zapply.jobs/l/d/greenhouse-xpengmotors-8975276002": 20803,
