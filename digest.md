@@ -1,6 +1,6 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 07:03 UTC · 9 new listings_
+_Updated 2026-12-16 07:30 UTC · 9 new listings_
 
 ## New listings (9) — FAANG+ first, then newest
 
