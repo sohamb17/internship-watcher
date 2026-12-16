@@ -1,19 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 22:00 UTC · 8 new listings_
+_Updated 2026-12-16 22:30 UTC · 1 new listing_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Security Research Intern, SPEAR Team | Redmond, WA | vanshb03 | [apply](https://go.vansh.nyc/232) |
-| today | **Genentech** | 2027 Summer Intern - Computational Sciences Center of Excellence (CsCOE) - Analytics and... | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Computational+Sciences+Center+of+Excellence+%28CsCOE%29+-+Analytics+and...+132040) |
-| today | **HPE** | HPE Labs - Quantum Computing Research Associate Intern | Milpitas, California, United... | zapplyjobs | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1218730) |
-| today | **Red Bull** | Data Analytics & CRM Intern | Harrison, NJ (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/230) |
-| today | **Sherwin-Williams** | 2027 Summer Engineering Co-Op - Portland, OR | Portland, OR, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625175) |
-| today | **Sherwin-Williams** | 2027 Summer Engineering Co-Op - Richmond, KY | Richmond, KY, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625178) |
-| today | **Toyota Research Institute** | Robotics Intern, Interactive Robot Policy Learning | Cambridge, MA (+1 more) | Company portals | [apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab) |
-| 2d ago | **Institute for Building Technology and Safety** | AI Customer Contact Testing Intern | Ashburn, VA | vanshb03 | [apply](https://go.vansh.nyc/231) |
+| today | **PTC** | Onshape Security Engineering Intern (Summer 2027) | Boston, MA, USA | zapplyjobs | [apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc?q=JR113303) |
 
 ## Watched company portals
 
