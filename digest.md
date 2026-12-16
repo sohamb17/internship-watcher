@@ -1,16 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 21:30 UTC · 5 new listings_
+_Updated 2026-12-16 22:00 UTC · 8 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Security Research: Internship Opportunities, SPEAR Team | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557114594) |
-| no date · seen today | **Anduril** | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | Company portals | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
-| today | **ASML** | Internship - Data Science & Computer Vision | San Diego, CA, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00361796) |
-| today | **Genentech** | 2027 Summer Intern - Data and Digital Catalysts | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Data+and+Digital+Catalysts+132043) |
-| today | **Lockheed Martin** | Software Engineer (Cyber) - Intern | MD,US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478571656) |
+| today | 🔥 **Microsoft** | Security Research Intern, SPEAR Team | Redmond, WA | vanshb03 | [apply](https://go.vansh.nyc/232) |
+| today | **Genentech** | 2027 Summer Intern - Computational Sciences Center of Excellence (CsCOE) - Analytics and... | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Computational+Sciences+Center+of+Excellence+%28CsCOE%29+-+Analytics+and...+132040) |
+| today | **HPE** | HPE Labs - Quantum Computing Research Associate Intern | Milpitas, California, United... | zapplyjobs | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1218730) |
+| today | **Red Bull** | Data Analytics & CRM Intern | Harrison, NJ (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/230) |
+| today | **Sherwin-Williams** | 2027 Summer Engineering Co-Op - Portland, OR | Portland, OR, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625175) |
+| today | **Sherwin-Williams** | 2027 Summer Engineering Co-Op - Richmond, KY | Richmond, KY, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625178) |
+| today | **Toyota Research Institute** | Robotics Intern, Interactive Robot Policy Learning | Cambridge, MA (+1 more) | Company portals | [apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab) |
+| 2d ago | **Institute for Building Technology and Safety** | AI Customer Contact Testing Intern | Ashburn, VA | vanshb03 | [apply](https://go.vansh.nyc/231) |
 
 ## Watched company portals
 

@@ -10432,6 +10432,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+AI+for+Drug+Discovery%22+129909"
 },
+"genentech|analytics center computational cscoe excellence sciences": {
+"company": "Genentech",
+"degrees": [],
+"found": 20803,
+"loc": "South San Francisco",
+"posted": 20803,
+"role": "2027 Summer Intern - Computational Sciences Center of Excellence (CsCOE) - Analytics and...",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Computational+Sciences+Center+of+Excellence+%28CsCOE%29+-+Analytics+and...+132040"
+},
 "genentech|analytics data service": {
 "company": "Genentech",
 "degrees": [],
@@ -12543,6 +12553,16 @@
 "src": "zapply",
 "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1213085"
 },
+"hpe|associate computing hpe labs quantum research": {
+"company": "HPE",
+"degrees": [],
+"found": 20803,
+"loc": "Milpitas, California, United...",
+"posted": 20803,
+"role": "HPE Labs - Quantum Computing Research Associate Intern",
+"src": "zapply",
+"url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe?q=1218730"
+},
 "hpe|automation engineering": {
 "company": "HPE",
 "degrees": [],
@@ -13437,6 +13457,16 @@
 "role": "Rotational Technology Intern",
 "src": "simplify",
 "url": "https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-Technology-Intern_JR103457"
+},
+"instituteforbuildingandsafety|ai contact customer testing": {
+"company": "Institute for Building Technology and Safety",
+"degrees": [],
+"found": 20803,
+"loc": "Ashburn, VA",
+"posted": 20801,
+"role": "AI Customer Contact Testing Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/231"
 },
 "integrate|engineer software": {
 "company": "Integrate",
@@ -18642,6 +18672,16 @@
 "src": "ats",
 "url": "https://microsoft.eightfold.ai/careers/job/1970393557114594"
 },
+"microsoft|research security spear team": {
+"company": "Microsoft",
+"degrees": [],
+"found": 20803,
+"loc": "Redmond, WA",
+"posted": 20803,
+"role": "Security Research Intern, SPEAR Team",
+"src": "vansh",
+"url": "https://go.vansh.nyc/232"
+},
 "microsoft|research ux": {
 "company": "Microsoft",
 "degrees": [],
@@ -23324,6 +23364,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Wh"
 },
+"redbull|analytics crm data": {
+"company": "Red Bull",
+"degrees": [],
+"found": 20803,
+"loc": "Harrison, NJ",
+"posted": 20803,
+"role": "Data Analytics & CRM Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/230"
+},
 "redbull|data science": {
 "company": "Red Bull",
 "degrees": [],
@@ -25393,6 +25443,26 @@
 "role": "HR Co-Op - Learning  & Organizational Development",
 "src": "zapply",
 "url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2631289"
+},
+"sherwinwilliams|engineering ky richmond": {
+"company": "Sherwin-Williams",
+"degrees": [],
+"found": 20803,
+"loc": "Richmond, KY, United States",
+"posted": 20803,
+"role": "2027 Summer Engineering Co-Op - Richmond, KY",
+"src": "zapply",
+"url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625178"
+},
+"sherwinwilliams|engineering or portland": {
+"company": "Sherwin-Williams",
+"degrees": [],
+"found": 20803,
+"loc": "Portland, OR, United States",
+"posted": 20803,
+"role": "2027 Summer Engineering Co-Op - Portland, OR",
+"src": "zapply",
+"url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625175"
 },
 "shieldai|6381 engineer hardware june software test": {
 "company": "Shield AI",
@@ -29194,6 +29264,16 @@
 "role": "Robotics Intern, Generalist Robot Learning (GRL)",
 "src": "ats",
 "url": "https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943"
+},
+"toyotaresearchinstitute|interactive learning policy robot robotics": {
+"company": "Toyota Research Institute",
+"degrees": [],
+"found": 20803,
+"loc": "Cambridge, MA",
+"posted": 20803,
+"role": "Robotics Intern, Interactive Robot Policy Learning",
+"src": "ats",
+"url": "https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab"
 },
 "toyotaresearchinstitute|learning postdoctoral researcher robotics trustworthy uncertainty under": {
 "company": "Toyota Research Institute",
