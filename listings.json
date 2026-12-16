@@ -1606,6 +1606,16 @@
 "src": "ats",
 "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007"
 },
+"anduril|connected engineer software warfare": {
+"company": "Anduril",
+"degrees": [],
+"found": 20803,
+"loc": "Washington, District of Columbia, United States",
+"posted": null,
+"role": "2027 Software Engineer Intern - Connected Warfare",
+"src": "ats",
+"url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007"
+},
 "anduril|control engineer guidance navigation": {
 "company": "Anduril",
 "degrees": [],
@@ -2537,6 +2547,16 @@
 "role": "Internship -  Machine Learning and image-based EUV system setup",
 "src": "ats",
 "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship----Machine-Learning-and-image-based-EUV-system-setup_J-00356567"
+},
+"asml|computer data science vision": {
+"company": "ASML",
+"degrees": [],
+"found": 20803,
+"loc": "San Diego, CA, USA",
+"posted": 20803,
+"role": "Internship - Data Science & Computer Vision",
+"src": "zapply",
+"url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00361796"
 },
 "asml|connectivity design development electrical electronics engineering": {
 "company": "ASML",
@@ -10432,6 +10452,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Genentech+%222027+Summer+Intern+-+Software+Engineer+%28Robotics%29+-+Lab+Automation%22+129832"
 },
+"genentech|catalysts data digital": {
+"company": "Genentech",
+"degrees": [],
+"found": 20803,
+"loc": "South San Francisco",
+"posted": 20803,
+"role": "2027 Summer Intern - Data and Digital Catalysts",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Data+and+Digital+Catalysts+132043"
+},
 "genentech|cbm coe cs ophthamology": {
 "company": "Genentech",
 "degrees": [],
@@ -16086,6 +16116,16 @@
 "src": "speedy",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478226301"
 },
+"lockheedmartin|cyber engineer software": {
+"company": "Lockheed Martin",
+"degrees": [],
+"found": 20803,
+"loc": "MD,US",
+"posted": 20803,
+"role": "Software Engineer (Cyber) - Intern",
+"src": "ats",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478571656"
+},
 "lockheedmartin|cyber security": {
 "company": "Lockheed Martin",
 "degrees": [],
@@ -18591,6 +18631,16 @@
 "role": "Research Intern - OneDrive and SharePoint",
 "src": "ats",
 "url": "https://microsoft.eightfold.ai/careers/job/1970393557136624"
+},
+"microsoft|opportunities research security spear team": {
+"company": "Microsoft",
+"degrees": [],
+"found": 20803,
+"loc": "Redmond, WA, US",
+"posted": 20803,
+"role": "Security Research: Internship Opportunities, SPEAR Team",
+"src": "ats",
+"url": "https://microsoft.eightfold.ai/careers/job/1970393557114594"
 },
 "microsoft|research ux": {
 "company": "Microsoft",

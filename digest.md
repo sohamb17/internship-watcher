@@ -1,20 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 21:00 UTC · 9 new listings_
+_Updated 2026-12-16 21:30 UTC · 5 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AmerisourceBergen** | IT Software Development Intern | Conshohocken, PA | speedyapply | [apply](https://myhrabc.wd5.myworkdayjobs.com/en-US/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) |
-| today | **Collaborative Robotics** | SWE Intern - Agentic Robotics - Graduate | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5) |
-| today | **Collaborative Robotics** | SWE Intern - Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686) |
-| today | **Collaborative Robotics** | SWE Intern - Autonomy | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56) |
-| today | **Collaborative Robotics** | SWE Intern - Autonomy - Rising Senior | Santa Clara, CA | speedyapply | [apply](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0) |
-| today | **CoServ** | GIS Real Estate Intern | Corinth, TX | SimplifyJobs | [apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd) |
-| today | **TerraPower** | AI Developer Intern | Bellevue, WA | zapplyjobs | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) |
-| 1d ago | **Intuitive Machines** | Intern, V&V Infrastructure | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22e1211088b4cc18e4525c?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Reliance Matrix** | Software Engineering Co-Op | Philadelphia, PA | speedyapply | [apply](https://rsli.wd503.myworkdayjobs.com/en-US/rsli-confidential/job/Philadelphia-PA/Software-Engineering-Co-Op_R6932) |
+| today | 🔥 **Microsoft** | Security Research: Internship Opportunities, SPEAR Team | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557114594) |
+| no date · seen today | **Anduril** | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | Company portals | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) |
+| today | **ASML** | Internship - Data Science & Computer Vision | San Diego, CA, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00361796) |
+| today | **Genentech** | 2027 Summer Intern - Data and Digital Catalysts | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+-+Data+and+Digital+Catalysts+132043) |
+| today | **Lockheed Martin** | Software Engineer (Cyber) - Intern | MD,US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478571656) |
 
 ## Watched company portals
 
