@@ -5609,6 +5609,16 @@
 "src": "zapply",
 "url": "https://cardinalhealth.wd1.myworkdayjobs.com/en-US/ext/job/OH-Dublin-Cardinal-Place/Technology-Internship--Summer-2027-_20189610-1"
 },
+"caresource|ai healthcare operations": {
+"company": "CareSource",
+"degrees": [],
+"found": 20803,
+"loc": "Remote in USA",
+"posted": 20803,
+"role": "AI Healthcare Operations Intern",
+"src": "simplify",
+"url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126"
+},
 "caresource|military veterans": {
 "company": "CareSource",
 "degrees": [],
@@ -5957,6 +5967,18 @@
 "role": "Development Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1OM"
+},
+"cencora|development it software": {
+"company": "Cencora",
+"degrees": [
+"Bachelor's"
+],
+"found": 20803,
+"loc": "Conshohocken, PA",
+"posted": 20803,
+"role": "IT Software Development Intern",
+"src": "simplify",
+"url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039"
 },
 "centene|ai architecture security": {
 "company": "Centene Corporation",
@@ -14400,6 +14422,19 @@
 "src": "simplify",
 "url": "https://jobs.keysight.com/jobs/55157?icims=1"
 },
+"keysight|application engineer": {
+"company": "Keysight Technologies",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20803,
+"loc": "Santa Rosa, CA",
+"posted": 20803,
+"role": "Application Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us"
+},
 "keysight|automation d design dsp fpga r": {
 "company": "Keysight Technologies",
 "degrees": [],
@@ -15863,6 +15898,16 @@
 "role": "Software Engineer - Math/Physics - Intern",
 "src": "speedy",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478147457"
+},
+"lockheedmartin|engineer n5 reliability": {
+"company": "Lockheed Martin",
+"degrees": [],
+"found": 20803,
+"loc": "Orlando, FL, US",
+"posted": 20803,
+"role": "Reliability Engineer Intern - N5",
+"src": "ats",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477028575"
 },
 "lockheedmartin|engineer oop software": {
 "company": "Lockheed Martin",
@@ -28207,6 +28252,19 @@
 "role": "Summer 2027 AI Platform Engineering Internship",
 "src": "zapply",
 "url": "https://www.google.com/search?q=T-Mobile+%22Summer+2027+AI+Platform+Engineering+Internship%22+REQ383829"
+},
+"tmobile|ai innovation product": {
+"company": "T-Mobile",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20803,
+"loc": "Bellevue, WA",
+"posted": 20803,
+"role": "AI Product Innovation Intern",
+"src": "simplify",
+"url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135"
 },
 "tmobile|ai strategist": {
 "company": "T-Mobile",
