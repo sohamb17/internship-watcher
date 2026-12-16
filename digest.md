@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 18:59 UTC · 3 new listings_
+_Updated 2026-12-16 19:00 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Johnson & Johnson** | Materials Engineering Co-Op Summer 2027 | Jacksonville, Florida, United... | zapplyjobs | [apply](https://jj.wd5.myworkdayjobs.com/en-US/JJ?q=R-101488) |
-| today | **Johnson Controls** | Hardware Lab Engineering Intern | Glendale-Wisconsin-United... | zapplyjobs | [apply](https://jci.wd5.myworkdayjobs.com/en-US/jci?q=WD30287969) |
-| today | **Target** | Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027) | Minneapolis, MN | zapplyjobs | [apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers?q=R0000450965) |
+Nothing new this run.
 
 ## Watched company portals
 
