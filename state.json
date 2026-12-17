@@ -616,6 +616,24 @@
 "sk": "0bd6b639-e650-429c-b3cd-128c427e9cef",
 "src": "simplify",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084"
+},
+{
+"company": "WSP",
+"degrees": [
+"Bachelor's",
+"Master's",
+"Associate's"
+],
+"dk": "wsp|grid intelligent solutions",
+"found": 20804,
+"loc": "Houston, TX",
+"more": null,
+"night": true,
+"posted": 20802,
+"role": "Intelligent Grid Solutions Intern",
+"sk": "66ff78e1-6e04-483e-bd87-5c4bf9e0db39",
+"src": "simplify",
+"url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043"
 }
 ],
 "roles": {
@@ -11076,6 +11094,7 @@
 "wsp|engineering traffic": 20797,
 "wsp|geographic information science systems": 20804,
 "wsp|gis": 20804,
+"wsp|grid intelligent solutions": 20804,
 "wsp|safety": 20804,
 "wtw|analyst data": 20776,
 "wtw|c data insurance p scientist": 20759,
@@ -16333,7 +16352,7 @@
 "jobright:6af7ca75cb5a5d4a77fc8740": 20773,
 "jobright:6af7dbff42ae65e2c8f399a4": 20794,
 "jobright:6af7df4f35427cce9bb2a5e7": 20782,
-"jobright:6af7e1d84ddfc50167b94895": 20790,
+"jobright:6af7e1d84ddfc50167b94895": 20804,
 "jobright:6af7e799cb5a5d4a77fc8fa7": 20792,
 "jobright:6af7ec5e42ae65e2c8f3a42c": 20796,
 "jobright:6af8232342ae65e2c8f3b18c": 20791,
@@ -20432,6 +20451,7 @@
 "66e9549c-044f-471c-a61e-d89819f98731": 20759,
 "66fcf084-7f7c-43ed-8947-83179031963c": 20804,
 "66fe6724-ef82-4474-b024-ee942c90d16b": 20777,
+"66ff78e1-6e04-483e-bd87-5c4bf9e0db39": 20804,
 "6700105f-c97f-4e96-a186-4814ab00fa72": 20763,
 "673a3035-f4bb-47d2-912f-bee053a64f17": 20789,
 "6741026d-0ab5-4a2b-aa49-6d94c28deb0d": 20804,
