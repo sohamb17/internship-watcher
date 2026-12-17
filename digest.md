@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 19:00 UTC · 4 new listings_
+_Updated 2026-12-17 19:30 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Amgen** | Undergrad Co-op Engineering | California - Thousand Oaks | zapplyjobs | [apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers?q=R-264802) |
-| today | **Monolithic Power Systems, Inc.** | iOS / iPadOS Engineering Intern | San Jose, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/23N) |
-| today | **Planet** | Intern, Geometric Software Engineer | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) |
-| today | **Planet** | Intern, GTM Business Systems & Automation | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) |
+| today | ⭐ **IBM** | Software Developer Intern 2027 - Cambridge | Cambridge, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b24179c426e365208323e5b?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Landis+Gyr** | Intern - Software Engineering / IoT & Device Data Analytics | Alpharetta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2410f0d32cd76f641e58a1?utm_campaign=1079&utm_source=git) |
+| 1d ago | **WebBank** | Software Development Intern | Salt Lake City, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240fe4d32cd76f641e56c1?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
