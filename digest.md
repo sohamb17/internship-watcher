@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 16:43 UTC · 0 new listings_
+_Updated 2026-12-17 17:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Clear Lakes Dental Franchise** | Software Engineer Intern | Little Canada, MN | vanshb03 | [apply](https://go.vansh.nyc/23B) |
+| no date · seen today | **Honeywell** | Full Stack Software Engineer (Masters Co-op) | Atlanta, GA, United States | zshah101 | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306) |
 
 ## Watched company portals
 
