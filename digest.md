@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 07:00 UTC · 1 new listing_
+_Updated 2026-12-17 07:30 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | 🔥 **Tesla** | Internship, System Validation Engineer, Vehicle Software (Summer 2027) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b236a75155d4348d2e291b9?utm_campaign=1079&utm_source=git) |
+| today | ⭐ **Adobe** | 2027 Intern - Design Research | San Jose | zapplyjobs | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced?q=R173610) |
 
 ## Watched company portals
 
