@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-16 23:30 UTC · 2 new listings_
+_Updated 2026-12-17 00:00 UTC · 3 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **RTX** | IMAT Systems Engineering Co-op (Summer/Fall 2027) | IA-CEDAR RAPIDS | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway?q=01895078) |
-| 1d ago | **Murata** | Intern, Test Engineering Software Development | Nashua, NH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b22f7b2714c4b0694cf0b98?utm_campaign=1079&utm_source=git) |
+| today | **Figure AI** | Embedded Software Engineering Intern \[Summer 2027\] | San Jose, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
+| today | **NetraDyne** | AI Research & Engineering Intern<br>Master's/PhD | San Diego, CA | SimplifyJobs | [apply](https://www.netradyne.com/company/careers?gh_jid=4763270005) |
+| today | **Port Authority NY NJ** | Data Analytics and Business Intelligence Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/236) |
 
 ## Watched company portals
 
