@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 22:15 UTC · 0 new listings_
+_Updated 2026-12-17 22:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development – Pilot Plant | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+%E2%80%93+Pilot+Plant+132451) |
 
 ## Watched company portals
 
