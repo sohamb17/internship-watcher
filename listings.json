@@ -22972,6 +22972,16 @@
 "src": "simplify",
 "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply"
 },
+"planet|ai edge": {
+"company": "Planet",
+"degrees": [],
+"found": 20804,
+"loc": "San Francisco, CA",
+"posted": 20804,
+"role": "Intern, Edge AI",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821"
+},
 "planet|ai engineer enterprise software": {
 "company": "Planet",
 "degrees": [],
@@ -25926,6 +25936,16 @@
 "src": "ats",
 "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171699"
 },
+"schonfeld|engineering software": {
+"company": "Schonfeld",
+"degrees": [],
+"found": 20804,
+"loc": "Greenwich, Connecticut, United States",
+"posted": null,
+"role": "2027 Software Engineering Intern",
+"src": "ats",
+"url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389"
+},
 "schweitzerengineeringlaboratories|engineer software": {
 "company": "Schweitzer Engineering Laboratories",
 "degrees": [],
@@ -25985,6 +26005,16 @@
 "role": "Geospatial Intern",
 "src": "simplify",
 "url": "https://apply.workable.com/scout-clean-energy/j/56C8F2E503/apply"
+},
+"scoutmotors|engineering kettering": {
+"company": "Scout Motors",
+"degrees": [],
+"found": 20804,
+"loc": "Novi, Michigan, United States",
+"posted": 20804,
+"role": "Kettering Co-Op, Engineering",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5330065007"
 },
 "seagate|client edge engineering software": {
 "company": "Seagate Technology",
