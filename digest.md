@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 04:00 UTC · 3 new listings_
+_Updated 2026-12-17 04:30 UTC · 1 new listing_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | 🔥 **NVIDIA** | Technical Marketing Engineer Intern | United States | SimplifyJobs | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
-| today | **Equitable Holdings** | Marketing Insights & Analytics Intern | NYC | SimplifyJobs | [apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ) |
-| 1d ago | **Brown Brothers Harriman** | 2027 Technology Summer Internship – Infrastructure Engineering | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2330e4a6f00505d4e66d08?utm_campaign=1079&utm_source=git) |
+| today | **Applied Materials** | Summer 2027 AI/Machine Learning Engineering Intern- Master's/PhD (Santa Clara, CA) | Santa Clara,CA | zapplyjobs | [apply](https://amat.wd1.myworkdayjobs.com/en-US/External?q=R2635961) |
 
 ## Watched company portals
 
