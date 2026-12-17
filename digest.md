@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 16:30 UTC · 1 new listing_
+_Updated 2026-12-17 16:43 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Summer+Intern+%2F+Co-Op+-+AI+Evaluation+and+Test+Engineering+%28Operational+Intelligence%29+132329) |
+Nothing new this run.
 
 ## Watched company portals
 
