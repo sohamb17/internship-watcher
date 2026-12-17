@@ -1,22 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 03:30 UTC · 11 new listings_
+_Updated 2026-12-17 04:00 UTC · 3 new listings_
 
-## New listings (11) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Amazon** | Data Scientist Intern<br>Master's/PhD | Seattle, WA | SimplifyJobs | [apply](https://amazon.jobs/en/jobs/10631567/data-scientist) |
-| today | 🔥 **Apple** | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700397) |
-| today | 🔥 **Apple** | AI/ML Resident - Machine Intelligence Neural Design<br>Master's | Cupertino, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700015) |
-| today | 🔥 **Apple** | AI/ML Resident - Multimodal Intelligence<br>Master's | Cupertino, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700448) |
-| today | 🔥 **Apple** | AIML Resident - Applied Sensing & Health<br>Master's | Cupertino, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700419) |
-| today | 🔥 **Apple** | AIML Resident - Audio Algorithms | Cambridge, MA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700404) |
-| today | 🔥 **Apple** | AIML Resident - Cellular Software AIML<br>Master's | Sunnyvale, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700440) |
-| today | 🔥 **Apple** | AIML Resident - Proactive AI<br>Master's | Cupertino, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700423) |
-| today | **Lucid Motors** | Intern, Associate HR Systems Functional Analyst, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290762007) |
-| today | **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290756007) |
-| 1d ago | **Applied Materials** | AI/Machine Learning Engineering Intern<br>Master's/PhD | Santa Clara, CA | SimplifyJobs | [apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961) |
+| 1d ago | 🔥 **NVIDIA** | Technical Marketing Engineer Intern | United States | SimplifyJobs | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) |
+| today | **Equitable Holdings** | Marketing Insights & Analytics Intern | NYC | SimplifyJobs | [apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ) |
+| 1d ago | **Brown Brothers Harriman** | 2027 Technology Summer Internship – Infrastructure Engineering | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2330e4a6f00505d4e66d08?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
