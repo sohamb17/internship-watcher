@@ -6647,6 +6647,16 @@
 "src": "zapply",
 "url": "https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers?q=WD49904"
 },
+"clario|engineer software": {
+"company": "Clario",
+"degrees": [],
+"found": 20804,
+"loc": "Menlo Park, CA",
+"posted": 20804,
+"role": "Software Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/23x"
+},
 "clarityinnovations|engineer re vr": {
 "company": "Clarity Innovations",
 "degrees": [],
@@ -12834,6 +12844,31 @@
 "role": "Software and Engineering Intern, Imaging and Print",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1RJ"
+},
+"hp|enterprise operations software": {
+"company": "HP Inc.",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20804,
+"loc": "Spring, TX",
+"posted": 20676,
+"role": "Enterprise Operations Software Intern",
+"src": "simplify",
+"url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2"
+},
+"hp|software": {
+"company": "HP Inc.",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Austin, TX / Spring, TX / Fort Collins, CO",
+"posted": 20686,
+"role": "Software Intern",
+"src": "simplify",
+"url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1"
 },
 "hrllaboratories|embedded engineer gnc software": {
 "company": "HRL Laboratories, LLC",
@@ -25700,6 +25735,20 @@
 "role": "Applied AI & Analytics Intern",
 "src": "ats",
 "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006"
+},
+"sharkninja|ai analytics applied data science": {
+"company": "SharkNinja",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20804,
+"loc": "Miami, FL / Needham, MA",
+"posted": 20714,
+"role": "Applied AI – Analytics & Data Science Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006"
 },
 "sharkninja|august data may science to": {
 "company": "SharkNinja",

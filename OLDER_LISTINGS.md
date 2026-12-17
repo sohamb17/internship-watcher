@@ -1036,6 +1036,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Micron Technology** | Intern - ASIC Digital Design | Minneapolis, MN | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Minneapolis-MN/Intern---ASIC-Digital-Design_JR112163) | 90d |
 | **Newell Brands** | Sales AI & Analytics Developer Intern | Huntersville, NC | [Apply](https://jobs.newellbrands.com/job/Huntersville-2027-Newell-Brands-Intern-Sales-AI-&-Analytics-Developer-Intern-Nort/1431281200/?ats=successfactors) | 90d |
 | **Ninjaholdings** | Data Science Intern | Chicago, IL | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba-data-science-intern) | 90d |
+| **SharkNinja** | Applied AI – Analytics & Data Science Intern | Miami, FL / Needham, MA | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006) | 90d |
 | **Thrivent** | Associate Software Engineer Intern | Minnesota | [Apply](https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Sophomore-Intern-Summer-2027_REQ-48457) | 90d |
 | **United Parcel Service** | Industrial Engineering Intern - Americas Region | United States | [Apply](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Summer-Intern_R26032989) | 90d |
 | **W.R. Berkley** | Software Developer Intern - Java | Urbandale, IA | [Apply](https://careers-berkley.icims.com/jobs/14437/job?mobile=true&needsRedirect=false) | 90d |
@@ -1302,6 +1303,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Procter & Gamble** | IT Engineering Internship - Software, Platform, Network | Cincinnati, OH | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503) | 115d |
 | **Abundant** | Member of Technical Staff Intern - Research | SF | [Apply](https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996/application?embed=true) | 118d |
 | **Auto-Owners Insurance** | Predictive Modeler Intern - Summer 2027 | Lansing, MI | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833) | 118d |
+| **HP Inc.** | Software Intern | Austin, TX / Spring, TX / Fort Collins, CO | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1) | 118d |
 | **Fannie Mae** | Data Science Intern - Analytics & Modeling Program | Washington, DC | [Apply](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815) | 119d |
 | **Fifth Third Bank** | Software Engineer Co-op - Enterprise Finance Applications - Summer 2027 | Cincinnati, OH | [Apply](https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Software-Engineer-Co-Op---Enterprise-Finance-Applications---Summer-2027_R71588) | 119d |
 | **Ema** | AI Application Engineer | SF | [Apply](https://jobs.ashbyhq.com/ema/ab094389-25ec-417b-b646-06969d166d06/application?embed=true) | 120d |
@@ -1315,6 +1317,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Skyworks** | Audio AI Engineer Intern 🎓 | Hillsboro, OR | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors) | 124d |
 | **Exa** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16/application?embed=true) | 126d |
 | **Western Digital** | Summer 2027 Intern - Software Engineering | San Jose, CA, United States | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000143171017) | 126d |
+| **HP Inc.** | Enterprise Operations Software Intern | Spring, TX | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2) | 128d |
 | **OpenMind** | Engineering Intern | SF | [Apply](https://jobs.ashbyhq.com/openmind/7367a37a-37d9-42d8-91d4-f4d3e42f3e29/application?embed=true) | 128d |
 | **LPL Financial Holdings** | Data Engineer Intern - Data | Austin, TX / Fort Mill, SC / Charlotte, NC | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914) | 129d |
 | ↳ | Software Engineer Intern | Austin, TX / Fort Mill, SC / Charlotte, NC | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921) | 129d |
