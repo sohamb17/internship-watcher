@@ -1,14 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 17:30 UTC · 3 new listings_
+_Updated 2026-12-17 18:00 UTC · 9 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Idaho National Laboratory** | Automated Spectrum Test System Development (ASPECT 2.0) Intern - Summer 2027 | Idaho Falls, ID, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23f98a155d4348d2e2ae71?utm_campaign=1079&utm_source=git) |
-| today | **Mercedes-Benz in the UK** | Software Developer Intern | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23fda74f423626a864b354?utm_campaign=1079&utm_source=git) |
-| today | **Standard Aero** | Engineering Intern/Co-Op (Process Engineering) | Dallas, TX, United States | zapplyjobs | [apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10378) |
+| today | **Analog Devices** | RF Design Engineering Intern | US, MA, Wilmington | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External?q=R267549) |
+| today | **General Atomics** | Intern - Materials Scientist | San Diego, California | zapplyjobs | [apply](https://www.google.com/search?q=General+Atomics+Intern+-+Materials+Scientist+5238299) |
+| today | **Global Partners** | Data Engineer Intern | Newton, MA | SimplifyJobs | [apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
+| today | **Humana** | Supply Chain & Business Intelligence Intern | Ohio | SimplifyJobs | [apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
+| today | **Taleo Social Sourcing** | Software Development Intern | Omaha, NE | vanshb03 | [apply](https://go.vansh.nyc/23L) |
+| today | **The Home Depot** | Business Operations & Management Intern | Atlanta, GA | SimplifyJobs | [apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) |
+| 1d ago | **Chiesi Farmaceutici** | AI Analyst Intern | Cary, NC | vanshb03 | [apply](https://go.vansh.nyc/23J) |
+| 1d ago | **Dallas Mavericks** | Business Analytics Intern | Dallas, TX | vanshb03 | [apply](https://go.vansh.nyc/23I) |
+| 1d ago | **JEA** | Information Security Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/23F) |
 
 ## Watched company portals
 
