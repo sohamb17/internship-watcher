@@ -1,13 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 01:00 UTC · 2 new listings_
+_Updated 2026-12-17 01:28 UTC · 6 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **NVIDIA** | Technical Marketing Engineering Intern, OpenShell for Robotics on Jetson - Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031938) |
-| today | **WPS Health Solutions** | Data & AI Governance Analyst Intern | Madison, WI | SimplifyJobs | [apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) |
+| today | **Analog Devices** | Finance and Analytics AI Intern | US, MA, Wilmington | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External?q=R2610082) |
+| today | **Antares** | Systems Engineering Intern - Summer 2027 | Los Angeles (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483) |
+| today | **Handshake** | Software Engineer Intern | San Francisco, CA | zapplyjobs | [apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) |
+| 1d ago | **Park My Ride, LLC** | Frontend Web Developer (Astro) - Internship (USA ONLY) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23225bd650a1260a42b091?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Smartsheet** | Software Engineering Internship - Create, Onboarding & Learning Team | Bellevue, WA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b231d41714c4b0694cf22c2?utm_campaign=1079&utm_source=git) |
+| 1d ago | **SMS group** | Intern - Software Developer | Pittsburgh, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23156e93b485be54344741?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
