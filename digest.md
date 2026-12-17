@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 02:00 UTC · 4 new listings_
+_Updated 2026-12-17 02:30 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **NVIDIA** | Advanced Cooling Research Intern, Data Center Engineering - Summer 2027 | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031616) |
-| today | 🔥 **NVIDIA** | AI Factory Digital Twin Intern - Summer 2027 | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587) |
-| today | 🔥 **NVIDIA** | Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027 | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031670) |
-| today | **Eversource Energy** | 2027 Summer: Engineering Intern, Protection & Controls (NH) | Manchester, NH | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032769) |
+| today | **Eversource Energy** | 2027 Summer: Engineering Intern, Asset Management | Hartford, CT | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032637) |
+| today | **Eversource Energy** | 2027 Summer: Engineering Intern, Reliability & Resiliency Planning | Westwood, MA | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032768) |
+| 1d ago | **Origin Bank** | Application Development Intern | Ruston, LA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b232d29d650a1260a42b505?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
