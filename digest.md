@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 22:00 UTC · 1 new listing_
+_Updated 2026-12-17 22:15 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Honeywell** | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC, United States | zapplyjobs | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200) |
+Nothing new this run.
 
 ## Watched company portals
 
