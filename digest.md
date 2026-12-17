@@ -1,12 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 22:30 UTC · 1 new listing_
+_Updated 2026-12-17 23:00 UTC · 8 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development – Pilot Plant | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+%E2%80%93+Pilot+Plant+132451) |
+| today | 🔥 **Tesla** | Internship, Mobile Applications, Automated Diagnostics (Summer 2027) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b244d26426e365208325b91?utm_campaign=1079&utm_source=git) |
+| today | **BAE Systems** | Information Systems - Digital Experience and Enablement Intern, Summer 2027 | Westminster, CO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6aff5ef2b88323bd981be489?utm_campaign=1079&utm_source=git) |
+| today | **CF Industries** | 2027 Information Technology Internship | Northbrook, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b243eade1324869ae9fe3da?utm_campaign=1079&utm_source=git) |
+| today | **Drive Medical** | Intern I - Software | Somerset, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b24492f79cb96bfd8bf1e74?utm_campaign=1079&utm_source=git) |
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Laboratory (Wet-Lab or Dry-Lab) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Laboratory+%28Wet-Lab+or+Dry-Lab%29+132478) |
+| today | **LabCorp** | Intern - IT Business Analyst | Burlington, NC | zapplyjobs | [apply](https://www.google.com/search?q=LabCorp+Intern+-+IT+Business+Analyst+2644382) |
+| 1d ago | **Koch** | Data Engineering Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/242) |
+| 1d ago | **Takeda** | Quality Systems & Data Analytics Intern | Hayden, MA | vanshb03 | [apply](https://go.vansh.nyc/241) |
 
 ## Watched company portals
 
