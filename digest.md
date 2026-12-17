@@ -1,20 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 20:00 UTC · 9 new listings_
+_Updated 2026-12-17 20:30 UTC · 10 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **Oracle** | Financial Analyst Intern-One Finance | Nashville, TN, United States | zapplyjobs | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354646) |
-| today | **Nokia** | AI-RAN Systems Intern<br>Master's/PhD | New Jersey | SimplifyJobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |
-| today | **Nokia** | Applied AI/ML Research Solutions Intern<br>Master's/PhD | New Providence, NJ | SimplifyJobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) |
-| today | **PhysicsX** | Research Scientist Intern<br>Master's/PhD | NYC | SimplifyJobs | [apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) |
-| today | **RTX** | Networking and Machine Learning Research Intern | Cambridge, MA | SimplifyJobs | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) |
-| today | **RTX** | Networking Research Graduate Intern (Onsite) | MA-CAMBRIDGE-BBN06 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway?q=01892577) |
-| today | **Skyworks** | AI Engineering Co-op<br>Master's | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors) |
-| today | **Synopsys** | Simulation and Analysis Design Intern | Canonsburg, PA (+1 more) | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20126) |
-| today | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | zapplyjobs | [apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1) |
+| today | **Centene** | Data Analytics Intern - Specialty Pharmacy, Undergraduate | Missouri | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852) |
+| today | **Centene** | Health Equity Data Analyst Intern - Undergraduate | Missouri | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) |
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development... | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+Therapy+Analytical+Development...+132620) |
+| today | **Hunt Military Communities** | Business Technology Solutions IT Intern | El Paso, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b24213b426e365208324198?utm_campaign=1079&utm_source=git) |
+| today | **Kontoor Brands** | Data Science Intern - Demand Planning | Greensboro, NC | SimplifyJobs | [apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
+| today | **Nokia** | Bell Labs Applied AI/ML Research Solutions Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) |
+| today | **PACCAR** | Software Development - Summer 2027 | McKinney, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b242db4d32cd76f641e6a1b?utm_campaign=1079&utm_source=git) |
+| today | **Resources for the Future** | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC | SimplifyJobs | [apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
+| today | **VELCO** | GIS Intern | Rutland, VT | SimplifyJobs | [apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
+| 2d ago | **Major League Baseball** | Baseball Operations Intern - Development & Analysis | Cleveland, OH | SimplifyJobs | [apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
 
 ## Watched company portals
 

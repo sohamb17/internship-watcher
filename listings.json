@@ -6345,6 +6345,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1O9"
 },
+"centene|analyst data equity health": {
+"company": "Centene",
+"degrees": [],
+"found": 20804,
+"loc": "Missouri",
+"posted": 20804,
+"role": "Health Equity Data Analyst Intern - Undergraduate",
+"src": "simplify",
+"url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592"
+},
 "centene|analytics data pharmacy services": {
 "company": "Centene",
 "degrees": [],
@@ -6354,6 +6364,19 @@
 "role": "Pharmacy Services Data Analytics Intern",
 "src": "simplify",
 "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Undergraduate-Summer-Intern_1667798"
+},
+"centene|analytics data pharmacy specialty": {
+"company": "Centene",
+"degrees": [
+"Bachelor's",
+"PharmD"
+],
+"found": 20804,
+"loc": "Missouri",
+"posted": 20804,
+"role": "Data Analytics Intern - Specialty Pharmacy, Undergraduate",
+"src": "simplify",
+"url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852"
 },
 "centene|engineer firewall security": {
 "company": "Centene Corporation",
@@ -10757,6 +10780,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Genentech+2027+Summer+Intern+%2F+Co-Op+-+AI+Evaluation+and+Test+Engineering+%28Operational+Intelligence%29+132329"
 },
+"genentech|analytical cell development pharma technical therapy": {
+"company": "Genentech",
+"degrees": [],
+"found": 20804,
+"loc": "South San Francisco",
+"posted": 20804,
+"role": "2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development...",
+"src": "zapply",
+"url": "https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+Therapy+Analytical+Development...+132620"
+},
 "genentech|analytical development lab pharma technical wet": {
 "company": "Genentech",
 "degrees": [],
@@ -13104,6 +13137,16 @@
 "role": "Autonomy Engineer, Data - 2027 Internship",
 "src": "ats",
 "url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb"
+},
+"huntmilitarycommunities|business it solutions technology": {
+"company": "Hunt Military Communities",
+"degrees": [],
+"found": 20804,
+"loc": "El Paso, TX, United States",
+"posted": 20804,
+"role": "Business Technology Solutions IT Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b24213b426e365208324198?utm_campaign=1079&utm_source=git"
 },
 "huntoil|application developer": {
 "company": "Hunt Oil Company",
@@ -15721,6 +15764,19 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1x7"
 },
+"kontoorbrands|data demand planning science": {
+"company": "Kontoor Brands",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20804,
+"loc": "Greensboro, NC",
+"posted": 20804,
+"role": "Data Science Intern - Demand Planning",
+"src": "simplify",
+"url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011"
+},
 "kroger|engineering facility king soopers": {
 "company": "Kroger",
 "degrees": [],
@@ -17195,6 +17251,16 @@
 "role": "AI & Business Process Improvement Intern",
 "src": "zapply",
 "url": "https://magna.wd3.myworkdayjobs.com/en-US/magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270"
+},
+"majorleaguebaseball|analysis baseball development operations": {
+"company": "Major League Baseball",
+"degrees": [],
+"found": 20804,
+"loc": "Cleveland, OH",
+"posted": 20802,
+"role": "Baseball Operations Intern - Development & Analysis",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002"
 },
 "makermaker|research": {
 "company": "MakerMaker",
@@ -20748,6 +20814,16 @@
 "src": "simplify",
 "url": "https://careers.noblis.org/jobs/27942?icims=1"
 },
+"nokia|ai applied bell labs ml research solutions": {
+"company": "Nokia",
+"degrees": [],
+"found": 20804,
+"loc": "United States",
+"posted": 20804,
+"role": "Bell Labs Applied AI/ML Research Solutions Intern",
+"src": "zapply",
+"url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941"
+},
 "nokia|ai applied ml research solutions": {
 "company": "Nokia",
 "degrees": [
@@ -21970,6 +22046,16 @@
 "role": "Software Developer Intern",
 "src": "simplify",
 "url": "https://jobs.paccar.com/job/Renton-2027-Winter-Internship-Software-Developer-Intern-WA-98057/1435928733/?ats=successfactors"
+},
+"paccar|development software": {
+"company": "PACCAR",
+"degrees": [],
+"found": 20804,
+"loc": "McKinney, TX, United States",
+"posted": 20804,
+"role": "Software Development - Summer 2027",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b242db4d32cd76f641e6a1b?utm_campaign=1079&utm_source=git"
 },
 "paccar|diagnostics engineer software vehicle": {
 "company": "PACCAR",
@@ -24282,6 +24368,19 @@
 "role": "Software Engineer Intern, AI",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Sy"
+},
+"resourcesforthefuture|building climate dashboard financial related research risk": {
+"company": "Resources for the Future",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20804,
+"loc": "Washington, DC",
+"posted": 20804,
+"role": "Summer Research Intern - Building a Climate-Related Financial Risk Dashboard",
+"src": "simplify",
+"url": "https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US"
 },
 "respec|engineering geology": {
 "company": "RE/SPEC Inc.",
@@ -31205,6 +31304,19 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply"
+},
+"velco|gis": {
+"company": "VELCO",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20804,
+"loc": "Rutland, VT",
+"posted": 20804,
+"role": "GIS Intern",
+"src": "simplify",
+"url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77"
 },
 "veoliaenvironnementsa|engineer manufacturing software": {
 "company": "Veolia Environnement SA",
