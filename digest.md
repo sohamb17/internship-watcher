@@ -1,16 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 11:00 UTC · 10 new listings_
+_Updated 2026-12-17 11:30 UTC · 12 new listings_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (12) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | ⭐ **Adobe** | 2027 Intern - Design Research | San Jose | zapplyjobs | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced?q=R173610) |
 | today | **Clario** | Software Engineer Intern | Menlo Park, CA | vanshb03 | [apply](https://go.vansh.nyc/23x) |
 | today | **GreenLancer** | Software Engineer Intern - Summer 2027 Internship | Detroit, MI | SimplifyJobs | [apply](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) |
+| today | **Seven Research** | Core Developer - Summer Intern | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6a4572614f64ba41dcb4d649?utm_campaign=1079&utm_source=git) |
 | 2d ago | **WSP** | Intelligent Grid Solutions Intern | Houston, TX | SimplifyJobs | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043) |
 | 2d ago | **WSP** | Safety Intern | Denver, CO | SimplifyJobs | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084) |
+| 8d ago | **Paccar** | Product & Market Intelligence Intern | Renton, WA | SimplifyJobs | [apply](https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors) |
 | 90d ago | **SharkNinja** | Applied AI – Analytics & Data Science Intern | Miami, FL / Needham, MA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006) |
 | 118d ago | **HP Inc.** | Software Intern | Austin, TX / Spring, TX / Fort Collins, CO (+1 more) | SimplifyJobs | [apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1) |
 | 119d ago | **StudyFetch** | AI Research Assistant - Machine Learning & AI<br>Master's | Beverly Hills, CA | SimplifyJobs | [apply](https://ats.rippling.com/studyfetch/jobs/ae12be8f-32a4-469f-8d71-452c8409a92a) |
