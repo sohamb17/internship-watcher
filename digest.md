@@ -1,17 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 01:28 UTC · 6 new listings_
+_Updated 2026-12-17 01:30 UTC · 0 new listings_
 
-## New listings (6) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Analog Devices** | Finance and Analytics AI Intern | US, MA, Wilmington | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External?q=R2610082) |
-| today | **Antares** | Systems Engineering Intern - Summer 2027 | Los Angeles (+1 more) | Company portals | [apply](https://jobs.ashbyhq.com/Antares/08f923d7-9989-4e4e-8e45-81dbfb95e483) |
-| today | **Handshake** | Software Engineer Intern | San Francisco, CA | zapplyjobs | [apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) |
-| 1d ago | **Park My Ride, LLC** | Frontend Web Developer (Astro) - Internship (USA ONLY) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23225bd650a1260a42b091?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Smartsheet** | Software Engineering Internship - Create, Onboarding & Learning Team | Bellevue, WA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b231d41714c4b0694cf22c2?utm_campaign=1079&utm_source=git) |
-| 1d ago | **SMS group** | Intern - Software Developer | Pittsburgh, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23156e93b485be54344741?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
