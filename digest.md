@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 02:30 UTC · 3 new listings_
+_Updated 2026-12-17 03:00 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Eversource Energy** | 2027 Summer: Engineering Intern, Asset Management | Hartford, CT | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032637) |
-| today | **Eversource Energy** | 2027 Summer: Engineering Intern, Reliability & Resiliency Planning | Westwood, MA | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032768) |
-| 1d ago | **Origin Bank** | Application Development Intern | Ruston, LA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b232d29d650a1260a42b505?utm_campaign=1079&utm_source=git) |
+| today | 🔥 **Tesla** | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293242) |
+| today | 🔥 **Tesla** | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293239) |
 
 ## Watched company portals
 

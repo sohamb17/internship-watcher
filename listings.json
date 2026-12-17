@@ -27810,6 +27810,18 @@
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/292179"
 },
+"tesla|engineer engineering service software team toolbox": {
+"company": "Tesla",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Palo Alto, CA",
+"posted": 20804,
+"role": "Software Engineer Intern - Service Engineering Toolbox Team",
+"src": "simplify",
+"url": "https://www.tesla.com/careers/search/job/293239"
+},
 "tesla|engineer hardware validation": {
 "company": "Tesla",
 "degrees": [],
@@ -27819,6 +27831,18 @@
 "role": "Hardware Validation Engineer Intern",
 "src": "nointernship",
 "url": "https://www.tesla.com/careers/search/job/291638"
+},
+"tesla|engineer information learning machine security software": {
+"company": "Tesla",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Bellevue, WA",
+"posted": 20804,
+"role": "Machine Learning Software Engineer Intern - Information Security",
+"src": "simplify",
+"url": "https://www.tesla.com/careers/search/job/293242"
 },
 "tesla|engineer infrastructure si software": {
 "company": "Tesla",
