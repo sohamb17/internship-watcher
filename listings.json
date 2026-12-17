@@ -9193,6 +9193,19 @@
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/epicgames/jobs/6251540004"
 },
+"epicgames|learning machine": {
+"company": "Epic Games",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20804,
+"loc": "Canada / United Kingdom / United States",
+"posted": 20673,
+"role": "Machine Learning Intern",
+"src": "simplify",
+"url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004"
+},
 "epri|analytics data energy science supply": {
 "company": "EPRI",
 "degrees": [],
@@ -11955,6 +11968,18 @@
 "role": "Engineering Intern - Data Analyst",
 "src": "simplify",
 "url": "https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1"
+},
+"greenlancer|engineer software": {
+"company": "GreenLancer",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Detroit, MI",
+"posted": 20804,
+"role": "Software Engineer Intern - Summer 2027 Internship",
+"src": "simplify",
+"url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
 },
 "greystateapparel|analyst data": {
 "company": "Grey State Apparel",

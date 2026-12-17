@@ -634,6 +634,39 @@
 "sk": "66ff78e1-6e04-483e-bd87-5c4bf9e0db39",
 "src": "simplify",
 "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043"
+},
+{
+"company": "Epic Games",
+"degrees": [
+"Master's",
+"PhD"
+],
+"dk": "epicgames|learning machine",
+"found": 20804,
+"loc": "Canada / United Kingdom / United States",
+"more": null,
+"night": true,
+"posted": 20673,
+"role": "Machine Learning Intern",
+"sk": "9d04080d-0ad1-42fe-b047-599eef0c1fd7",
+"src": "simplify",
+"url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004"
+},
+{
+"company": "GreenLancer",
+"degrees": [
+"Bachelor's"
+],
+"dk": "greenlancer|engineer software",
+"found": 20804,
+"loc": "Detroit, MI",
+"more": null,
+"night": true,
+"posted": 20804,
+"role": "Software Engineer Intern - Summer 2027 Internship",
+"sk": "be6d6df3-6aff-4361-abb0-d7524155295d",
+"src": "simplify",
+"url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
 }
 ],
 "roles": {
@@ -1153,7 +1186,7 @@
 "amerisourcebergen|development it software": 20804,
 "ametek|30339 atlanta engineering ga": 20790,
 "ametek|77064 ai analytics houston tx": 20797,
-"ametek|92121 ai automation ca diego engineering san": 20802,
+"ametek|92121 ai automation ca diego engineering san": 20804,
 "ametek|92121 ca diego engineering fpga san": 20802,
 "ametek|ai analytics": 20804,
 "ametek|ai automation": 20804,
@@ -3726,6 +3759,7 @@
 "epicgames|frontend programmer": 20765,
 "epicgames|gameplay programmer": 20766,
 "epicgames|graphics programmer tools": 20787,
+"epicgames|learning machine": 20804,
 "epicgames|programmer tools": 20775,
 "epicgames|programmer ui": 20770,
 "epic|developer software": 20804,
@@ -4570,6 +4604,7 @@
 "greatsouthernwoodpreserving|analyst data engineering": 20804,
 "greatwestcasualty|development it systems": 20794,
 "greenheck|application developer": 20792,
+"greenlancer|engineer software": 20804,
 "gresearch|data science": 20759,
 "gresearch|engineer learning machine": 20759,
 "gresearch|engineer software": 20759,
@@ -21427,6 +21462,7 @@
 "9ccdafeb-a560-48e7-a199-38d185706e9c": 20759,
 "9cd21651-921e-42a7-a95f-01b1f4bea964": 20804,
 "9cd6fe4b-5705-4c78-bd3f-42710712db27": 20770,
+"9d04080d-0ad1-42fe-b047-599eef0c1fd7": 20804,
 "9d127811-bd27-4937-abfb-0232529b511a": 20798,
 "9d3485fc-e9c9-4315-b9af-f839b852b2a6": 20759,
 "9d38dc81-f0b1-4b0e-b07a-e5b128034594": 20803,
@@ -22015,6 +22051,7 @@
 "be51da92-a8a9-4585-8a3b-45dbd20c462d": 20759,
 "be628885-fde3-4b73-bb0a-58e11856e97b": 20804,
 "be6ad631-0dc1-427c-aaf1-88f8916fd4e9": 20776,
+"be6d6df3-6aff-4361-abb0-d7524155295d": 20804,
 "be741c04-69a7-41b2-8fb3-8d280bacbe8c": 20760,
 "be949df0-0657-4f39-b1f3-e45962a3eee3": 20761,
 "be9c1870-7006-4e8b-8a8a-56ff262c8ad4": 20782,
@@ -29243,7 +29280,7 @@
 "https://zapply.jobs/l/d/successfactors-ametek-1435733800": 20790,
 "https://zapply.jobs/l/d/successfactors-ametek-1454377600": 20797,
 "https://zapply.jobs/l/d/successfactors-ametek-1457438700": 20802,
-"https://zapply.jobs/l/d/successfactors-ametek-1457438800": 20802,
+"https://zapply.jobs/l/d/successfactors-ametek-1457438800": 20804,
 "https://zapply.jobs/l/d/workable-amax-1-19B39953E1": 20775,
 "https://zapply.jobs/l/d/workable-coldquanta-08C5925B21": 20803,
 "https://zapply.jobs/l/d/workable-coldquanta-22DA2E4F8D": 20804,

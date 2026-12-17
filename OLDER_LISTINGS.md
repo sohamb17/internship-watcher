@@ -1322,6 +1322,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **OpenMind** | Engineering Intern | SF | [Apply](https://jobs.ashbyhq.com/openmind/7367a37a-37d9-42d8-91d4-f4d3e42f3e29/application?embed=true) | 128d |
 | **LPL Financial Holdings** | Data Engineer Intern - Data | Austin, TX / Fort Mill, SC / Charlotte, NC | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914) | 129d |
 | ↳ | Software Engineer Intern | Austin, TX / Fort Mill, SC / Charlotte, NC | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921) | 129d |
+| **Epic Games** | Machine Learning Intern 🎓 | Canada / United Kingdom / United States | [Apply](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) | 131d |
 | **Atoms** | Software Engineer Intern - Summer 2027 | Seattle, WA / SF / LA / NYC / Mountain View, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8687896002) | 132d |
 | **Mercor** | Software Engineer Intern | San Francisco | [Apply](https://jobs.ashbyhq.com/mercor/de3025e5-10ca-4d55-b688-eff0e647ac8d) | 135d |
 | **Netsmart** | Software Engineer Intern | Overland Park, KS | [Apply](https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667) | 136d |
