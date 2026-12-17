@@ -1,24 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 21:00 UTC · 13 new listings_
+_Updated 2026-12-17 21:30 UTC · 2 new listings_
 
-## New listings (13) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Centene** | Data Analytics Intern - Specialty Pharmacy, Undergraduate | Missouri | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852) |
-| today | **Centene** | Health Equity Data Analyst Intern - Undergraduate | Missouri | SimplifyJobs | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) |
-| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development... | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+Therapy+Analytical+Development...+132620) |
-| today | **Hunt Military Communities** | Business Technology Solutions IT Intern | El Paso, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b24213b426e365208324198?utm_campaign=1079&utm_source=git) |
-| today | **Kontoor Brands** | Data Science Intern - Demand Planning | Greensboro, NC | SimplifyJobs | [apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
-| today | **Nokia** | Bell Labs Applied AI/ML Research Solutions Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) |
-| today | **PACCAR** | Software Development - Summer 2027 | McKinney, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b242db4d32cd76f641e6a1b?utm_campaign=1079&utm_source=git) |
-| today | **Planet** | Intern, Edge AI | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) |
-| today | **Resources for the Future** | Summer Research Intern - Building a Climate-Related Financial Risk Dashboard | Washington, DC | SimplifyJobs | [apply](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) |
-| no date · seen today | **Schonfeld** | 2027 Software Engineering Intern | Greenwich, Connecticut, United States (+1 more) | Company portals | [apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) |
-| today | **Scout Motors** | Kettering Co-Op, Engineering | Novi, Michigan, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/scoutmotors/jobs/5330065007) |
-| today | **VELCO** | GIS Intern | Rutland, VT | SimplifyJobs | [apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77) |
-| 2d ago | **Major League Baseball** | Baseball Operations Intern - Development & Analysis | Cleveland, OH | SimplifyJobs | [apply](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
+| today | **WEG Electric Corp. (USA)** | Application Engineering Intern | Duluth, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b24344e79cb96bfd8bf14b4?utm_campaign=1079&utm_source=git) |
+| 99d ago | **Immuta** | Platform & Site Reliability Engineering Internship - Summer 2027 | Columbus, OH | Company portals | [apply](https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e) |
 
 ## Watched company portals
 
