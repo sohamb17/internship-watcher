@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 15:30 UTC · 0 new listings_
+_Updated 2026-12-17 16:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Genentech** | 2027 Fall Intern – Pharma Technical Development – Analytical Development (Wet-Lab) | South San Francisco | zapplyjobs | [apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+%E2%80%93+Pharma+Technical+Development+%E2%80%93+Analytical+Development+%28Wet-Lab%29+132174) |
+| today | **WSP** | Substation Engineering Intern | Lakewood, CO, United States | zapplyjobs | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/26837) |
 
 ## Watched company portals
 
