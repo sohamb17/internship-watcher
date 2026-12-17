@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 17:00 UTC · 2 new listings_
+_Updated 2026-12-17 17:30 UTC · 3 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Clear Lakes Dental Franchise** | Software Engineer Intern | Little Canada, MN | vanshb03 | [apply](https://go.vansh.nyc/23B) |
-| no date · seen today | **Honeywell** | Full Stack Software Engineer (Masters Co-op) | Atlanta, GA, United States | zshah101 | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306) |
+| today | **Idaho National Laboratory** | Automated Spectrum Test System Development (ASPECT 2.0) Intern - Summer 2027 | Idaho Falls, ID, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23f98a155d4348d2e2ae71?utm_campaign=1079&utm_source=git) |
+| today | **Mercedes-Benz in the UK** | Software Developer Intern | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23fda74f423626a864b354?utm_campaign=1079&utm_source=git) |
+| today | **Standard Aero** | Engineering Intern/Co-Op (Process Engineering) | Dallas, TX, United States | zapplyjobs | [apply](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10378) |
 
 ## Watched company portals
 
