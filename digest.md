@@ -1,13 +1,22 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 03:00 UTC · 2 new listings_
+_Updated 2026-12-17 03:30 UTC · 11 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (11) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293242) |
-| today | 🔥 **Tesla** | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293239) |
+| today | 🔥 **Amazon** | Data Scientist Intern<br>Master's/PhD | Seattle, WA | SimplifyJobs | [apply](https://amazon.jobs/en/jobs/10631567/data-scientist) |
+| today | 🔥 **Apple** | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700397) |
+| today | 🔥 **Apple** | AI/ML Resident - Machine Intelligence Neural Design<br>Master's | Cupertino, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700015) |
+| today | 🔥 **Apple** | AI/ML Resident - Multimodal Intelligence<br>Master's | Cupertino, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700448) |
+| today | 🔥 **Apple** | AIML Resident - Applied Sensing & Health<br>Master's | Cupertino, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700419) |
+| today | 🔥 **Apple** | AIML Resident - Audio Algorithms | Cambridge, MA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700404) |
+| today | 🔥 **Apple** | AIML Resident - Cellular Software AIML<br>Master's | Sunnyvale, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700440) |
+| today | 🔥 **Apple** | AIML Resident - Proactive AI<br>Master's | Cupertino, CA | SimplifyJobs | [apply](https://jobs.apple.com/en-us/details/200700423) |
+| today | **Lucid Motors** | Intern, Associate HR Systems Functional Analyst, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290762007) |
+| today | **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027 | Newark, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/lucidmotors/jobs/5290756007) |
+| 1d ago | **Applied Materials** | AI/Machine Learning Engineering Intern<br>Master's/PhD | Santa Clara, CA | SimplifyJobs | [apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961) |
 
 ## Watched company portals
 

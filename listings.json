@@ -1070,6 +1070,19 @@
 "src": "simplify",
 "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student"
 },
+"amazon|data scientist": {
+"company": "Amazon",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20804,
+"loc": "Seattle, WA",
+"posted": 20804,
+"role": "Data Scientist Intern",
+"src": "simplify",
+"url": "https://amazon.jobs/en/jobs/10631567/data-scientist"
+},
 "amazon|developer engineer software": {
 "company": "Amazon",
 "degrees": [],
@@ -1946,6 +1959,90 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/appian/jobs/8041237"
 },
+"apple|ai aiml proactive resident": {
+"company": "Apple",
+"degrees": [
+"Master's"
+],
+"found": 20804,
+"loc": "Cupertino, CA",
+"posted": 20804,
+"role": "AIML Resident - Proactive AI",
+"src": "simplify",
+"url": "https://jobs.apple.com/en-us/details/200700423"
+},
+"apple|ai centered human learning machine ml resident": {
+"company": "Apple",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Pittsburgh, PA",
+"posted": 20804,
+"role": "AI/ML Resident - Human Centered Machine Learning",
+"src": "simplify",
+"url": "https://jobs.apple.com/en-us/details/200700397"
+},
+"apple|ai design intelligence machine ml neural resident": {
+"company": "Apple",
+"degrees": [
+"Master's"
+],
+"found": 20804,
+"loc": "Cupertino, CA",
+"posted": 20804,
+"role": "AI/ML Resident - Machine Intelligence Neural Design",
+"src": "simplify",
+"url": "https://jobs.apple.com/en-us/details/200700015"
+},
+"apple|ai intelligence ml multimodal resident": {
+"company": "Apple",
+"degrees": [
+"Master's"
+],
+"found": 20804,
+"loc": "Cupertino, CA",
+"posted": 20804,
+"role": "AI/ML Resident - Multimodal Intelligence",
+"src": "simplify",
+"url": "https://jobs.apple.com/en-us/details/200700448"
+},
+"apple|aiml algorithms audio resident": {
+"company": "Apple",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Cambridge, MA",
+"posted": 20804,
+"role": "AIML Resident - Audio Algorithms",
+"src": "simplify",
+"url": "https://jobs.apple.com/en-us/details/200700404"
+},
+"apple|aiml applied health resident sensing": {
+"company": "Apple",
+"degrees": [
+"Master's"
+],
+"found": 20804,
+"loc": "Cupertino, CA",
+"posted": 20804,
+"role": "AIML Resident - Applied Sensing & Health",
+"src": "simplify",
+"url": "https://jobs.apple.com/en-us/details/200700419"
+},
+"apple|aiml cellular resident software": {
+"company": "Apple",
+"degrees": [
+"Master's"
+],
+"found": 20804,
+"loc": "Sunnyvale, CA",
+"posted": 20804,
+"role": "AIML Resident - Cellular Software AIML",
+"src": "simplify",
+"url": "https://jobs.apple.com/en-us/details/200700440"
+},
 "apple|artificial intelligence learning machine": {
 "company": "Apple",
 "degrees": [],
@@ -1975,6 +2072,19 @@
 "role": "Hardware Technologies Engineering Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1tk"
+},
+"appliedmaterials|ai engineering learning machine": {
+"company": "Applied Materials",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20804,
+"loc": "Santa Clara, CA",
+"posted": 20803,
+"role": "AI/Machine Learning Engineering Intern",
+"src": "simplify",
+"url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961"
 },
 "appliedmaterials|albany analyst bachelor center data global learning master ny s technical": {
 "company": "Applied Materials",
@@ -16457,6 +16567,26 @@
 "role": "Intern, AI Strategy and Value Realization, Summer 2027",
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/lucidmotors/jobs/5290807007"
+},
+"lucidmotors|analyst associate functional hr systems": {
+"company": "Lucid Motors",
+"degrees": [],
+"found": 20804,
+"loc": "Newark, CA",
+"posted": 20804,
+"role": "Intern, Associate HR Systems Functional Analyst, Summer 2027",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/lucidmotors/jobs/5290762007"
+},
+"lucidmotors|analyst it strategy": {
+"company": "Lucid Motors",
+"degrees": [],
+"found": 20804,
+"loc": "Newark, CA",
+"posted": 20804,
+"role": "Intern, IT Strategy Analyst, Summer 2027",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/lucidmotors/jobs/5290756007"
 },
 "lucidmotors|applications engineering it": {
 "company": "Lucid Motors",
