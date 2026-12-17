@@ -695,6 +695,22 @@
 "sk": "jobright:6a4572614f64ba41dcb4d649",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6a4572614f64ba41dcb4d649?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "Steelhead Technologies",
+"degrees": [
+"Bachelor's"
+],
+"dk": "steelhead|engineer software",
+"found": 20804,
+"loc": "Calumet, MI",
+"more": null,
+"night": true,
+"posted": 20804,
+"role": "Software Engineer Co-op",
+"sk": "7c4c8877-f7aa-4ed6-8084-c2056cb6ff48",
+"src": "simplify",
+"url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0"
 }
 ],
 "roles": {
@@ -9521,6 +9537,7 @@
 "stealthstartupcommunity|controls embedded engineer firmware": 20804,
 "stealthstartupenterpriseai|engineering software": 20767,
 "steeldynamics|information security": 20777,
+"steelhead|engineer software": 20804,
 "steel|engineer software": 20759,
 "stepstone|ai analyst quant": 20785,
 "stepstone|analyst client junior services": 20804,
@@ -20900,6 +20917,7 @@
 "7c3a4e38-9f60-4930-b927-0bca4f0e442f": 20780,
 "7c45a350-47ac-49d8-a0df-c58b8c558049": 20796,
 "7c45d4ef-21c8-4acd-b82a-f56987b07548": 20759,
+"7c4c8877-f7aa-4ed6-8084-c2056cb6ff48": 20804,
 "7c550bda-63c1-4f24-a286-0415d6f94aa5": 20792,
 "7c5bf4c8-4460-4368-ae88-3abf181dd598": 20804,
 "7c9f6b55-d276-48fb-b614-6a995757a7c3": 20759,
