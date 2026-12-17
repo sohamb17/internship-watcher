@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 21:30 UTC · 2 new listings_
+_Updated 2026-12-17 22:00 UTC · 1 new listing_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **WEG Electric Corp. (USA)** | Application Engineering Intern | Duluth, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b24344e79cb96bfd8bf14b4?utm_campaign=1079&utm_source=git) |
-| 99d ago | **Immuta** | Platform & Site Reliability Engineering Internship - Summer 2027 | Columbus, OH | Company portals | [apply](https://jobs.lever.co/immuta/3c4cb235-6138-4a50-add2-666a5216427e) |
+| today | **Honeywell** | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC, United States | zapplyjobs | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200) |
 
 ## Watched company portals
 
