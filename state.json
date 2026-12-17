@@ -582,6 +582,40 @@
 "sk": "6e8c8253-2b21-4971-8cad-fc5e84af6f1c",
 "src": "vansh",
 "url": "https://go.vansh.nyc/23x"
+},
+{
+"company": "StudyFetch",
+"degrees": [
+"Master's"
+],
+"dk": "studyfetch|ai assistant learning machine research",
+"found": 20804,
+"loc": "Beverly Hills, CA",
+"more": null,
+"night": true,
+"posted": 20685,
+"role": "AI Research Assistant - Machine Learning & AI",
+"sk": "179e11a1-a541-4256-a6c3-e36544663802",
+"src": "simplify",
+"url": "https://ats.rippling.com/studyfetch/jobs/ae12be8f-32a4-469f-8d71-452c8409a92a"
+},
+{
+"company": "WSP",
+"degrees": [
+"Bachelor's",
+"Master's",
+"Associate's"
+],
+"dk": "wsp|safety",
+"found": 20804,
+"loc": "Denver, CO",
+"more": null,
+"night": true,
+"posted": 20802,
+"role": "Safety Intern",
+"sk": "0bd6b639-e650-429c-b3cd-128c427e9cef",
+"src": "simplify",
+"url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084"
 }
 ],
 "roles": {
@@ -9476,6 +9510,7 @@
 "studentsplusstartups|engineering power software vroom": 20804,
 "studioalumbra|developer website": 20765,
 "studyarena|agent experience jobs research": 20776,
+"studyfetch|ai assistant learning machine research": 20804,
 "substrate|engineer software systems": 20804,
 "subtotal|engineer software": 20804,
 "subtotal|engineering software": 20804,
@@ -11041,6 +11076,7 @@
 "wsp|engineering traffic": 20797,
 "wsp|geographic information science systems": 20804,
 "wsp|gis": 20804,
+"wsp|safety": 20804,
 "wtw|analyst data": 20776,
 "wtw|c data insurance p scientist": 20759,
 "wtw|developer software": 20759,
@@ -18827,6 +18863,7 @@
 "0bb74ea0-6f5c-4892-9675-62883390af80": 20794,
 "0bc0ca2c-64dd-461f-92a3-43dc0d4f0fb1": 20759,
 "0bcd1553-be4e-462f-af10-239ed6c8ebe9": 20804,
+"0bd6b639-e650-429c-b3cd-128c427e9cef": 20804,
 "0bdc204b-b384-47e0-a000-c153b92520c6": 20796,
 "0be76f75-bb28-4d12-b0f5-9d0455bc825b": 20804,
 "0be8e15f-d658-490f-b69c-70da47baeb51": 20788,
@@ -19029,6 +19066,7 @@
 "1766b9ad-6231-4035-b13d-f0f5bf630fbe": 20780,
 "178a3b4d-e1d7-4571-b5cf-b63d747d8150": 20804,
 "1795d6df-fcca-45dc-836d-41a82dc36894": 20804,
+"179e11a1-a541-4256-a6c3-e36544663802": 20804,
 "17a13553-3723-4841-bb49-b6cbc0c78591": 20804,
 "17a85f57-2b51-485d-b818-d7e71a739e42": 20801,
 "182b6b08-02f6-4e5d-9d04-66cff81a01f5": 20801,

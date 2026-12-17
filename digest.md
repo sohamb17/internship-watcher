@@ -1,15 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 09:30 UTC · 5 new listings_
+_Updated 2026-12-17 10:00 UTC · 7 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | ⭐ **Adobe** | 2027 Intern - Design Research | San Jose | zapplyjobs | [apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced?q=R173610) |
 | today | **Clario** | Software Engineer Intern | Menlo Park, CA | vanshb03 | [apply](https://go.vansh.nyc/23x) |
+| 2d ago | **WSP** | Safety Intern | Denver, CO | SimplifyJobs | [apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084) |
 | 90d ago | **SharkNinja** | Applied AI – Analytics & Data Science Intern | Miami, FL / Needham, MA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4713808006) |
 | 118d ago | **HP Inc.** | Software Intern | Austin, TX / Spring, TX / Fort Collins, CO (+1 more) | SimplifyJobs | [apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1) |
+| 119d ago | **StudyFetch** | AI Research Assistant - Machine Learning & AI<br>Master's | Beverly Hills, CA | SimplifyJobs | [apply](https://ats.rippling.com/studyfetch/jobs/ae12be8f-32a4-469f-8d71-452c8409a92a) |
 | 128d ago | **HP Inc.** | Enterprise Operations Software Intern | Spring, TX (+1 more) | SimplifyJobs | [apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Enterprise-Operations-Software-Internship_3167271-2) |
 
 ## Watched company portals
