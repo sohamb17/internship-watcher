@@ -1,20 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 18:00 UTC · 9 new listings_
+_Updated 2026-12-17 18:30 UTC · 8 new listings_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Analog Devices** | RF Design Engineering Intern | US, MA, Wilmington | zapplyjobs | [apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External?q=R267549) |
-| today | **General Atomics** | Intern - Materials Scientist | San Diego, California | zapplyjobs | [apply](https://www.google.com/search?q=General+Atomics+Intern+-+Materials+Scientist+5238299) |
-| today | **Global Partners** | Data Engineer Intern | Newton, MA | SimplifyJobs | [apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) |
-| today | **Humana** | Supply Chain & Business Intelligence Intern | Ohio | SimplifyJobs | [apply](https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906) |
-| today | **Taleo Social Sourcing** | Software Development Intern | Omaha, NE | vanshb03 | [apply](https://go.vansh.nyc/23L) |
-| today | **The Home Depot** | Business Operations & Management Intern | Atlanta, GA | SimplifyJobs | [apply](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941) |
-| 1d ago | **Chiesi Farmaceutici** | AI Analyst Intern | Cary, NC | vanshb03 | [apply](https://go.vansh.nyc/23J) |
-| 1d ago | **Dallas Mavericks** | Business Analytics Intern | Dallas, TX | vanshb03 | [apply](https://go.vansh.nyc/23I) |
-| 1d ago | **JEA** | Information Security Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/23F) |
+| today | **Burns & McDonnell** | Software Developer Intern - Aviation & Federal (Kansas City) | Kansas City, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2407d679cb96bfd8bef7fc?utm_campaign=1079&utm_source=git) |
+| today | **Clear Lakes Dental** | Software Engineer Intern (on-site - not remote) | Little Canada, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240469e1324869ae9fc137?utm_campaign=1079&utm_source=git) |
+| today | **JPS Composite Materials** | Software Development Intern | Salt Lake City, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2409e979cb96bfd8bef94c?utm_campaign=1079&utm_source=git) |
+| today | **Mercedes-Benz Group AG** | Software Developer Intern | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240e3a426e3652083234f4?utm_campaign=1079&utm_source=git) |
+| today | **Mercedes-Benz Research & Development North America, Inc.** | Software Developer Intern | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240ba8d32cd76f641e5410?utm_campaign=1079&utm_source=git) |
+| today | **Nokia** | Bell Labs AI-RAN Systems Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |
+| today | **Planet** | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
+| today | **pSemi, A Murata Company** | Intern, Test Engineering Software Development | Nashua, NH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240c3079cb96bfd8befb07?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
