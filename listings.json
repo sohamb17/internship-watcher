@@ -1463,6 +1463,16 @@
 "src": "simplify",
 "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375"
 },
+"amgen|engineering": {
+"company": "Amgen",
+"degrees": [],
+"found": 20804,
+"loc": "California - Thousand Oaks",
+"posted": 20804,
+"role": "Undergrad Co-op Engineering",
+"src": "zapply",
+"url": "https://amgen.wd1.myworkdayjobs.com/en-US/careers?q=R-264802"
+},
 "amgen|regulatory science": {
 "company": "Amgen",
 "degrees": [],
@@ -19433,6 +19443,16 @@
 "src": "zapply",
 "url": "https://monolithicpower.wd12.myworkdayjobs.com/en-US/mps_careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192"
 },
+"monolithicpower|engineering ios ipados": {
+"company": "Monolithic Power Systems, Inc.",
+"degrees": [],
+"found": 20804,
+"loc": "San Jose, CA",
+"posted": 20804,
+"role": "iOS / iPadOS Engineering Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/23N"
+},
 "moodys|ai analytics applied": {
 "company": "Moody's",
 "degrees": [],
@@ -22817,6 +22837,16 @@
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657"
 },
+"planet|automation business gtm systems": {
+"company": "Planet",
+"degrees": [],
+"found": 20804,
+"loc": "San Francisco, CA",
+"posted": 20804,
+"role": "Intern, GTM Business Systems & Automation",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448331"
+},
 "planet|calibration engineering radiometry software validation": {
 "company": "Planet",
 "degrees": [],
@@ -22826,6 +22856,16 @@
 "role": "Intern, Radiometry Software Engineering - Calibration & Validation",
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900"
+},
+"planet|engineer geometric software": {
+"company": "Planet",
+"degrees": [],
+"found": 20804,
+"loc": "San Francisco, CA",
+"posted": 20804,
+"role": "Intern, Geometric Software Engineer",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485"
 },
 "planet|engineering spacecraft systems": {
 "company": "Planet",

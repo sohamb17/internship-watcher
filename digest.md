@@ -1,19 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 18:30 UTC · 8 new listings_
+_Updated 2026-12-17 19:00 UTC · 4 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Burns & McDonnell** | Software Developer Intern - Aviation & Federal (Kansas City) | Kansas City, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2407d679cb96bfd8bef7fc?utm_campaign=1079&utm_source=git) |
-| today | **Clear Lakes Dental** | Software Engineer Intern (on-site - not remote) | Little Canada, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240469e1324869ae9fc137?utm_campaign=1079&utm_source=git) |
-| today | **JPS Composite Materials** | Software Development Intern | Salt Lake City, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2409e979cb96bfd8bef94c?utm_campaign=1079&utm_source=git) |
-| today | **Mercedes-Benz Group AG** | Software Developer Intern | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240e3a426e3652083234f4?utm_campaign=1079&utm_source=git) |
-| today | **Mercedes-Benz Research & Development North America, Inc.** | Software Developer Intern | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240ba8d32cd76f641e5410?utm_campaign=1079&utm_source=git) |
-| today | **Nokia** | Bell Labs AI-RAN Systems Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |
-| today | **Planet** | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) |
-| today | **pSemi, A Murata Company** | Intern, Test Engineering Software Development | Nashua, NH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240c3079cb96bfd8befb07?utm_campaign=1079&utm_source=git) |
+| today | **Amgen** | Undergrad Co-op Engineering | California - Thousand Oaks | zapplyjobs | [apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers?q=R-264802) |
+| today | **Monolithic Power Systems, Inc.** | iOS / iPadOS Engineering Intern | San Jose, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/23N) |
+| today | **Planet** | Intern, Geometric Software Engineer | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) |
+| today | **Planet** | Intern, GTM Business Systems & Automation | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) |
 
 ## Watched company portals
 
