@@ -1,14 +1,22 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 00:00 UTC · 3 new listings_
+_Updated 2026-12-17 00:30 UTC · 11 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (11) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Figure AI** | Embedded Software Engineering Intern \[Summer 2027\] | San Jose, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) |
-| today | **NetraDyne** | AI Research & Engineering Intern<br>Master's/PhD | San Diego, CA | SimplifyJobs | [apply](https://www.netradyne.com/company/careers?gh_jid=4763270005) |
-| today | **Port Authority NY NJ** | Data Analytics and Business Intelligence Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/236) |
+| today | **Figure** | Middleware Intern | San Jose, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) |
+| today | **Panasonic Holdings** | Data Analytics and AI Intern - Cloud Applications | Newark, NJ | SimplifyJobs | [apply](https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us) |
+| today | **Port Authority NY NJ** | Summer Intern - Strategic Analysis & Forecasting | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false) |
+| today | **Red Bull** | RBII Team Analysis Intern | Morristown, NJ | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/RedBull/744000167520410) |
+| today | **Samsung Research America** | Summer Intern - Speech Research - Voice Isolation<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002) |
+| today | **Synopsys** | S&D Design Intern - Computational Geometry | Boulder, CO | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20125) |
+| 1d ago | **ASML** | E-Beam Inspection Algorithm Intern | San Jose, CA | SimplifyJobs | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937) |
+| 1d ago | **ASML** | Engineering Intern - Data Science & Computer Vision | San Diego, CA | SimplifyJobs | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796) |
+| 1d ago | **Clorox** | Data Analytics Intern | Spring Hill, KS | SimplifyJobs | [apply](https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283) |
+| 1d ago | **RLI** | Data Scientist Intern | Peoria, IL | SimplifyJobs | [apply](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935) |
+| 8d ago | **Baxter International** | Digital Applications Software Systems Intern | Raleigh, NC | vanshb03 | [apply](https://go.vansh.nyc/23c) |
 
 ## Watched company portals
 

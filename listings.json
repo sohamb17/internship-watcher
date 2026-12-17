@@ -2478,6 +2478,19 @@
 "src": "zapply",
 "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00358893"
 },
+"asml|algorithm beam e inspection": {
+"company": "ASML",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20804,
+"loc": "San Jose, CA",
+"posted": 20803,
+"role": "E-Beam Inspection Algorithm Intern",
+"src": "simplify",
+"url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937"
+},
 "asml|algorithm deep learning": {
 "company": "ASML",
 "degrees": [],
@@ -2527,6 +2540,19 @@
 "role": "Internship -  Machine Learning and image-based EUV system setup",
 "src": "ats",
 "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship----Machine-Learning-and-image-based-EUV-system-setup_J-00356567"
+},
+"asml|computer data engineering science vision": {
+"company": "ASML",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20804,
+"loc": "San Diego, CA",
+"posted": 20803,
+"role": "Engineering Intern - Data Science & Computer Vision",
+"src": "simplify",
+"url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Data-Science---Computer-Vision_J-00361796"
 },
 "asml|computer data science vision": {
 "company": "ASML",
@@ -3831,6 +3857,16 @@
 "role": "Intern - Commercial Analytics",
 "src": "zapply",
 "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter?q=JR-214598"
+},
+"baxterinternational|applications digital software systems": {
+"company": "Baxter International",
+"degrees": [],
+"found": 20804,
+"loc": "Raleigh, NC",
+"posted": 20796,
+"role": "Digital Applications Software Systems Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/23c"
 },
 "baxterinternational|applications digital sw systems": {
 "company": "Baxter International",
@@ -6490,6 +6526,18 @@
 "role": "Research Intern, ClickHouse Labs",
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/clickhouse/558c0c16-5fde-407a-966b-7a2255d3531b"
+},
+"clorox|analytics data": {
+"company": "Clorox",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Spring Hill, KS",
+"posted": 20803,
+"role": "Data Analytics Intern",
+"src": "simplify",
+"url": "https://clorox.wd1.myworkdayjobs.com/InviteClorox/job/Spring-Hill-KS---USA/Data-Analytics-Intern--Part-time-days-_JR24283"
 },
 "cloudflare|engineer software": {
 "company": "Cloudflare",
@@ -9609,6 +9657,18 @@
 "role": "Systems Integration Engineer Intern",
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006"
+},
+"figure|middleware": {
+"company": "Figure",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "San Jose, CA",
+"posted": 20804,
+"role": "Middleware Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006"
 },
 "firework|data engineer": {
 "company": "Firework",
@@ -21533,6 +21593,18 @@
 "src": "simplify",
 "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3/apply"
 },
+"panasonic|ai analytics applications cloud data": {
+"company": "Panasonic Holdings",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Newark, NJ",
+"posted": 20804,
+"role": "Data Analytics and AI Intern - Cloud Applications",
+"src": "simplify",
+"url": "https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us"
+},
 "panasonic|analytics data": {
 "company": "Panasonic Holdings",
 "degrees": [
@@ -22299,6 +22371,16 @@
 "role": "Summer Intern - Data Analysis & Performance Reporting",
 "src": "simplify",
 "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false"
+},
+"portauthoritynynj|analysis forecasting strategic": {
+"company": "Port Authority NY NJ",
+"degrees": [],
+"found": 20804,
+"loc": "NYC",
+"posted": 20804,
+"role": "Summer Intern - Strategic Analysis & Forecasting",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false"
 },
 "portauthoritynynj|analytics business data intelligence": {
 "company": "Port Authority NY NJ",
@@ -23247,6 +23329,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Wh"
 },
+"redbull|analysis rbii team": {
+"company": "Red Bull",
+"degrees": [],
+"found": 20804,
+"loc": "Morristown, NJ",
+"posted": 20804,
+"role": "RBII Team Analysis Intern",
+"src": "simplify",
+"url": "https://jobs.smartrecruiters.com/RedBull/744000167520410"
+},
 "redbull|analytics crm data": {
 "company": "Red Bull",
 "degrees": [],
@@ -23767,6 +23859,19 @@
 "role": "Software Engineering - Summer 2027 Internships",
 "src": "speedy",
 "url": "https://us-careers-rivian.icims.com/jobs/34303/job"
+},
+"rli|data scientist": {
+"company": "RLI",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20804,
+"loc": "Peoria, IL",
+"posted": 20803,
+"role": "Data Scientist Intern",
+"src": "simplify",
+"url": "https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935"
 },
 "roadcommissionforoaklandcounty|geographic information systems": {
 "company": "Road Commission for Oakland County",
@@ -24567,6 +24672,19 @@
 "role": "Software Engineer Intern - Knox Security",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002"
+},
+"samsungresearchamerica|isolation research speech voice": {
+"company": "Samsung Research America",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20804,
+"loc": "Mountain View, CA",
+"posted": 20804,
+"role": "Summer Intern - Speech Research - Voice Isolation",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002"
 },
 "samsungresearchamerica|memory personalization": {
 "company": "Samsung Research America",
@@ -27020,6 +27138,18 @@
 "role": "AI Engineer Intern",
 "src": "simplify",
 "url": "https://synopsys.avature.net/careers/JobDetail/20050"
+},
+"synopsys|computational d design geometry s": {
+"company": "Synopsys",
+"degrees": [
+"Bachelor's"
+],
+"found": 20804,
+"loc": "Boulder, CO",
+"posted": 20804,
+"role": "S&D Design Intern - Computational Geometry",
+"src": "simplify",
+"url": "https://synopsys.avature.net/careers/JobDetail/20125"
 },
 "synopsys|computational mechanics meshing": {
 "company": "Synopsys",
