@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 15:00 UTC · 3 new listings_
+_Updated 2026-12-17 15:30 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Airborne Maintenance and Engineering Services** | SOFTWARE ENGINEERING INTERN - AIRBORNE ILN | Wilmington, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b23d9b679cb96bfd8bee8be?utm_campaign=1079&utm_source=git) |
-| today | **Amgen** | Undergrad Intern – Regulatory Science Automation Associate (Summer 2027) | United States - Remote | zapplyjobs | [apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers?q=R-263617) |
-| today | **Sherwin-Williams** | 2027 Summer Engineering Co-Op - Morrow, GA | Morrow, GA, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625171) |
+Nothing new this run.
 
 ## Watched company portals
 
