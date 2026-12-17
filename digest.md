@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 01:30 UTC · 0 new listings_
+_Updated 2026-12-17 02:00 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | 🔥 **NVIDIA** | Advanced Cooling Research Intern, Data Center Engineering - Summer 2027 | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031616) |
+| today | 🔥 **NVIDIA** | AI Factory Digital Twin Intern - Summer 2027 | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587) |
+| today | 🔥 **NVIDIA** | Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027 | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite?q=JR2031670) |
+| today | **Eversource Energy** | 2027 Summer: Engineering Intern, Protection & Controls (NH) | Manchester, NH | zapplyjobs | [apply](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite?q=R-032769) |
 
 ## Watched company portals
 
