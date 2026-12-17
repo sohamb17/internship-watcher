@@ -1,14 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 19:30 UTC · 3 new listings_
+_Updated 2026-12-17 20:00 UTC · 9 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **IBM** | Software Developer Intern 2027 - Cambridge | Cambridge, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b24179c426e365208323e5b?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Landis+Gyr** | Intern - Software Engineering / IoT & Device Data Analytics | Alpharetta, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2410f0d32cd76f641e58a1?utm_campaign=1079&utm_source=git) |
-| 1d ago | **WebBank** | Software Development Intern | Salt Lake City, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b240fe4d32cd76f641e56c1?utm_campaign=1079&utm_source=git) |
+| today | ⭐ **Oracle** | Financial Analyst Intern-One Finance | Nashville, TN, United States | zapplyjobs | [apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354646) |
+| today | **Nokia** | AI-RAN Systems Intern<br>Master's/PhD | New Jersey | SimplifyJobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) |
+| today | **Nokia** | Applied AI/ML Research Solutions Intern<br>Master's/PhD | New Providence, NJ | SimplifyJobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) |
+| today | **PhysicsX** | Research Scientist Intern<br>Master's/PhD | NYC | SimplifyJobs | [apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101) |
+| today | **RTX** | Networking and Machine Learning Research Intern | Cambridge, MA | SimplifyJobs | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) |
+| today | **RTX** | Networking Research Graduate Intern (Onsite) | MA-CAMBRIDGE-BBN06 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway?q=01892577) |
+| today | **Skyworks** | AI Engineering Co-op<br>Master's | United States | SimplifyJobs | [apply](https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors) |
+| today | **Synopsys** | Simulation and Analysis Design Intern | Canonsburg, PA (+1 more) | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20126) |
+| today | **Vertex Pharmaceuticals** | Summer 2027 Intern, Clinical Data Management | Boston, MA | zapplyjobs | [apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1) |
 
 ## Watched company portals
 
