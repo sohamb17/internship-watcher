@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 14:30 UTC · 2 new listings_
+_Updated 2026-12-18 15:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle 400 Dexter - WA - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738?utm_source=zapply) |
-| today | **Micron** | Intern - Industrial Engineer (SIC) | Manassas, VA, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/46206411) |
+Nothing new this run.
 
 ## Watched company portals
 
