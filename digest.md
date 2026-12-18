@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 22:00 UTC · 2 new listings_
+_Updated 2026-12-18 22:30 UTC · 3 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Internship, Software Engineer, Robotaxi Experience (Summer 2027) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2599af14df4cb6e63c5bc2?utm_campaign=1079&utm_source=git) |
-| today | 🔥 **Tesla** | Internship, Software Engineer, Torque Path & Chassis Controls (Summer 2027) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2599b5b389ac6326ac2228?utm_campaign=1079&utm_source=git) |
+| today | 🔥 **Microsoft** | Research Intern - AI Systems Architecture & Codesign | Mountain View, CA, US / Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557140508) |
+| today | **Evolve Technology** | Front-End Software Engineering Intern (Summer 27') | Waltham, Massachusetts, United States | zshah101 | [apply](https://apply.workable.com/evolv-technology/j/164E81E772/) |
+| today | **Kira** | AI Research Engineering Intern (Summer '27) | New York | zshah101 | [apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e) |
 
 ## Watched company portals
 
