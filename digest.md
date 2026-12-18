@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 13:00 UTC · 15 new listings_
+_Updated 2026-12-18 13:30 UTC · 16 new listings_
 
-## New listings (15) — FAANG+ first, then newest
+## New listings (16) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@ _Updated 2026-12-18 13:00 UTC · 15 new listings_
 | today | **Corsair** | Software Engineering Intern, Web Platform | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24u) |
 | today | **Corsair** | Systems Analytics Intern | Miami, FL | vanshb03 | [apply](https://go.vansh.nyc/24r) |
 | today | **Corsair** | Test Automation Engineer Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24w) |
+| today | **Northrop Grumman** | Software Digital Engineering Intern | Buffalo, NY | vanshb03 | [apply](https://go.vansh.nyc/24F) |
 
 ## Watched company portals
 
