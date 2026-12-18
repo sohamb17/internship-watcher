@@ -1,16 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 00:00 UTC · 5 new listings_
+_Updated 2026-12-18 00:30 UTC · 6 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Meta** | Research Scientist Intern - Multimodal Sensor Foundation Models | Burlingame, CA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1559676779328422) |
-| today | **ASML** | Internship - Production Engineer: Contamination Control | Wilton, CT, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer--Contamination-Control_J-00360687) |
-| today | **Hitachi** | Industrial VLM & Knowledge AI Intern | Novi, Michigan, United States | zapplyjobs | [apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi?q=R0156118) |
-| today | **Hitachi** | Robotics Intern | Novi, Michigan, United States | zapplyjobs | [apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi?q=R0156119) |
-| 1d ago | **Prophet** | Software Engineer Intern — AI Foundry & Digital Growth | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2457f6155d4348d2e2e3bf?utm_campaign=1079&utm_source=git) |
+| 1d ago | 🔥 **Netflix** | Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027 | Los Gatos, California | zapplyjobs | [apply](https://explore.jobs.netflix.net/careers/job/790320171999) |
+| no date · seen today | ⭐ **Roblox** | [2027] Analytics Data Product Intern | San Mateo, CA, United States | Company portals | [apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
+| today | **Dominion Energy** | Data Platform Engineer Intern | Richmond, VA | vanshb03 | [apply](https://go.vansh.nyc/245) |
+| today | **Whisker** | Consumer Insights Intern | Auburn Hills, MI | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
+| 1d ago | **Rocket Companies** | Marketing Application Developer Intern | Detroit, MI | SimplifyJobs | [apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398) |
+| 1d ago | **Vanderlande Industries** | Controls Support Engineer Intern | Remote in USA | SimplifyJobs | [apply](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1) |
 
 ## Watched company portals
 

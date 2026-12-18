@@ -8263,6 +8263,16 @@
 "src": "simplify",
 "url": "https://careers.docusign.com/jobs/30480?icims=1"
 },
+"dominionenergy|data engineer platform": {
+"company": "Dominion Energy",
+"degrees": [],
+"found": 20805,
+"loc": "Richmond, VA",
+"posted": 20805,
+"role": "Data Platform Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/245"
+},
 "dominodata|engineer software": {
 "company": "Domino Data Lab",
 "degrees": [],
@@ -19739,6 +19749,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1zs"
 },
+"netflix|control edge internet measurement openconnect research traffic": {
+"company": "Netflix",
+"degrees": [],
+"found": 20805,
+"loc": "Los Gatos, California",
+"posted": 20804,
+"role": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027",
+"src": "zapply",
+"url": "https://explore.jobs.netflix.net/careers/job/790320171999"
+},
 "netflix|engineer learning machine": {
 "company": "Netflix",
 "degrees": [
@@ -24106,6 +24126,16 @@
 "src": "ats",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
 },
+"roblox|analytics data product": {
+"company": "Roblox",
+"degrees": [],
+"found": 20805,
+"loc": "San Mateo, CA, United States",
+"posted": null,
+"role": "[2027] Analytics Data Product Intern",
+"src": "ats",
+"url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779"
+},
 "roboforce|ai resident": {
 "company": "RoboForce",
 "degrees": [],
@@ -24174,6 +24204,16 @@
 "role": "Data Analyst Intern - Summer 2027",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Rocket+Companies+%22Data+Analyst+Intern+-+Summer+2027%22+083832"
+},
+"rocketcompanies|application developer marketing": {
+"company": "Rocket Companies",
+"degrees": [],
+"found": 20805,
+"loc": "Detroit, MI",
+"posted": 20804,
+"role": "Marketing Application Developer Intern",
+"src": "simplify",
+"url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398"
 },
 "rocketcompanies|philanthropy research": {
 "company": "Rocket Companies",
@@ -30326,6 +30366,18 @@
 "src": "",
 "url": "https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223"
 },
+"vanderlandeindustries|controls engineer support": {
+"company": "Vanderlande Industries",
+"degrees": [
+"Bachelor's"
+],
+"found": 20805,
+"loc": "Remote in USA",
+"posted": 20804,
+"role": "Controls Support Engineer Intern",
+"src": "simplify",
+"url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1"
+},
 "vanguard|application college corporate development it to": {
 "company": "Vanguard",
 "degrees": [],
@@ -31590,6 +31642,19 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd/application?embed=true"
+},
+"whisker|consumer insights": {
+"company": "Whisker",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20805,
+"loc": "Auburn Hills, MI",
+"posted": 20805,
+"role": "Consumer Insights Intern",
+"src": "simplify",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764"
 },
 "whisker|engineer learning machine": {
 "company": "Whisker",
