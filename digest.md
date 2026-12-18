@@ -1,13 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 19:30 UTC · 2 new listings_
+_Updated 2026-12-18 20:00 UTC · 8 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AstraZeneca** | Implementation Science & Policy Intern, Master's-PhD Level | Wilmington - DE | zapplyjobs | [apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Implementation-Science---Policy-Intern--Master-s-PhD-Level_R-266967?utm_source=zapply) |
-| today | **Eaton** | Intern, Software Engineering (12-month) - Burlington, ON | Burlington, ON, CA | Company portals | [apply](https://eaton.eightfold.ai/careers/job/687240420337) |
+| today | **Elevance Health** | Data Analytics Intern | Indianapolis, IN | SimplifyJobs | [apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613) |
+| today | **Lucid Motors** | Advanced Manufacturing Technology Intern - Tech Development | Phoenix, AZ | SimplifyJobs | [apply](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
+| today | **Oil-Dri Corporation of America** | Application Delivery Intern | Chicago, IL | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876) |
+| today | **Planet** | Intern, RF Engineer | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458221?utm_source=zapply) |
+| today | **Podqi** | Software Engineering Intern | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25738e6b78cb6383705343?utm_campaign=1079&utm_source=git) |
+| today | **Renesas Electronics** | Application Engineering Intern | Palm Bay, Florida | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000167955439?utm_source=zapply) |
+| today | **Synopsys** | S&A Mechanical Intern | Canonsburg, PA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20122) |
+| today | **Trimble** | Technical Support Intern | CA, San Diego | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224?utm_source=zapply) |
 
 ## Watched company portals
 

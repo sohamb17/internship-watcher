@@ -8993,6 +8993,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1K7"
 },
+"elevancehealth|analytics data": {
+"company": "Elevance Health",
+"degrees": [],
+"found": 20805,
+"loc": "Indianapolis, IN",
+"posted": 20805,
+"role": "Data Analytics Intern",
+"src": "simplify",
+"url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613"
+},
 "elilillyand|analytics customer data engineering insights": {
 "company": "Eli Lilly and Company",
 "degrees": [],
@@ -16851,6 +16861,19 @@
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/lucidmotors/jobs/5290796007"
 },
+"lucidmotors|advanced development manufacturing tech technology": {
+"company": "Lucid Motors",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20805,
+"loc": "Phoenix, AZ",
+"posted": 20805,
+"role": "Advanced Manufacturing Technology Intern - Tech Development",
+"src": "simplify",
+"url": "https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007"
+},
 "lucidmotors|ai engineering it": {
 "company": "Lucid Motors",
 "degrees": [],
@@ -21581,6 +21604,18 @@
 "src": "simplify",
 "url": "https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438"
 },
+"oildriofamerica|application delivery": {
+"company": "Oil-Dri Corporation of America",
+"degrees": [
+"Bachelor's"
+],
+"found": 20805,
+"loc": "Chicago, IL",
+"posted": 20805,
+"role": "Application Delivery Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876"
+},
 "oldmission|engineer software": {
 "company": "Old Mission",
 "degrees": [],
@@ -22941,6 +22976,16 @@
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485"
 },
+"planet|engineer rf": {
+"company": "Planet",
+"degrees": [],
+"found": 20805,
+"loc": "San Francisco, CA",
+"posted": 20805,
+"role": "Intern, RF Engineer",
+"src": "zapply",
+"url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458221?utm_source=zapply"
+},
 "planet|engineering spacecraft systems": {
 "company": "Planet",
 "degrees": [],
@@ -23014,6 +23059,16 @@
 "role": "Software Engineering Intern",
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/podium81/jobs/8396524"
+},
+"podqi|engineering software": {
+"company": "Podqi",
+"degrees": [],
+"found": 20805,
+"loc": "San Francisco, CA, United States",
+"posted": 20805,
+"role": "Software Engineering Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b25738e6b78cb6383705343?utm_campaign=1079&utm_source=git"
 },
 "pods|analytics business intelligence marketing": {
 "company": "PODS",
@@ -24220,6 +24275,16 @@
 "role": "Failure Analysis Engineering Intern",
 "src": "zapply",
 "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909"
+},
+"renesaselectronics|application engineering": {
+"company": "Renesas Electronics",
+"degrees": [],
+"found": 20805,
+"loc": "Palm Bay, Florida",
+"posted": 20805,
+"role": "Application Engineering Intern",
+"src": "zapply",
+"url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167955439?utm_source=zapply"
 },
 "renesaselectronics|engineering lab reliability stress": {
 "company": "Renesas Electronics",
@@ -28116,6 +28181,18 @@
 "src": "simplify",
 "url": "https://synopsys.avature.net/careers/JobDetail/19536"
 },
+"synopsys|mechanical s": {
+"company": "Synopsys",
+"degrees": [
+"Bachelor's"
+],
+"found": 20805,
+"loc": "Canonsburg, PA",
+"posted": 20805,
+"role": "S&A Mechanical Intern",
+"src": "simplify",
+"url": "https://synopsys.avature.net/careers/JobDetail/20122"
+},
 "tactilemedical|analytics data enablement": {
 "company": "Tactile Medical",
 "degrees": [],
@@ -30614,6 +30691,16 @@
 "role": "Software Product Manager (Summer 2027)",
 "src": "zapply",
 "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers?q=R58286"
+},
+"trimble|support technical": {
+"company": "Trimble",
+"degrees": [],
+"found": 20805,
+"loc": "CA, San Diego",
+"posted": 20805,
+"role": "Technical Support Intern",
+"src": "zapply",
+"url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224?utm_source=zapply"
 },
 "trimont|research": {
 "company": "Trimont",
