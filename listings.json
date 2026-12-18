@@ -7405,6 +7405,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1lY"
 },
+"corsair|data scientist": {
+"company": "Corsair",
+"degrees": [],
+"found": 20805,
+"loc": "Milpitas, CA, United States",
+"posted": null,
+"role": "Data Scientist Intern",
+"src": "zshah",
+"url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061"
+},
 "coserv|engineer software": {
 "company": "CoServ",
 "degrees": [
@@ -16325,6 +16335,16 @@
 "role": "PRO Services Reporting Intern",
 "src": "simplify",
 "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/PRO-Services-Reporting-Intern---Undergrad-Internship---Summer-2027-_JR-02672698"
+},
+"lozier|analytics enterprise": {
+"company": "Lozier",
+"degrees": [],
+"found": 20805,
+"loc": "Omaha, NE",
+"posted": 20804,
+"role": "Enterprise Analytics Intern",
+"src": "simplify",
+"url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420"
 },
 "lplfinancial|data engineer": {
 "company": "LPL Financial Holdings",
@@ -26634,6 +26654,18 @@
 "role": "Development Intern - Systems & Data Integrity",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002"
+},
+"spscommerce|engineer software": {
+"company": "SPS Commerce",
+"degrees": [
+"Bachelor's"
+],
+"found": 20805,
+"loc": "Minneapolis, MN",
+"posted": 20804,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
 },
 "spx|details development job our programmer software team": {
 "company": "SPX Technologies",

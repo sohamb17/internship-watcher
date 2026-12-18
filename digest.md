@@ -1,17 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 00:30 UTC · 6 new listings_
+_Updated 2026-12-18 01:00 UTC · 3 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | 🔥 **Netflix** | Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027 | Los Gatos, California | zapplyjobs | [apply](https://explore.jobs.netflix.net/careers/job/790320171999) |
-| no date · seen today | ⭐ **Roblox** | [2027] Analytics Data Product Intern | San Mateo, CA, United States | Company portals | [apply](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
-| today | **Dominion Energy** | Data Platform Engineer Intern | Richmond, VA | vanshb03 | [apply](https://go.vansh.nyc/245) |
-| today | **Whisker** | Consumer Insights Intern | Auburn Hills, MI | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
-| 1d ago | **Rocket Companies** | Marketing Application Developer Intern | Detroit, MI | SimplifyJobs | [apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398) |
-| 1d ago | **Vanderlande Industries** | Controls Support Engineer Intern | Remote in USA | SimplifyJobs | [apply](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1) |
+| no date · seen today | **Corsair** | Data Scientist Intern | Milpitas, CA, United States | zshah101 | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
+| 1d ago | **Lozier** | Enterprise Analytics Intern | Omaha, NE | SimplifyJobs | [apply](https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420) |
+| 1d ago | **SPS Commerce** | Software Engineer Intern | Minneapolis, MN | SimplifyJobs | [apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) |
 
 ## Watched company portals
 
