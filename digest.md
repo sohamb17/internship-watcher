@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 04:30 UTC · 1 new listing_
+_Updated 2026-12-18 05:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Northrop Grumman** | 2027 S/W Embedded Engineering Intern – Buffalo NY | Buffalo, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2493bb4f423626a864feff?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
