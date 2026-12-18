@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 23:00 UTC · 3 new listings_
+_Updated 2026-12-18 23:30 UTC · 1 new listing_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Element Biosciences** | Software Automation Test Intern | San Diego, CA | vanshb03 | [apply](https://go.vansh.nyc/25l) |
-| today | **Evolv Technologies** | Front-End Software Engineering Intern | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/25n) |
-| today | **North Atlantic Industries** | Intern - Software Engineer (Summer 2027) | Bohemia, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b259d618c05d77f412668c9?utm_campaign=1079&utm_source=git) |
+| today | **American Family Insurance Group** | Summer 2027 Intern- Enterprise Platform Functions | MA Boston | Company portals | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434) |
 
 ## Watched company portals
 
