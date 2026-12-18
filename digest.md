@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 05:30 UTC · 2 new listings_
+_Updated 2026-12-18 06:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Northrop Grumman** | 2027 H/W Electronics Engineering Intern – Buffalo NY | United States-New York-Buffalo | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833?utm_source=zapply) |
-| today | **Northrop Grumman** | 2027 Systems Engineering Intern – Buffalo NY | United States-New York-Buffalo | zapplyjobs | [apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-Systems-Engineering-Intern---Buffalo-NY_R10264797?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
