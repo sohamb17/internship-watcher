@@ -1,15 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 17:00 UTC · 4 new listings_
+_Updated 2026-12-18 17:30 UTC · 3 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Boston Dynamics** | Software Intern - Multiple Teams | Waltham, MA | SimplifyJobs | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
-| today | **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD, US | zapplyjobs | [apply](https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283?utm_source=zapply) |
-| today | **GM Financial** | Software Engineer Intern | Irving, TX (+1 more) | SimplifyJobs | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
-| today | **Micron** | Intern - Product Applications Engineer | Boise, ID, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/46206349) |
+| today | **Moog** | Intern, Design Engineering - Embedded Systems | Blacksburg, VA | zapplyjobs | [apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086?utm_source=zapply) |
+| no date · seen today | **Pacific Fusion** | Summer 2027 Pulsed Power Engineering Internship | Los Lunas, NM | Company portals | [apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009) |
+| today | **Shield AI** | Summer 2027 - Flight Test Engineering Intern - 001 | Dallas, TX, US | zapplyjobs | [apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f?utm_source=zapply) |
 
 ## Watched company portals
 
