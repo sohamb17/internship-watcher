@@ -1,22 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 20:30 UTC · 11 new listings_
+_Updated 2026-12-18 20:39 UTC · 4 new listings_
 
-## New listings (11) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA (+2 more) | SimplifyJobs | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
-| today | **E Ink** | Epaper Display Co-op | Billerica, MA | SimplifyJobs | [apply](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) |
-| no date · seen today | **Eulerity** | Forward Deployed Engineer Intern | New York, New York | Company portals | [apply](https://job-boards.greenhouse.io/eulerity/jobs/4737533006) |
-| today | **Galderma** | Sales Capabilities Data Analyst Intern | Boston, MA | SimplifyJobs | [apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
-| today | **Genentech** | 2027 Summer Intern - Early Clinical Development (Ophthalmology & Biostatistics) | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Early-Clinical-Development--Ophthalmology---Biostatistics-_202612-132330?utm_source=zapply) |
-| today | **Hudson Pacific Properties** | Innovation, Sustainability, and Social Impact Intern - Innovation, Sustainability, And Social Impact | LA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application?embed=true) |
-| today | **Kira Learning** | AI Research Engineer Intern - Summer | SF / NYC | SimplifyJobs | [apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true) |
-| today | **Learfield Amplify** | Marketing Data & Analyst Intern | Irvine, CA | SimplifyJobs | [apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
-| today | **MillerKnoll** | AI Solutions Engineering Intern | Holland, MI | SimplifyJobs | [apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
-| today | **MillerKnoll** | Product Data Intern | Holland, MI | SimplifyJobs | [apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
-| no date · seen today | **Virtu Financial** | Internship – Site Reliability Engineer | New York | Company portals | [apply](https://job-boards.greenhouse.io/virtu/jobs/6440066002) |
+| today | **Accenture** | AI/ML Computational Scientist Intern<br>Master's/PhD | Boston, MA / Seattle, WA / Orlando, FL / Houston, TX / Nashv | SimplifyJobs | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) |
+| today | **EPRI** | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | SimplifyJobs | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
+| today | **Kontoor Brands** | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | SimplifyJobs | [apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
+| today | **Tokio Marine North America Services** | Software Engineer Intern - Application Development | Bala Cynwyd, PA | SimplifyJobs | [apply](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236) |
 
 ## Watched company portals
 
