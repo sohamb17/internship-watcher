@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 22:30 UTC · 3 new listings_
+_Updated 2026-12-18 23:00 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - AI Systems Architecture & Codesign | Mountain View, CA, US / Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557140508) |
-| today | **Evolve Technology** | Front-End Software Engineering Intern (Summer 27') | Waltham, Massachusetts, United States | zshah101 | [apply](https://apply.workable.com/evolv-technology/j/164E81E772/) |
-| today | **Kira** | AI Research Engineering Intern (Summer '27) | New York | zshah101 | [apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e) |
+| today | **Element Biosciences** | Software Automation Test Intern | San Diego, CA | vanshb03 | [apply](https://go.vansh.nyc/25l) |
+| today | **Evolv Technologies** | Front-End Software Engineering Intern | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/25n) |
+| today | **North Atlantic Industries** | Intern - Software Engineer (Summer 2027) | Bohemia, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b259d618c05d77f412668c9?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
