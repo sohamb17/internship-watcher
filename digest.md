@@ -1,19 +1,22 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 20:00 UTC · 8 new listings_
+_Updated 2026-12-18 20:30 UTC · 11 new listings_
 
-## New listings (8) — FAANG+ first, then newest
+## New listings (11) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Elevance Health** | Data Analytics Intern | Indianapolis, IN | SimplifyJobs | [apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613) |
-| today | **Lucid Motors** | Advanced Manufacturing Technology Intern - Tech Development | Phoenix, AZ | SimplifyJobs | [apply](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) |
-| today | **Oil-Dri Corporation of America** | Application Delivery Intern | Chicago, IL | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876) |
-| today | **Planet** | Intern, RF Engineer | San Francisco, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458221?utm_source=zapply) |
-| today | **Podqi** | Software Engineering Intern | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25738e6b78cb6383705343?utm_campaign=1079&utm_source=git) |
-| today | **Renesas Electronics** | Application Engineering Intern | Palm Bay, Florida | zapplyjobs | [apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000167955439?utm_source=zapply) |
-| today | **Synopsys** | S&A Mechanical Intern | Canonsburg, PA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20122) |
-| today | **Trimble** | Technical Support Intern | CA, San Diego | zapplyjobs | [apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224?utm_source=zapply) |
+| today | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA (+2 more) | SimplifyJobs | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
+| today | **E Ink** | Epaper Display Co-op | Billerica, MA | SimplifyJobs | [apply](https://recruiting.ultipro.com/EIN1000EINK/JobBoard/a41773f4-adab-4192-88a9-8bc27fbad529/OpportunityDetail?opportunityId=b43fd832-7c8b-4e60-8fde-f28c07d4212a) |
+| no date · seen today | **Eulerity** | Forward Deployed Engineer Intern | New York, New York | Company portals | [apply](https://job-boards.greenhouse.io/eulerity/jobs/4737533006) |
+| today | **Galderma** | Sales Capabilities Data Analyst Intern | Boston, MA | SimplifyJobs | [apply](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) |
+| today | **Genentech** | 2027 Summer Intern - Early Clinical Development (Ophthalmology & Biostatistics) | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Early-Clinical-Development--Ophthalmology---Biostatistics-_202612-132330?utm_source=zapply) |
+| today | **Hudson Pacific Properties** | Innovation, Sustainability, and Social Impact Intern - Innovation, Sustainability, And Social Impact | LA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5/application?embed=true) |
+| today | **Kira Learning** | AI Research Engineer Intern - Summer | SF / NYC | SimplifyJobs | [apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true) |
+| today | **Learfield Amplify** | Marketing Data & Analyst Intern | Irvine, CA | SimplifyJobs | [apply](https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1) |
+| today | **MillerKnoll** | AI Solutions Engineering Intern | Holland, MI | SimplifyJobs | [apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2) |
+| today | **MillerKnoll** | Product Data Intern | Holland, MI | SimplifyJobs | [apply](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
+| no date · seen today | **Virtu Financial** | Internship – Site Reliability Engineer | New York | Company portals | [apply](https://job-boards.greenhouse.io/virtu/jobs/6440066002) |
 
 ## Watched company portals
 
