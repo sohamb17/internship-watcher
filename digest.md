@@ -1,15 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 20:39 UTC · 4 new listings_
+_Updated 2026-12-18 21:00 UTC · 5 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Accenture** | AI/ML Computational Scientist Intern<br>Master's/PhD | Boston, MA / Seattle, WA / Orlando, FL / Houston, TX / Nashv | SimplifyJobs | [apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) |
-| today | **EPRI** | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | SimplifyJobs | [apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) |
-| today | **Kontoor Brands** | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | SimplifyJobs | [apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) |
-| today | **Tokio Marine North America Services** | Software Engineer Intern - Application Development | Bala Cynwyd, PA | SimplifyJobs | [apply](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236) |
+| today | **Daimler Truck** | Powertrain Mechatronics Engineering Internship | Detroit, MI US | zapplyjobs | [apply](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Powertrain-Mechatronics-Engineering-Internship_DT-21164?utm_source=zapply) |
+| today | **Nokia** | Quantum Optics and RF Hardware Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799?utm_source=zapply) |
+| today | **ROC** | SDK Engineering Internship | Denver, CO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b258130b389ac6326ac1727?utm_campaign=1079&utm_source=git) |
+| today | **Rubrik** | Software Engineering Intern, Summer 2027 | Palo Alto, CA | zapplyjobs | [apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334&utm_source=zapply) |
+| today | **Valley Bank** | Intern - Cloud Engineering | Morristown, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b258248095adb9185285a8e?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
