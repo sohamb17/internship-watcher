@@ -1,14 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 18:30 UTC · 3 new listings_
+_Updated 2026-12-18 19:00 UTC · 7 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Disney** | AI Software Engineering Intern | Orlando, FL | vanshb03 | [apply](https://go.vansh.nyc/24Y) |
-| today | **Genentech** | 2027 Summer Intern - Enabling Science | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Enabling-Science-_202612-132472?utm_source=zapply) |
-| today | **Western Digital** | Summer 2027 Intern - Signal Processing Engineer | Rochester, MN, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/WesternDigital/744000167945329) |
+| today | **Boston Dynamics** | Software Intern, General Software - Logistics Robotics, Stretch Team | Waltham, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b256671095adb91852849c6?utm_campaign=1079&utm_source=git) |
+| today | **Corning** | Software Engineering Intern | Fairport, NY | vanshb03 | [apply](https://go.vansh.nyc/24Z) |
+| today | **Monarch Quantum** | Technology Track - 2027 Monarch Quantum Summer Internship Program | San Diego, California | zapplyjobs | [apply](https://monarch-quantum.workable.com/jobs/354B8E0ED9?utm_source=zapply) |
+| today | **Sephora** | Applied AI & Automation Intern | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/250) |
+| no date · seen today | **Tanium** | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) (+1 more) | Company portals | [apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
+| 1d ago | **First Insurance Company of Hawaii** | Software Engineering Intern – Application Development - Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25693f6b78cb6383704e4b?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Tokio Marine North America Services** | Software Engineering Intern – Application Development - Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b255b446b78cb63837044e8?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
