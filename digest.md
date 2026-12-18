@@ -1,17 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 03:30 UTC · 6 new listings_
+_Updated 2026-12-18 04:00 UTC · 0 new listings_
 
-## New listings (6) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293227) |
-| today | 🔥 **Tesla** | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX (+1 more) | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293401) |
-| 1d ago | 🔥 **Tesla** | Internship, Software Engineer, Infotainment Platform Validation (Summer 2027) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2486b9155d4348d2e2f8b6?utm_campaign=1079&utm_source=git) |
-| today | **Barracuda Networks** | Marketing Data Intern | Campbell, CA | SimplifyJobs | [apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false) |
-| today | **The State Bar of California** | Tech Internship - Office of Chief Trial Counsel | LA | SimplifyJobs | [apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155) |
-| 1d ago | **ikeGPS** | Engineering Intern, Pathfinding (Summer 2027) | Broomfield, CO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b247b29155d4348d2e2f331?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
