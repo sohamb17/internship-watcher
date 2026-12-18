@@ -1,16 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 21:00 UTC · 5 new listings_
+_Updated 2026-12-18 21:30 UTC · 1 new listing_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Daimler Truck** | Powertrain Mechatronics Engineering Internship | Detroit, MI US | zapplyjobs | [apply](https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Powertrain-Mechatronics-Engineering-Internship_DT-21164?utm_source=zapply) |
-| today | **Nokia** | Quantum Optics and RF Hardware Intern | United States | zapplyjobs | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799?utm_source=zapply) |
-| today | **ROC** | SDK Engineering Internship | Denver, CO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b258130b389ac6326ac1727?utm_campaign=1079&utm_source=git) |
-| today | **Rubrik** | Software Engineering Intern, Summer 2027 | Palo Alto, CA | zapplyjobs | [apply](https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334&utm_source=zapply) |
-| today | **Valley Bank** | Intern - Cloud Engineering | Morristown, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b258248095adb9185285a8e?utm_campaign=1079&utm_source=git) |
+| today | **Apex Technology** | Software Engineering (FPGA) Internship (Summer 2027) | Los Angeles | zapplyjobs | [apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064?utm_source=zapply) |
 
 ## Watched company portals
 
