@@ -1,8 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 10:00 UTC · 0 new listings_
+_Updated 2026-12-18 10:30 UTC · 9 new listings_
 
-Nothing new this run.
+## New listings (9) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Corsair** | AI Innovation Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24q) |
+| today | **Corsair** | E-commerce Data Analytics Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24o) |
+| today | **Corsair** | Jr. Front-End Developer Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24p) |
+| today | **Corsair** | Site Reliability Engineering Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24s) |
+| today | **Corsair** | Software Engineering Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24v) |
+| today | **Corsair** | Software Engineering Intern, eCommerce Platform | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24t) |
+| today | **Corsair** | Software Engineering Intern, Web Platform | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24u) |
+| today | **Corsair** | Systems Analytics Intern | Miami, FL | vanshb03 | [apply](https://go.vansh.nyc/24r) |
+| today | **Corsair** | Test Automation Engineer Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24w) |
 
 ## Watched company portals
 
