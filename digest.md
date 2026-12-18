@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 18:01 UTC · 3 new listings_
+_Updated 2026-12-18 18:30 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Biogen** | Intern, Real World Data Analytics | Remote, USA | zapplyjobs | [apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply) |
-| today | **GoFundMe** | Infrastructure Security Intern | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/24W) |
-| today | **Investure** | Software Engineer Intern | Charlottesville, VA | vanshb03 | [apply](https://go.vansh.nyc/24V) |
+| today | **Disney** | AI Software Engineering Intern | Orlando, FL | vanshb03 | [apply](https://go.vansh.nyc/24Y) |
+| today | **Genentech** | 2027 Summer Intern - Enabling Science | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Enabling-Science-_202612-132472?utm_source=zapply) |
+| today | **Western Digital** | Summer 2027 Intern - Signal Processing Engineer | Rochester, MN, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/WesternDigital/744000167945329) |
 
 ## Watched company portals
 
