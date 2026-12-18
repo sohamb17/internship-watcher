@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 16:30 UTC · 2 new listings_
+_Updated 2026-12-18 17:00 UTC · 4 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Design Ready Controls** | Software Developer Intern | Brooklyn Park, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2548c614df4cb6e63c316a?utm_campaign=1079&utm_source=git) |
-| today | **Sherwin-Williams** | 2027 Summer Engineering Co-Op - Moline, IL | Moline, IL, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625167?utm_source=zapply) |
+| today | **Boston Dynamics** | Software Intern - Multiple Teams | Waltham, MA | SimplifyJobs | [apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
+| today | **CACI** | Cyber Engineering Intern - Summer 2027 | Aberdeen Proving Ground, MD, US | zapplyjobs | [apply](https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283?utm_source=zapply) |
+| today | **GM Financial** | Software Engineer Intern | Irving, TX (+1 more) | SimplifyJobs | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
+| today | **Micron** | Intern - Product Applications Engineer | Boise, ID, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/46206349) |
 
 ## Watched company portals
 

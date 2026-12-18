@@ -4878,6 +4878,16 @@
 "src": "ats",
 "url": "https://boseallaboutme.wd503.myworkdayjobs.com/en-US/Bose_Careers/job/US-MA---Framingham/Software-Engineer-Co-op_R29387"
 },
+"bostondynamics|multiple software teams": {
+"company": "Boston Dynamics",
+"degrees": [],
+"found": 20805,
+"loc": "Waltham, MA",
+"posted": 20805,
+"role": "Software Intern - Multiple Teams",
+"src": "simplify",
+"url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1"
+},
 "bostondynamics|research vla": {
 "company": "Boston Dynamics",
 "degrees": [
@@ -5356,6 +5366,16 @@
 "role": "Application Developer Intern - Summer 2027",
 "src": "zapply",
 "url": "https://caci.wd1.myworkdayjobs.com/en-US/external?q=336149"
+},
+"caci|cyber engineering": {
+"company": "CACI",
+"degrees": [],
+"found": 20805,
+"loc": "Aberdeen Proving Ground, MD, US",
+"posted": 20805,
+"role": "Cyber Engineering Intern - Summer 2027",
+"src": "zapply",
+"url": "https://caci.wd1.myworkdayjobs.com/External/job/Aberdeen-Proving-Ground-MD-US/Cyber-Engineering-Intern---Summer-2027_336283?utm_source=zapply"
 },
 "caci|development embedded software": {
 "company": "CACI",
@@ -11709,6 +11729,18 @@
 "role": "Data Science Intern",
 "src": "simplify",
 "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260839"
+},
+"gmfinancial|engineer software": {
+"company": "GM Financial",
+"degrees": [
+"Bachelor's"
+],
+"found": 20805,
+"loc": "Irving, TX",
+"posted": 20805,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"
 },
 "goaly|ai applied engineer": {
 "company": "Goaly",
@@ -18586,6 +18618,16 @@
 "role": "Intern - SMAI Probe AI Engineer",
 "src": "ats",
 "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---SMAI-Probe-AI-Engineer_JR114094"
+},
+"micron|applications engineer product": {
+"company": "Micron",
+"degrees": [],
+"found": 20805,
+"loc": "Boise, ID, US",
+"posted": 20805,
+"role": "Intern - Product Applications Engineer",
+"src": "ats",
+"url": "https://micron.eightfold.ai/careers/job/46206349"
 },
 "micron|architecture modeling ssd": {
 "company": "Micron Technology",
