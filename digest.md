@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 17:30 UTC · 3 new listings_
+_Updated 2026-12-18 18:01 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Moog** | Intern, Design Engineering - Embedded Systems | Blacksburg, VA | zapplyjobs | [apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086?utm_source=zapply) |
-| no date · seen today | **Pacific Fusion** | Summer 2027 Pulsed Power Engineering Internship | Los Lunas, NM | Company portals | [apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009) |
-| today | **Shield AI** | Summer 2027 - Flight Test Engineering Intern - 001 | Dallas, TX, US | zapplyjobs | [apply](https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f?utm_source=zapply) |
+| today | **Biogen** | Intern, Real World Data Analytics | Remote, USA | zapplyjobs | [apply](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply) |
+| today | **GoFundMe** | Infrastructure Security Intern | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/24W) |
+| today | **Investure** | Software Engineer Intern | Charlottesville, VA | vanshb03 | [apply](https://go.vansh.nyc/24V) |
 
 ## Watched company portals
 
