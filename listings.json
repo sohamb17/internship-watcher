@@ -3202,6 +3202,16 @@
 "src": "zapply",
 "url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35335"
 },
+"atlantichealthsystem|applications information laboratory technology": {
+"company": "Atlantic Health System",
+"degrees": [],
+"found": 20805,
+"loc": "Morristown, NJ, United States",
+"posted": 20805,
+"role": "Information Technology Intern - Laboratory Applications",
+"src": "zapply",
+"url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply"
+},
 "atlantichealthsystem|laboratory medical scientist": {
 "company": "Atlantic Health System",
 "degrees": [],
@@ -7345,6 +7355,19 @@
 "src": "simplify",
 "url": "https://jobs.constellationenergy.com/jobs/141851?icims=1&lang=en-us"
 },
+"continentalproperties|data governance": {
+"company": "Continental Properties",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20805,
+"loc": "Menomonee Falls, WI",
+"posted": 20805,
+"role": "Data Governance Intern",
+"src": "simplify",
+"url": "https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699"
+},
 "contororobotics|automation autonomy engineer robotics software": {
 "company": "Contoro Robotics",
 "degrees": [],
@@ -7406,6 +7429,16 @@
 "role": "Strategic Analyst Intern",
 "src": "ats",
 "url": "https://copart.wd12.myworkdayjobs.com/en-US/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1"
+},
+"copart|engineer erp software": {
+"company": "Copart",
+"degrees": [],
+"found": 20805,
+"loc": "Dallas, TX",
+"posted": 20805,
+"role": "Software Engineer Intern - ERP",
+"src": "simplify",
+"url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397"
 },
 "copart|engineer software": {
 "company": "Copart",
@@ -15803,6 +15836,19 @@
 "role": "Data Governance Intern",
 "src": "simplify",
 "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894"
+},
+"learfield|intelligence partner": {
+"company": "Learfield",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20805,
+"loc": "Dallas, TX",
+"posted": 20805,
+"role": "Partner Intelligence Intern",
+"src": "simplify",
+"url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1"
 },
 "legence|development software": {
 "company": "Legence",
@@ -25951,6 +25997,19 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1HH"
 },
+"shell|digital technology": {
+"company": "Shell",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20805,
+"loc": "Houston, TX",
+"posted": 20805,
+"role": "Digital Technology Intern",
+"src": "simplify",
+"url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813"
+},
 "sherwinwilliams|development hr learning organizational": {
 "company": "Sherwin-Williams",
 "degrees": [],
@@ -26116,6 +26175,19 @@
 "role": "Cloud Software Engineer Intern",
 "src": "simplify",
 "url": "https://careersus-shure.icims.com/jobs/4976/job?mobile=true&needsRedirect=false"
+},
+"sidearmsports|intelligence partner": {
+"company": "SIDEARM Sports",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20805,
+"loc": "Dallas, TX",
+"posted": 20805,
+"role": "Partner Intelligence Intern",
+"src": "simplify",
+"url": "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680"
 },
 "siemensdigitalindustriessoftware|ai development i software strategic t": {
 "company": "Siemens Digital Industries Software",
