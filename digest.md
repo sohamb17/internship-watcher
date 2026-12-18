@@ -1,29 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 14:00 UTC · 18 new listings_
+_Updated 2026-12-18 14:30 UTC · 2 new listings_
 
-## New listings (18) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Amgen** | Global Development Biosimilars Grad Intern (Summer 2027) | California - Thousand Oaks | zapplyjobs | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Global-Development-Biosimilars-Grad-Intern--Summer-2027-_R-264826?utm_source=zapply) |
-| today | **Arup** | Geospatial Digital Consulting Intern | NYC | SimplifyJobs | [apply](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) |
-| today | **Corsair** | AI & Automation Intern | Milpitas, CA | SimplifyJobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) |
-| today | **Corsair** | AI Innovation Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24q) |
-| today | **Corsair** | Customer Care Intern | Milpitas, CA | SimplifyJobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058) |
-| today | **Corsair** | E-commerce Data Analytics Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24o) |
-| no date · seen today | **Corsair** | FP&A Data Scientist Intern | Milpitas, CA, United States (+1 more) | zshah101 | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027) |
-| today | **Corsair** | HR Data Analytics Intern | Milpitas, CA | SimplifyJobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
-| today | **Corsair** | Jr. Front-End Developer Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24p) |
-| today | **Corsair** | Junior Front-End Developer Intern | Milpitas, CA | SimplifyJobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) |
-| today | **Corsair** | Site Reliability Engineering Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24s) |
-| today | **Corsair** | Software Engineering Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24v) |
-| today | **Corsair** | Software Engineering Intern, eCommerce Platform | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24t) |
-| today | **Corsair** | Software Engineering Intern, Web Platform | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24u) |
-| today | **Corsair** | Systems Analytics Intern | Miami, FL | vanshb03 | [apply](https://go.vansh.nyc/24r) |
-| today | **Corsair** | Test Automation Engineer Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24w) |
-| today | **Northrop Grumman** | Software Digital Engineering Intern | Buffalo, NY | vanshb03 | [apply](https://go.vansh.nyc/24F) |
-| 2d ago | **Ohiohealth** | Customer Insights Intern | Ohio | SimplifyJobs | [apply](https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438) |
+| today | **Bristol Myers Squibb** | Summer 2027 Intern, Cell Therapy Drug Product Process Development | Seattle 400 Dexter - WA - US | zapplyjobs | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738?utm_source=zapply) |
+| today | **Micron** | Intern - Industrial Engineer (SIC) | Manassas, VA, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/46206411) |
 
 ## Watched company portals
 
