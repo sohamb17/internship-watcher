@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 08:00 UTC · 0 new listings_
+_Updated 2026-12-18 08:29 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | 🔥 **NVIDIA** | Flow Network Modeling and CFD Digital Twins Intern- Summer 2027 | CA Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Flow-Network-Modeling-and-CFD-Digital-Twins-Intern--Summer-2027---Heat-Rejection_JR2031622?utm_source=zapply) |
 
 ## Watched company portals
 
