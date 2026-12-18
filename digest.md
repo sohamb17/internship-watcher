@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-17 23:30 UTC · 0 new listings_
+_Updated 2026-12-18 00:00 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | 🔥 **Meta** | Research Scientist Intern - Multimodal Sensor Foundation Models | Burlingame, CA | SimplifyJobs | [apply](https://www.metacareers.com/jobs/1559676779328422) |
+| today | **ASML** | Internship - Production Engineer: Contamination Control | Wilton, CT, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer--Contamination-Control_J-00360687) |
+| today | **Hitachi** | Industrial VLM & Knowledge AI Intern | Novi, Michigan, United States | zapplyjobs | [apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi?q=R0156118) |
+| today | **Hitachi** | Robotics Intern | Novi, Michigan, United States | zapplyjobs | [apply](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi?q=R0156119) |
+| 1d ago | **Prophet** | Software Engineer Intern — AI Foundry & Digital Growth | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2457f6155d4348d2e2e3bf?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
