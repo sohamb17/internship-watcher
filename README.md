@@ -18,7 +18,7 @@ library, no dependencies, runs free on GitHub Actions.
 
 ## Open internships (3144)
 
-_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-18 07:31 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
+_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-18 08:00 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
 
 ### FAANG+ (395)
 
@@ -462,7 +462,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development... | South San Francisco | [Apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+-+Pharma+Technical+Development+-+Cell+Therapy+Analytical+Development...+132620) | 1d |
 | ↳ | 2027 Fall Intern - Pharma Technical Development - Laboratory (Wet-Lab or Dry-Lab) | South San Francisco | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Laboratory--Wet-Lab-or-Dry-Lab-_202612-132478?utm_source=zapply) | 1d |
 | ↳ | 2027 Fall Intern - Pharma Technical Development – Pilot Plant | South San Francisco | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Pilot-Plant_202612-132451?utm_source=zapply) | 1d |
-| ↳ | 2027 Fall Intern – Pharma Technical Development – Analytical Development (Wet-Lab) | South San Francisco | [Apply](https://www.google.com/search?q=Genentech+2027+Fall+Intern+%E2%80%93+Pharma+Technical+Development+%E2%80%93+Analytical+Development+%28Wet-Lab%29+132174) | 1d |
+| ↳ | 2027 Fall Intern – Pharma Technical Development – Analytical Development (Wet-Lab) | South San Francisco | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Analytical-Development--Wet-Lab-_202612-132174?utm_source=zapply) | 1d |
 | ↳ | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329?utm_source=zapply) | 1d |
 | **General Atomics** | Intern - Materials Scientist | San Diego, California | [Apply](https://www.google.com/search?q=General+Atomics+Intern+-+Materials+Scientist+5238299) | 1d |
 | **Global Partners** | Data Engineer Intern | Newton, MA | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Engineering-Intern_R0032318) | 1d |
