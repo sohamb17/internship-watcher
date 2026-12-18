@@ -216,7 +216,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Lynco Products** | Front End Development Intern | West Milan, IL | [Apply](https://go.vansh.nyc/1x8) | 37d |
 | **Martin Marietta** | Intern, IS Infrastructure (Summer 2027) | Raleigh, NC | [Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--IS-Infrastructure_JR023723) | 37d |
 | **Minitab** | Software Quality Engineer Intern | State College, Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003) | 37d |
-| **Moog** | Intern, Design Engineering | Blacksburg, VA | [Apply](https://www.google.com/search?q=Moog+%22Intern%2C+Design+Engineering%22+21242) | 37d |
+| **Moog** | Intern, Design Engineering | Blacksburg, VA | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Design-Engineering_R-26-19981?utm_source=zapply) | 37d |
 | **Mum Industries** | Business Intelligence & Data Analytics Intern | Mentor, OH | [Apply](https://go.vansh.nyc/1x5) | 37d |
 | **PTC** | Creo Core Geometry Intern | Boston, MA | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959) | 37d |
 | ↳ | Creo Graphics Engineering Intern (Summer 2027) | Boston, MA, USA | [Apply](https://www.google.com/search?q=PTC+%22Creo+Graphics+Engineering+Intern+%28Summer+2027%29%22+JR112970) | 37d |
