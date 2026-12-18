@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 15:00 UTC · 0 new listings_
+_Updated 2026-12-18 15:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| no date · seen today | **Braze** | Application Security Intern | New York City | Company portals | [apply](https://job-boards.greenhouse.io/braze/jobs/8494675) |
 
 ## Watched company portals
 
