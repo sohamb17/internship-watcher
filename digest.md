@@ -1,18 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 19:00 UTC · 7 new listings_
+_Updated 2026-12-18 19:30 UTC · 2 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Boston Dynamics** | Software Intern, General Software - Logistics Robotics, Stretch Team | Waltham, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b256671095adb91852849c6?utm_campaign=1079&utm_source=git) |
-| today | **Corning** | Software Engineering Intern | Fairport, NY | vanshb03 | [apply](https://go.vansh.nyc/24Z) |
-| today | **Monarch Quantum** | Technology Track - 2027 Monarch Quantum Summer Internship Program | San Diego, California | zapplyjobs | [apply](https://monarch-quantum.workable.com/jobs/354B8E0ED9?utm_source=zapply) |
-| today | **Sephora** | Applied AI & Automation Intern | San Francisco, CA | vanshb03 | [apply](https://go.vansh.nyc/250) |
-| no date · seen today | **Tanium** | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) (+1 more) | Company portals | [apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) |
-| 1d ago | **First Insurance Company of Hawaii** | Software Engineering Intern – Application Development - Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25693f6b78cb6383704e4b?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Tokio Marine North America Services** | Software Engineering Intern – Application Development - Hybrid, Bala Cynwyd, PA | Bala Cynwyd, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b255b446b78cb63837044e8?utm_campaign=1079&utm_source=git) |
+| today | **AstraZeneca** | Implementation Science & Policy Intern, Master's-PhD Level | Wilmington - DE | zapplyjobs | [apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Implementation-Science---Policy-Intern--Master-s-PhD-Level_R-266967?utm_source=zapply) |
+| today | **Eaton** | Intern, Software Engineering (12-month) - Burlington, ON | Burlington, ON, CA | Company portals | [apply](https://eaton.eightfold.ai/careers/job/687240420337) |
 
 ## Watched company portals
 
