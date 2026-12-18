@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 01:00 UTC · 3 new listings_
+_Updated 2026-12-18 01:30 UTC · 1 new listing_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| no date · seen today | **Corsair** | Data Scientist Intern | Milpitas, CA, United States | zshah101 | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) |
-| 1d ago | **Lozier** | Enterprise Analytics Intern | Omaha, NE | SimplifyJobs | [apply](https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420) |
-| 1d ago | **SPS Commerce** | Software Engineer Intern | Minneapolis, MN | SimplifyJobs | [apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) |
+| today | **Atlantic Health System** | Ambulatory Analyst Intern | Morristown, NJ, United States | zapplyjobs | [apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35335) |
 
 ## Watched company portals
 
