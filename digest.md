@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 21:30 UTC · 1 new listing_
+_Updated 2026-12-18 22:00 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Apex Technology** | Software Engineering (FPGA) Internship (Summer 2027) | Los Angeles | zapplyjobs | [apply](https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064?utm_source=zapply) |
+| today | 🔥 **Tesla** | Internship, Software Engineer, Robotaxi Experience (Summer 2027) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2599af14df4cb6e63c5bc2?utm_campaign=1079&utm_source=git) |
+| today | 🔥 **Tesla** | Internship, Software Engineer, Torque Path & Chassis Controls (Summer 2027) | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2599b5b389ac6326ac2228?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
