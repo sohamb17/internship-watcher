@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 12:30 UTC · 14 new listings_
+_Updated 2026-12-18 13:00 UTC · 15 new listings_
 
-## New listings (14) — FAANG+ first, then newest
+## New listings (15) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@ _Updated 2026-12-18 12:30 UTC · 14 new listings_
 | today | **Corsair** | AI Innovation Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24q) |
 | today | **Corsair** | Customer Care Intern | Milpitas, CA | SimplifyJobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058) |
 | today | **Corsair** | E-commerce Data Analytics Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24o) |
+| no date · seen today | **Corsair** | FP&A Data Scientist Intern | Milpitas, CA, United States (+1 more) | zshah101 | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027) |
 | today | **Corsair** | HR Data Analytics Intern | Milpitas, CA | SimplifyJobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059) |
 | today | **Corsair** | Jr. Front-End Developer Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24p) |
 | today | **Corsair** | Junior Front-End Developer Intern | Milpitas, CA | SimplifyJobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) |
