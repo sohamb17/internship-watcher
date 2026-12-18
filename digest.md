@@ -1,17 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 16:00 UTC · 6 new listings_
+_Updated 2026-12-18 16:22 UTC · 3 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Atlantic Health System** | Information Technology Intern - Laboratory Applications | Morristown, NJ, United States | zapplyjobs | [apply](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply) |
-| today | **Continental Properties** | Data Governance Intern | Menomonee Falls, WI | SimplifyJobs | [apply](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) |
-| today | **Copart** | Software Engineer Intern - ERP | Dallas, TX (+1 more) | SimplifyJobs | [apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397) |
-| today | **Learfield** | Partner Intelligence Intern | Dallas, TX | SimplifyJobs | [apply](https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1) |
-| today | **Shell** | Digital Technology Intern<br>Master's/PhD | Houston, TX | SimplifyJobs | [apply](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813) |
-| today | **SIDEARM Sports** | Partner Intelligence Intern | Dallas, TX | SimplifyJobs | [apply](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) |
+| today | **Envita Solutions** | Data Analyst Intern - Operations | United States | SimplifyJobs | [apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
+| today | **PODS** | Marketing Analytics/Business Intelligence Intern | Clearwater, FL | SimplifyJobs | [apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) |
+| today | **Sompo International Holdings** | Data Governance Intern - Insurance Operations Team | NYC | SimplifyJobs | [apply](https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820) |
 
 ## Watched company portals
 
