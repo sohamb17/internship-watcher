@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 01:33 UTC · 0 new listings_
+_Updated 2026-12-18 02:00 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **ASML** | Internship - Production Engineer | Wilton, CT, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1?q=J-00360696) |
+| today | **Santander** | 2027 Technology Risk Management Summer Intern | Dallas | zapplyjobs | [apply](https://www.google.com/search?q=Santander+2027+Technology+Risk+Management+Summer+Intern+Req1642709) |
+| 1d ago | **Teleflex** | Software Engineering Intern (Summer 2027) | Morrisville, NC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2478a9d32cd76f641e8e84?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Teradyne** | Software Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b244aead32cd76f641e79e9?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
