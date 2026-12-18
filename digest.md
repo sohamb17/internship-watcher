@@ -1,11 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 13:30 UTC · 16 new listings_
+_Updated 2026-12-18 14:00 UTC · 18 new listings_
 
-## New listings (16) — FAANG+ first, then newest
+## New listings (18) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Amgen** | Global Development Biosimilars Grad Intern (Summer 2027) | California - Thousand Oaks | zapplyjobs | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Global-Development-Biosimilars-Grad-Intern--Summer-2027-_R-264826?utm_source=zapply) |
 | today | **Arup** | Geospatial Digital Consulting Intern | NYC | SimplifyJobs | [apply](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) |
 | today | **Corsair** | AI & Automation Intern | Milpitas, CA | SimplifyJobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068) |
 | today | **Corsair** | AI Innovation Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24q) |
@@ -22,6 +23,7 @@ _Updated 2026-12-18 13:30 UTC · 16 new listings_
 | today | **Corsair** | Systems Analytics Intern | Miami, FL | vanshb03 | [apply](https://go.vansh.nyc/24r) |
 | today | **Corsair** | Test Automation Engineer Intern | Milpitas, CA | vanshb03 | [apply](https://go.vansh.nyc/24w) |
 | today | **Northrop Grumman** | Software Digital Engineering Intern | Buffalo, NY | vanshb03 | [apply](https://go.vansh.nyc/24F) |
+| 2d ago | **Ohiohealth** | Customer Insights Intern | Ohio | SimplifyJobs | [apply](https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438) |
 
 ## Watched company portals
 
