@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 16:22 UTC · 3 new listings_
+_Updated 2026-12-18 16:30 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Envita Solutions** | Data Analyst Intern - Operations | United States | SimplifyJobs | [apply](https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938) |
-| today | **PODS** | Marketing Analytics/Business Intelligence Intern | Clearwater, FL | SimplifyJobs | [apply](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) |
-| today | **Sompo International Holdings** | Data Governance Intern - Insurance Operations Team | NYC | SimplifyJobs | [apply](https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820) |
+| today | **Design Ready Controls** | Software Developer Intern | Brooklyn Park, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2548c614df4cb6e63c316a?utm_campaign=1079&utm_source=git) |
+| today | **Sherwin-Williams** | 2027 Summer Engineering Co-Op - Moline, IL | Moline, IL, United States | zapplyjobs | [apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2625167?utm_source=zapply) |
 
 ## Watched company portals
 
