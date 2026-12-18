@@ -472,7 +472,7 @@
 "workday:https://nxp.wd3.myworkdayjobs.com/careers": 20764,
 "workday:https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh": 20793,
 "workday:https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers": 20773,
-"workday:https://peak6group.wd1.myworkdayjobs.com/CapMan": 20804,
+"workday:https://peak6group.wd1.myworkdayjobs.com/CapMan": 20805,
 "workday:https://pg.wd5.myworkdayjobs.com/1000": 20780,
 "workday:https://philips.wd3.myworkdayjobs.com/jobs-and-careers": 20796,
 "workday:https://q2ebanking.wd5.myworkdayjobs.com/Q2": 20795,
@@ -17794,8 +17794,12 @@
 "jobright:6b2486b9155d4348d2e2f8b6": 20805,
 "jobright:6b2486bc79cb96bfd8bf3c55": 20805,
 "jobright:6b2486c0e1324869aea0086a": 20805,
+"jobright:6b248959d32cd76f641e9610": 20805,
 "jobright:6b2493bb4f423626a864feff": 20805,
-"jobright:6b249c38e1324869aea00d11": 20805
+"jobright:6b249c38e1324869aea00d11": 20805,
+"jobright:6b24b2e379cb96bfd8bf44f2": 20805,
+"jobright:6b24b2e3dd3113ef3f1a84a9": 20805,
+"jobright:6b24b2f079cb96bfd8bf44f6": 20805
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -25187,6 +25191,7 @@
 "06b6a981-3b65-453a-ba08-d8e167a3c11a": 20767,
 "06eb200e-e98f-4fda-9fd5-8d854685d93b": 20787,
 "06f10081-d5ab-4a8e-8acd-572763593691": 20805,
+"07192a61-447e-456c-8d2c-54eac5ba7f65": 20805,
 "0727e9d7-eb48-4b96-9a1b-fdc3be2c774d": 20805,
 "075a0729-3c01-4d06-8f89-3a9a11b0a495": 20805,
 "0767517d-d006-4db0-9a8e-1c28e781b2fc": 20759,
