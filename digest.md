@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 16:30 UTC · 0 new listings_
+_Updated 2026-12-19 17:00 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Ambiq** | MCU Software Security Summer Intern | Austin, TX | speedyapply | [apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) |
+| today | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI (+1 more) | speedyapply | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730) |
+| 1d ago | **Boston Dynamics** | Software Intern - AI/ML — Logistics Robotics - Atlas Team | Post, TX | speedyapply | [apply](https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1) |
+| 1d ago | **Boston Dynamics** | Software Intern - AI/ML — Logistics Robotics - Stretch Team | Post, TX | speedyapply | [apply](https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547) |
+| 1d ago | **Boston Dynamics** | Software Intern - Controls — Logistics Robotics - Stretch Team | Post, TX | speedyapply | [apply](https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
 
 ## Watched company portals
 
