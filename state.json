@@ -503,52 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20805
 },
-"held": [
-{
-"company": "BAE Systems",
-"degrees": [],
-"dk": "bae|engineering solutions systems tactical",
-"found": 20806,
-"loc": "Westminster, Colorado",
-"more": null,
-"night": true,
-"posted": 20805,
-"role": "Tactical Solutions Systems Engineering Intern, Summer 2027",
-"sk": "https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027",
-"src": "zapply",
-"url": "https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027?utm_source=zapply"
-},
-{
-"company": "Beyond the Game Health",
-"degrees": [],
-"dk": "beyondthegamehealth|development engineering full product software stack",
-"found": 20806,
-"loc": "United States",
-"more": null,
-"night": true,
-"posted": 20805,
-"role": "Full-Stack Software Engineering & Product Development Intern",
-"sk": "jobright:6b2610e48adab3bec560d43a",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b2610e48adab3bec560d43a?utm_campaign=1079&utm_source=git"
-},
-{
-"company": "Dick's Sporting Goods",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dickssportinggoods|analytics corporate retail",
-"found": 20806,
-"loc": "Pittsburgh, PA",
-"more": null,
-"night": true,
-"posted": 20704,
-"role": "Retail Analytics Intern - Corporate Internship",
-"sk": "81ff5e49-75e0-4fad-9011-3c8dc942fe8a",
-"src": "simplify",
-"url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Retail-Analytics---Summer-2027-Corporate-Internship_202608785-1"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -29056,6 +29011,7 @@
 "https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658": 20806,
 "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496": 20805,
 "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248": 20805,
+"https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587": 20806,
 "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621": 20805,
 "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639": 20806,
 "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737": 20806,
