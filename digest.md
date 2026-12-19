@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 14:00 UTC · 3 new listings_
+_Updated 2026-12-19 14:21 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **BAE Systems** | Tactical Solutions Systems Engineering Intern, Summer 2027 | Westminster, Colorado | zapplyjobs | [apply](https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027?utm_source=zapply) |
-| 1d ago | **Beyond the Game Health** | Full-Stack Software Engineering & Product Development Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2610e48adab3bec560d43a?utm_campaign=1079&utm_source=git) |
-| 102d ago | **Dick's Sporting Goods** | Retail Analytics Intern - Corporate Internship | Pittsburgh, PA | SimplifyJobs | [apply](https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Retail-Analytics---Summer-2027-Corporate-Internship_202608785-1) |
+Nothing new this run.
 
 ## Watched company portals
 
