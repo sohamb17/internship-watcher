@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 00:00 UTC · 3 new listings_
+_Updated 2026-12-19 00:30 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Computer Vision Engineer Intern - Cell Qualification | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293236) |
-| today | **Apex Clean Energy** | Performance Engineering Summer Associate Intern | Charlottesville, VA (+1 more) | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129) |
-| 1d ago | **Great American Insurance Company** | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | SimplifyJobs | [apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) |
+| 2d ago | 🔥 **Amazon** | Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program | Detroit, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25ada26b78cb6383707177?utm_campaign=1079&utm_source=git) |
+| 2d ago | 🔥 **Amazon** | Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program | San Diego, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25ada96b78cb638370717d?utm_campaign=1079&utm_source=git) |
+| today | **DensityAI** | Technical Intern | Mountain View, CA | vanshb03 | [apply](https://go.vansh.nyc/25u) |
 
 ## Watched company portals
 
