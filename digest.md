@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 06:30 UTC · 0 new listings_
+_Updated 2026-12-19 07:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **BAE Systems** | Tactical Solutions Systems Engineering Intern, Summer 2027 | Westminster, Colorado | zapplyjobs | [apply](https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027?utm_source=zapply) |
+| 1d ago | **Beyond the Game Health** | Full-Stack Software Engineering & Product Development Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2610e48adab3bec560d43a?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

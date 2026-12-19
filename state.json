@@ -503,7 +503,36 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20805
 },
-"held": [],
+"held": [
+{
+"company": "BAE Systems",
+"degrees": [],
+"dk": "bae|engineering solutions systems tactical",
+"found": 20806,
+"loc": "Westminster, Colorado",
+"more": null,
+"night": true,
+"posted": 20805,
+"role": "Tactical Solutions Systems Engineering Intern, Summer 2027",
+"sk": "https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027",
+"src": "zapply",
+"url": "https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027?utm_source=zapply"
+},
+{
+"company": "Beyond the Game Health",
+"degrees": [],
+"dk": "beyondthegamehealth|development engineering full product software stack",
+"found": 20806,
+"loc": "United States",
+"more": null,
+"night": true,
+"posted": 20805,
+"role": "Full-Stack Software Engineering & Product Development Intern",
+"sk": "jobright:6b2610e48adab3bec560d43a",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2610e48adab3bec560d43a?utm_campaign=1079&utm_source=git"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -1717,6 +1746,7 @@
 "bae|engineering iii software": 20801,
 "bae|engineering iv onsite research": 20797,
 "bae|engineering iv onsite software": 20801,
+"bae|engineering solutions systems tactical": 20806,
 "bae|engineering systems": 20795,
 "baiduusa|deployed engineer forward": 20806,
 "baird|ai automation it": 20806,
@@ -1867,6 +1897,7 @@
 "betasummer2027|autonomy controls software": 20806,
 "beumergroup1|ai development": 20806,
 "beumer|ai development": 20806,
+"beyondthegamehealth|development engineering full product software stack": 20806,
 "bge|gis": 20806,
 "bildai|ai swe": 20806,
 "bimbuildings|computational computer developer geometry graphics": 20782,
@@ -2673,7 +2704,7 @@
 "cfsenergy|electrical electromechanical engineer": 20759,
 "cfsenergy|engineer software": 20762,
 "cgi|ai developer forward software team": 20804,
-"cgi|developer software": 20805,
+"cgi|developer software": 20806,
 "chainlink|research": 20761,
 "champ|backend engineering": 20805,
 "champ|engineer frontend": 20769,
@@ -17632,7 +17663,7 @@
 "jobright:6b1a9a0db24cbc6d683291d1": 20797,
 "jobright:6b1ab5998a4d453428afc8b8": 20799,
 "jobright:6b1ab5aa1cfd1407e7fdd8a3": 20804,
-"jobright:6b1ab722cff1146cbfb46f9b": 20805,
+"jobright:6b1ab722cff1146cbfb46f9b": 20806,
 "jobright:6b1ab77e8bc4b81ca059c30e": 20798,
 "jobright:6b1abe308a4d453428afcbf6": 20798,
 "jobright:6b1abf1b49662caa721ad2f4": 20798,
@@ -17996,7 +18027,11 @@
 "jobright:6b25b800b389ac6326ac346d": 20806,
 "jobright:6b25d3918adab3bec560c71b": 20806,
 "jobright:6b25d7ab14df4cb6e63c7b0c": 20806,
-"jobright:6b25d7b38c05d77f4126837d": 20806
+"jobright:6b25d7b38c05d77f4126837d": 20806,
+"jobright:6b26040e8c05d77f41268c3a": 20806,
+"jobright:6b260422095adb9185288e40": 20806,
+"jobright:6b2608f6b389ac6326ac4a67": 20806,
+"jobright:6b2610e48adab3bec560d43a": 20806
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -28861,6 +28896,7 @@
 "https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f": 20806,
 "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639": 20806,
 "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52": 20806,
+"https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027": 20806,
 "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e": 20806,
 "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd": 20806,
 "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c": 20806,
