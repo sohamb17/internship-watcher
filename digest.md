@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 01:00 UTC · 5 new listings_
+_Updated 2026-12-19 01:25 UTC · 0 new listings_
 
-## New listings (5) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Forward Networks** | UI Engineer Intern | Santa Clara, CA (+2 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) |
-| today | **Marmon Holdings** | Product Development Engineering Intern | Shelburne, VT | zapplyjobs | [apply](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Shelburne-VT/Developmental-Engineering-Intern_JR0000047426?utm_source=zapply) |
-| today | **National Interstate Insurance** | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | zapplyjobs | [apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=zapply) |
-| today | **Vertex Pharmaceuticals** | Summer 2027 Intern, Analytical Development Drug Substance Control Strategy | Boston, MA | zapplyjobs | [apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1?utm_source=zapply) |
-| 1d ago | **Santander** | Data & Analytics Intern | Boston, MA (+1 more) | SimplifyJobs | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) |
+Nothing new this run.
 
 ## Watched company portals
 
