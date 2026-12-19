@@ -531,6 +531,22 @@
 "sk": "jobright:6b2610e48adab3bec560d43a",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b2610e48adab3bec560d43a?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "Dick's Sporting Goods",
+"degrees": [
+"Bachelor's"
+],
+"dk": "dickssportinggoods|analytics corporate retail",
+"found": 20806,
+"loc": "Pittsburgh, PA",
+"more": null,
+"night": true,
+"posted": 20704,
+"role": "Retail Analytics Intern - Corporate Internship",
+"sk": "81ff5e49-75e0-4fad-9011-3c8dc942fe8a",
+"src": "simplify",
+"url": "https://dickssportinggoods.wd1.myworkdayjobs.com/en-US/DSG/job/Customer-Support-Center/Retail-Analytics---Summer-2027-Corporate-Internship_202608785-1"
 }
 ],
 "roles": {
@@ -2370,7 +2386,7 @@
 "bytedance|cdn cloud data engineer engineering global multi platform": 20806,
 "bytedance|cdn cloud engineer multi platform scheduling": 20806,
 "bytedance|cis engineer software": 20806,
-"bytedance|cis engineer software start": 20803,
+"bytedance|cis engineer software start": 20806,
 "bytedance|compiler infra model researcher seed": 20806,
 "bytedance|compiler infra researcher seed": 20806,
 "bytedance|compliance engineer global payment risk software": 20806,
@@ -3347,6 +3363,7 @@
 "dewberry|analyst gis": 20803,
 "diamondfoundry|device engineering": 20791,
 "diamondfoundry|end engineering front team": 20798,
+"dickssportinggoods|analytics corporate retail": 20806,
 "dickssportinggoods|corporate engineer software": 20806,
 "didiglobal|engineer motion phd planning": 20787,
 "didiglobal|planning research scene understanding": 20806,
@@ -5945,7 +5962,7 @@
 "lazard|ai engineer": 20806,
 "lazard|data governance": 20806,
 "lcra|applications development software": 20776,
-"lcs|infrastructure": 20798,
+"lcs|infrastructure": 20806,
 "leantechniques|engineer hybrid software": 20775,
 "leantechniques|engineer software": 20792,
 "leantechniques|hybrid software": 20792,
@@ -6475,7 +6492,7 @@
 "medpace|feasibility informatics": 20762,
 "medpace|information security": 20806,
 "medpace|python": 20775,
-"medpro|application developer": 20787,
+"medpro|application developer": 20806,
 "medtronic|attending candidates conference engineering national swe": 20773,
 "megazonecloudus|cloud operations": 20776,
 "megazonecloudus|data engineer": 20783,
@@ -15313,7 +15330,7 @@
 "jobright:6aa9c04709ae03adcacdee5f": 20777,
 "jobright:6aa9c07809ae03adcacdee73": 20790,
 "jobright:6aa9c3e03387a3d9b67d6b2e": 20798,
-"jobright:6aa9c501eff87f571fc9b651": 20798,
+"jobright:6aa9c501eff87f571fc9b651": 20806,
 "jobright:6aa9d06c28e24cb38513c74e": 20795,
 "jobright:6aa9da58eff87f571fc9c09f": 20778,
 "jobright:6aa9e17a3387a3d9b67d7a48": 20789,
@@ -16163,7 +16180,7 @@
 "jobright:6aedf4a65c81f621d310fbeb": 20803,
 "jobright:6aedf4f5bd2f33eea72d562a": 20764,
 "jobright:6aedf9fbbd2f33eea72d58d2": 20763,
-"jobright:6aedfba7caf8e660b87d90e3": 20787,
+"jobright:6aedfba7caf8e660b87d90e3": 20806,
 "jobright:6aedfe85d20350c7a5076db3": 20763,
 "jobright:6aee00fac7498922fe0c666a": 20787,
 "jobright:6aee0878caf8e660b87d9e83": 20764,
@@ -18033,7 +18050,8 @@
 "jobright:6b26040e8c05d77f41268c3a": 20806,
 "jobright:6b260422095adb9185288e40": 20806,
 "jobright:6b2608f6b389ac6326ac4a67": 20806,
-"jobright:6b2610e48adab3bec560d43a": 20806
+"jobright:6b2610e48adab3bec560d43a": 20806,
+"jobright:6b26433e14df4cb6e63c8dc2": 20806
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -21277,6 +21295,7 @@
 "81f31a55-3c12-476c-bb99-e74e63986e74": 20795,
 "81f6a6a0-ca1b-4a27-aafa-49735204bc0e": 20794,
 "81f7768f-10a0-4ecd-bed1-3e66d96f5cdb": 20806,
+"81ff5e49-75e0-4fad-9011-3c8dc942fe8a": 20806,
 "82039341-ea93-4f72-b913-0a78e53dd7d7": 20777,
 "82085b93-5be2-47e5-9fb1-ca777476850b": 20806,
 "820f340e-8485-4c82-88a9-64ba5b31a76d": 20806,
