@@ -8126,7 +8126,7 @@
 "proctergamble|it specialist technical": 20759,
 "profluent|computational research": 20788,
 "profluent|engineering software": 20790,
-"progressrailacaterpillar|advanced engineer rail software technology": 20796,
+"progressrailacaterpillar|advanced engineer rail software technology": 20806,
 "progressrailacaterpillar|advanced engineer rail technology test": 20796,
 "projxon|engineer full stack": 20763,
 "prologis|ai automation it": 20806,
@@ -9039,6 +9039,7 @@
 "servicenow|product security": 20790,
 "servicenow|research scientist staff": 20775,
 "sesco|quantitative research trading": 20806,
+"setpointmedical|engineering firmware software": 20806,
 "sevenresearch|algorithmic developer": 20803,
 "sevenresearch|core developer": 20805,
 "sevenresearch|engineer learning machine": 20806,
@@ -16879,6 +16880,7 @@
 "jobright:6b0193ba0ae14188d58c4446": 20801,
 "jobright:6b01d996a512f514bbde3d07": 20780,
 "jobright:6b01d9a2af6fea8c089b7df4": 20780,
+"jobright:6b01dcc4df73191d2e6b20c9": 20806,
 "jobright:6b021f29b2c65d24f91ed365": 20780,
 "jobright:6b0248169378f7b150e11e0a": 20779,
 "jobright:6b024a7fb2c65d24f91ed6b6": 20780,
@@ -18019,7 +18021,8 @@
 "jobright:6b2608f6b389ac6326ac4a67": 20806,
 "jobright:6b2610e48adab3bec560d43a": 20806,
 "jobright:6b26433e14df4cb6e63c8dc2": 20806,
-"jobright:6b26ccf98c05d77f4126a5ce": 20806
+"jobright:6b26ccf98c05d77f4126a5ce": 20806,
+"jobright:6b26d3ef8c05d77f4126a699": 20806
 },
 "nointernship": {
 "nointernship:50673": 20760,
