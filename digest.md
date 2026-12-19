@@ -1,8 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 03:00 UTC · 0 new listings_
+_Updated 2026-12-19 03:30 UTC · 9 new listings_
 
-Nothing new this run.
+## New listings (9) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | 🔥 **Amazon** | Jr. Software Development Engineer - Austin, TX, Jr. Developer Program | Austin, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25af51b389ac6326ac2c3e?utm_campaign=1079&utm_source=git) |
+| 1d ago | 🔥 **Amazon** | Jr. Software Development Engineer - New York, NY, Jr. Developer Program | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25af71095adb918528709b?utm_campaign=1079&utm_source=git) |
+| 1d ago | 🔥 **Amazon** | Jr. Software Development Engineer - Portland, OR, Jr. Developer Program | Portland, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25ad996b78cb6383707172?utm_campaign=1079&utm_source=git) |
+| 1d ago | 🔥 **Amazon** | Jr. Software Development Engineer - San Luis Obispo, CA, Jr. Developer Program | San Luis Obispo, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25adb98adab3bec560b400?utm_campaign=1079&utm_source=git) |
+| 1d ago | 🔥 **Amazon** | Jr. Software Development Engineer - Santa Cruz, CA, Jr. Developer Program | Santa Cruz, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25ae9d6b78cb63837071ed?utm_campaign=1079&utm_source=git) |
+| 1d ago | 🔥 **Amazon** | Jr. Software Development Engineer - Sunnyvale, CA, Jr. Developer Program | Sunnyvale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25adc0b389ac6326ac2bb0?utm_campaign=1079&utm_source=git) |
+| 1d ago | 🔥 **Amazon** | Jr. Software Development Engineer - Tempe, AZ, Jr. Developer Program | Tempe, AZ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b25af636b78cb6383707226?utm_campaign=1079&utm_source=git) |
+| today | **Redwood Research** | Empirical Research Intern | Berkeley, CA (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true) |
+| today | **Revolution Medicines** | R&D Information Operations Intern - Research Informatics | Redwood City, CA (+1 more) | SimplifyJobs | [apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 
 ## Watched company portals
 
