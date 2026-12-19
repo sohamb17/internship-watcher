@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 04:30 UTC · 1 new listing_
+_Updated 2026-12-19 05:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Disney** | Site Reliability Engineering Intern | Orlando, FL | vanshb03 | [apply](https://go.vansh.nyc/25T) |
+| today | **Invesco** | Early Career Intern - Engineering | Atlanta, Georgia | zapplyjobs | [apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1?utm_source=zapply) |
 
 ## Watched company portals
 
