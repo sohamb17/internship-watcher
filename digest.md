@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-18 23:30 UTC · 1 new listing_
+_Updated 2026-12-19 00:00 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **American Family Insurance Group** | Summer 2027 Intern- Enterprise Platform Functions | MA Boston | Company portals | [apply](https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434) |
+| today | 🔥 **Tesla** | Computer Vision Engineer Intern - Cell Qualification | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293236) |
+| today | **Apex Clean Energy** | Performance Engineering Summer Associate Intern | Charlottesville, VA (+1 more) | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129) |
+| 1d ago | **Great American Insurance Company** | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | SimplifyJobs | [apply](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) |
 
 ## Watched company portals
 
