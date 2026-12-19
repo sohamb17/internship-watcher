@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 21:00 UTC · 1 new listing_
+_Updated 2026-12-19 21:30 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **SetPoint Medical** | Software/Firmware Engineering Internship/Co-Op | Valencia, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b26d3ef8c05d77f4126a699?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
