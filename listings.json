@@ -10302,6 +10302,19 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1W1"
 },
+"forwardnetworks|engineer ui": {
+"company": "Forward Networks",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20806,
+"loc": "Santa Clara, CA",
+"posted": 20806,
+"role": "UI Engineer Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003"
+},
 "forwardnetworks|engineering productivity": {
 "company": "Forward Networks",
 "degrees": [
@@ -17117,6 +17130,16 @@
 "src": "zapply",
 "url": "https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387"
 },
+"marmon|development engineering product": {
+"company": "Marmon Holdings",
+"degrees": [],
+"found": 20806,
+"loc": "Shelburne, VT",
+"posted": 20806,
+"role": "Product Development Engineering Intern",
+"src": "zapply",
+"url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Shelburne-VT/Developmental-Engineering-Intern_JR0000047426?utm_source=zapply"
+},
 "marmon|development hr learning": {
 "company": "Marmon Holdings",
 "degrees": [],
@@ -19636,6 +19659,16 @@
 "role": "Data, Analytics & Technology Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Qu"
+},
+"nationalinterstateinsurance|analyst technical": {
+"company": "National Interstate Insurance",
+"degrees": [],
+"found": 20806,
+"loc": "Cincinnati, OH",
+"posted": 20806,
+"role": "Technical Analyst Intern - Summer 2027",
+"src": "zapply",
+"url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=zapply"
 },
 "nationalinterstateinsurance|bi business intelligence power": {
 "company": "National Interstate Insurance",
@@ -25305,6 +25338,18 @@
 "src": "simplify",
 "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1"
 },
+"santander|analytics data": {
+"company": "Santander",
+"degrees": [
+"Bachelor's"
+],
+"found": 20806,
+"loc": "Boston, MA",
+"posted": 20805,
+"role": "Data & Analytics Intern",
+"src": "simplify",
+"url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833"
+},
 "santander|management risk technology": {
 "company": "Santander",
 "degrees": [],
@@ -30884,6 +30929,16 @@
 "role": "Software Engineer Intern - IT",
 "src": "simplify",
 "url": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/Pella-Iowa-USA---Corporate-Office/IT-Software-Engineer-Internship-Summer-2027_REQ-22178"
+},
+"vertexpharmaceuticals|analytical control development drug strategy substance": {
+"company": "Vertex Pharmaceuticals",
+"degrees": [],
+"found": 20806,
+"loc": "Boston, MA",
+"posted": 20806,
+"role": "Summer 2027 Intern, Analytical Development Drug Substance Control Strategy",
+"src": "zapply",
+"url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1?utm_source=zapply"
 },
 "vertexpharmaceuticals|clinical data management": {
 "company": "Vertex Pharmaceuticals",
