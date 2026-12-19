@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-19 17:30 UTC · 2 new listings_
+_Updated 2026-12-19 18:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Atlas Oil** | AI Projects Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/25X) |
-| today | **Corbion** | Data Lab Intern | Lenexa, KS | vanshb03 | [apply](https://go.vansh.nyc/25Y) |
+Nothing new this run.
 
 ## Watched company portals
 
