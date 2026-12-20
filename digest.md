@@ -1,8 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-20 17:00 UTC · 0 new listings_
+_Updated 2026-12-20 17:30 UTC · 6 new listings_
 
-Nothing new this run.
+## New listings (6) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Chicago Transit Authority** | Project and Data Analytics Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/26o) |
+| today | **Chicago Transit Authority** | Safety Data Analyst Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/26n) |
+| today | **Saint-Gobain** | Manufacturing Data & Business Intelligence Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/26p) |
+| 1d ago | **Chicago Transit Authority** | Safety Computer Asset/Data Analysis Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/26m) |
+| 1d ago | **Chicago Transit Authority** | Transit Data Analyst Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/26l) |
+| 1d ago | **Spectrum Brands** | AI & Automation Development Intern | United States | vanshb03 | [apply](https://go.vansh.nyc/26k) |
 
 ## Watched company portals
 
