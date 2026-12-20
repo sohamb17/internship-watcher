@@ -497,7 +497,7 @@
 "workday:https://vermeer.wd5.myworkdayjobs.com/externalcareersite": 20797,
 "workday:https://visa.wd5.myworkdayjobs.com/Visa": 20781,
 "workday:https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers": 20805,
-"workday:https://vsp.wd1.myworkdayjobs.com/vspvisioncareers": 20806,
+"workday:https://vsp.wd1.myworkdayjobs.com/vspvisioncareers": 20807,
 "workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": 20807,
 "workday:https://zendesk.wd1.myworkdayjobs.com/zendesk": 20797,
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
@@ -517,6 +517,20 @@
 "sk": "11fe9f28-3c6a-47ba-9923-0a2c9191e450",
 "src": "vansh",
 "url": "https://go.vansh.nyc/26g"
+},
+{
+"company": "Unanet",
+"degrees": [],
+"dk": "unanet|ai data strategy",
+"found": 20807,
+"loc": "Remote / United States",
+"more": null,
+"night": true,
+"posted": 20806,
+"role": "AI Data Strategy Intern",
+"sk": "2b7e5d14-2fec-4945-b2d9-da4a52a23250",
+"src": "vansh",
+"url": "https://go.vansh.nyc/26h"
 }
 ],
 "roles": {
@@ -10684,6 +10698,7 @@
 "umb|ai": 20807,
 "umb|artificial intelligence": 20807,
 "unanet|ai builder": 20807,
+"unanet|ai data strategy": 20807,
 "underwriterslaboratories|data science": 20807,
 "unisys|engineer software": 20807,
 "unitededucators|data scientist": 20807,
@@ -26042,6 +26057,7 @@
 "2b51957c-7b4f-4724-a893-2e693e9c388e": 20759,
 "2b6a1a86-d44a-43e4-a96b-55d93acbb50b": 20795,
 "2b7cd119-ffa5-48df-a6b5-ef2b750b63a2": 20781,
+"2b7e5d14-2fec-4945-b2d9-da4a52a23250": 20807,
 "2b9b7648-ea27-446b-911f-1834999e389e": 20759,
 "2ba860c0-0191-49a5-ba9c-ac511a7081ff": 20807,
 "2bc629a7-5ec5-4dd9-b017-bcb8b84b0705": 20807,
