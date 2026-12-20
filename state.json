@@ -503,7 +503,22 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20805
 },
-"held": [],
+"held": [
+{
+"company": "Unanet",
+"degrees": [],
+"dk": "unanet|ai builder",
+"found": 20807,
+"loc": "Remote / United States",
+"more": null,
+"night": true,
+"posted": 20806,
+"role": "AI Builder Intern",
+"sk": "11fe9f28-3c6a-47ba-9923-0a2c9191e450",
+"src": "vansh",
+"url": "https://go.vansh.nyc/26g"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -10668,6 +10683,7 @@
 "ulteig|gis": 20789,
 "umb|ai": 20807,
 "umb|artificial intelligence": 20807,
+"unanet|ai builder": 20807,
 "underwriterslaboratories|data science": 20807,
 "unisys|engineer software": 20807,
 "unitededucators|data scientist": 20807,
@@ -25675,6 +25691,7 @@
 "11c99151-3811-4bea-ab0f-9526dc2e6ce3": 20807,
 "11d25648-1a75-40de-8d5e-10103c0fc7b7": 20807,
 "11e9161b-1976-49de-850a-507713deb664": 20807,
+"11fe9f28-3c6a-47ba-9923-0a2c9191e450": 20807,
 "12171d05-3363-4c18-a881-e5e4831cf8c4": 20807,
 "12243e5c-7c64-4d17-9472-840926a226d2": 20807,
 "123ba634-74e7-481e-9ce5-6941a9050388": 20807,
