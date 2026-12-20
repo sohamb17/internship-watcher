@@ -501,7 +501,7 @@
 "workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": 20807,
 "workday:https://zendesk.wd1.myworkdayjobs.com/zendesk": 20797,
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
-"workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20805
+"workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20807
 },
 "held": [],
 "roles": {
@@ -3225,7 +3225,7 @@
 "cybernetic|engineer software": 20807,
 "cyvl|data operations": 20807,
 "cyvl|engineering ml software swe": 20807,
-"daiichisankyo|dtx infrastructure": 20787,
+"daiichisankyo|dtx infrastructure": 20807,
 "daikincomfort|analyst data": 20807,
 "daikincomfort|analyst programmer": 20807,
 "daimlertruck|analyst business technical": 20801,
@@ -16195,7 +16195,7 @@
 "jobright:6aee54e8bd2f33eea72dadcf": 20765,
 "jobright:6aee559de0c9de7b05f8dcbf": 20764,
 "jobright:6aee5894d20350c7a507c6bf": 20764,
-"jobright:6aee599a5c81f621d3115aec": 20787,
+"jobright:6aee599a5c81f621d3115aec": 20807,
 "jobright:6aee59c6d20350c7a507c7e8": 20769,
 "jobright:6aee62a6bd2f33eea72dbc0b": 20767,
 "jobright:6aee6391d20350c7a507ce6f": 20767,
