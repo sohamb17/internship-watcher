@@ -457,7 +457,7 @@
 "workday:https://kla.wd1.myworkdayjobs.com/UR": 20777,
 "workday:https://kla.wd1.myworkdayjobs.com/search": 20773,
 "workday:https://leidos.wd5.myworkdayjobs.com/External": 20773,
-"workday:https://lifefitness.wd1.myworkdayjobs.com/searchLFN": 20806,
+"workday:https://lifefitness.wd1.myworkdayjobs.com/searchLFN": 20807,
 "workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers2": 20805,
 "workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": 20773,
 "workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers": 20796,
@@ -503,36 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20805
 },
-"held": [
-{
-"company": "Unanet",
-"degrees": [],
-"dk": "unanet|ai builder",
-"found": 20807,
-"loc": "Remote / United States",
-"more": null,
-"night": true,
-"posted": 20806,
-"role": "AI Builder Intern",
-"sk": "11fe9f28-3c6a-47ba-9923-0a2c9191e450",
-"src": "vansh",
-"url": "https://go.vansh.nyc/26g"
-},
-{
-"company": "Unanet",
-"degrees": [],
-"dk": "unanet|ai data strategy",
-"found": 20807,
-"loc": "Remote / United States",
-"more": null,
-"night": true,
-"posted": 20806,
-"role": "AI Data Strategy Intern",
-"sk": "2b7e5d14-2fec-4945-b2d9-da4a52a23250",
-"src": "vansh",
-"url": "https://go.vansh.nyc/26h"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
