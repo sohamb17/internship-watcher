@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-20 21:30 UTC · 1 new listing_
+_Updated 2026-12-20 22:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Indiana Department of Correction** | Governor's Intern, Office of Data and Analytics | United States | vanshb03 | [apply](https://go.vansh.nyc/26s) |
+Nothing new this run.
 
 ## Watched company portals
 
