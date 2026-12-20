@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-20 14:00 UTC · 2 new listings_
+_Updated 2026-12-20 14:30 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Unanet** | AI Builder Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/26g) |
-| 1d ago | **Unanet** | AI Data Strategy Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/26h) |
+Nothing new this run.
 
 ## Watched company portals
 
