@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 10:00 UTC · 0 new listings_
+_Updated 2026-12-21 10:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 95d ago | **ManTech** | Computer Network Operations Developer Intern | Aurora, CO / San Antonio, TX / Hanover, MD / Herndon, VA | SimplifyJobs | [apply](https://mantech.avature.net/en_US/careers/JobDetail/66031) |
 
 ## Watched company portals
 

@@ -1129,6 +1129,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **W.R. Berkley** | Software Developer Intern - Java | Urbandale, IA | [Apply](https://careers-berkley.icims.com/jobs/14437/job?mobile=true&needsRedirect=false) | 94d |
 | **Cyvl** | Data Operations Intern - Summer 2027 | Boston, MA / Somerville, MA | [Apply](https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d/application?embed=true) | 95d |
 | **GM financial** | Data Science Intern | Fort Worth, TX | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260839) | 95d |
+| **ManTech** | Computer Network Operations Developer Intern | Aurora, CO / San Antonio, TX / Hanover, MD / Herndon, VA | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/66031) | 95d |
 | **Marvell** | SRAM Software Engineer Intern, BS - Summer 2027 | Burlington, VT | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760) | 95d |
 | **onsemi** | Data and Visualization Intern | Hopewell Junction, NY | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506638) | 95d |
 | **Simpson Strong-Tie** | Continuous Improvement Intern | West Chicago, IL | [Apply](https://strongtie.wd1.myworkdayjobs.com/en-US/External/job/West-Chicago-IL/Continuous-Improvement---Intern_R8054) | 95d |

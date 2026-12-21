@@ -503,7 +503,25 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20808
 },
-"held": [],
+"held": [
+{
+"company": "ManTech",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"dk": "mantech|computer developer network operations",
+"found": 20808,
+"loc": "Aurora, CO / San Antonio, TX / Hanover, MD / Herndon, VA",
+"more": null,
+"night": true,
+"posted": 20713,
+"role": "Computer Network Operations Developer Intern",
+"sk": "5c436905-eef2-422f-b464-40076e102e17",
+"src": "simplify",
+"url": "https://mantech.avature.net/en_US/careers/JobDetail/66031"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -6303,6 +6321,7 @@
 "manhattanassociates|developer i": 20759,
 "mantech|c developer": 20808,
 "mantech|cno developer": 20808,
+"mantech|computer developer network operations": 20808,
 "manulifefinancial|ai": 20808,
 "manulifefinancial|analyst data operations": 20759,
 "manulifefinancial|data engineering": 20759,
@@ -8232,7 +8251,7 @@
 "qualcomm|engineering software": 20808,
 "qualcomm|information it technology": 20803,
 "qualitest|ai center data excellence": 20791,
-"qualitrol|development research": 20787,
+"qualitrol|development research": 20808,
 "quantbot|developer quantitative york": 20770,
 "quantbot|engineer learning machine research": 20768,
 "quantco|data science": 20808,
@@ -15382,7 +15401,7 @@
 "jobright:6ab4121f7bd08137133158f5": 20762,
 "jobright:6ab412d0d2f5fbd604be15fa": 20786,
 "jobright:6ab412dc7bd081371331593c": 20808,
-"jobright:6ab413700e0ae54eeea467cc": 20787,
+"jobright:6ab413700e0ae54eeea467cc": 20808,
 "jobright:6ab4155ed2f5fbd604be1755": 20769,
 "jobright:6ab426190e0ae54eeea46e6d": 20791,
 "jobright:6ab42bc8ef911c35dffa3bb0": 20784,
@@ -20596,6 +20615,7 @@
 "5c0936f7-a4e5-4593-886e-818b6de0d5a4": 20808,
 "5c09b44a-a348-477f-927a-d9a8aabe0645": 20791,
 "5c2bad72-fc3a-4540-aa57-7b2708fefd21": 20808,
+"5c436905-eef2-422f-b464-40076e102e17": 20808,
 "5c47d2c6-87fd-41d7-ad7b-88e3b69a6a63": 20770,
 "5c47dfa0-2340-4231-a8bc-20e900f594c7": 20760,
 "5c4ff4e4-2ba8-4244-9b38-08135d57623f": 20808,
