@@ -1,21 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 20:30 UTC · 10 new listings_
+_Updated 2026-12-21 21:00 UTC · 3 new listings_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CapTech Consulting** | Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027) | Richmond, VA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097?utm_source=zapply) |
-| today | **Henry Ford Health** | College Intern Data Analytics | Troy, MI | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) |
-| today | **Henry Ford Health** | Data Analytics Intern | Troy, MI | vanshb03 | [apply](https://go.vansh.nyc/26P) |
-| today | **Kelvion** | People Analytics Intern | Catoosa, OK | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949) |
-| no date · seen today | **Kodiak Robotics** | Hardware Internships - General Application | Mountain View, CA | Company portals | [apply](https://job-boards.greenhouse.io/kodiak/jobs/4562504009) |
-| no date · seen today | **Kodiak Robotics** | Software Internships - General Application | Mountain View, CA | Company portals | [apply](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) |
-| today | **MACOM** | Linear Photonics Software Engineering Intern | Hamilton Township, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b296b748c05d77f41271368?utm_campaign=1079&utm_source=git) |
-| today | **Polaris Wireless** | Full-Stack Software Engineering Intern | Santa Clara, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b296611095adb9185291206?utm_campaign=1079&utm_source=git) |
-| today | **SportsMed Physical Therapy** | Data & Reporting Analyst Intern | Glen Rock, NJ (+1 more) | SimplifyJobs | [apply](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply) |
-| 90d ago | **Equipment & Controls** | Data & AI Analytics Intern | Lawrence, PA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062) |
+| today | **Callaway Golf** | Artificial Intelligence Intern | Carlsbad, CA | SimplifyJobs | [apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
+| today | **Insulet** | Product Analytics Intern | Texas / Florida / Remote in UK / Remote in Mexico / Lisbon,  (+1 more) | SimplifyJobs | [apply](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) |
+| today | **Port Authority NY NJ** | Business & Data Analytics Intern | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false) |
 
 ## Watched company portals
 
