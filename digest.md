@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 21:00 UTC · 3 new listings_
+_Updated 2026-12-21 21:30 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Callaway Golf** | Artificial Intelligence Intern | Carlsbad, CA | SimplifyJobs | [apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) |
-| today | **Insulet** | Product Analytics Intern | Texas / Florida / Remote in UK / Remote in Mexico / Lisbon,  (+1 more) | SimplifyJobs | [apply](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) |
-| today | **Port Authority NY NJ** | Business & Data Analytics Intern | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false) |
+| today | **Genentech** | 2027 Summer Intern - Center for Advanced Light Microscopy, Research Pathology | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Center-for-Advanced-Light-Microscopy--Research-Pathology_202612-132784?utm_source=zapply) |
+| today | **Genentech** | 2027 Summer Intern – Genome Engineering and Functional Genomics, Animal Genetic Technologies | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genome-Engineering-and-Functional-Genomics--Animal-Genetic-Technologies_202612-132489?utm_source=zapply) |
 
 ## Watched company portals
 
