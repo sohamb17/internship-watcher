@@ -2160,6 +2160,33 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1FU"
 },
+"appliedresearchassociates|computational science": {
+"company": "Applied Research Associates",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20808,
+"loc": "Alexandria, VA",
+"posted": 20808,
+"role": "Computational Science Intern",
+"src": "simplify",
+"url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa"
+},
+"appliedresearchassociates|data science": {
+"company": "Applied Research Associates",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20808,
+"loc": "Alexandria, VA",
+"posted": 20808,
+"role": "Data Science Intern",
+"src": "simplify",
+"url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90"
+},
 "appliedresearchassociates|engineer software": {
 "company": "Applied Research Associates",
 "degrees": [],
@@ -10208,6 +10235,16 @@
 "src": "simplify",
 "url": "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf"
 },
+"gdit|analytics associate data gdit": {
+"company": "GDIT",
+"degrees": [],
+"found": 20808,
+"loc": "USA VA Falls Church",
+"posted": 20808,
+"role": "GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship",
+"src": "zapply",
+"url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=zapply"
+},
 "gdit|cloud developer": {
 "company": "GDIT",
 "degrees": [],
@@ -17905,6 +17942,16 @@
 "src": "ats",
 "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Longmont-MAX--Office-CO/Intern---SSD-Hardware-Engineering_JR114232"
 },
+"microsoft|acceleration algorithms inference research": {
+"company": "Microsoft",
+"degrees": [],
+"found": 20808,
+"loc": "Mountain View, CA, US",
+"posted": 20808,
+"role": "Research Intern - Algorithms for Inference Acceleration",
+"src": "ats",
+"url": "https://microsoft.eightfold.ai/careers/job/1970393557141678"
+},
 "microsoft|accelerator data pathfinding research": {
 "company": "Microsoft",
 "degrees": [],
@@ -20712,6 +20759,16 @@
 "role": "Data Analyst Intern",
 "src": "simplify",
 "url": "https://jobs.paccar.com/job/Chillicothe-Data-Analyst-Intern-OH-45601-8829/1455610233/?ats=successfactors"
+},
+"paccar|analytics pricing sales": {
+"company": "Paccar",
+"degrees": [],
+"found": 20808,
+"loc": "Bellevue, WA",
+"posted": 20808,
+"role": "Pricing & Sales Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors"
 },
 "paccar|data engineer": {
 "company": "Paccar",

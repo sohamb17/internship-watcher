@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 16:01 UTC · 0 new listings_
+_Updated 2026-12-21 16:30 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | 🔥 **Microsoft** | Research Intern - Algorithms for Inference Acceleration | Mountain View, CA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557141678) |
+| today | **Applied Research Associates** | Computational Science Intern | Alexandria, VA (+1 more) | SimplifyJobs | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
+| today | **Applied Research Associates** | Data Science Intern | Alexandria, VA (+1 more) | SimplifyJobs | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
+| today | **GDIT** | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | USA VA Falls Church | zapplyjobs | [apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=zapply) |
+| today | **Paccar** | Pricing & Sales Analytics Intern | Bellevue, WA | SimplifyJobs | [apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
 
 ## Watched company portals
 
