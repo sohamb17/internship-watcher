@@ -1,16 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 16:30 UTC · 5 new listings_
+_Updated 2026-12-21 17:00 UTC · 6 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - Algorithms for Inference Acceleration | Mountain View, CA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557141678) |
-| today | **Applied Research Associates** | Computational Science Intern | Alexandria, VA (+1 more) | SimplifyJobs | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
-| today | **Applied Research Associates** | Data Science Intern | Alexandria, VA (+1 more) | SimplifyJobs | [apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) |
-| today | **GDIT** | GDIT Summer Internship Program – Summer 2027 Data Analytics Associate Internship | USA VA Falls Church | zapplyjobs | [apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1?utm_source=zapply) |
-| today | **Paccar** | Pricing & Sales Analytics Intern | Bellevue, WA | SimplifyJobs | [apply](https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors) |
+| today | **ARA** | Computational Science Intern | Alexandria, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b293a958c05d77f4126f8e2?utm_campaign=1079&utm_source=git) |
+| today | **Genentech** | 2027 Summer Intern - Hybrid position in Computational Biology and Research Oncology | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Hybrid-position-in-Computational-Biology-and-Research-Oncology_202611-130351?utm_source=zapply) |
+| today | **Lockheed Martin** | Materials and Process Engineering - Intern | Ocala, FL, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478460152) |
+| today | **Micron Technology** | Equipment Engineer Intern - SHPE | Manassas, VA -  Fab 6 | zapplyjobs | [apply](https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---SHPE_JR114740?utm_source=zapply) |
+| today | **Plexus** | Intern - Analog Engineer (Summer 2027) | Neenah, WI | zapplyjobs | [apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Analog-Engineer--Summer-2027-_R040980?utm_source=zapply) |
+| today | **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO, United States (+1 more) | zapplyjobs | [apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460?utm_source=zapply) |
 
 ## Watched company portals
 
