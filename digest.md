@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 18:30 UTC · 5 new listings_
+_Updated 2026-12-21 19:00 UTC · 0 new listings_
 
-## New listings (5) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **ASML** | Internship-Algorithm Apps Engineer | San Jose, CA, USA | zapplyjobs | [apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586?utm_source=zapply) |
-| today | **Baxter International** | Intern - Embedded Software - R&D | Raleigh, North Carolina | zapplyjobs | [apply](https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1?utm_source=zapply) |
-| today | **Genentech** | 2027 Summer Intern - Structure & Simulation (AIDD) | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333?utm_source=zapply) |
-| today | **Sourcebooks** | Summer Intern - Information Systems (Naperville, IL) | Naperville, IL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b16d842a0ce988b34cf7011?utm_campaign=1079&utm_source=git) |
-| 1d ago | **APPLIED RESEARCH SERVICES, INC.** | Computational Science Intern | Alexandria, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b294ce88adab3bec5614491?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 

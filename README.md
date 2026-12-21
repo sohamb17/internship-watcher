@@ -18,7 +18,7 @@ library, no dependencies, runs free on GitHub Actions.
 
 ## Open internships (3039)
 
-_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-21 18:30 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
+_Every role the watcher has alerted on that a source still lists (Summer/Fall 2027, US, software/data/ML). Updated 2026-12-21 19:00 UTC. Age is days since posting; **seen Nd** means the source gives no date and the watcher first saw it N days ago. 🔥 MAG-7 + Netflix · ⭐ other FAANG+ · ↳ same company · 🎓 Master's/PhD only. How the watcher works: [Sources](#sources)._
 
 ### FAANG+ (397)
 
@@ -1505,7 +1505,7 @@ _Every role the watcher has alerted on that a source still lists (Summer/Fall 20
 | **Apex Technology** | Flight Software Engineering Internship (Summer 2027) | Los Angeles | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3) | 26d |
 | ↳ | Software Engineering, Operating Systems Internship (Summer 2027) | Los Angeles | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915) | 26d |
 | **Aptima Inc. (All Jobs)** | AI Engineer Intern | Woburn, MA | [Apply](https://go.vansh.nyc/1KA) | 26d |
-| **ASML** | Internship - Software Engineer | San Diego, CA, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship+-+Software+Engineer%22+00357859) | 26d |
+| **ASML** | Internship - Software Engineer | San Diego, CA, USA | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361?utm_source=zapply) | 26d |
 | ↳ | Internship-Timing and Energy Software | San Diego, CA, USA | [Apply](https://www.google.com/search?q=ASML+%22Internship-Timing+and+Energy+Software%22+00358478) | 26d |
 | **Bandwidth Inc.** | Software Engineer Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1IS) | 26d |
 | **Capital Blue Cross** | IT Business Engineering Intern | Harrisburg, PA | [Apply](https://go.vansh.nyc/1Kw) | 26d |
