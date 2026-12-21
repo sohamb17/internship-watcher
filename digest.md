@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 21:30 UTC · 2 new listings_
+_Updated 2026-12-21 22:01 UTC · 3 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern - Center for Advanced Light Microscopy, Research Pathology | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Center-for-Advanced-Light-Microscopy--Research-Pathology_202612-132784?utm_source=zapply) |
-| today | **Genentech** | 2027 Summer Intern – Genome Engineering and Functional Genomics, Animal Genetic Technologies | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genome-Engineering-and-Functional-Genomics--Animal-Genetic-Technologies_202612-132489?utm_source=zapply) |
+| today | **CIBC** | 2027 Summer Intern  Equity Research (Buy Side)  Chicago | Chicago, IL | zapplyjobs | [apply](https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Private-Equity-Chicago_2620147?utm_source=zapply) |
+| today | **Lockheed Martin** | AI Factory Apps team-Intern | GA,US / virtual two, co / FL,US (+1 more) | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478549532) |
+| 1d ago | **Freeman Company** | 2027 Summer Internship - Information Technology (Graduating Seniors) | Dallas, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b297bfb8adab3bec56161c3?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
