@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 01:30 UTC · 1 new listing_
+_Updated 2026-12-21 02:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Siemens Digital Industries Software** | Strategic Student Program Infrastructure Security Software Engineering Intern | Huntsville, AL | vanshb03 | [apply](https://go.vansh.nyc/26y) |
+| today | **RTX** | Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite) | MA-CAMBRIDGE-BBN05 | zapplyjobs | [apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619?utm_source=zapply) |
 
 ## Watched company portals
 
