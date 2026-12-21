@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 15:00 UTC · 0 new listings_
+_Updated 2026-12-21 15:30 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Eaton** | R&D Engineering Intern | Cleveland, TN, US | Company portals | [apply](https://eaton.eightfold.ai/careers/job/687239185039) |
+| today | **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry) | Pittsburgh, Pennsylvania,... | zapplyjobs | [apply](https://motional.com/open-positions/?gh_jid=8238599003&utm_source=zapply#/8238599003) |
 
 ## Watched company portals
 
