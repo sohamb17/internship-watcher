@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 14:30 UTC · 2 new listings_
+_Updated 2026-12-21 15:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Legrand** | Industrial Engineer Intern | Concord, NC, United States | zapplyjobs | [apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2319?utm_source=zapply) |
-| no date · seen today | **SharkNinja** | Summer 2027: Product Development Intern, Ninja (May to August) | Needham, MA, United States | Company portals | [apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) |
+Nothing new this run.
 
 ## Watched company portals
 
