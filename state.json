@@ -520,6 +520,34 @@
 "sk": "5c436905-eef2-422f-b464-40076e102e17",
 "src": "simplify",
 "url": "https://mantech.avature.net/en_US/careers/JobDetail/66031"
+},
+{
+"company": "Micron",
+"degrees": [],
+"dk": "micron|automation engineer",
+"found": 20808,
+"loc": "GJ,IN",
+"more": null,
+"night": true,
+"posted": 20808,
+"role": "Automation Intern/Engineer",
+"sk": "eightfold:https://micron.eightfold.ai/careers?domain=micron.com:44273994",
+"src": "ats",
+"url": "https://micron.eightfold.ai/careers/job/44273994"
+},
+{
+"company": "Blue Ventis",
+"degrees": [],
+"dk": "blueventis|development engineering",
+"found": 20808,
+"loc": "San Jose, CA, United States",
+"more": null,
+"night": true,
+"posted": 20808,
+"role": "Engineering Development Intern",
+"sk": "jobright:6b28f5076b78cb638370ef0d",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b28f5076b78cb638370ef0d?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -1973,6 +2001,7 @@
 "blueorigin|developer software": 20808,
 "blueprintaimentalhealth|engineering product": 20808,
 "blueprint|engineering product": 20781,
+"blueventis|development engineering": 20808,
 "blueventis|engineering technology": 20786,
 "bmo|analyst commercial credit juniors minneapolis mn only rising": 20777,
 "bmw|computer data digitalization production science": 20795,
@@ -1994,7 +2023,7 @@
 "bny|developer engineer engineering software": 20808,
 "bny|developer engineering": 20808,
 "bny|developer engineering software": 20808,
-"bobcat|corp details doosan embedded engineer experience job software": 20797,
+"bobcat|corp details doosan embedded engineer experience job software": 20808,
 "bobcat|embedded engineer experience software": 20787,
 "bobyard|computer engineer research vision": 20808,
 "boehringeringelheim|2 advanced ai applications it roles": 20796,
@@ -6689,6 +6718,7 @@
 "micron|architecture modeling ssd": 20808,
 "micron|asic design digital": 20808,
 "micron|asic validation": 20790,
+"micron|automation engineer": 20808,
 "micron|center data firmware ssd": 20767,
 "micron|cicd firmware ssd": 20808,
 "micron|compatibility compute engineer system": 20804,
@@ -11861,6 +11891,7 @@
 "eightfold:https://lockheedmartin.eightfold.ai/careers?domain=lockheedmartin.com:996478382785": 20808,
 "eightfold:https://lockheedmartin.eightfold.ai/careers?domain=lockheedmartin.com:996478571656": 20808,
 "eightfold:https://lockheedmartin.eightfold.ai/careers?domain=lockheedmartin.com:996478573697": 20808,
+"eightfold:https://micron.eightfold.ai/careers?domain=micron.com:44273994": 20808,
 "eightfold:https://micron.eightfold.ai/careers?domain=micron.com:44332522": 20808,
 "eightfold:https://micron.eightfold.ai/careers?domain=micron.com:44751869": 20804,
 "eightfold:https://micron.eightfold.ai/careers?domain=micron.com:44853670": 20808,
@@ -16395,7 +16426,7 @@
 "jobright:6af408ed50da4f72009244ab": 20769,
 "jobright:6af41b0ee841cc0145ad767b": 20768,
 "jobright:6af4602674e9e877adee4557": 20769,
-"jobright:6af46807cd7be4db20d851e7": 20797,
+"jobright:6af46807cd7be4db20d851e7": 20808,
 "jobright:6af4944d3a9a26aee709e6c3": 20769,
 "jobright:6af497762278454e18c365c7": 20769,
 "jobright:6af49a831b2c5dcbbcd6250f": 20769,
@@ -18068,7 +18099,8 @@
 "jobright:6b27cb4b6b78cb638370c34f": 20808,
 "jobright:6b27d2f08c05d77f4126c3aa": 20808,
 "jobright:6b27e5978adab3bec5610ca5": 20808,
-"jobright:6b27e91f095adb918528cb75": 20808
+"jobright:6b27e91f095adb918528cb75": 20808,
+"jobright:6b28f5076b78cb638370ef0d": 20808
 },
 "nointernship": {
 "nointernship:50673": 20760,

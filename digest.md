@@ -1,11 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 11:00 UTC · 1 new listing_
+_Updated 2026-12-21 11:30 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Blue Ventis** | Engineering Development Intern | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b28f5076b78cb638370ef0d?utm_campaign=1079&utm_source=git) |
+| today | **Micron** | Automation Intern/Engineer | GJ,IN | Company portals | [apply](https://micron.eightfold.ai/careers/job/44273994) |
 | 95d ago | **ManTech** | Computer Network Operations Developer Intern | Aurora, CO / San Antonio, TX / Hanover, MD / Herndon, VA | SimplifyJobs | [apply](https://mantech.avature.net/en_US/careers/JobDetail/66031) |
 
 ## Watched company portals

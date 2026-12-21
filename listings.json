@@ -4399,6 +4399,16 @@
 "src": "simplify",
 "url": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14949"
 },
+"blueventis|development engineering": {
+"company": "Blue Ventis",
+"degrees": [],
+"found": 20808,
+"loc": "San Jose, CA, United States",
+"posted": 20808,
+"role": "Engineering Development Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b28f5076b78cb638370ef0d?utm_campaign=1079&utm_source=git"
+},
 "bnsfrailway|tech": {
 "company": "BNSF Railway",
 "degrees": [
@@ -17690,6 +17700,16 @@
 "role": "Intern - ASIC Digital Design",
 "src": "ats",
 "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Minneapolis-MN/Intern---ASIC-Digital-Design_JR112163"
+},
+"micron|automation engineer": {
+"company": "Micron",
+"degrees": [],
+"found": 20808,
+"loc": "GJ,IN",
+"posted": 20808,
+"role": "Automation Intern/Engineer",
+"src": "ats",
+"url": "https://micron.eightfold.ai/careers/job/44273994"
 },
 "micron|cicd firmware ssd": {
 "company": "Micron Technology",
