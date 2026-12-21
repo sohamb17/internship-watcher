@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 22:30 UTC · 0 new listings_
+_Updated 2026-12-21 23:00 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Bessemer Trust** | Software Engineering Intern | Woodbridge, NJ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b29885f8c05d77f4127237c?utm_campaign=1079&utm_source=git) |
+| today | **Element Biosciences** | Software Development Intern | San Diego, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/271) |
+| today | **Lockheed Martin** | Computer Vision Summer Intern | Littleton, CO, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478412396) |
+| today | **Miller Industries, LLC** | Internship - Software Development - 2027 | Fenton, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b299145095adb9185292a17?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
