@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 15:48 UTC · 5 new listings_
+_Updated 2026-12-21 16:01 UTC · 0 new listings_
 
-## New listings (5) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Booz Allen Hamilton** | Software Engineer Intern | McLean, VA | zapplyjobs | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712?utm_source=zapply) |
-| today | **Genentech** | 2027 Summer Intern - Roche/Genentech AI for Drug Discovery, Small Molecule Team | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1?utm_source=zapply) |
-| today | **Marsh** | Government Health Consulting Financial Intern | Seattle, WA / Phoenix, AZ / Minneapolis, MN | SimplifyJobs | [apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
-| no date · seen today | **The New York Times** | Program Operations Intern, Global Security | New York, NY | Company portals | [apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005) |
-| 122d ago | **Marsh** | Government Health Consulting Informatics Intern - College Program | Phoenix, AZ / Minneapolis, MN | SimplifyJobs | [apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) |
+Nothing new this run.
 
 ## Watched company portals
 
