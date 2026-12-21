@@ -1,17 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 17:00 UTC · 6 new listings_
+_Updated 2026-12-21 17:30 UTC · 6 new listings_
 
 ## New listings (6) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ARA** | Computational Science Intern | Alexandria, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b293a958c05d77f4126f8e2?utm_campaign=1079&utm_source=git) |
-| today | **Genentech** | 2027 Summer Intern - Hybrid position in Computational Biology and Research Oncology | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Hybrid-position-in-Computational-Biology-and-Research-Oncology_202611-130351?utm_source=zapply) |
-| today | **Lockheed Martin** | Materials and Process Engineering - Intern | Ocala, FL, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478460152) |
-| today | **Micron Technology** | Equipment Engineer Intern - SHPE | Manassas, VA -  Fab 6 | zapplyjobs | [apply](https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---SHPE_JR114740?utm_source=zapply) |
-| today | **Plexus** | Intern - Analog Engineer (Summer 2027) | Neenah, WI | zapplyjobs | [apply](https://plexus.wd504.myworkdayjobs.com/plexus_careers/job/Neenah-WI/Intern---Analog-Engineer--Summer-2027-_R040980?utm_source=zapply) |
-| today | **Stantec** | Process Engineering Intern - Buildings (Summer 2027) | Denver, CO, United States (+1 more) | zapplyjobs | [apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009460?utm_source=zapply) |
+| today | 🔥 **Meta** | Research Scientist Intern, Soft Materials | Redmond, Washington, United States | zapplyjobs | [apply](https://www.metacareers.com/profile/job_details/1086502401129423/?utm_source=zapply) |
+| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Device Development | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Device-Development_202612-132780?utm_source=zapply) |
+| today | **Insulet Corporation** | Intern, Product Analytics: June-August 2027 (Hybrid) | Massachusetts | zapplyjobs | [apply](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171?utm_source=zapply) |
+| today | **Johnson Controls** | Controls Systems Engineer Intern | New Freedom-Pennsylvania-United... | zapplyjobs | [apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488?utm_source=zapply) |
+| today | **Micron Technology** | Intern - SPG Operations/AI | Longmont-MAX- | zapplyjobs | [apply](https://micron.wd1.myworkdayjobs.com/external/job/Longmont-MAX--Office-CO/Intern---SPG-Operations-AI_JR119437?utm_source=zapply) |
+| today | **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System) | Boston, Massachusetts, United... | zapplyjobs | [apply](https://motional.com/open-positions/?gh_jid=8240616003&utm_source=zapply#/8240616003) |
 
 ## Watched company portals
 
