@@ -1095,6 +1095,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Charter Manufacturing** | Digital Integration Intern | Mequon, WI | [Apply](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Digital-Integration-Intern--Year-Round-_R08129) | 90d |
 | **Cisco** | Software Engineer Embedded Systems I (Intern) – United States | San Jose California US | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-I--Intern----United-States_2025926) | 90d |
 | **Dallas Fort Worth International Airport** | Undergraduate Internship - Environmental Technical Projects | Dallas, TX | [Apply](https://dfwairport.wd5.myworkdayjobs.com/External/job/DFW-Intl-Airport-Board/XMLNAME-2027-Undergraduate-Internship---Environmental-Technical-Projects_JR102144) | 90d |
+| **Equipment & Controls** | Data & AI Analytics Intern | Lawrence, PA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062) | 90d |
 | **Idaho National Laboratory** | Computer Security Research Intern | Idaho Falls, ID | [Apply](https://go.vansh.nyc/1jX) | 90d |
 | ↳ | Cyber Security Research Intern | Idaho Falls, ID | [Apply](https://go.vansh.nyc/1jY) | 90d |
 | **KLA** | Software Engineering Intern (C++, Unix) | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325) | 90d |

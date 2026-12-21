@@ -5635,6 +5635,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Ht"
 },
+"captechconsulting|associate consultant data dec engineering graduating": {
+"company": "CapTech Consulting",
+"degrees": [],
+"found": 20808,
+"loc": "Richmond, VA",
+"posted": 20808,
+"role": "Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027)",
+"src": "zapply",
+"url": "https://jobs.smartrecruiters.com/CapTechConsulting/744000168303097?utm_source=zapply"
+},
 "capula|research trading": {
 "company": "Capula",
 "degrees": [],
@@ -9193,6 +9203,18 @@
 "src": "simplify",
 "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1"
 },
+"equipmentcontrols|ai analytics data": {
+"company": "Equipment & Controls",
+"degrees": [
+"Bachelor's"
+],
+"found": 20808,
+"loc": "Lawrence, PA",
+"posted": 20718,
+"role": "Data & AI Analytics Intern",
+"src": "simplify",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062"
+},
 "equitable|analytics insights marketing": {
 "company": "Equitable Holdings",
 "degrees": [
@@ -11947,6 +11969,28 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Ds"
 },
+"henryfordhealth|analytics college data": {
+"company": "Henry Ford Health",
+"degrees": [
+"Bachelor's"
+],
+"found": 20808,
+"loc": "Troy, MI",
+"posted": 20808,
+"role": "College Intern Data Analytics",
+"src": "simplify",
+"url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686"
+},
+"henryfordhealth|analytics data": {
+"company": "Henry Ford Health",
+"degrees": [],
+"found": 20808,
+"loc": "Troy, MI",
+"posted": 20808,
+"role": "Data Analytics Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/26P"
+},
 "here|ai physical research": {
 "company": "HERE Technologies",
 "degrees": [
@@ -14408,6 +14452,18 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1zx"
 },
+"kelvion|analytics people": {
+"company": "Kelvion",
+"degrees": [
+"Bachelor's"
+],
+"found": 20808,
+"loc": "Catoosa, OK",
+"posted": 20808,
+"role": "People Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949"
+},
 "kentuckyfarmbureau|assistant business research": {
 "company": "Kentucky Farm Bureau",
 "degrees": [],
@@ -15007,6 +15063,26 @@
 "role": "Data Engineering Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/242"
+},
+"kodiakrobotics|application general hardware": {
+"company": "Kodiak Robotics",
+"degrees": [],
+"found": 20808,
+"loc": "Mountain View, CA",
+"posted": null,
+"role": "Hardware Internships - General Application",
+"src": "ats",
+"url": "https://job-boards.greenhouse.io/kodiak/jobs/4562504009"
+},
+"kodiakrobotics|application general software": {
+"company": "Kodiak Robotics",
+"degrees": [],
+"found": 20808,
+"loc": "Mountain View, CA",
+"posted": null,
+"role": "Software Internships - General Application",
+"src": "ats",
+"url": "https://job-boards.greenhouse.io/kodiak/jobs/4560162009"
 },
 "komatsu|data science": {
 "company": "Komatsu",
@@ -16412,6 +16488,16 @@
 "role": "Engineering Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/machinacognita/c36e9f62-9bbe-45e7-8bff-d52affacbe81/application?embed=true"
+},
+"macom|engineering linear photonics software": {
+"company": "MACOM",
+"degrees": [],
+"found": 20808,
+"loc": "Hamilton Township, NJ, United States",
+"posted": 20808,
+"role": "Linear Photonics Software Engineering Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b296b748c05d77f41271368?utm_campaign=1079&utm_source=git"
 },
 "macys|analytics multiple teams": {
 "company": "Macy's",
@@ -22123,6 +22209,16 @@
 "src": "simplify",
 "url": "https://boards.greenhouse.io/point72/jobs/8885733002"
 },
+"polariswireless|engineering full software stack": {
+"company": "Polaris Wireless",
+"degrees": [],
+"found": 20808,
+"loc": "Santa Clara, CA, United States",
+"posted": 20808,
+"role": "Full-Stack Software Engineering Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b296611095adb9185291206?utm_campaign=1079&utm_source=git"
+},
 "portauthoritynynj|analysis data performance reporting": {
 "company": "Port Authority NY NJ",
 "degrees": [],
@@ -26085,6 +26181,18 @@
 "role": "Development Intern - Systems & Data Integrity",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002"
+},
+"sportsmedphysicaltherapy|analyst data reporting": {
+"company": "SportsMed Physical Therapy",
+"degrees": [
+"Bachelor's"
+],
+"found": 20808,
+"loc": "Glen Rock, NJ",
+"posted": 20808,
+"role": "Data & Reporting Analyst Intern",
+"src": "simplify",
+"url": "https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply"
 },
 "spscommerce|engineer software": {
 "company": "SPS Commerce",
