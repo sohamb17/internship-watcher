@@ -4464,6 +4464,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1FS"
 },
+"boozallenhamilton|engineer software": {
+"company": "Booz Allen Hamilton",
+"degrees": [],
+"found": 20808,
+"loc": "McLean, VA",
+"posted": 20808,
+"role": "Software Engineer Intern",
+"src": "zapply",
+"url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712?utm_source=zapply"
+},
 "boozallen|computing quantum research": {
 "company": "Booz Allen",
 "degrees": [],
@@ -10300,6 +10310,16 @@
 "role": "2027 Summer Intern - AI Biology & Translation, Data Science & Statistics",
 "src": "zapply",
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986?utm_source=zapply"
+},
+"genentech|ai discovery drug genentech molecule roche small team": {
+"company": "Genentech",
+"degrees": [],
+"found": 20808,
+"loc": "South San Francisco",
+"posted": 20808,
+"role": "2027 Summer Intern - Roche/Genentech AI for Drug Discovery, Small Molecule Team",
+"src": "zapply",
+"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1?utm_source=zapply"
 },
 "genentech|ai engineering evaluation intelligence operational test": {
 "company": "Genentech",
@@ -16468,6 +16488,30 @@
 "role": "Data Analyst Intern",
 "src": "simplify",
 "url": "https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e"
+},
+"marsh|college consulting government health informatics": {
+"company": "Marsh",
+"degrees": [
+"Bachelor's"
+],
+"found": 20808,
+"loc": "Phoenix, AZ / Minneapolis, MN",
+"posted": 20686,
+"role": "Government Health Consulting Informatics Intern - College Program",
+"src": "simplify",
+"url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073"
+},
+"marsh|consulting financial government health": {
+"company": "Marsh",
+"degrees": [
+"Bachelor's"
+],
+"found": 20808,
+"loc": "Seattle, WA / Phoenix, AZ / Minneapolis, MN",
+"posted": 20808,
+"role": "Government Health Consulting Financial Intern",
+"src": "simplify",
+"url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071"
 },
 "marsh|finance innovation master s technology": {
 "company": "Marsh",
@@ -27482,6 +27526,16 @@
 "role": "Artificial Intelligence Co-op",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1dB"
+},
+"thenewyorktimes|global operations security": {
+"company": "The New York Times",
+"degrees": [],
+"found": 20808,
+"loc": "New York, NY",
+"posted": null,
+"role": "Program Operations Intern, Global Security",
+"src": "ats",
+"url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005"
 },
 "thesilverlogic|ai consultant engineer": {
 "company": "The SilverLogic",

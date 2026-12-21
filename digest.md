@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 15:30 UTC · 2 new listings_
+_Updated 2026-12-21 15:48 UTC · 5 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Eaton** | R&D Engineering Intern | Cleveland, TN, US | Company portals | [apply](https://eaton.eightfold.ai/careers/job/687239185039) |
-| today | **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry) | Pittsburgh, Pennsylvania,... | zapplyjobs | [apply](https://motional.com/open-positions/?gh_jid=8238599003&utm_source=zapply#/8238599003) |
+| today | **Booz Allen Hamilton** | Software Engineer Intern | McLean, VA | zapplyjobs | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712?utm_source=zapply) |
+| today | **Genentech** | 2027 Summer Intern - Roche/Genentech AI for Drug Discovery, Small Molecule Team | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1?utm_source=zapply) |
+| today | **Marsh** | Government Health Consulting Financial Intern | Seattle, WA / Phoenix, AZ / Minneapolis, MN | SimplifyJobs | [apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) |
+| no date · seen today | **The New York Times** | Program Operations Intern, Global Security | New York, NY | Company portals | [apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005) |
+| 122d ago | **Marsh** | Government Health Consulting Informatics Intern - College Program | Phoenix, AZ / Minneapolis, MN | SimplifyJobs | [apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) |
 
 ## Watched company portals
 
