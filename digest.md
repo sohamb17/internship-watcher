@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 19:00 UTC · 0 new listings_
+_Updated 2026-12-21 19:30 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Centerfield** | Software Engineer Intern | Los Angeles, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/26L) |
+| today | **Genentech** | 2027 Summer Intern - AI Foundational Research (AIBT, DELTA) | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1?utm_source=zapply) |
+| today | **Hitachi** | Power System Research Intern | Raleigh, North Carolina, United... | zapplyjobs | [apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Power-System-Research-Intern_R0156128?utm_source=zapply) |
+| today | **Santander** | 2027 Risk Model Development Summer Intern | Boston | zapplyjobs | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055?utm_source=zapply) |
 
 ## Watched company portals
 
