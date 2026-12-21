@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 23:07 UTC · 0 new listings_
+_Updated 2026-12-21 23:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Microchip Technology** | Intern-Engineering (Product Validation) | AZ - Chandler | zapplyjobs | [apply](https://microchiphr.wd5.myworkdayjobs.com/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26?utm_source=zapply) |
 
 ## Watched company portals
 
