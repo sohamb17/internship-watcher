@@ -1,15 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 19:30 UTC · 4 new listings_
+_Updated 2026-12-21 20:00 UTC · 5 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Centerfield** | Software Engineer Intern | Los Angeles, CA (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/26L) |
-| today | **Genentech** | 2027 Summer Intern - AI Foundational Research (AIBT, DELTA) | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1?utm_source=zapply) |
-| today | **Hitachi** | Power System Research Intern | Raleigh, North Carolina, United... | zapplyjobs | [apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Power-System-Research-Intern_R0156128?utm_source=zapply) |
-| today | **Santander** | 2027 Risk Model Development Summer Intern | Boston | zapplyjobs | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055?utm_source=zapply) |
+| today | **Centific** | Technical Intern - Masters or PhD<br>Master's/PhD | Remote in USA | SimplifyJobs | [apply](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD-_JR108563-1) |
+| today | **Genentech** | AI for Drug Discovery Intern - Small Molecule Team<br>Master's/PhD | South SF | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1) |
+| today | **New Western Acquisitions** | Software Development Intern | Irving, TX (+1 more) | SimplifyJobs | [apply](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply) |
+| today | **PURIS** | Software Engineer Intern | Minneapolis, MN (+1 more) | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
+| today | **State Street** | Software Engineer/AI Engineering Technology Intern | Boston, MA / Quincy, MA | SimplifyJobs | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
 
 ## Watched company portals
 
