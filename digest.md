@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 12:00 UTC · 3 new listings_
+_Updated 2026-12-21 12:31 UTC · 5 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Blue Ventis** | Engineering Development Intern | San Jose, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b28f5076b78cb638370ef0d?utm_campaign=1079&utm_source=git) |
 | today | **Micron** | Automation Intern/Engineer | GJ,IN | Company portals | [apply](https://micron.eightfold.ai/careers/job/44273994) |
+| today | **SyntheticFi** | Growth Engineer Intern | San Francisco, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2900e66b78cb638370f08d?utm_campaign=1079&utm_source=git) |
+| 4d ago | **Becton Dickinson** | Staked Engineering Intern | USA NE - Columbus | zapplyjobs | [apply](https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057?utm_source=zapply) |
 | 95d ago | **ManTech** | Computer Network Operations Developer Intern | Aurora, CO / San Antonio, TX / Hanover, MD / Herndon, VA | SimplifyJobs | [apply](https://mantech.avature.net/en_US/careers/JobDetail/66031) |
 
 ## Watched company portals

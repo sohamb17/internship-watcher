@@ -548,6 +548,34 @@
 "sk": "jobright:6b28f5076b78cb638370ef0d",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b28f5076b78cb638370ef0d?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "Becton Dickinson",
+"degrees": [],
+"dk": "bectondickinson|engineering staked",
+"found": 20808,
+"loc": "USA NE - Columbus",
+"more": null,
+"night": true,
+"posted": 20804,
+"role": "Staked Engineering Intern",
+"sk": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057",
+"src": "zapply",
+"url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057?utm_source=zapply"
+},
+{
+"company": "SyntheticFi",
+"degrees": [],
+"dk": "syntheticfi|engineer growth",
+"found": 20808,
+"loc": "San Francisco, CA, United States",
+"more": null,
+"night": true,
+"posted": 20808,
+"role": "Growth Engineer Intern",
+"sk": "jobright:6b2900e66b78cb638370f08d",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2900e66b78cb638370f08d?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -1875,6 +1903,7 @@
 "beamsphere|engineering firmware": 20776,
 "beckmancoulterlifesciences|engineer firmware": 20801,
 "bectondickinson|engineering molding reliability": 20763,
+"bectondickinson|engineering staked": 20808,
 "bedrockrobotics|agentic assessment case engineer safety": 20808,
 "bedrockrobotics|behavior engineer learned manipulation ml policies": 20808,
 "bedrockrobotics|behavior engineer learning machine models world": 20808,
@@ -9778,6 +9807,7 @@
 "synopsys|engineering technical": 20808,
 "synopsys|mechanical s": 20808,
 "syntax|analyst index": 20776,
+"syntheticfi|engineer growth": 20808,
 "syntiant|devops engineer infrastructure learning machine": 20801,
 "syntiant|devops infrastructure learning machine": 20789,
 "syracuseresearch|design embedded engineer": 20759,
@@ -14990,7 +15020,7 @@
 "jobright:6a59a9bbc8e3a473cb8a7ea6": 20806,
 "jobright:6a5f7fdfb0f20036bc631318": 20806,
 "jobright:6a5fd8fa8c7fd835513bb729": 20806,
-"jobright:6a609b51cf6cf477a0561778": 20767,
+"jobright:6a609b51cf6cf477a0561778": 20808,
 "jobright:6a60b50e2a30b85637874f1d": 20806,
 "jobright:6a626309846162391c935914": 20788,
 "jobright:6a63c950e8d8d22e3292aabb": 20791,
@@ -18100,7 +18130,8 @@
 "jobright:6b27d2f08c05d77f4126c3aa": 20808,
 "jobright:6b27e5978adab3bec5610ca5": 20808,
 "jobright:6b27e91f095adb918528cb75": 20808,
-"jobright:6b28f5076b78cb638370ef0d": 20808
+"jobright:6b28f5076b78cb638370ef0d": 20808,
+"jobright:6b2900e66b78cb638370f08d": 20808
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -28857,6 +28888,7 @@
 "https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1": 20808,
 "https://baxter.wd1.myworkdayjobs.com/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1": 20808,
 "https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1": 20808,
+"https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-East/Staked-Engineering-Intern_R-563057": 20808,
 "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750": 20808,
 "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Center-Operations-Intern--Business-Operations-and-Strategy-_JR-25478": 20808,
 "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007": 20808,
