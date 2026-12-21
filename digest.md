@@ -1,17 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 17:30 UTC · 6 new listings_
+_Updated 2026-12-21 18:00 UTC · 2 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Meta** | Research Scientist Intern, Soft Materials | Redmond, Washington, United States | zapplyjobs | [apply](https://www.metacareers.com/profile/job_details/1086502401129423/?utm_source=zapply) |
-| today | **Genentech** | 2027 Fall Intern - Pharma Technical Development - Device Development | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Device-Development_202612-132780?utm_source=zapply) |
-| today | **Insulet Corporation** | Intern, Product Analytics: June-August 2027 (Hybrid) | Massachusetts | zapplyjobs | [apply](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171?utm_source=zapply) |
-| today | **Johnson Controls** | Controls Systems Engineer Intern | New Freedom-Pennsylvania-United... | zapplyjobs | [apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488?utm_source=zapply) |
-| today | **Micron Technology** | Intern - SPG Operations/AI | Longmont-MAX- | zapplyjobs | [apply](https://micron.wd1.myworkdayjobs.com/external/job/Longmont-MAX--Office-CO/Intern---SPG-Operations-AI_JR119437?utm_source=zapply) |
-| today | **Motional** | 2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System) | Boston, Massachusetts, United... | zapplyjobs | [apply](https://motional.com/open-positions/?gh_jid=8240616003&utm_source=zapply#/8240616003) |
+| today | **Centerfield** | Software Engineer Intern (6-Month) | Los Angeles, California | zapplyjobs | [apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb?utm_source=zapply) |
+| today | **Crane Co.** | Industrial Engineering Intern | Lynnwood, Washington | zapplyjobs | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Industrial-Engineering-Intern_JR103166?utm_source=zapply) |
 
 ## Watched company portals
 
