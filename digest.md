@@ -1,15 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 21:00 UTC · 4 new listings_
+_Updated 2026-12-22 21:30 UTC · 1 new listing_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **NVIDIA** | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | SimplifyJobs | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675) |
-| today | **JLL** | Project & Development Services (PDS) Intern  Summer 2027 Internship -  Richmond, VA | Richmond, VA | zapplyjobs | [apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Project---Development-Services--PDS--Intern--Summer-2027-Internship----Richmond--VA_REQ556400?utm_source=zapply) |
-| today | **Yazaki North America** | Intern, Computer Science Engineer, Ford Business Unit Job Details / Yazaki International Corporation | Canton, MI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0e181a3b4fc075c775cadf?utm_campaign=1079&utm_source=git) |
-| 1d ago | **ITW** | Software Development Intern- Summer 2027 | Florida, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2ac9e82c400b47be4a300e?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Lockheed Martin** | AI Factory Apps Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/27C) |
 
 ## Watched company portals
 
