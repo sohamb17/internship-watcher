@@ -13800,6 +13800,16 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4454673009"
 },
+"itw|development software": {
+"company": "ITW",
+"degrees": [],
+"found": 20809,
+"loc": "Florida, United States",
+"posted": 20808,
+"role": "Software Development Intern- Summer 2027",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2ac9e82c400b47be4a300e?utm_campaign=1079&utm_source=git"
+},
 "ixana|design embedded engineer fpga hardware": {
 "company": "Ixana",
 "degrees": [],
@@ -13952,6 +13962,16 @@
 "role": "Product Intern",
 "src": "simplify",
 "url": "https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=73e636fd-4bf6-45be-9b83-3f5d3a9315ea"
+},
+"jll|development pds project richmond services va": {
+"company": "JLL",
+"degrees": [],
+"found": 20809,
+"loc": "Richmond, VA",
+"posted": 20809,
+"role": "Project & Development Services (PDS) Intern  Summer 2027 Internship -  Richmond, VA",
+"src": "zapply",
+"url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Richmond-VA/Project---Development-Services--PDS--Intern--Summer-2027-Internship----Richmond--VA_REQ556400?utm_source=zapply"
 },
 "johndeere|analytics automation data process": {
 "company": "John Deere",
@@ -20162,6 +20182,19 @@
 "role": "Software Engineer Intern - AI Inference Systems",
 "src": "nointernship",
 "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447"
+},
+"nvidia|ai engineer marketing physical technical": {
+"company": "NVIDIA",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20809,
+"loc": "Santa Clara, CA",
+"posted": 20809,
+"role": "Technical Marketing Engineer Intern - Physical AI",
+"src": "simplify",
+"url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675"
 },
 "nvidia|ai engineering finance": {
 "company": "NVIDIA",
@@ -31319,6 +31352,16 @@
 "role": "Research Scientist Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/xterra%20ai/bc481f5a-3365-4048-8533-0c7728db512b/application?embed=true"
+},
+"yazakinorthamerica|business computer corporation details engineer ford international job science unit yazaki": {
+"company": "Yazaki North America",
+"degrees": [],
+"found": 20809,
+"loc": "Canton, MI, United States",
+"posted": 20809,
+"role": "Intern, Computer Science Engineer, Ford Business Unit Job Details / Yazaki International Corporation",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b0e181a3b4fc075c775cadf?utm_campaign=1079&utm_source=git"
 },
 "zebra|computing engineer learning machine mobile wlan": {
 "company": "Zebra Technologies",
