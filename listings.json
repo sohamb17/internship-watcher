@@ -4435,6 +4435,16 @@
 "src": "zapply",
 "url": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers?q=JR-25612"
 },
+"bloomenergy|engineering stack": {
+"company": "Bloom Energy",
+"degrees": [],
+"found": 20809,
+"loc": "San Jose, California",
+"posted": 20809,
+"role": "Stack Engineering Intern",
+"src": "zapply",
+"url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866?utm_source=zapply"
+},
 "bluecrossandblueshieldofkansas|cyber iam security": {
 "company": "Blue Cross and Blue Shield of Kansas",
 "degrees": [],
@@ -27229,6 +27239,26 @@
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/291227"
 },
+"tesla|automation cell controls engineer manufacturing software": {
+"company": "Tesla",
+"degrees": [],
+"found": 20809,
+"loc": "AUSTIN, TX, United States",
+"posted": 20809,
+"role": "Internship, Controls & Software Automation Engineer, Cell Manufacturing (Summer 2027)",
+"src": "zapply",
+"url": "https://www.tesla.com/careers/search/job/293636?utm_source=zapply"
+},
+"tesla|bim cell engineering": {
+"company": "Tesla",
+"degrees": [],
+"found": 20809,
+"loc": "AUSTIN, TX, United States",
+"posted": 20809,
+"role": "Internship, BIM Engineering, Cell Engineering (Summer 2027)",
+"src": "zapply",
+"url": "https://www.tesla.com/careers/search/job/293629?utm_source=zapply"
+},
 "tesla|cae drive engineer systems": {
 "company": "Tesla",
 "degrees": [],
@@ -27262,6 +27292,16 @@
 "role": "Software Engineer Intern - Cell Data Engineering",
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/293227"
+},
+"tesla|cell design engineer engineering inline metrology systems": {
+"company": "Tesla",
+"degrees": [],
+"found": 20809,
+"loc": "Fremont, CA, United States",
+"posted": 20809,
+"role": "Internship, Inline Metrology Systems Design, Engineer, Cell Engineering (Summer 2027)",
+"src": "zapply",
+"url": "https://www.tesla.com/careers/search/job/293635?utm_source=zapply"
 },
 "tesla|chassis controls engineer path software torque": {
 "company": "Tesla",
