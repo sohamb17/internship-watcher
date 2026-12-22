@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 17:00 UTC · 2 new listings_
+_Updated 2026-12-22 17:30 UTC · 1 new listing_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bosch Home Comfort** | Software Engineer Intern - Agentic AI Platform | Sunnyvale, CA | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| today | **Echo Neurotechnologies** | ML Intern | San Francisco, CA | zshah101 | [apply](https://job-boards.greenhouse.io/echo/jobs/4552580009) |
+| today | **Genentech** | 2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1?utm_source=zapply) |
 
 ## Watched company portals
 
