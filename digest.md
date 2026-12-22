@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 03:30 UTC · 2 new listings_
+_Updated 2026-12-22 04:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Software Engineer Intern - Integration Tools | Palo Alto, CA (+1 more) | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293543) |
-| 2d ago | **Baxter - Made in Italy** | Intern - Embedded Software - R&D | Raleigh, NC, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b29ce4d8adab3bec5618e2f?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
