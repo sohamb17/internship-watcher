@@ -3432,6 +3432,16 @@
 "src": "simplify",
 "url": "https://recruiting2.ultipro.com/avi1000amast/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/OpportunityDetail?opportunityId=99b68bca-853c-4512-a758-80fa46bf30b5"
 },
+"av|engineering robotics software underwater": {
+"company": "AV",
+"degrees": [],
+"found": 20809,
+"loc": "Pottstown, PA, United States",
+"posted": 20808,
+"role": "Software Engineering Intern - Underwater Robotics",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2add9a90afa188b0bcee2f?utm_campaign=1079&utm_source=git"
+},
 "awardco|back end engineer software": {
 "company": "Awardco",
 "degrees": [],
@@ -19962,6 +19972,16 @@
 "src": "zshah",
 "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203746"
 },
+"northwellhealth|engineer software urology": {
+"company": "Northwell Health",
+"degrees": [],
+"found": 20809,
+"loc": "Lake Success, Nassau, United States",
+"posted": null,
+"role": "Software Engineer Intern, Urology",
+"src": "zshah",
+"url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157"
+},
 "notion|engineering frontend software": {
 "company": "Notion",
 "degrees": [],
@@ -23488,6 +23508,16 @@
 "role": "Enterprise Security Intern (Summer 2027)",
 "src": "ats",
 "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
+},
+"robinhood|management risk security": {
+"company": "Robinhood",
+"degrees": [],
+"found": 20809,
+"loc": "Menlo Park, CA",
+"posted": null,
+"role": "Security Risk Management Intern (Summer 2027)",
+"src": "ats",
+"url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970"
 },
 "roblox|analytics data product": {
 "company": "Roblox",
@@ -27914,6 +27944,16 @@
 "src": "zapply",
 "url": "https://ttc.wd1.myworkdayjobs.com/en-US/Toro_External_Careers?q=JR17320"
 },
+"thewaltdisney|22 ca california dec disney engineering experiences glendale software": {
+"company": "The Walt Disney Company",
+"degrees": [],
+"found": 20809,
+"loc": "Glendale, CA, United States",
+"posted": 20809,
+"role": "Software Engineering Intern, Glendale, CA, Summer 2027 Disney Experiences Glendale,  California Dec. 22, 2026",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2ae0a80f76006e96e0d5bc?utm_campaign=1079&utm_source=git"
+},
 "thewonderful|analytics corporate data health responsibility social wellness": {
 "company": "The Wonderful Company",
 "degrees": [],
@@ -30877,6 +30917,16 @@
 "role": "Summer 2027 Intern - Software Engineering",
 "src": "ats",
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000143171017"
+},
+"westerndigital|information technology": {
+"company": "Western Digital",
+"degrees": [],
+"found": 20809,
+"loc": "San Jose, CA, United States",
+"posted": 20809,
+"role": "Summer 2027 Internship - Information Technology",
+"src": "ats",
+"url": "https://jobs.smartrecruiters.com/WesternDigital/744000168625309"
 },
 "westernmidstream|operations": {
 "company": "Western Midstream",

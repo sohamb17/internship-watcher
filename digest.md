@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 22:00 UTC · 2 new listings_
+_Updated 2026-12-22 22:30 UTC · 5 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Internship, Equipment Engineer, Subfab Systems, Terafab (Summer 2027) | AUSTIN, TX, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293775?utm_source=zapply) |
-| today | 🔥 **Tesla** | Internship, Metrology Engineer, Terafab (Summer 2027) | AUSTIN, TX, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293661?utm_source=zapply) |
+| no date · seen today | ⭐ **Robinhood** | Security Risk Management Intern (Summer 2027) | Menlo Park, CA | Company portals | [apply](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970) |
+| no date · seen today | **Northwell Health** | Software Engineer Intern, Urology | Lake Success, Nassau, United States | zshah101 | [apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/207157) |
+| today | **The Walt Disney Company** | Software Engineering Intern, Glendale, CA, Summer 2027 Disney Experiences Glendale,  California Dec. 22, 2026 | Glendale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2ae0a80f76006e96e0d5bc?utm_campaign=1079&utm_source=git) |
+| today | **Western Digital** | Summer 2027 Internship - Information Technology | San Jose, CA, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/WesternDigital/744000168625309) |
+| 1d ago | **AV** | Software Engineering Intern - Underwater Robotics | Pottstown, PA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2add9a90afa188b0bcee2f?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
