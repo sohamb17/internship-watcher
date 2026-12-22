@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 14:30 UTC · 2 new listings_
+_Updated 2026-12-22 15:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Bosch** | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| today | **Kodiak Robotics** | Software Intern | Mountain View, CA | vanshb03 | [apply](https://go.vansh.nyc/27p) |
+Nothing new this run.
 
 ## Watched company portals
 
