@@ -15779,6 +15779,16 @@
 "src": "ats",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478460152"
 },
+"lockheedmartin|engineering ndt": {
+"company": "Lockheed Martin",
+"degrees": [],
+"found": 20809,
+"loc": "Stratford, CT, US",
+"posted": 20809,
+"role": "NDT Engineering Intern",
+"src": "ats",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478691749"
+},
 "lockheedmartin|engineering project": {
 "company": "Lockheed Martin",
 "degrees": [],
@@ -21627,6 +21637,18 @@
 "role": "Data, Modeling, and Analytics Intern - Modeling",
 "src": "simplify",
 "url": "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1"
+},
+"pncfinancialservices|technology": {
+"company": "PNC Financial Services",
+"degrees": [
+"Bachelor's"
+],
+"found": 20809,
+"loc": "Cleveland, OH / Birmingham, AL / Dallas, TX / Pittsburgh, PA",
+"posted": 20809,
+"role": "Technology Undergraduate Intern",
+"src": "simplify",
+"url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1"
 },
 "podium|engineering software": {
 "company": "Podium",
@@ -28146,6 +28168,16 @@
 "role": "Summer 2027 AI Strategist Internship",
 "src": "ats",
 "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-AI-Strategist-Internship_REQ381279"
+},
+"tmobile|cybersecurity engineer": {
+"company": "T-Mobile",
+"degrees": [],
+"found": 20809,
+"loc": "Atlanta, Georgia",
+"posted": 20809,
+"role": "Summer 2027 CyberSecurity Engineer Internship",
+"src": "zapply",
+"url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505?utm_source=zapply"
 },
 "tmobile|data engineer hr products software": {
 "company": "T-Mobile",
