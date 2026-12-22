@@ -179,6 +179,16 @@
 "src": "simplify",
 "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863"
 },
+"accuweather|forecasting": {
+"company": "AccuWeather",
+"degrees": [],
+"found": 20809,
+"loc": "Wichita, KS",
+"posted": 20809,
+"role": "Forecasting Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792"
+},
 "activisionblizzard|data engineering platform": {
 "company": "Activision Blizzard",
 "degrees": [],
@@ -473,6 +483,16 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611"
+},
+"aerovironment|engineering robotics software underwater": {
+"company": "AeroVironment",
+"degrees": [],
+"found": 20809,
+"loc": "Pottstown, PA",
+"posted": 20809,
+"role": "Software Engineering Intern - Underwater Robotics",
+"src": "zapply",
+"url": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=zapply"
 },
 "aerovironment|learning machine": {
 "company": "AeroVironment",
@@ -1233,6 +1253,16 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Amentum+%22DoD+SkillBridge+Internship+-+Cybersecurity+Software+and+Systems+Engineer%22+R0175558"
 },
+"amentum|digital engineering support systems": {
+"company": "Amentum",
+"degrees": [],
+"found": 20809,
+"loc": "AL-Huntsville",
+"posted": 20809,
+"role": "Intern - Systems & Digital Engineering Support Graduate Spring Intern",
+"src": "zapply",
+"url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Systems---Digital-Engineering-Support-Graduate-Spring-Intern_R0179124?utm_source=zapply"
+},
 "amentum|dod engineering skillbridge software": {
 "company": "Amentum",
 "degrees": [],
@@ -1242,6 +1272,16 @@
 "role": "DOD SkillBridge Intern - Software Engineering",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Amentum+%22DOD+SkillBridge+Intern+-+Software+Engineering%22+R0176161"
+},
+"amentum|engineer software": {
+"company": "Amentum",
+"degrees": [],
+"found": 20809,
+"loc": "AL-Huntsville",
+"posted": 20809,
+"role": "Intern - Software Engineer Summer Intern",
+"src": "zapply",
+"url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=zapply"
 },
 "ameren|application development": {
 "company": "Ameren",
@@ -10527,6 +10567,16 @@
 "role": "Computational Sciences Intern - Center of Excellence",
 "src": "simplify",
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742"
+},
+"genentech|clinical development early operations": {
+"company": "Genentech",
+"degrees": [],
+"found": 20809,
+"loc": "South San Francisco",
+"posted": 20809,
+"role": "2027 Summer Intern -  Early Clinical Development-Clinical Operations",
+"src": "zapply",
+"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern----Early-Clinical-Development-Clinical-Operations_202612-132938?utm_source=zapply"
 },
 "genentech|computer development engineering focus pharma science technical": {
 "company": "Genentech",
@@ -23124,6 +23174,16 @@
 "src": "simplify",
 "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771"
 },
+"riotinto|data engineer": {
+"company": "Rio Tinto",
+"degrees": [],
+"found": 20809,
+"loc": "Superior, AZ",
+"posted": 20809,
+"role": "Data Engineer Intern",
+"src": "simplify",
+"url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032"
+},
 "rippling|engineer learning machine software": {
 "company": "Rippling",
 "degrees": [
@@ -23415,6 +23475,18 @@
 "role": "Firmware and Software Development Intern",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b26ccf98c05d77f4126a5ce?utm_campaign=1079&utm_source=git"
+},
+"roche|america data north support": {
+"company": "Roche",
+"degrees": [
+"Bachelor's"
+],
+"found": 20809,
+"loc": "Branchburg, NJ",
+"posted": 20809,
+"role": "North America Data Support Intern",
+"src": "simplify",
+"url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848"
 },
 "roche|development hardware systems": {
 "company": "Roche",
@@ -24442,6 +24514,18 @@
 "role": "Optimization Intern",
 "src": "simplify",
 "url": "https://careers-sas.icims.com/jobs/42754/job?mobile=true&needsRedirect=false"
+},
+"savannahrivernationallaboratory|aspire engineer global security software": {
+"company": "Savannah River National Laboratory",
+"degrees": [
+"Bachelor's"
+],
+"found": 20809,
+"loc": "Aiken, SC",
+"posted": 20809,
+"role": "Global Security Software Engineer ASPIRE Undergraduate Intern",
+"src": "simplify",
+"url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274"
 },
 "savannahrivernationallaboratory|engineer global security software": {
 "company": "Savannah River National Laboratory",
@@ -26875,6 +26959,19 @@
 "role": "Data Engineer Co-op - Global Technology & Solutions",
 "src": "simplify",
 "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/XMLNAME-2027-Spring-Co-op---Global-Technology---Solutions---Data-Engineer_R_1510111"
+},
+"tdsynnex|ai pioneer": {
+"company": "TD Synnex",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20809,
+"loc": "Greenville, SC / Gilbert, AZ / Clearwater, FL",
+"posted": 20809,
+"role": "AI Pioneer Internship",
+"src": "simplify",
+"url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324"
 },
 "tdwilliamson|engineer software": {
 "company": "T.D. Williamson",
@@ -29509,6 +29606,18 @@
 "role": "Intern - Cloud Engineering",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b258248095adb9185285a8e?utm_campaign=1079&utm_source=git"
+},
+"vallourec|business chain intelligence planning supply": {
+"company": "Vallourec",
+"degrees": [
+"Bachelor's"
+],
+"found": 20809,
+"loc": "Houston, TX",
+"posted": 20809,
+"role": "Supply Chain Planning & Business Intelligence Intern",
+"src": "simplify",
+"url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42"
 },
 "valmont|analyst data operations": {
 "company": "Valmont",

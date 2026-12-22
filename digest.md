@@ -1,15 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 20:00 UTC · 4 new listings_
+_Updated 2026-12-22 20:30 UTC · 10 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **Waymo** | 2027 Summer Intern,  MS/PhD, Machine Learning Intern | Mountain View, California | zapplyjobs | [apply](https://careers.withwaymo.com/jobs?gh_jid=8508232&utm_source=zapply) |
-| today | **Illinois Tool Works** | Software Development Intern | Florida | SimplifyJobs | [apply](https://careers.itw.com/global/en/job/JR11781) |
-| today | **KKR** | Technology – 2027 Summer Analyst Program | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2aba2482ee6486b0b52b6a?utm_campaign=1079&utm_source=git) |
-| today | **Phoenix Contact** | Business Intelligence Intern | Harrisburg, PA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
+| today | **AccuWeather** | Forecasting Intern | Wichita, KS | SimplifyJobs | [apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) |
+| today | **AeroVironment** | Software Engineering Intern - Underwater Robotics | Pottstown, PA | zapplyjobs | [apply](https://avav.wd1.myworkdayjobs.com/AVAV/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626?utm_source=zapply) |
+| today | **Amentum** | Intern - Software Engineer Summer Intern | AL-Huntsville | zapplyjobs | [apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117?utm_source=zapply) |
+| today | **Amentum** | Intern - Systems & Digital Engineering Support Graduate Spring Intern | AL-Huntsville | zapplyjobs | [apply](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Systems---Digital-Engineering-Support-Graduate-Spring-Intern_R0179124?utm_source=zapply) |
+| today | **Genentech** | 2027 Summer Intern -  Early Clinical Development-Clinical Operations | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern----Early-Clinical-Development-Clinical-Operations_202612-132938?utm_source=zapply) |
+| today | **Rio Tinto** | Data Engineer Intern | Superior, AZ | SimplifyJobs | [apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032) |
+| today | **Roche** | North America Data Support Intern | Branchburg, NJ | SimplifyJobs | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848) |
+| today | **Savannah River National Laboratory** | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC | SimplifyJobs | [apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
+| today | **TD Synnex** | AI Pioneer Internship | Greenville, SC / Gilbert, AZ / Clearwater, FL (+1 more) | SimplifyJobs | [apply](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324) |
+| today | **Vallourec** | Supply Chain Planning & Business Intelligence Intern | Houston, TX | SimplifyJobs | [apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
 
 ## Watched company portals
 
