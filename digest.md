@@ -1,21 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 00:30 UTC · 10 new listings_
+_Updated 2026-12-22 01:01 UTC · 8 new listings_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AMETEK** | Artificial Intelligence Co-op | Rochester, NY | SimplifyJobs | [apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
-| today | **Bosch** | AI/ML: Foundation Models - Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| today | **Cisco** | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | zapplyjobs | [apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867?utm_source=zapply) |
-| today | **Echo Neurotechnologies** | Machine Learning Intern | SF (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/echo/jobs/4552580009) |
-| today | **Nissan** | Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027 | Franklin, Tennessee - United... | zapplyjobs | [apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=zapply) |
-| today | **Western Midstream** | Operations Intern | Longmont, CO | SimplifyJobs | [apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
-| 1d ago | **Baxter International** | Research and Development Intern, Embedded Software | Round Lake, IL | vanshb03 | [apply](https://go.vansh.nyc/279) |
-| 1d ago | **Centific** | Technical Intern | Remote in USA | SimplifyJobs | [apply](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1) |
-| 1d ago | **Ryder System** | AI Intern | Florida (+1 more) | SimplifyJobs | [apply](https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323) |
-| 82d ago | **Vertosoft** | Development Intern - AI | Leesburg, VA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522761) |
+| 1d ago | 🔥 **NVIDIA** | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA / United States | SimplifyJobs | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
+| today | **Acuity** | Data & Business Analyst Intern | Atlanta, GA (+1 more) | SimplifyJobs | [apply](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
+| today | **Nuro** | Scenario Reconstruction Intern<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://nuro.ai/careersitem?gh_jid=8470431) |
+| today | **Riddell** | AI and Automation Intern | Irving, TX (+1 more) | SimplifyJobs | [apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
+| 1d ago | **Samsung** | Sales Data Analyst Intern | Plano, TX | SimplifyJobs | [apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
+| 1d ago | **Self-Help Credit Union** | Clean Energy Impact Intern | Durham, NC | SimplifyJobs | [apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595) |
+| 1d ago | **State of Indiana** | Governor's Summer Intern - INDOT - Information Technology | Indianapolis, IN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b29b4d28adab3bec5618474?utm_campaign=1079&utm_source=git) |
+| 89d ago | **Intrepid Control Systems** | Software Intern | Troy, MI | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528230) |
 
 ## Watched company portals
 
