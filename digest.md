@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 07:00 UTC · 0 new listings_
+_Updated 2026-12-22 07:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **KLA** | Research Intern - High-Voltage Conditioning & Testing | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1?utm_source=zapply) |
 
 ## Watched company portals
 
