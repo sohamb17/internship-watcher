@@ -503,69 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20808
 },
-"held": [
-{
-"company": "KLA",
-"degrees": [],
-"dk": "kla|conditioning high research testing voltage",
-"found": 20809,
-"loc": "Milpitas, CA",
-"more": null,
-"night": true,
-"posted": 20809,
-"role": "Research Intern - High-Voltage Conditioning & Testing",
-"sk": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
-"src": "zapply",
-"url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1?utm_source=zapply"
-},
-{
-"company": "AMETEK",
-"degrees": [],
-"dk": "ametek|92121 ca diego engineer qa san",
-"found": 20809,
-"loc": "San Diego, US",
-"more": null,
-"night": true,
-"posted": 20808,
-"role": "San Diego QA Engineer Intern CA 92121",
-"sk": "https://jobs.ametek.com/job/San-Diego-QA-Engineer-Intern-CA-92121/1460552700",
-"src": "zapply",
-"url": "https://jobs.ametek.com/job/San-Diego-QA-Engineer-Intern-CA-92121/1460552700/?utm_source=zapply"
-},
-{
-"company": "Element Biosciences",
-"degrees": [
-"Master's",
-"PhD"
-],
-"dk": "elementbiosciences|ai",
-"found": 20809,
-"loc": "San Diego, CA",
-"more": null,
-"night": true,
-"posted": 20806,
-"role": "AI Intern",
-"sk": "c25d28e1-efc5-48f1-a32a-2301221e190c",
-"src": "simplify",
-"url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004"
-},
-{
-"company": "Wawa",
-"degrees": [
-"Bachelor's"
-],
-"dk": "wawa|analytics business insights",
-"found": 20809,
-"loc": "Media, PA",
-"more": null,
-"night": true,
-"posted": 20785,
-"role": "Business Insights and Analytics Intern",
-"sk": "924f239e-146a-437f-9fcc-d80a84a03c7e",
-"src": "simplify",
-"url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
