@@ -1,15 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 14:01 UTC · 4 new listings_
+_Updated 2026-12-22 14:30 UTC · 2 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **KLA** | Research Intern - High-Voltage Conditioning & Testing | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1?utm_source=zapply) |
-| 1d ago | **AMETEK** | San Diego QA Engineer Intern CA 92121 | San Diego, US | zapplyjobs | [apply](https://jobs.ametek.com/job/San-Diego-QA-Engineer-Intern-CA-92121/1460552700/?utm_source=zapply) |
-| 3d ago | **Element Biosciences** | AI Intern<br>Master's/PhD | San Diego, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) |
-| 24d ago | **Wawa** | Business Insights and Analytics Intern | Media, PA | SimplifyJobs | [apply](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357) |
+| today | **Bosch** | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA, United States (+1 more) | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
+| today | **Kodiak Robotics** | Software Intern | Mountain View, CA | vanshb03 | [apply](https://go.vansh.nyc/27p) |
 
 ## Watched company portals
 
