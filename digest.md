@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 16:00 UTC · 0 new listings_
+_Updated 2026-12-22 16:30 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | ⭐ **Salesforce** | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco (+2 more) | Company portals | [apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2) |
+| today | **Eaton** | Electronics Hardware Engineer Intern | PA,US | Company portals | [apply](https://eaton.eightfold.ai/careers/job/687240985494) |
+| today | **Intuitive Surgical** | Computer Vision Software Engineering Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000168572679) |
 
 ## Watched company portals
 
