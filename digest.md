@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 15:57 UTC · 3 new listings_
+_Updated 2026-12-22 16:00 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Lockheed Martin** | NDT Engineering Intern | Stratford, CT, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478691749) |
-| today | **PNC Financial Services** | Technology Undergraduate Intern | Cleveland, OH / Birmingham, AL / Dallas, TX / Pittsburgh, PA (+2 more) | SimplifyJobs | [apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) |
-| today | **T-Mobile** | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | zapplyjobs | [apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
