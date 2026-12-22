@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 19:30 UTC · 1 new listing_
+_Updated 2026-12-22 20:00 UTC · 4 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Idaho National Laboratory** | Embedded Software Engineering Intern | Idaho Falls, ID | vanshb03 | [apply](https://go.vansh.nyc/27x) |
+| today | ⭐ **Waymo** | 2027 Summer Intern,  MS/PhD, Machine Learning Intern | Mountain View, California | zapplyjobs | [apply](https://careers.withwaymo.com/jobs?gh_jid=8508232&utm_source=zapply) |
+| today | **Illinois Tool Works** | Software Development Intern | Florida | SimplifyJobs | [apply](https://careers.itw.com/global/en/job/JR11781) |
+| today | **KKR** | Technology – 2027 Summer Analyst Program | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2aba2482ee6486b0b52b6a?utm_campaign=1079&utm_source=git) |
+| today | **Phoenix Contact** | Business Intelligence Intern | Harrisburg, PA (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) |
 
 ## Watched company portals
 

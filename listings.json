@@ -13021,6 +13021,18 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Hv"
 },
+"illinoistoolworks|development software": {
+"company": "Illinois Tool Works",
+"degrees": [
+"Bachelor's"
+],
+"found": 20809,
+"loc": "Florida",
+"posted": 20809,
+"role": "Software Development Intern",
+"src": "simplify",
+"url": "https://careers.itw.com/global/en/job/JR11781"
+},
 "illinoistoolworks|engineer software": {
 "company": "Illinois Tool Works",
 "degrees": [],
@@ -14544,6 +14556,16 @@
 "role": "AI Research Engineering Intern (Summer '27)",
 "src": "zshah",
 "url": "https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e"
+},
+"kkr|analyst technology": {
+"company": "KKR",
+"degrees": [],
+"found": 20809,
+"loc": "New York, NY, United States",
+"posted": 20809,
+"role": "Technology – 2027 Summer Analyst Program",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2aba2482ee6486b0b52b6a?utm_campaign=1079&utm_source=git"
 },
 "kla|agentic ai engineering evaluation ml model scalability": {
 "company": "KLA",
@@ -21426,6 +21448,19 @@
 "role": "Member of Technical Staff Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true"
+},
+"phoenixcontact|business intelligence": {
+"company": "Phoenix Contact",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20809,
+"loc": "Harrisburg, PA",
+"posted": 20809,
+"role": "Business Intelligence Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003"
 },
 "physicsx|data science": {
 "company": "PhysicsX",
@@ -30445,6 +30480,16 @@
 "role": "Research Intern - Perception Foundation Models",
 "src": "simplify",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801"
+},
+"waymo|learning machine ms phd": {
+"company": "Waymo",
+"degrees": [],
+"found": 20809,
+"loc": "Mountain View, California",
+"posted": 20809,
+"role": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+"src": "zapply",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8508232&utm_source=zapply"
 },
 "waymo|learning machine planning prediction": {
 "company": "Waymo",
