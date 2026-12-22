@@ -4560,6 +4560,19 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1jb"
 },
+"boschhomecomfort|agentic ai engineer platform software": {
+"company": "Bosch Home Comfort",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20809,
+"loc": "Sunnyvale, CA",
+"posted": 20809,
+"role": "Software Engineer Intern - Agentic AI Platform",
+"src": "simplify",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854"
+},
 "boschhomecomfort|ai foundation ml models": {
 "company": "Bosch Home Comfort",
 "degrees": [
@@ -8534,6 +8547,16 @@
 "posted": 20809,
 "role": "Machine Learning Intern",
 "src": "simplify",
+"url": "https://job-boards.greenhouse.io/echo/jobs/4552580009"
+},
+"echoneurotechnologies|ml": {
+"company": "Echo Neurotechnologies",
+"degrees": [],
+"found": 20809,
+"loc": "San Francisco, CA",
+"posted": 20809,
+"role": "ML Intern",
+"src": "zshah",
 "url": "https://job-boards.greenhouse.io/echo/jobs/4552580009"
 },
 "ecmtek|developer development python": {
