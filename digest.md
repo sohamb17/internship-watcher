@@ -1,12 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-21 23:30 UTC · 1 new listing_
+_Updated 2026-12-22 00:00 UTC · 7 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Microchip Technology** | Intern-Engineering (Product Validation) | AZ - Chandler | zapplyjobs | [apply](https://microchiphr.wd5.myworkdayjobs.com/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26?utm_source=zapply) |
+| today | **Boise Cascade** | Data Integration Intern | Boise, ID | vanshb03 | [apply](https://go.vansh.nyc/275) |
+| today | **Entergy** | Student Intern - Data Scientist/Engineering | New Orleans, LA | SimplifyJobs | [apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
+| 1d ago | **Nissan** | Customer Loyalty Data Analytics Intern | Franklin, TN | SimplifyJobs | [apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) |
+| 1d ago | **The Freeman Company (TFC) Brands** | 2027 Summer Internship - Information Technology (Graduating Seniors) | Dallas, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b29a6ca8adab3bec5617721?utm_campaign=1079&utm_source=git) |
+| 2d ago | **Twenty-Six Defense** | Intern - Software Engineering | Roanoke, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b299e338adab3bec5617480?utm_campaign=1079&utm_source=git) |
+| 4d ago | **WEG** | Application Engineer Intern | Duluth, GA (+1 more) | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106) |
+| 9d ago | **Pennon** | Data Analytics Intern | Harrisburg, PA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683) |
 
 ## Watched company portals
 
