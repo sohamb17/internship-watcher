@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 21:30 UTC · 1 new listing_
+_Updated 2026-12-22 21:34 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Lockheed Martin** | AI Factory Apps Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/27C) |
+Nothing new this run.
 
 ## Watched company portals
 
