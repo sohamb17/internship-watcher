@@ -1359,6 +1359,16 @@
 "src": "simplify",
 "url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors"
 },
+"ametek|artificial intelligence": {
+"company": "AMETEK",
+"degrees": [],
+"found": 20809,
+"loc": "Rochester, NY",
+"posted": 20809,
+"role": "Artificial Intelligence Co-op",
+"src": "simplify",
+"url": "https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors"
+},
 "ametek|engineer fpga": {
 "company": "AMETEK",
 "degrees": [],
@@ -3859,6 +3869,16 @@
 "src": "zapply",
 "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1"
 },
+"baxterinternational|development embedded research software": {
+"company": "Baxter International",
+"degrees": [],
+"found": 20809,
+"loc": "Round Lake, IL",
+"posted": 20808,
+"role": "Research and Development Intern, Embedded Software",
+"src": "vansh",
+"url": "https://go.vansh.nyc/279"
+},
 "baxterinternational|engineer software systems": {
 "company": "Baxter International",
 "degrees": [],
@@ -4596,6 +4616,16 @@
 "role": "AI for Embedded System Intern",
 "src": "ats",
 "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909"
+},
+"bosch|ai foundation ml models": {
+"company": "Bosch",
+"degrees": [],
+"found": 20809,
+"loc": "Sunnyvale, CA, United States",
+"posted": 20809,
+"role": "AI/ML: Foundation Models - Intern",
+"src": "ats",
+"url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399"
 },
 "bosch|ai foundation models research series time": {
 "company": "Bosch",
@@ -5974,6 +6004,16 @@
 "src": "simplify",
 "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD-_JR108563-1"
 },
+"centific|technical": {
+"company": "Centific",
+"degrees": [],
+"found": 20809,
+"loc": "Remote in USA",
+"posted": 20808,
+"role": "Technical Intern",
+"src": "simplify",
+"url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1"
+},
 "centralizedsupplychainservices|data quality": {
 "company": "Centralized Supply Chain Services",
 "degrees": [],
@@ -6193,6 +6233,16 @@
 "role": "Firmware Engineer II (Co-op) - United States",
 "src": "zapply",
 "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers?q=2026913"
+},
+"cisco|engineer i reliability site states united": {
+"company": "Cisco",
+"degrees": [],
+"found": 20809,
+"loc": "RTP, North Carolina, US",
+"posted": 20809,
+"role": "Site Reliability Engineer I (Intern) - United States",
+"src": "zapply",
+"url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867?utm_source=zapply"
 },
 "citadel|data scientist sector": {
 "company": "Citadel",
@@ -8399,6 +8449,18 @@
 "role": "R&D Engineering Intern",
 "src": "ats",
 "url": "https://eaton.eightfold.ai/careers/job/687239185039"
+},
+"echoneurotechnologies|learning machine": {
+"company": "Echo Neurotechnologies",
+"degrees": [
+"Bachelor's"
+],
+"found": 20809,
+"loc": "SF",
+"posted": 20809,
+"role": "Machine Learning Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/echo/jobs/4552580009"
 },
 "ecmtek|developer development python": {
 "company": "Ecmtek",
@@ -19293,6 +19355,16 @@
 "src": "simplify",
 "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Irving-Texas---United-States-of-America/AI-Intern---Summer-2027---Dallas--TX-or-Franklin--TN_R00214219"
 },
+"nissan|analytics customer data franklin loyalty tn": {
+"company": "Nissan",
+"degrees": [],
+"found": 20809,
+"loc": "Franklin, Tennessee - United...",
+"posted": 20809,
+"role": "Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027",
+"src": "zapply",
+"url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=zapply"
+},
 "nissan|analytics customer data loyalty": {
 "company": "Nissan",
 "degrees": [
@@ -23314,6 +23386,18 @@
 "role": "Software Development Intern",
 "src": "simplify",
 "url": "https://ryan.wd1.myworkdayjobs.com/Students-Graduates/job/Plano/Summer-2027-Intern--Software-Development_R0020822"
+},
+"rydersystem|ai": {
+"company": "Ryder System",
+"degrees": [
+"Bachelor's"
+],
+"found": 20809,
+"loc": "Florida",
+"posted": 20808,
+"role": "AI Intern",
+"src": "simplify",
+"url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323"
 },
 "saab|engineering systems": {
 "company": "Saab",
@@ -29218,6 +29302,18 @@
 "src": "simplify",
 "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279287"
 },
+"vertosoft|ai development": {
+"company": "Vertosoft",
+"degrees": [
+"Bachelor's"
+],
+"found": 20809,
+"loc": "Leesburg, VA",
+"posted": 20727,
+"role": "Development Intern - AI",
+"src": "simplify",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522761"
+},
 "viasat|cybersecurity engineer software": {
 "company": "ViaSat",
 "degrees": [],
@@ -30108,6 +30204,19 @@
 "role": "Summer 2027 Intern - Software Engineering",
 "src": "ats",
 "url": "https://jobs.smartrecruiters.com/WesternDigital/744000143171017"
+},
+"westernmidstream|operations": {
+"company": "Western Midstream",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20809,
+"loc": "Longmont, CO",
+"posted": 20809,
+"role": "Operations Intern",
+"src": "simplify",
+"url": "https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors"
 },
 "westinghouseelectric|analytics reporting": {
 "company": "Westinghouse Electric Company",

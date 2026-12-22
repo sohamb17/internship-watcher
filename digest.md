@@ -1,18 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 00:00 UTC · 7 new listings_
+_Updated 2026-12-22 00:30 UTC · 10 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Boise Cascade** | Data Integration Intern | Boise, ID | vanshb03 | [apply](https://go.vansh.nyc/275) |
-| today | **Entergy** | Student Intern - Data Scientist/Engineering | New Orleans, LA | SimplifyJobs | [apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) |
-| 1d ago | **Nissan** | Customer Loyalty Data Analytics Intern | Franklin, TN | SimplifyJobs | [apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) |
-| 1d ago | **The Freeman Company (TFC) Brands** | 2027 Summer Internship - Information Technology (Graduating Seniors) | Dallas, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b29a6ca8adab3bec5617721?utm_campaign=1079&utm_source=git) |
-| 2d ago | **Twenty-Six Defense** | Intern - Software Engineering | Roanoke, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b299e338adab3bec5617480?utm_campaign=1079&utm_source=git) |
-| 4d ago | **WEG** | Application Engineer Intern | Duluth, GA (+1 more) | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106) |
-| 9d ago | **Pennon** | Data Analytics Intern | Harrisburg, PA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683) |
+| today | **AMETEK** | Artificial Intelligence Co-op | Rochester, NY | SimplifyJobs | [apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
+| today | **Bosch** | AI/ML: Foundation Models - Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
+| today | **Cisco** | Site Reliability Engineer I (Intern) - United States | RTP, North Carolina, US | zapplyjobs | [apply](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867?utm_source=zapply) |
+| today | **Echo Neurotechnologies** | Machine Learning Intern | SF (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/echo/jobs/4552580009) |
+| today | **Nissan** | Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027 | Franklin, Tennessee - United... | zapplyjobs | [apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=zapply) |
+| today | **Western Midstream** | Operations Intern | Longmont, CO | SimplifyJobs | [apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
+| 1d ago | **Baxter International** | Research and Development Intern, Embedded Software | Round Lake, IL | vanshb03 | [apply](https://go.vansh.nyc/279) |
+| 1d ago | **Centific** | Technical Intern | Remote in USA | SimplifyJobs | [apply](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1) |
+| 1d ago | **Ryder System** | AI Intern | Florida (+1 more) | SimplifyJobs | [apply](https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323) |
+| 82d ago | **Vertosoft** | Development Intern - AI | Leesburg, VA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522761) |
 
 ## Watched company portals
 
