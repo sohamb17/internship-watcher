@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 18:00 UTC · 1 new listing_
+_Updated 2026-12-22 18:30 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Capstone Research Inc.** | Software Engineer Intern | Huntsville, AL, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b2a9dcc82ee6486b0b51d19?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
