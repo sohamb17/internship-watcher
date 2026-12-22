@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 18:30 UTC · 0 new listings_
+_Updated 2026-12-22 19:00 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 87d ago | ⭐ **Waymo** | 2027 Summer Intern - MS/PhD - Software Engineer - Sys Intel & Machine Learning | Mountain View, CA | speedyapply | [apply](https://careers.withwaymo.com/jobs?gh_jid=8233746) |
+| today | **CoBot** | Robotics Integration Engineering Intern | Santa Clara | zapplyjobs | [apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa?utm_source=zapply) |
+| today | **Savannah River National Laboratory** | Global Security Software Engineer Undergraduate Intern | Aiken, SC | vanshb03 | [apply](https://go.vansh.nyc/27v) |
 
 ## Watched company portals
 

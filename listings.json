@@ -6517,6 +6517,16 @@
 "src": "zapply",
 "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56"
 },
+"cobot|engineering integration robotics": {
+"company": "CoBot",
+"degrees": [],
+"found": 20809,
+"loc": "Santa Clara",
+"posted": 20809,
+"role": "Robotics Integration Engineering Intern",
+"src": "zapply",
+"url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa?utm_source=zapply"
+},
 "cobot|platform swe": {
 "company": "CoBot",
 "degrees": [],
@@ -24388,6 +24398,16 @@
 "src": "simplify",
 "url": "https://careers-sas.icims.com/jobs/42754/job?mobile=true&needsRedirect=false"
 },
+"savannahrivernationallaboratory|engineer global security software": {
+"company": "Savannah River National Laboratory",
+"degrees": [],
+"found": 20809,
+"loc": "Aiken, SC",
+"posted": 20809,
+"role": "Global Security Software Engineer Undergraduate Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/27v"
+},
 "scaleai|learning machine research": {
 "company": "Scale AI",
 "degrees": [],
@@ -30330,6 +30350,16 @@
 "role": "Software Engineer Intern - MS/PhD - ML Frameworks and Efficiency",
 "src": "simplify",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8287385"
+},
+"waymo|engineer intel learning machine ms phd software sys": {
+"company": "Waymo",
+"degrees": [],
+"found": 20809,
+"loc": "Mountain View, CA",
+"posted": 20722,
+"role": "2027 Summer Intern - MS/PhD - Software Engineer - Sys Intel & Machine Learning",
+"src": "speedy",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8233746"
 },
 "waymo|engineer intelligence learning machine ms phd software systems": {
 "company": "Waymo",
