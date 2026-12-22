@@ -1,19 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 01:01 UTC · 8 new listings_
+_Updated 2026-12-22 01:30 UTC · 0 new listings_
 
-## New listings (8) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | 🔥 **NVIDIA** | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA / United States | SimplifyJobs | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
-| today | **Acuity** | Data & Business Analyst Intern | Atlanta, GA (+1 more) | SimplifyJobs | [apply](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
-| today | **Nuro** | Scenario Reconstruction Intern<br>Master's/PhD | Mountain View, CA | SimplifyJobs | [apply](https://nuro.ai/careersitem?gh_jid=8470431) |
-| today | **Riddell** | AI and Automation Intern | Irving, TX (+1 more) | SimplifyJobs | [apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
-| 1d ago | **Samsung** | Sales Data Analyst Intern | Plano, TX | SimplifyJobs | [apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
-| 1d ago | **Self-Help Credit Union** | Clean Energy Impact Intern | Durham, NC | SimplifyJobs | [apply](https://selfhelp.wd108.myworkdayjobs.com/SELF_HELP_CAREERS/job/NC-Durham-301-W-Main/Clean-Energy-Impact-Intern_R-100595) |
-| 1d ago | **State of Indiana** | Governor's Summer Intern - INDOT - Information Technology | Indianapolis, IN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b29b4d28adab3bec5618474?utm_campaign=1079&utm_source=git) |
-| 89d ago | **Intrepid Control Systems** | Software Intern | Troy, MI | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528230) |
+Nothing new this run.
 
 ## Watched company portals
 
