@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 17:30 UTC · 1 new listing_
+_Updated 2026-12-22 18:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1?utm_source=zapply) |
+| 1d ago | **Capstone Research Inc.** | Software Engineer Intern | Huntsville, AL, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b2a9dcc82ee6486b0b51d19?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
