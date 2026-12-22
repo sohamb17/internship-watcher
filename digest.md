@@ -1,14 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 12:30 UTC · 3 new listings_
+_Updated 2026-12-22 13:00 UTC · 4 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **KLA** | Research Intern - High-Voltage Conditioning & Testing | Milpitas, CA | zapplyjobs | [apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1?utm_source=zapply) |
 | 1d ago | **AMETEK** | San Diego QA Engineer Intern CA 92121 | San Diego, US | zapplyjobs | [apply](https://jobs.ametek.com/job/San-Diego-QA-Engineer-Intern-CA-92121/1460552700/?utm_source=zapply) |
 | 3d ago | **Element Biosciences** | AI Intern<br>Master's/PhD | San Diego, CA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) |
+| 24d ago | **Wawa** | Business Insights and Analytics Intern | Media, PA | SimplifyJobs | [apply](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357) |
 
 ## Watched company portals
 
