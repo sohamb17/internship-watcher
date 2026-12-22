@@ -1,21 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 03:00 UTC · 10 new listings_
+_Updated 2026-12-22 03:30 UTC · 2 new listings_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Bosch Home Comfort** | AI/ML: Foundation Models Intern | Sunnyvale, CA | SimplifyJobs | [apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) |
-| today | **Rolls-Royce Motorcars** | Digitalization Software Developer Intern | Woodruff, SC | SimplifyJobs | [apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) |
-| today | **Rolls-Royce Motorcars** | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | SimplifyJobs | [apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) |
-| today | **Rolls-Royce Motorcars** | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | SimplifyJobs | [apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors) |
-| today | **Rolls-Royce Motorcars** | Quality & Data Analytics Co-op | Spartanburg, SC | SimplifyJobs | [apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) |
-| today | **Rolls-Royce Motorcars** | Quality Systems Apex Co-op | Spartanburg, SC | SimplifyJobs | [apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors) |
-| today | **Rolls-Royce Motorcars** | Software Engineer Co-op - Data/AI | Greenville, SC | SimplifyJobs | [apply](https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors) |
-| today | **Seagate Technology** | Generative AI & Machine Learning Engineer Intern<br>Master's/PhD | United States | SimplifyJobs | [apply](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors) |
-| today | **Seagate Technology** | Physical Intelligence Engineering Intern | Shakopee, MN | SimplifyJobs | [apply](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors) |
-| today | **Seagate Technology** | Semiconductor Equipment Engineering Intern | United States | SimplifyJobs | [apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) |
+| today | 🔥 **Tesla** | Software Engineer Intern - Integration Tools | Palo Alto, CA (+1 more) | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293543) |
+| 2d ago | **Baxter - Made in Italy** | Intern - Embedded Software - R&D | Raleigh, NC, United States (+1 more) | Jobright | [apply](https://jobright.ai/jobs/info/6b29ce4d8adab3bec5618e2f?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
