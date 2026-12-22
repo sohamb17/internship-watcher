@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 21:34 UTC · 0 new listings_
+_Updated 2026-12-22 22:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | 🔥 **Tesla** | Internship, Equipment Engineer, Subfab Systems, Terafab (Summer 2027) | AUSTIN, TX, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293775?utm_source=zapply) |
+| today | 🔥 **Tesla** | Internship, Metrology Engineer, Terafab (Summer 2027) | AUSTIN, TX, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293661?utm_source=zapply) |
 
 ## Watched company portals
 
