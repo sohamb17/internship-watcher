@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 23:00 UTC · 2 new listings_
+_Updated 2026-12-23 23:31 UTC · 2 new listings_
 
 ## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Vallourec** | Data Analyst Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/28A) |
-| today | **Weave** | Data Engineer Intern | Lehi, UT | vanshb03 | [apply](https://go.vansh.nyc/28z) |
+| today | **Evolv Technologies** | ML Engineer Intern, Edge AI & Model Optimization | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/28B) |
+| 15d ago | **Abridge** | Research Scientist Intern | NYC Office | Company portals | [apply](https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6) |
 
 ## Watched company portals
 
