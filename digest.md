@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 22:30 UTC · 0 new listings_
+_Updated 2026-12-23 23:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Vallourec** | Data Analyst Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/28A) |
+| today | **Weave** | Data Engineer Intern | Lehi, UT | vanshb03 | [apply](https://go.vansh.nyc/28z) |
 
 ## Watched company portals
 
