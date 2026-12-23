@@ -1,8 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 02:30 UTC · 0 new listings_
+_Updated 2026-12-23 02:36 UTC · 4 new listings_
 
-Nothing new this run.
+## New listings (4) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Tapestry** | 2027 Intern, Software Engineering (Backend) | New York, NY | zshah101 | [apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) |
+| 1d ago | **AIPSO** | Software Developer Intern - Summer 2027 | Johnston, RI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2b14900ca95bbbff87f99a?utm_campaign=1079&utm_source=git) |
+| 1d ago | **BAE Systems** | Computer Science Intern, Summer 2027 | Rockville, MD, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b0622b2460ce5352ae3e94c?utm_campaign=1079&utm_source=git) |
+| 2d ago | **Briggs & Stratton** | Intern - Software Engineer | Wauwatosa, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2b18b5fa9450e2fd07e475?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
