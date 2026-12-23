@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 01:00 UTC · 0 new listings_
+_Updated 2026-12-23 01:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | 🔥 **Tesla** | Internship, Software Engineer, SI ML Platform (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293008?utm_source=zapply) |
 
 ## Watched company portals
 
