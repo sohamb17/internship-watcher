@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 21:00 UTC · 2 new listings_
+_Updated 2026-12-23 21:30 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | ⭐ **Adobe** | 2027 Intern - GTM AI Engineer Intern | San Jose | zapplyjobs | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=zapply) |
-| today | **Penta Group** | Media Intelligence Intern | Remote in USA | SimplifyJobs | [apply](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) |
+Nothing new this run.
 
 ## Watched company portals
 
