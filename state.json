@@ -575,6 +575,23 @@
 "sk": "7c27acfa-500e-4243-8cb8-7573204264a0",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008"
+},
+{
+"company": "Tencent",
+"degrees": [
+"Master's",
+"PhD"
+],
+"dk": "tencent|researcher",
+"found": 20810,
+"loc": "Palo Alto, CA",
+"more": null,
+"night": true,
+"posted": 20809,
+"role": "Researcher Intern",
+"sk": "2a67fd79-f2d6-4631-b700-19f70e2cba65",
+"src": "simplify",
+"url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545"
 }
 ],
 "roles": {
@@ -9999,7 +10016,7 @@
 "tactilemedical|engineer salesforce software": 20810,
 "tactilemedical|payer relations": 20796,
 "tahoetherapeutics|learning machine research": 20810,
-"tairc|devops engineer infrastructure": 20802,
+"tairc|devops engineer infrastructure": 20810,
 "tairc|director engineering": 20799,
 "takeda|analytics data quality systems": 20810,
 "takeda|complaint developer digital system": 20800,
@@ -10084,6 +10101,7 @@
 "tencent|cloud media services": 20810,
 "tencent|data science": 20810,
 "tencent|development engine game research": 20810,
+"tencent|researcher": 20810,
 "tenet3|developer full software stack": 20759,
 "tenet3|digital engineering solutions": 20759,
 "tenet3|engineering solutions": 20759,
@@ -15456,7 +15474,7 @@
 "jobright:6a99ab61551435518ebf0412": 20795,
 "jobright:6a99ac87040e5c3d07597ffd": 20809,
 "jobright:6a99b4bead752e2ad5501567": 20787,
-"jobright:6a99bd37ad752e2ad55018ea": 20789,
+"jobright:6a99bd37ad752e2ad55018ea": 20810,
 "jobright:6a99cdda040e5c3d07599006": 20786,
 "jobright:6a99cf391388387060590896": 20785,
 "jobright:6a99d46c90a313642c6530af": 20766,
@@ -15661,7 +15679,7 @@
 "jobright:6aac0e853dbb1f8967ce87a3": 20801,
 "jobright:6aac28b1636cddf7396f2814": 20795,
 "jobright:6aac294c95c707f49dfefd28": 20792,
-"jobright:6aac52253d96632d741aa73c": 20789,
+"jobright:6aac52253d96632d741aa73c": 20810,
 "jobright:6aac8191636cddf7396f4523": 20798,
 "jobright:6aad1a542e757fcb5c8b6edc": 20801,
 "jobright:6aad86f42e757fcb5c8b8f1f": 20803,
@@ -15832,7 +15850,7 @@
 "jobright:6ac39b12d9621c5b2839cf22": 20774,
 "jobright:6ac3d3460e027c0f3b3a7a40": 20792,
 "jobright:6ac3ef520e027c0f3b3a8471": 20778,
-"jobright:6ac3f148d9621c5b2839ebb2": 20803,
+"jobright:6ac3f148d9621c5b2839ebb2": 20810,
 "jobright:6ac3fbc08ff3fb9b3bc834dd": 20799,
 "jobright:6ac40b78372c01f6cd7339d1": 20770,
 "jobright:6ac40b82d9621c5b2839f4b8": 20767,
@@ -18455,7 +18473,8 @@
 "jobright:6b2b16da0ca95bbbff87fa93": 20810,
 "jobright:6b2b18b5fa9450e2fd07e475": 20810,
 "jobright:6b2b2b5890afa188b0bd0d3a": 20810,
-"jobright:6b2b47c9154a8943532bb89a": 20810
+"jobright:6b2b47c9154a8943532bb89a": 20810,
+"jobright:6b2b97608933287d37334da1": 20810
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -20145,6 +20164,7 @@
 "2a0f7303-8fd6-4e3f-873b-71f6039ed350": 20810,
 "2a369c5b-2d82-4445-b2ae-c67327efa726": 20810,
 "2a4e1069-9cf2-40f7-8610-0110cfc1fdeb": 20810,
+"2a67fd79-f2d6-4631-b700-19f70e2cba65": 20810,
 "2a9865db-8f3e-40ac-a2fb-b90b64595d1e": 20810,
 "2aa02756-c774-42ae-8b68-dc689ad21b91": 20810,
 "2aabd5c0-f81b-4d9c-9139-941364641e32": 20759,
