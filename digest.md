@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 16:30 UTC · 0 new listings_
+_Updated 2026-12-23 17:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Booz Allen Hamilton** | Hardware Test Engineer Intern | Rome, NY | zapplyjobs | [apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869?utm_source=zapply) |
+| today | **Commonwealth Fusion Systems** | Intern - Fusion Technology Commercialization - Summer 2027 | Milpitas, CA | Company portals | [apply](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) |
 
 ## Watched company portals
 
