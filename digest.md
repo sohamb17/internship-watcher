@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 19:00 UTC · 1 new listing_
+_Updated 2026-12-23 19:09 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | **Freeman** | Strategic Analytics Intern, TFC | Dallas, TX | vanshb03 | [apply](https://go.vansh.nyc/28f) |
+Nothing new this run.
 
 ## Watched company portals
 
