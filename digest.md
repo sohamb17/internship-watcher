@@ -1,20 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 14:00 UTC · 9 new listings_
+_Updated 2026-12-23 14:30 UTC · 1 new listing_
 
-## New listings (9) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **General Dynamics Information Technology** | Technical Intern (Seasonal) | USA VA Falls Church | Company portals | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257) |
-| today | **Lockheed Martin** | FPGA Design or Verification Intern - Graduate Student | Sunnyvale, CA, US / Highlands Ranch, CO, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478698431) |
-| today | **QuEra Computing** | Applied AI Engineer-Intern | Boston, MA, USA | zapplyjobs | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008?utm_source=zapply) |
-| today | **Robert Bosch LLC** | Software Engineering Intern, Agentic AI Platform | Sunnyvale, CA | vanshb03 | [apply](https://go.vansh.nyc/284) |
-| 1d ago | **GDIT** | Technical Intern (Seasonal) | USA VA Falls Church | zapplyjobs | [apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3?utm_source=zapply) |
-| 1d ago | **Hubbell Incorporated** | Engineering - Software Job Details / Hubbell Incorporated | St. Louis, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b00ee122ad6cde5ef250374?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Tencent** | Researcher Intern<br>Master's/PhD | Palo Alto, CA | SimplifyJobs | [apply](https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545) |
-| 2d ago | **Disney Experiences** | Software Engineering Intern, Glendale, CA, Summer 2027 | Glendale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2b47c9154a8943532bb89a?utm_campaign=1079&utm_source=git) |
-| 82d ago | **EQT Corporation** | Production Services Intern | Canonsburg, PA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008) |
+| today | **Genentech** | 2027 Summer Intern: Research Pathology; Histopathology | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040?utm_source=zapply) |
 
 ## Watched company portals
 
