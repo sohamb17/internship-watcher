@@ -1025,6 +1025,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Bose** | Data Science Co-op - NLP & GenAI | Framingham, MA / Atlanta, GA | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251) | 82d |
 | **Corgan** | Software Development Intern | Dallas, TX | [Apply](https://campus-us-corgan.icims.com/jobs/4109/job?mobile=true&needsRedirect=false) | 82d |
 | **Datacor** | Data Science Intern - Summer 2027 - Program 🎓 | Remote in USA | [Apply](https://job-boards.greenhouse.io/datacor/jobs/5242412007) | 82d |
+| **EQT Corporation** | Production Services Intern | Canonsburg, PA | [Apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008) | 82d |
 | **General Motors** | Machine Learning Engineer Intern - AV/AI Platform | Sunnyvale, CA | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695) | 82d |
 | ↳ | Software Engineer Intern - AV/AI Platform | Sunnyvale, CA / Warren, MI | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696) | 82d |
 | **New York Mets** | Data Science Intern | Queens, NY | [Apply](https://sterlingmets.wd5.myworkdayjobs.com/Mets/job/Citi-Field--Queens-New-York/Intern--Data-Science_R1508) | 82d |

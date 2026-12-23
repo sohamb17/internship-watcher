@@ -559,6 +559,22 @@
 "sk": "jobright:6b00ee122ad6cde5ef250374",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b00ee122ad6cde5ef250374?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "EQT Corporation",
+"degrees": [
+"Bachelor's"
+],
+"dk": "eqt|production services",
+"found": 20810,
+"loc": "Canonsburg, PA",
+"more": null,
+"night": true,
+"posted": 20728,
+"role": "Production Services Intern",
+"sk": "7c27acfa-500e-4243-8cb8-7573204264a0",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008"
 }
 ],
 "roles": {
@@ -3829,6 +3845,7 @@
 "eqt|engineering infrastructure water": 20786,
 "eqt|engineering production": 20777,
 "eqt|midstream services": 20810,
+"eqt|production services": 20810,
 "equifax|analytics data": 20794,
 "equinix|deployment engineering forward": 20810,
 "equipmentcontrols|ai analytics data": 20810,
@@ -21622,6 +21639,7 @@
 "7c098c28-9c17-4625-aa37-d2b93cde24f3": 20770,
 "7c1bbb4d-9914-41c7-a380-95de6cbc42b5": 20777,
 "7c1d9eb5-415e-482b-9ba1-a227941d3a5c": 20787,
+"7c27acfa-500e-4243-8cb8-7573204264a0": 20810,
 "7c373fdc-d1fa-4b6b-a1da-e05f92699bce": 20810,
 "7c3a4e38-9f60-4930-b927-0bca4f0e442f": 20780,
 "7c45a350-47ac-49d8-a0df-c58b8c558049": 20796,

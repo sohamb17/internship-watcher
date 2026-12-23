@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 10:30 UTC · 4 new listings_
+_Updated 2026-12-23 11:00 UTC · 5 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@ _Updated 2026-12-23 10:30 UTC · 4 new listings_
 | today | **Lockheed Martin** | FPGA Design or Verification Intern - Graduate Student | Sunnyvale, CA, US / Highlands Ranch, CO, US | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478698431) |
 | 1d ago | **Hubbell Incorporated** | Engineering - Software Job Details / Hubbell Incorporated | St. Louis, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b00ee122ad6cde5ef250374?utm_campaign=1079&utm_source=git) |
 | 2d ago | **Disney Experiences** | Software Engineering Intern, Glendale, CA, Summer 2027 | Glendale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2b47c9154a8943532bb89a?utm_campaign=1079&utm_source=git) |
+| 82d ago | **EQT Corporation** | Production Services Intern | Canonsburg, PA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008) |
 
 ## Watched company portals
 
