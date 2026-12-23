@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 15:30 UTC · 2 new listings_
+_Updated 2026-12-23 16:00 UTC · 3 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AECOM** | Fire Protection Engineering Intern | Arlington, VA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000168771364) |
-| today | **REGENT** | Hydrodynamics Engineering Intern | North Kingstown, Rhode Island, USA | zapplyjobs | [apply](https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130?utm_source=zapply) |
+| today | **Honda** | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA / Marysville, OH / Alabama | SimplifyJobs | [apply](https://careers.honda.com/us/en/job/13758) |
+| no date · seen today | **Qube Research & Technologies** | 2027 - Internship, Quantitative Research | Houston | Company portals | [apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |
+| today | **United Educators** | Data Engineer Intern | Bethesda, MD (+1 more) | SimplifyJobs | [apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007) |
 
 ## Watched company portals
 

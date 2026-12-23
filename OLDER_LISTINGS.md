@@ -223,7 +223,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **SAS** | Optimization Intern 🎓 | Cary, NC | [Apply](https://careers-sas.icims.com/jobs/42754/job?mobile=true&needsRedirect=false) | 37d |
 | **Toyota Research Institute** | Robotics Intern, World Models, Multimodal Sensing | Cambridge, MA | [Apply](https://jobs.lever.co/tri/c6569529-4b6b-4229-b2c9-f97467c26cd3) | 37d |
 | **TransUnion** | Data Analyst Intern | Chicago, IL | [Apply](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654) | 37d |
-| **Viavi Solutions** | Software Engineering Co-op | Germantown, MD USA | [Apply](https://www.google.com/search?q=Viavi+Solutions+%22Software+Engineering+Co-op%22+260005308) | 37d |
+| **Viavi Solutions** | Software Engineering Co-op | Germantown, MD USA | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457?utm_source=zapply) | 37d |
 | **Fanatics** | People Intelligence Intern | NYC | [Apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009) | 38d |
 | **Northwell Health** | Emerging Technology & AI Internship | New Hyde Park, Nassau, United States | [Apply](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/203746) | seen 38d |
 | **Activision Blizzard** | Game Systems Engineering Intern | United States | [Apply](https://go.vansh.nyc/1zl) | 39d |
