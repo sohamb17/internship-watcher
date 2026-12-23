@@ -1,14 +1,20 @@
 # Internship watcher — latest
 
-_Updated 2026-12-22 23:30 UTC · 3 new listings_
+_Updated 2026-12-23 00:00 UTC · 9 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (9) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CoAspire** | Software Engineer Intern | Fairfax, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2ae3c290afa188b0bcf227?utm_campaign=1079&utm_source=git) |
-| today | **Element Biosciences** | Embedded System Intern | San Diego, California, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2ae5b982ee6486b0b54457?utm_campaign=1079&utm_source=git) |
-| today | **Zions Bancorporation** | Intern- Software Engineer | Midvale, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2ae39c90afa188b0bcf1e1?utm_campaign=1079&utm_source=git) |
+| today | 🔥 **Tesla** | Cell Engineer Intern - Cell Qualification, Fleet Analysis | Palo Alto, CA | SimplifyJobs | [apply](https://www.tesla.com/careers/search/job/293429) |
+| today | **Bloom Energy** | System Test Engineering Intern | Fremont, California | zapplyjobs | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945?utm_source=zapply) |
+| today | **CYLNDR Studios** | Junior Developer Intern | Durham, NC / NYC (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153) |
+| today | **Port Authority NY NJ** | Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false) |
+| today | **Sierra Nevada Corporation** | AI Intern (Summer 2027) | Lone Tree, CO | zapplyjobs | [apply](https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254?utm_source=zapply) |
+| 1d ago | **Crane Co.** | Operations Analyst Intern | Lynnwood, WA (+1 more) | SimplifyJobs | [apply](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) |
+| 1d ago | **Faith Technologies** | AI Engineer Intern | Menasha, WI | SimplifyJobs | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
+| 1d ago | **Faith Technologies** | Data Engineering Intern | Menasha, WI | SimplifyJobs | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513) |
+| 1d ago | **Faith Technologies** | Digital Analyst Intern | Menasha, WI | SimplifyJobs | [apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1) |
 
 ## Watched company portals
 

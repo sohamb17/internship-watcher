@@ -963,36 +963,6 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b25ae9d6b78cb63837071ed?utm_campaign=1079&utm_source=git"
 },
-"amazon|ca developer development diego engineer jr san software": {
-"company": "Amazon",
-"degrees": [],
-"found": 20806,
-"loc": "San Diego, CA, United States",
-"posted": 20804,
-"role": "Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b25ada96b78cb638370717d?utm_campaign=1079&utm_source=git"
-},
-"amazon|ca developer development engineer jr luis obispo san software": {
-"company": "Amazon",
-"degrees": [],
-"found": 20806,
-"loc": "San Luis Obispo, CA, United States",
-"posted": 20805,
-"role": "Jr. Software Development Engineer - San Luis Obispo, CA, Jr. Developer Program",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b25adb98adab3bec560b400?utm_campaign=1079&utm_source=git"
-},
-"amazon|ca developer development engineer jr software sunnyvale": {
-"company": "Amazon",
-"degrees": [],
-"found": 20806,
-"loc": "Sunnyvale, CA, United States",
-"posted": 20805,
-"role": "Jr. Software Development Engineer - Sunnyvale, CA, Jr. Developer Program",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b25adc0b389ac6326ac2bb0?utm_campaign=1079&utm_source=git"
-},
 "amazon|center coast data engineer infrastructure west": {
 "company": "Amazon",
 "degrees": [],
@@ -1072,16 +1042,6 @@
 "role": "Jr. Software Development Engineer - New York, NY, Jr. Developer Program",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b25af71095adb918528709b?utm_campaign=1079&utm_source=git"
-},
-"amazon|developer development engineer jr or portland software": {
-"company": "Amazon",
-"degrees": [],
-"found": 20806,
-"loc": "Portland, OR, United States",
-"posted": 20805,
-"role": "Jr. Software Development Engineer - Portland, OR, Jr. Developer Program",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b25ad996b78cb6383707172?utm_campaign=1079&utm_source=git"
 },
 "amazon|developer engineer software": {
 "company": "Amazon",
@@ -1385,18 +1345,6 @@
 "role": "San Diego QA Engineer Intern CA 92121",
 "src": "zapply",
 "url": "https://jobs.ametek.com/job/San-Diego-QA-Engineer-Intern-CA-92121/1460552700/?utm_source=zapply"
-},
-"ametek|ai analytics": {
-"company": "AMETEK",
-"degrees": [
-"Master's"
-],
-"found": 20802,
-"loc": "Houston, TX",
-"posted": 20802,
-"role": "AI & Analytics Intern",
-"src": "simplify",
-"url": "https://jobs.ametek.com/job/Houston-AI-&-Analytics-Intern-TX-77064/1454377600/?ats=successfactors"
 },
 "ametek|ai automation": {
 "company": "AMETEK",
@@ -2559,16 +2507,6 @@
 "src": "simplify",
 "url": "https://www.asm.com/open-vacancies/?gh_jid=5029228101"
 },
-"asml|ai business systems": {
-"company": "ASML",
-"degrees": [],
-"found": 20760,
-"loc": "San Diego, CA, USA",
-"posted": 20760,
-"role": "Internship- Business Systems AI",
-"src": "ats",
-"url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship--Business-Systems-AI_J-00355737"
-},
 "asml|ai controls data": {
 "company": "ASML",
 "degrees": [],
@@ -3131,16 +3069,6 @@
 "role": "Ambulatory Analyst Intern",
 "src": "zapply",
 "url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35335"
-},
-"atlantichealthsystem|applications information laboratory technology": {
-"company": "Atlantic Health System",
-"degrees": [],
-"found": 20805,
-"loc": "Morristown, NJ, United States",
-"posted": 20805,
-"role": "Information Technology Intern - Laboratory Applications",
-"src": "zapply",
-"url": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35337?utm_source=zapply"
 },
 "atlantichealthsystem|laboratory medical scientist": {
 "company": "Atlantic Health System",
@@ -4164,16 +4092,6 @@
 "src": "simplify",
 "url": "https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739"
 },
-"beyondthegamehealth|development engineering full product software stack": {
-"company": "Beyond the Game Health",
-"degrees": [],
-"found": 20806,
-"loc": "United States",
-"posted": 20805,
-"role": "Full-Stack Software Engineering & Product Development Intern",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b2610e48adab3bec560d43a?utm_campaign=1079&utm_source=git"
-},
 "bge|gis": {
 "company": "BGE",
 "degrees": [],
@@ -4444,6 +4362,16 @@
 "role": "Stack Engineering Intern",
 "src": "zapply",
 "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Stack-Engineering-Intern_JR-25866?utm_source=zapply"
+},
+"bloomenergy|engineering system test": {
+"company": "Bloom Energy",
+"degrees": [],
+"found": 20810,
+"loc": "Fremont, California",
+"posted": 20810,
+"role": "System Test Engineering Intern",
+"src": "zapply",
+"url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945?utm_source=zapply"
 },
 "bluecrossandblueshieldofkansas|cyber iam security": {
 "company": "Blue Cross and Blue Shield of Kansas",
@@ -4975,16 +4903,6 @@
 "role": "R&D Research Data Science Intern",
 "src": "simplify",
 "url": "https://bostonscientific.eightfold.ai/careers/job/563602813667382"
-},
-"bostonscientific|d electrophysiology engineering r": {
-"company": "Boston Scientific",
-"degrees": [],
-"found": 20798,
-"loc": "Arden Hills, MN, US",
-"posted": 20798,
-"role": "Electrophysiology R&D Engineering Intern",
-"src": "ats",
-"url": "https://bostonscientific.eightfold.ai/careers/job/563602813639456"
 },
 "bostonscientific|d engineer r software": {
 "company": "Boston Scientific",
@@ -5604,16 +5522,6 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1YL"
 },
-"canyonaeroconnect|engineering test": {
-"company": "Canyon AeroConnect",
-"degrees": [],
-"found": 20801,
-"loc": "Prescott, Arizona",
-"posted": 20801,
-"role": "Test Engineering Intern",
-"src": "zapply",
-"url": "https://canyonaeroconnect.bamboohr.com/careers/166?utm_source=zapply"
-},
 "capcom|analytics business data science": {
 "company": "Capcom",
 "degrees": [],
@@ -5726,16 +5634,6 @@
 "role": "Military and Veterans Intern",
 "src": "simplify",
 "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Florida-WFH/XMLNAME-2027-Summer-Internship-Program---CareSource-Military-and-Veterans-Intern_R14186-1"
-},
-"cargurus|data engineer platform": {
-"company": "CarGurus",
-"degrees": [],
-"found": 20769,
-"loc": "Boston, MA",
-"posted": 20768,
-"role": "Data Platform Engineer Intern",
-"src": "vansh",
-"url": "https://go.vansh.nyc/1x3"
 },
 "cargurus|development engineer full software stack": {
 "company": "CarGurus",
@@ -6697,16 +6595,6 @@
 "src": "ats",
 "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"
 },
-"coinbase|engineer software": {
-"company": "Coinbase",
-"degrees": [],
-"found": 20704,
-"loc": "Hybrid - San Francisco, CA",
-"posted": null,
-"role": "Software Engineer Intern",
-"src": "ats",
-"url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315"
-},
 "colgatepalmolive|analyst center customer experience service": {
 "company": "Colgate-Palmolive",
 "degrees": [],
@@ -7547,6 +7435,18 @@
 "src": "simplify",
 "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/AI-Automation-Intern---Summer-2027_R202682342"
 },
+"crane|analyst operations": {
+"company": "Crane Co.",
+"degrees": [
+"Bachelor's"
+],
+"found": 20810,
+"loc": "Lynnwood, WA",
+"posted": 20809,
+"role": "Operations Analyst Intern",
+"src": "simplify",
+"url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198"
+},
 "crane|analytics data it programs": {
 "company": "Crane Co.",
 "degrees": [],
@@ -7662,18 +7562,6 @@
 "role": "Machine Learning Intern",
 "src": "zapply",
 "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005"
-},
-"csl|data engineering": {
-"company": "CSL",
-"degrees": [
-"Master's"
-],
-"found": 20803,
-"loc": "King of Prussia, PA",
-"posted": 20802,
-"role": "Data Engineering Co-op",
-"src": "simplify",
-"url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Americas-US-PA-King-of-Prussia-CSL-Behring/ECP-Co-Op---Data-Engineering_R-294916"
 },
 "ctgt|engineer software": {
 "company": "CTGT",
@@ -7791,6 +7679,16 @@
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1"
 },
+"cylndrstudios|developer junior": {
+"company": "CYLNDR Studios",
+"degrees": [],
+"found": 20810,
+"loc": "Durham, NC / NYC",
+"posted": 20810,
+"role": "Junior Developer Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153"
+},
 "cyvl|data operations": {
 "company": "Cyvl",
 "degrees": [],
@@ -7830,16 +7728,6 @@
 "role": "IT Developer Analyst Intern",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Daimler+Truck+%22IT+Developer+Analyst+Intern%22+20681"
-},
-"daimlertruck|engineering mechatronics powertrain": {
-"company": "Daimler Truck",
-"degrees": [],
-"found": 20805,
-"loc": "Detroit, MI US",
-"posted": 20805,
-"role": "Powertrain Mechatronics Engineering Internship",
-"src": "zapply",
-"url": "https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Powertrain-Mechatronics-Engineering-Internship_DT-21164?utm_source=zapply"
 },
 "dairylandpowercooperative|crosse engineering la on reliability site wi": {
 "company": "Dairyland Power Cooperative",
@@ -8136,16 +8024,6 @@
 "role": "Technical Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/25u"
-},
-"designreadycontrols|developer software": {
-"company": "Design Ready Controls",
-"degrees": [],
-"found": 20805,
-"loc": "Brooklyn Park, MN, United States",
-"posted": 20805,
-"role": "Software Developer Intern",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b2548c614df4cb6e63c316a?utm_campaign=1079&utm_source=git"
 },
 "diamondfoundry|device engineering": {
 "company": "Diamond Foundry",
@@ -8476,16 +8354,6 @@
 "role": "Software Engineering Intern (Summer 2027)",
 "src": "zapply",
 "url": "https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"
-},
-"drivemedical|i software": {
-"company": "Drive Medical",
-"degrees": [],
-"found": 20804,
-"loc": "Somerset, PA, United States",
-"posted": 20804,
-"role": "Intern I - Software",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b24492f79cb96bfd8bf1e74?utm_campaign=1079&utm_source=git"
 },
 "drivetime|analytics data": {
 "company": "DriveTime",
@@ -9632,6 +9500,42 @@
 "role": "DevOps, IT & Cybersecurity Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Gk"
+},
+"faith|ai engineer": {
+"company": "Faith Technologies",
+"degrees": [
+"Bachelor's"
+],
+"found": 20810,
+"loc": "Menasha, WI",
+"posted": 20809,
+"role": "AI Engineer Intern",
+"src": "simplify",
+"url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516"
+},
+"faith|analyst digital": {
+"company": "Faith Technologies",
+"degrees": [
+"Bachelor's"
+],
+"found": 20810,
+"loc": "Menasha, WI",
+"posted": 20809,
+"role": "Digital Analyst Intern",
+"src": "simplify",
+"url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1"
+},
+"faith|data engineering": {
+"company": "Faith Technologies",
+"degrees": [
+"Bachelor's"
+],
+"found": 20810,
+"loc": "Menasha, WI",
+"posted": 20809,
+"role": "Data Engineering Intern",
+"src": "simplify",
+"url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513"
 },
 "falcomm|ai cad engineer integration ml software": {
 "company": "Falcomm",
@@ -13295,36 +13199,6 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Qa"
 },
-"infleqtion|acceleration embedded hardware qec systems": {
-"company": "Infleqtion",
-"degrees": [],
-"found": 20803,
-"loc": "Louisville, CO +2",
-"posted": 20802,
-"role": "Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC",
-"src": "speedy",
-"url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/"
-},
-"infleqtion|decoders distributed embedded online systems": {
-"company": "Infleqtion",
-"degrees": [],
-"found": 20803,
-"loc": "Louisville, CO +2",
-"posted": 20802,
-"role": "Summer 2027 Embedded Systems Intern - Distributed Online Decoders",
-"src": "speedy",
-"url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/"
-},
-"infleqtion|embedded networks sensitive systems time": {
-"company": "Infleqtion",
-"degrees": [],
-"found": 20802,
-"loc": "Madison, WI / Chicago, IL / Louisville, CO",
-"posted": 20802,
-"role": "Embedded Systems Intern, Time-Sensitive Networks",
-"src": "vansh",
-"url": "https://go.vansh.nyc/214"
-},
 "infleqtion|engineer software": {
 "company": "Infleqtion",
 "degrees": [],
@@ -14951,19 +14825,6 @@
 "src": "simplify",
 "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1"
 },
-"kla|engineer learning machine": {
-"company": "KLA",
-"degrees": [
-"Master's",
-"PhD"
-],
-"found": 20739,
-"loc": "Milpitas, CA",
-"posted": 20739,
-"role": "Machine Learning Engineer Intern",
-"src": "simplify",
-"url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/ML-Engineer-Intern_2641872"
-},
 "kla|engineer software": {
 "company": "KLA",
 "degrees": [],
@@ -16299,16 +16160,6 @@
 "src": "simplify",
 "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729"
 },
-"lunaroutpost|devops": {
-"company": "Lunar Outpost",
-"degrees": [],
-"found": 20801,
-"loc": "Golden, Colorado",
-"posted": 20801,
-"role": "DevOps Intern - Summer 2027",
-"src": "zapply",
-"url": "https://lunaroutpost.bamboohr.com/careers/420?utm_source=zapply"
-},
 "lunaroutpost|engineer ground software": {
 "company": "Lunar Outpost",
 "degrees": [],
@@ -16338,16 +16189,6 @@
 "role": "Simulation Engineering Intern",
 "src": "simplify",
 "url": "https://lunaroutpost.bamboohr.com/careers/390/"
-},
-"lunaroutpost|engineering test": {
-"company": "Lunar Outpost",
-"degrees": [],
-"found": 20801,
-"loc": "Golden, Colorado",
-"posted": 20801,
-"role": "Test Engineering Intern - Summer 2027",
-"src": "zapply",
-"url": "https://lunaroutpost.bamboohr.com/careers/399?utm_source=zapply"
 },
 "lutron|data engineering": {
 "company": "Lutron",
@@ -19468,16 +19309,6 @@
 "src": "simplify",
 "url": "https://nexstar.wd5.myworkdayjobs.com/nexstar/job/FL-Tampa/Unpaid-Programming-Intern_REQ-43464"
 },
-"nexthink|engineer java software": {
-"company": "Nexthink",
-"degrees": [],
-"found": 20760,
-"loc": "Madrid, MD, International (ES) (Hybrid)",
-"posted": 20760,
-"role": "Java Software Engineer (Intern)",
-"src": "zshah",
-"url": "https://jobs.smartrecruiters.com/Nexthink/744000159392102"
-},
 "nexthink|engineer software": {
 "company": "Nexthink",
 "degrees": [],
@@ -19836,16 +19667,6 @@
 "role": "Nokia Bell Labs Thermal Research Intern",
 "src": "zapply",
 "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42821"
-},
-"nokia|hardware optics quantum rf": {
-"company": "Nokia",
-"degrees": [],
-"found": 20805,
-"loc": "United States",
-"posted": 20805,
-"role": "Quantum Optics and RF Hardware Intern",
-"src": "zapply",
-"url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799?utm_source=zapply"
 },
 "nokia|information quantum research": {
 "company": "Nokia",
@@ -21631,16 +21452,6 @@
 "src": "simplify",
 "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101"
 },
-"pilot|development leadership": {
-"company": "Pilot Company",
-"degrees": [],
-"found": 20794,
-"loc": "Knoxville, TN, United States",
-"posted": 20794,
-"role": "Program Intern, Leadership Development",
-"src": "ats",
-"url": "https://jobs.smartrecruiters.com/PilotCompany/744000165790216"
-},
 "pimco|analyst engineering software technology": {
 "company": "PIMCO",
 "degrees": [],
@@ -21692,16 +21503,6 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577"
-},
-"pinterest|engineer solutions usa": {
-"company": "Pinterest",
-"degrees": [],
-"found": 20735,
-"loc": "San Francisco, CA, US; Remote, US",
-"posted": null,
-"role": "Solutions Engineer Intern 2027 (USA)",
-"src": "ats",
-"url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788"
 },
 "pinterest|engineering software toronto": {
 "company": "Pinterest",
@@ -21921,16 +21722,6 @@
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/podium81/jobs/8396524"
 },
-"podqi|engineering software": {
-"company": "Podqi",
-"degrees": [],
-"found": 20805,
-"loc": "San Francisco, CA, United States",
-"posted": 20805,
-"role": "Software Engineering Intern",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b25738e6b78cb6383705343?utm_campaign=1079&utm_source=git"
-},
 "pods|analytics business intelligence marketing": {
 "company": "PODS",
 "degrees": [
@@ -22069,6 +21860,18 @@
 "role": "Summer Intern - Data Analytics & Digital Products",
 "src": "simplify",
 "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false"
+},
+"portauthoritynynj|bridges recovery revenue terminals tunnel": {
+"company": "Port Authority NY NJ",
+"degrees": [
+"Bachelor's"
+],
+"found": 20810,
+"loc": "NYC",
+"posted": 20810,
+"role": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false"
 },
 "portauthoritynynj|engineering solutions technology": {
 "company": "Port Authority NY NJ",
@@ -22243,18 +22046,6 @@
 "role": "AI Engineering Intern",
 "src": "simplify",
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542"
-},
-"propiolanguageservices|analytics data": {
-"company": "Propio Language Services",
-"degrees": [
-"Bachelor's"
-],
-"found": 20801,
-"loc": "Overland Park, KS",
-"posted": 20796,
-"role": "Data Analytics Intern",
-"src": "simplify",
-"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158"
 },
 "prospectequities|backend developer frontend": {
 "company": "Prospect Equities",
@@ -23276,19 +23067,6 @@
 "role": "Data Engineer Intern",
 "src": "simplify",
 "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032"
-},
-"rippling|engineer learning machine software": {
-"company": "Rippling",
-"degrees": [
-"Master's",
-"PhD"
-],
-"found": 20700,
-"loc": "SF",
-"posted": 20610,
-"role": "Machine Learning Software Engineer Intern",
-"src": "simplify",
-"url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781"
 },
 "ritual|engineer software": {
 "company": "Ritual",
@@ -24753,16 +24531,6 @@
 "src": "simplify",
 "url": "https://apply.workable.com/scout-clean-energy/j/56C8F2E503/apply"
 },
-"scoutmotors|engineering kettering": {
-"company": "Scout Motors",
-"degrees": [],
-"found": 20804,
-"loc": "Novi, Michigan, United States",
-"posted": 20804,
-"role": "Kettering Co-Op, Engineering",
-"src": "zapply",
-"url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5330065007"
-},
 "seagate|ai engineer generative learning machine": {
 "company": "Seagate Technology",
 "degrees": [
@@ -25334,6 +25102,16 @@
 "src": "simplify",
 "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027"
 },
+"sierranevada|ai": {
+"company": "Sierra Nevada Corporation",
+"degrees": [],
+"found": 20810,
+"loc": "Lone Tree, CO",
+"posted": 20810,
+"role": "AI Intern (Summer 2027)",
+"src": "zapply",
+"url": "https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254?utm_source=zapply"
+},
 "sierranevada|data science": {
 "company": "Sierra Nevada Corporation",
 "degrees": [],
@@ -25679,30 +25457,6 @@
 "src": "zshah",
 "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"
 },
-"smartsheet|engineering software subscriptions team": {
-"company": "Smartsheet",
-"degrees": [
-"Bachelor's"
-],
-"found": 20795,
-"loc": "Bellevue, WA",
-"posted": 20795,
-"role": "Software Engineering Intern - Subscriptions Team",
-"src": "simplify",
-"url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"
-},
-"smartsheet|engineering software vsactual": {
-"company": "Smartsheet",
-"degrees": [
-"Bachelor's"
-],
-"found": 20795,
-"loc": "Bellevue, WA",
-"posted": 20795,
-"role": "Software Engineering Intern - Vsactual",
-"src": "simplify",
-"url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
-},
 "smithnephew|ai center data excellence science": {
 "company": "Smith+Nephew",
 "degrees": [],
@@ -25878,16 +25632,6 @@
 "role": "Data Governance Intern - Insurance Operations Team",
 "src": "simplify",
 "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820"
-},
-"sonatype|engineer software": {
-"company": "Sonatype",
-"degrees": [],
-"found": 20790,
-"loc": "Atlanta, GA, United States",
-"posted": 20790,
-"role": "Software Engineer Intern - 2027 Summer",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b11c17d1ea92104b5f85548?utm_campaign=1079&utm_source=git"
 },
 "sony|ai content creation generative on protective research": {
 "company": "Sony",
@@ -26609,16 +26353,6 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801/application?embed=true"
 },
-"sunlife|business engineer operations software": {
-"company": "Sun Life",
-"degrees": [],
-"found": 20761,
-"loc": "Milwaukee, WI +4",
-"posted": 20760,
-"role": "Business Operations Software Engineer - 2027 Co-op",
-"src": "speedy",
-"url": "https://sunlife.wd3.myworkdayjobs.com/en-US/experienced/job/Milwaukee-Wisconsin/Business-Operations-Software-Engineer---2027-Co-op_JR00128846-2"
-},
 "superhuman|learning machine research": {
 "company": "Superhuman",
 "degrees": [
@@ -27239,6 +26973,18 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"
 },
+"tesla|analysis cell engineer fleet qualification": {
+"company": "Tesla",
+"degrees": [
+"Bachelor's"
+],
+"found": 20810,
+"loc": "Palo Alto, CA",
+"posted": 20810,
+"role": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
+"src": "simplify",
+"url": "https://www.tesla.com/careers/search/job/293429"
+},
 "tesla|applications automated diagnostics mobile": {
 "company": "Tesla",
 "degrees": [],
@@ -27429,16 +27175,6 @@
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/293242"
 },
-"tesla|engineer infotainment platform software validation": {
-"company": "Tesla",
-"degrees": [],
-"found": 20805,
-"loc": "Palo Alto, CA, United States",
-"posted": 20804,
-"role": "Internship, Software Engineer, Infotainment Platform Validation (Summer 2027)",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b2486b9155d4348d2e2f8b6?utm_campaign=1079&utm_source=git"
-},
 "tesla|engineer infrastructure module software terafab": {
 "company": "Tesla",
 "degrees": [
@@ -27572,16 +27308,6 @@
 "role": "Systems Engineering Intern - Edge AI",
 "src": "zapply",
 "url": "https://www.google.com/search?q=Texas+Instruments+%22Systems+Engineering+Intern+-+Edge+AI%22+25016332"
-},
-"texasinstruments|analytics digital experience marketing web": {
-"company": "Texas Instruments",
-"degrees": [],
-"found": 20783,
-"loc": "Dallas, TX",
-"posted": 20783,
-"role": "Web Marketing Intern - Digital Experience Analytics",
-"src": "simplify",
-"url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020507"
 },
 "texasinstruments|applications engineering": {
 "company": "Texas Instruments",
@@ -30609,16 +30335,6 @@
 "src": "simplify",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8210138"
 },
-"waymo|bs engineer infrastructure simulation software": {
-"company": "Waymo",
-"degrees": [],
-"found": 20796,
-"loc": "Mountain View, California,...",
-"posted": 20796,
-"role": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-"src": "zapply",
-"url": "https://job-boards.greenhouse.io/waymo/jobs/8465430"
-},
 "waymo|data engineer eval infra ms phd software": {
 "company": "Waymo",
 "degrees": [
@@ -30811,16 +30527,6 @@
 "role": "Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true"
-},
-"wegelectricusa|application engineering": {
-"company": "WEG Electric Corp. (USA)",
-"degrees": [],
-"found": 20804,
-"loc": "Duluth, GA, United States",
-"posted": 20804,
-"role": "Application Engineering Intern",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b24344e79cb96bfd8bf14b4?utm_campaign=1079&utm_source=git"
 },
 "weg|application engineer": {
 "company": "WEG",
