@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 18:00 UTC · 1 new listing_
+_Updated 2026-12-23 18:30 UTC · 4 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Micron** | Intern - AI Hardware and Memory Systems | Folsom, CA, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/44450231) |
+| today | **Barclays** | Equity Research Analyst Summer Internship Program 2027 New York | New York, 745 7th Avenue | zapplyjobs | [apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Equity-Research-Analyst-Summer-Internship-Program-2027-New-York_JR-0000083413?utm_source=zapply) |
+| today | **INNIO Group** | Intern - Application Engineering | Waukesha, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2bf2017906d2159fe47615?utm_campaign=1079&utm_source=git) |
+| today | **NHA** | Data Analytics Intern | Grand Rapids, MI | vanshb03 | [apply](https://go.vansh.nyc/28c) |
+| 1d ago | **Parker Hannifin** | Software Engineering Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2bf766c59bb841665fa4e1?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
