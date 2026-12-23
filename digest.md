@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 14:30 UTC · 1 new listing_
+_Updated 2026-12-23 15:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern: Research Pathology; Histopathology | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040?utm_source=zapply) |
+| today | **Genentech** | Summer Research Intern - Analytical Chemistry (Mass Spectrometry) | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Research-Intern---Analytical-Chemistry--Mass-Spectrometry-_202612-133068?utm_source=zapply) |
 
 ## Watched company portals
 
