@@ -1,14 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 20:00 UTC · 3 new listings_
+_Updated 2026-12-23 20:30 UTC · 7 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Neurocrine Biosciences** | Clinical Solutions Data Engineering Intern | San Diego, CA | SimplifyJobs | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
-| today | **Neurocrine Biosciences** | Omnichannel Analytics Intern | San Diego, CA | SimplifyJobs | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) |
-| today | **Neurocrine Biosciences** | R&D IT Analyst & Applied AI Intern | San Diego, CA | SimplifyJobs | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) |
+| today | **CACI** | Optical Coating Engineering Intern - Summer 2027 | Danbury, CT, US | zapplyjobs | [apply](https://caci.wd1.myworkdayjobs.com/External/job/Danbury-CT-US/Optical-Coating-Engineering-Intern---Summer-2027_336512?utm_source=zapply) |
+| today | **CME Group** | Market Regulation - Data Investigations Intern - Summer 2027 | Chicago | zapplyjobs | [apply](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Market-Regulation---Data-Investigations-Intern---Summer-2027_35165?utm_source=zapply) |
+| today | **INTERA** | Environmental Science Intern - Data Management & Technology | Richland, WA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) |
+| today | **NetApp** | AI Intern | San Jose, CA (+1 more) | SimplifyJobs | [apply](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) |
+| today | **Port Authority NY NJ** | Roadside Tolling and Data Analytics Intern | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false) |
+| today | **Samsung Research America (SRA)** | 2027 Summer Intern, Agentic Browser Research Engineer | Mountain View, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c0ddbb9c5ea21ace0aa72?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Advance Auto Parts** | IT & AI Operations Intern | Raleigh, NC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c1502a09435ffa57701fe?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
