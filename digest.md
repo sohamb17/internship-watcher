@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 15:00 UTC · 1 new listing_
+_Updated 2026-12-23 15:30 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Genentech** | Summer Research Intern - Analytical Chemistry (Mass Spectrometry) | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Research-Intern---Analytical-Chemistry--Mass-Spectrometry-_202612-133068?utm_source=zapply) |
+| today | **AECOM** | Fire Protection Engineering Intern | Arlington, VA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000168771364) |
+| today | **REGENT** | Hydrodynamics Engineering Intern | North Kingstown, Rhode Island, USA | zapplyjobs | [apply](https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130?utm_source=zapply) |
 
 ## Watched company portals
 
