@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 05:30 UTC · 1 new listing_
+_Updated 2026-12-23 06:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Kontoor Brands** | Information Security Intern | Greensboro, NC | vanshb03 | [apply](https://go.vansh.nyc/280) |
+| 2d ago | **Disney Experiences** | Software Engineering Intern, Glendale, CA, Summer 2027 | Glendale, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2b47c9154a8943532bb89a?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

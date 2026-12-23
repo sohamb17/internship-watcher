@@ -503,7 +503,22 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20810
 },
-"held": [],
+"held": [
+{
+"company": "Disney Experiences",
+"degrees": [],
+"dk": "disneyexperiences|ca engineering glendale software",
+"found": 20810,
+"loc": "Glendale, CA, United States",
+"more": null,
+"night": true,
+"posted": 20808,
+"role": "Software Engineering Intern, Glendale, CA, Summer 2027",
+"sk": "jobright:6b2b47c9154a8943532bb89a",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2b47c9154a8943532bb89a?utm_campaign=1079&utm_source=git"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -3406,6 +3421,7 @@
 "directsupply|ai engineer": 20810,
 "directsupply|engineer software": 20810,
 "dishtv|engineering software": 20774,
+"disneyexperiences|ca engineering glendale software": 20810,
 "disney|ai engineering software": 20810,
 "disney|animation development disney full stack studios walt web": 20768,
 "disney|data engineering": 20782,
@@ -11301,7 +11317,7 @@
 "waymo|semantics": 20810,
 "wayve|": 20810,
 "wayve|ai spatial": 20789,
-"wd|engineering software": 20790,
+"wd|engineering software": 20810,
 "webbank|development software": 20805,
 "webfx|developer web": 20764,
 "webstaurantstore|developer end front marketing remote sites": 20791,
@@ -16597,7 +16613,7 @@
 "jobright:6af3a32e10c7aed77861cd98": 20769,
 "jobright:6af3a48c769e9374033c8c9e": 20768,
 "jobright:6af3a49610c7aed77861ce54": 20768,
-"jobright:6af3a81410c7aed77861cfe1": 20782,
+"jobright:6af3a81410c7aed77861cfe1": 20810,
 "jobright:6af3aa18f6053e296fc7f2cc": 20768,
 "jobright:6af3abbb7c81de7a524c2322": 20768,
 "jobright:6af3ade5f6053e296fc7f471": 20768,
@@ -18373,7 +18389,8 @@
 "jobright:6b2b14900ca95bbbff87f99a": 20810,
 "jobright:6b2b16da0ca95bbbff87fa93": 20810,
 "jobright:6b2b18b5fa9450e2fd07e475": 20810,
-"jobright:6b2b2b5890afa188b0bd0d3a": 20810
+"jobright:6b2b2b5890afa188b0bd0d3a": 20810,
+"jobright:6b2b47c9154a8943532bb89a": 20810
 },
 "nointernship": {
 "nointernship:50673": 20760,
