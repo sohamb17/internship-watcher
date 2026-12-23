@@ -1740,6 +1740,7 @@
 "bae|engineering iv onsite software": 20801,
 "bae|engineering solutions systems tactical": 20810,
 "bae|engineering systems": 20795,
+"bae|programmer": 20810,
 "baiduusa|deployed engineer forward": 20810,
 "baird|ai automation it": 20810,
 "baird|ai automation solutions": 20810,
@@ -17286,7 +17287,7 @@
 "jobright:6b062c6d45a65b5da366edee": 20784,
 "jobright:6b0630583e56157448ed42b5": 20784,
 "jobright:6b0630fc3e56157448ed4360": 20782,
-"jobright:6b0631003e56157448ed4366": 20782,
+"jobright:6b0631003e56157448ed4366": 20810,
 "jobright:6b063cd23e56157448ed46a7": 20804,
 "jobright:6b063cd645a65b5da366f402": 20804,
 "jobright:6b063cde71c8f4e3660ec788": 20804,
@@ -18370,7 +18371,8 @@
 "jobright:6b2b0864fa9450e2fd07e02d": 20810,
 "jobright:6b2b14900ca95bbbff87f99a": 20810,
 "jobright:6b2b16da0ca95bbbff87fa93": 20810,
-"jobright:6b2b18b5fa9450e2fd07e475": 20810
+"jobright:6b2b18b5fa9450e2fd07e475": 20810,
+"jobright:6b2b2b5890afa188b0bd0d3a": 20810
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -29724,6 +29726,7 @@
 "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Intern---MS-Level_260005459": 20809,
 "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1": 20809,
 "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1": 20805,
+"https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170": 20810,
 "https://wd1.myworkdaysite.com/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689": 20810,
 "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern": 20809,
 "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev": 20810,
