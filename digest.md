@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 01:30 UTC · 1 new listing_
+_Updated 2026-12-23 02:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Internship, Software Engineer, SI ML Platform (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293008?utm_source=zapply) |
+| today | **Heron Power** | Intern, Electronics Design Engineer, Fall 2027 | Scotts Valley | Company portals | [apply](https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48) |
 
 ## Watched company portals
 
