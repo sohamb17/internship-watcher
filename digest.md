@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 17:31 UTC · 1 new listing_
+_Updated 2026-12-23 18:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CFS Energy** | Intern - Fusion Technology Commercialization - Summer 2027 | Milpitas, CA | zapplyjobs | [apply](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a?utm_source=zapply) |
+| today | **Micron** | Intern - AI Hardware and Memory Systems | Folsom, CA, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/44450231) |
 
 ## Watched company portals
 
