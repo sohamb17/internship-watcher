@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 16:00 UTC · 3 new listings_
+_Updated 2026-12-23 16:30 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Honda** | Information Technology/Data Analytics Co-op Intern | Alpharetta, GA / Marysville, OH / Alabama | SimplifyJobs | [apply](https://careers.honda.com/us/en/job/13758) |
-| no date · seen today | **Qube Research & Technologies** | 2027 - Internship, Quantitative Research | Houston | Company portals | [apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |
-| today | **United Educators** | Data Engineer Intern | Bethesda, MD (+1 more) | SimplifyJobs | [apply](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007) |
+Nothing new this run.
 
 ## Watched company portals
 
