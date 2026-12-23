@@ -1,18 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 00:30 UTC · 7 new listings_
+_Updated 2026-12-23 01:00 UTC · 0 new listings_
 
-## New listings (7) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | 🔥 **Alphabet Inc.** | 2027 Intern, Software Engineering (Backend) | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2af29d0ca95bbbff87ed30?utm_campaign=1079&utm_source=git) |
-| today | **Synopsys** | Agentic AI for Digital Implementation Intern<br>Master's/PhD | Sunnyvale, CA | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20153) |
-| today | **Synopsys** | AI Intern | Sunnyvale, CA (+1 more) | SimplifyJobs | [apply](https://synopsys.avature.net/careers/JobDetail/20168) |
-| 1d ago | **Bloom Energy** | System Test Engineering Software Intern | Fremont, CA (+1 more) | SimplifyJobs | [apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
-| 1d ago | **CYLNDR Studios** | CYLNDR Studios Internship - Jr. Developer | Durham, NC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2afa3090afa188b0bcff11?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Netrolynx AI** | Backend Developer - Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2afa1d2c400b47be4a4b79?utm_campaign=1079&utm_source=git) |
-| 2d ago | **FTI** | Digital Analyst Intern | Menasha, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2af7d50f76006e96e0e319?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
