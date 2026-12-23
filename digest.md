@@ -1,16 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 19:30 UTC · 5 new listings_
+_Updated 2026-12-23 20:00 UTC · 3 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Insight** | Google Workspace Engineer Intern | AZ, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2bfc107906d2159fe47d02?utm_campaign=1079&utm_source=git) |
-| today | **Overview Energy** | Embedded Systems Intern | Ashburn, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c0a81c59bb841665fad9b?utm_campaign=1079&utm_source=git) |
-| today | **Pegasystems** | Software Engineer Intern | Waltham, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c03c4b9c5ea21ace0a5b5?utm_campaign=1079&utm_source=git) |
-| today | **Pegasystems** | Software Engineer Intern - GenAI | Orlando, FL, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c03b27906d2159fe48013?utm_campaign=1079&utm_source=git) |
-| today | **Pegasystems** | Software Engineering Intern, Platform Engineering and Workflow Automation - Summer 2027 | Waltham, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c03c2b9c5ea21ace0a5b3?utm_campaign=1079&utm_source=git) |
+| today | **Neurocrine Biosciences** | Clinical Solutions Data Engineering Intern | San Diego, CA | SimplifyJobs | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) |
+| today | **Neurocrine Biosciences** | Omnichannel Analytics Intern | San Diego, CA | SimplifyJobs | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582) |
+| today | **Neurocrine Biosciences** | R&D IT Analyst & Applied AI Intern | San Diego, CA | SimplifyJobs | [apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) |
 
 ## Watched company portals
 
