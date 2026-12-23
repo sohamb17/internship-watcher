@@ -731,6 +731,16 @@
 "src": "simplify",
 "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501"
 },
+"alphabet|backend engineering software": {
+"company": "Alphabet Inc.",
+"degrees": [],
+"found": 20810,
+"loc": "New York, NY, United States",
+"posted": 20809,
+"role": "2027 Intern, Software Engineering (Backend)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2af29d0ca95bbbff87ed30?utm_campaign=1079&utm_source=git"
+},
 "amazon|adc amazon cloud dedicated development engineer software usa": {
 "company": "Amazon",
 "degrees": [],
@@ -4353,6 +4363,19 @@
 "src": "zapply",
 "url": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers?q=JR-25612"
 },
+"bloomenergy|engineering software system test": {
+"company": "Bloom Energy",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20810,
+"loc": "Fremont, CA",
+"posted": 20809,
+"role": "System Test Engineering Software Intern",
+"src": "simplify",
+"url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946"
+},
 "bloomenergy|engineering stack": {
 "company": "Bloom Energy",
 "degrees": [],
@@ -7679,6 +7702,16 @@
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1"
 },
+"cylndrstudios|cylndr developer jr studios": {
+"company": "CYLNDR Studios",
+"degrees": [],
+"found": 20810,
+"loc": "Durham, NC, United States",
+"posted": 20809,
+"role": "CYLNDR Studios Internship - Jr. Developer",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2afa3090afa188b0bcff11?utm_campaign=1079&utm_source=git"
+},
 "cylndrstudios|developer junior": {
 "company": "CYLNDR Studios",
 "degrees": [],
@@ -10172,6 +10205,16 @@
 "role": "Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/FSH/ae9aa402-9f8c-401d-b201-218ccd21b150/application?embed=true"
+},
+"fti|analyst digital": {
+"company": "FTI",
+"degrees": [],
+"found": 20810,
+"loc": "Menasha, WI, United States",
+"posted": 20808,
+"role": "Digital Analyst Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2af7d50f76006e96e0e319?utm_campaign=1079&utm_source=git"
 },
 "fussballclubcincinnatifccincinnati|athletic development": {
 "company": "Fussball Club Cincinnati LLC (“FC Cincinnati”)",
@@ -19197,6 +19240,16 @@
 "src": "simplify",
 "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005"
 },
+"netrolynxai|backend developer": {
+"company": "Netrolynx AI",
+"degrees": [],
+"found": 20810,
+"loc": "United States",
+"posted": 20809,
+"role": "Backend Developer - Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2afa1d2c400b47be4a4b79?utm_campaign=1079&utm_source=git"
+},
 "netsmart|engineer software": {
 "company": "Netsmart",
 "degrees": [],
@@ -26469,6 +26522,31 @@
 "role": "Hardware-Assisted Verification & Agentic AI Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Xw"
+},
+"synopsys|agentic ai digital implementation": {
+"company": "Synopsys",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20810,
+"loc": "Sunnyvale, CA",
+"posted": 20810,
+"role": "Agentic AI for Digital Implementation Intern",
+"src": "simplify",
+"url": "https://synopsys.avature.net/careers/JobDetail/20153"
+},
+"synopsys|ai": {
+"company": "Synopsys",
+"degrees": [
+"Bachelor's"
+],
+"found": 20810,
+"loc": "Sunnyvale, CA",
+"posted": 20810,
+"role": "AI Intern",
+"src": "simplify",
+"url": "https://synopsys.avature.net/careers/JobDetail/20168"
 },
 "synopsys|ai d driven fpga r": {
 "company": "Synopsys",
