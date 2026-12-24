@@ -1,12 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 16:30 UTC · 1 new listing_
+_Updated 2026-12-24 17:00 UTC · 4 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Evolve Technology** | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA (+1 more) | SimplifyJobs | [apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
+| today | **Cummins** | Information Technology Intern | Columbus, IN | vanshb03 | [apply](https://go.vansh.nyc/28R) |
+| today | **JLL** | Engineering Summer 2027 Internship - Brooklyn, NY | Brooklyn, NY | zapplyjobs | [apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Brooklyn-NY/Engineering-Summer-2027-Internship---Brooklyn--NY_REQ555040?utm_source=zapply) |
+| today | **Mobius Logic, Inc.** | Computational Research & Autonomous Systems Intern (Summer 2027) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2d2ff41ed0bb0535070746?utm_campaign=1079&utm_source=git) |
+| today | **Summit Credit Union** | Summer 2027 - Software Engineer Internship | Cottage Grove, WI 53527, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2d38f57dc005e5d7574a62?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
