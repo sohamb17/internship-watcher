@@ -1,14 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 13:30 UTC · 7 new listings_
+_Updated 2026-12-24 14:00 UTC · 8 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (8) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Cummins** | Electronic Systems - Summer Internship Positions | Columbus, IN, United States (+1 more) | zapplyjobs | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444384?utm_source=zapply) |
 | today | **Cummins** | Product Systems Design - Co-Op Positions | Columbus, IN, United States (+1 more) | zapplyjobs | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444424?utm_source=zapply) |
 | today | **Cummins** | Thermal and Fluid Sciences Engineering - Internship Positions | Columbus, IN, United States | zapplyjobs | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398?utm_source=zapply) |
+| today | **Guardant Health** | Machine Learning Intern<br>Master's/PhD | Palo Alto, CA | SimplifyJobs | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) |
 | today | **Guardant Health** | Performance Analytics Intern | Palo Alto, CA | SimplifyJobs | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2) |
 | today | **Guardant Health** | Software AI Intern | Palo Alto, CA | SimplifyJobs | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) |
 | today | **Guardant Health** | Web Applications Intern | Palo Alto, CA | SimplifyJobs | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1) |
