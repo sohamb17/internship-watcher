@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 01:30 UTC · 1 new listing_
+_Updated 2026-12-24 02:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **ByteDance** | Software Engineer Project Intern, AI Agent Security | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/28L) |
+| today | ⭐ **ByteDance** | Software Engineer Project Intern (AI Agent Security)  - 2027 Start | San Jose, California | zapplyjobs | [apply](https://joinbytedance.com/search/7721601232116353333?utm_source=zapply) |
 
 ## Watched company portals
 
