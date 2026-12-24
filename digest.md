@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 03:00 UTC · 2 new listings_
+_Updated 2026-12-24 03:30 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **CLO Virtual Fashion** | R&D Intern<br>Master's/PhD | United States | SimplifyJobs | [apply](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) |
-| today | **Consumers Credit Union** | Enterprise Data Solutions Intern | Lake Forest, IL | SimplifyJobs | [apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) |
+Nothing new this run.
 
 ## Watched company portals
 
