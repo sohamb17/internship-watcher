@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 13:00 UTC · 6 new listings_
+_Updated 2026-12-24 13:30 UTC · 7 new listings_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@ _Updated 2026-12-24 13:00 UTC · 6 new listings_
 | today | **Cummins** | Thermal and Fluid Sciences Engineering - Internship Positions | Columbus, IN, United States | zapplyjobs | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398?utm_source=zapply) |
 | today | **Guardant Health** | Performance Analytics Intern | Palo Alto, CA | SimplifyJobs | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2) |
 | today | **Guardant Health** | Software AI Intern | Palo Alto, CA | SimplifyJobs | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) |
+| today | **Guardant Health** | Web Applications Intern | Palo Alto, CA | SimplifyJobs | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1) |
 | 1d ago | **Guardant Health** | Software Engineer Intern | Palo Alto, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2ceb08c470f06583e475d3?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
