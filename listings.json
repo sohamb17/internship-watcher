@@ -5103,6 +5103,16 @@
 "src": "simplify",
 "url": "https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741"
 },
+"brooklynpubliclibrary|applications web": {
+"company": "Brooklyn Public Library",
+"degrees": [],
+"found": 20811,
+"loc": "Brooklyn, NY",
+"posted": 20802,
+"role": "Web Applications Intern - Web Applications",
+"src": "simplify",
+"url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438"
+},
 "brunswick|engineer g3 software": {
 "company": "Brunswick",
 "degrees": [],
@@ -12476,6 +12486,18 @@
 "role": "Systems Software Engineer Intern",
 "src": "simplify",
 "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Systems-Software-Engineer-Intern_1213401"
+},
+"hewlettpackardenterprise|solutions technology": {
+"company": "Hewlett Packard Enterprise",
+"degrees": [
+"Bachelor's"
+],
+"found": 20811,
+"loc": "Sunnyvale, CA",
+"posted": 20811,
+"role": "Technology Solutions Intern",
+"src": "simplify",
+"url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137"
 },
 "hewlettpackardhp|aiml engineering platform software": {
 "company": "Hewlett Packard (HP)",
@@ -22892,6 +22914,19 @@
 "src": "simplify",
 "url": "https://careers.publicisgroupe.com/jobs/172577?icims=1"
 },
+"publicserviceenterprise|eaps integration it": {
+"company": "Public Service Enterprise Group",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20811,
+"loc": "Newark, NJ",
+"posted": 20811,
+"role": "IT Intern - EAPS Integration",
+"src": "simplify",
+"url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors"
+},
 "purestorage|engineer software": {
 "company": "Pure Storage",
 "degrees": [],
@@ -27141,6 +27176,26 @@
 "role": "Summer 2027 - Software Engineer Internship",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b2d38f57dc005e5d7574a62?utm_campaign=1079&utm_source=git"
+},
+"sunoco|analytics data": {
+"company": "Sunoco",
+"degrees": [],
+"found": 20811,
+"loc": "Dallas, TX",
+"posted": 20805,
+"role": "Data Analytics Intern",
+"src": "simplify",
+"url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1"
+},
+"sunoco|scheduling": {
+"company": "Sunoco",
+"degrees": [],
+"found": 20811,
+"loc": "Newtown Square, PA",
+"posted": 20805,
+"role": "Scheduling Intern",
+"src": "simplify",
+"url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1"
 },
 "superhuman|learning machine research": {
 "company": "Superhuman",

@@ -1,13 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 20:00 UTC · 2 new listings_
+_Updated 2026-12-24 20:30 UTC · 5 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (5) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ZOVU** | Mobile Application Developer Internship (Remote) | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2d5e0c7dc005e5d757556f?utm_campaign=1079&utm_source=git) |
-| 78d ago | **Lansing Board of Water & Light** | Geographical Information System Intern | Lansing, MI | SimplifyJobs | [apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506) |
+| today | **Hewlett Packard Enterprise** | Technology Solutions Intern | Sunnyvale, CA | SimplifyJobs | [apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137) |
+| today | **Public Service Enterprise Group** | IT Intern - EAPS Integration | Newark, NJ | SimplifyJobs | [apply](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors) |
+| 6d ago | **Sunoco** | Data Analytics Intern | Dallas, TX (+2 more) | SimplifyJobs | [apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) |
+| 6d ago | **Sunoco** | Scheduling Intern | Newtown Square, PA | SimplifyJobs | [apply](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1) |
+| 9d ago | **Brooklyn Public Library** | Web Applications Intern - Web Applications | Brooklyn, NY | SimplifyJobs | [apply](https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438) |
 
 ## Watched company portals
 
