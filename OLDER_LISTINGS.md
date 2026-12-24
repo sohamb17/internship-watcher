@@ -949,6 +949,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | ↳ | Algorithm Engineer Intern - GPU/CUDA 🎓 | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2) | 73d |
 | ↳ | Algorithm Engineering Intern (GPU/CUDA) | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2) | 73d |
 | **Life Fitness** | Android Software Engineer Intern | Schaumburg, IL | [Apply](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL-60173/Android-Software-Intern_JR-025277) | 73d |
+| **Lithium Americas** | Data Analyst Intern | Reno, NV | [Apply](https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113) | 73d |
 | **Manulife Financial** | AI Co-op | Toronto, ON, Canada | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---AI_JR26081677-1) | 73d |
 | **Micron Technology** | Intern - SSD Hardware Engineering | Longmont-MAX- Office, CO | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Longmont-MAX--Office-CO/Intern---SSD-Hardware-Engineering_JR114232) | 73d |
 | **Nissan Global** | Data Science Intern | Franklin, TN | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Data-Science-Intern---Summer-2027---Franklin--TN_R00214250) | 73d |

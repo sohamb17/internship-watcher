@@ -14790,6 +14790,16 @@
 "src": "simplify",
 "url": "https://k1im.applytojob.com/apply/mCBPNVUJu4/AI-Intern"
 },
+"kaiserpermanente|analytics data": {
+"company": "Kaiser Permanente",
+"degrees": [],
+"found": 20811,
+"loc": "Tustin, CA",
+"posted": 20811,
+"role": "Data Analytics Intern",
+"src": "simplify",
+"url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655"
+},
 "kbrwyleservices|computer d defense i intel science": {
 "company": "KBR Wyle Services",
 "degrees": [],
@@ -16125,6 +16135,19 @@
 "role": "Member of Technical Staff Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/linkup/d6bc7da0-9b4e-47d1-bd2c-de6ef71e8bff/application?embed=true"
+},
+"lithiumamericas|analyst data": {
+"company": "Lithium Americas",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20811,
+"loc": "Reno, NV",
+"posted": 20738,
+"role": "Data Analyst Intern",
+"src": "simplify",
+"url": "https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113"
 },
 "littlecaesarsenterprises|ai it": {
 "company": "Little Caesars Enterprises",
@@ -21168,6 +21191,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1nW"
 },
+"opendentalsoftware|engineer programmer software": {
+"company": "Open Dental Software",
+"degrees": [],
+"found": 20811,
+"loc": "Salem, OR, United States",
+"posted": 20811,
+"role": "Software Engineer Intern (Programmer)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2d6657236dc79e96deece9?utm_campaign=1079&utm_source=git"
+},
 "openmind|engineering": {
 "company": "OpenMind",
 "degrees": [],
@@ -21940,6 +21973,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b2c2f8e3e6a59afa76cc4a2?utm_campaign=1079&utm_source=git"
 },
+"pegasystems|customer engineering genai service software": {
+"company": "Pegasystems",
+"degrees": [],
+"found": 20811,
+"loc": "Waltham, MA",
+"posted": 20810,
+"role": "Software Engineering Intern, Customer Service and GenAI",
+"src": "vansh",
+"url": "https://go.vansh.nyc/292"
+},
 "pegasystems|engineer genai software": {
 "company": "Pegasystems",
 "degrees": [],
@@ -21969,6 +22012,16 @@
 "role": "UI Engineering Intern",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b2c2f94a09435ffa57711ce?utm_campaign=1079&utm_source=git"
+},
+"pegasystems|engineering ux": {
+"company": "Pegasystems",
+"degrees": [],
+"found": 20811,
+"loc": "Waltham, MA",
+"posted": 20810,
+"role": "UX Engineering Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/296"
 },
 "pella|software": {
 "company": "Pella",
