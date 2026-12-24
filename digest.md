@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 05:30 UTC · 0 new listings_
+_Updated 2026-12-24 06:00 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Cummins** | Electronic Systems - Summer Internship Positions | Columbus, IN, United States (+1 more) | zapplyjobs | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444384?utm_source=zapply) |
+| today | **Cummins** | Product Systems Design - Co-Op Positions | Columbus, IN, United States (+1 more) | zapplyjobs | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444424?utm_source=zapply) |
+| today | **Cummins** | Thermal and Fluid Sciences Engineering - Internship Positions | Columbus, IN, United States | zapplyjobs | [apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444398?utm_source=zapply) |
 
 ## Watched company portals
 
