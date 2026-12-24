@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 21:00 UTC · 5 new listings_
+_Updated 2026-12-24 21:30 UTC · 0 new listings_
 
-## New listings (5) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Kaiser Permanente** | Data Analytics Intern | Tustin, CA (+1 more) | SimplifyJobs | [apply](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655) |
-| today | **Open Dental Software** | Software Engineer Intern (Programmer) | Salem, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2d6657236dc79e96deece9?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Pegasystems** | Software Engineering Intern, Customer Service and GenAI | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/292) |
-| 1d ago | **Pegasystems** | UX Engineering Intern | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/296) |
-| 73d ago | **Lithium Americas** | Data Analyst Intern | Reno, NV | SimplifyJobs | [apply](https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113) |
+Nothing new this run.
 
 ## Watched company portals
 
