@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 18:00 UTC · 0 new listings_
+_Updated 2026-12-24 18:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **HPE** | Technology Solutions Intern | Sunnyvale, California, United... | zapplyjobs | [apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137?utm_source=zapply) |
 
 ## Watched company portals
 
