@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-23 23:31 UTC · 2 new listings_
+_Updated 2026-12-24 00:00 UTC · 2 new listings_
 
 ## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Evolv Technologies** | ML Engineer Intern, Edge AI & Model Optimization | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/28B) |
-| 15d ago | **Abridge** | Research Scientist Intern | NYC Office | Company portals | [apply](https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6) |
+| today | **Evolve Technology** | Machine Learning Engineer Intern - Edge AI & Model Optimization | Waltham, MA | SimplifyJobs | [apply](https://apply.workable.com/evolv-technology/j/46D1F60503/apply) |
+| today | **KIPP DC** | Data Analyst Intern | Washington, DC | SimplifyJobs | [apply](https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027) |
 
 ## Watched company portals
 
