@@ -6262,6 +6262,28 @@
 "src": "simplify",
 "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Spring-Term-Software-Engineer-Co-op---Chicago--Northeastern-University-_2617782-1"
 },
+"cigna|development leadership oldp operations": {
+"company": "Cigna",
+"degrees": [],
+"found": 20811,
+"loc": "Bloomfield, CT",
+"posted": 20811,
+"role": "Operations Leadership Development Program (OLDP) Summer Intern",
+"src": "zapply",
+"url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Operations-Leadership-Development-Program--OLDP--Summer-Intern_26015512?utm_source=zapply"
+},
+"cincinnatifinancial|data science": {
+"company": "Cincinnati Financial",
+"degrees": [
+"Bachelor's"
+],
+"found": 20811,
+"loc": "Fairfield, OH",
+"posted": 20811,
+"role": "Data Science Intern",
+"src": "simplify",
+"url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063"
+},
 "cintas|engineer it ot software": {
 "company": "Cintas",
 "degrees": [],
@@ -10710,6 +10732,16 @@
 "role": "2027 Fall Intern - Pharma Technical Development - Device Development",
 "src": "zapply",
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Device-Development_202612-132780?utm_source=zapply"
+},
+"genentech|development microbiology pharma purification technical": {
+"company": "Genentech",
+"degrees": [],
+"found": 20811,
+"loc": "South San Francisco",
+"posted": 20811,
+"role": "2027 Fall Intern -  Pharma Technical Development Program - Purification, Microbiology, and...",
+"src": "zapply",
+"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079?utm_source=zapply"
 },
 "genentech|development pharmacodynamics pharmacokinetics sciences translational": {
 "company": "Genentech",
@@ -17914,6 +17946,18 @@
 "src": "simplify",
 "url": "https://www.metacareers.com/jobs/1019098644606906"
 },
+"metropolitantransportationauthority|analysis modeling ridership": {
+"company": "Metropolitan Transportation Authority",
+"degrees": [
+"Bachelor's"
+],
+"found": 20811,
+"loc": "NYC",
+"posted": 20811,
+"role": "Ridership Analysis Modeling Intern",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false"
+},
 "metropolitantransportationauthority|data engineer open": {
 "company": "Metropolitan Transportation Authority",
 "degrees": [
@@ -20598,6 +20642,30 @@
 "role": "Software Engineering Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1NK"
+},
+"oceanx|ai data": {
+"company": "OceanX",
+"degrees": [
+"Bachelor's"
+],
+"found": 20811,
+"loc": "NYC",
+"posted": 20811,
+"role": "Data & AI Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004"
+},
+"oceanx|applications data ocean": {
+"company": "OceanX",
+"degrees": [
+"Bachelor's"
+],
+"found": 20811,
+"loc": "NYC",
+"posted": 20811,
+"role": "Ocean Data Applications Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004"
 },
 "oclc|engineer security": {
 "company": "OCLC",
@@ -29949,6 +30017,18 @@
 "role": "Data Analyst Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/28A"
+},
+"vallourec|analytics business data development": {
+"company": "Vallourec",
+"degrees": [
+"Bachelor's"
+],
+"found": 20811,
+"loc": "Houston, TX",
+"posted": 20811,
+"role": "Business Development Data & Analytics Intern",
+"src": "simplify",
+"url": "https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=5cea6a83-65fd-415d-b9da-adfb5867aaca"
 },
 "vallourec|business chain intelligence planning supply": {
 "company": "Vallourec",
