@@ -1,18 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 00:30 UTC · 7 new listings_
+_Updated 2026-12-24 00:30 UTC · 0 new listings_
 
-## New listings (7) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Cigna** | Operations Leadership Development Program (OLDP) Summer Intern | Bloomfield, CT | zapplyjobs | [apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Operations-Leadership-Development-Program--OLDP--Summer-Intern_26015512?utm_source=zapply) |
-| today | **Cincinnati Financial** | Data Science Intern | Fairfield, OH (+1 more) | SimplifyJobs | [apply](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) |
-| today | **Genentech** | 2027 Fall Intern -  Pharma Technical Development Program - Purification, Microbiology, and... | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079?utm_source=zapply) |
-| today | **Metropolitan Transportation Authority** | Ridership Analysis Modeling Intern | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false) |
-| today | **OceanX** | Data & AI Intern | NYC (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) |
-| today | **OceanX** | Ocean Data Applications Intern | NYC | SimplifyJobs | [apply](https://job-boards.greenhouse.io/oceanx/jobs/6301906004) |
-| today | **Vallourec** | Business Development Data & Analytics Intern | Houston, TX | SimplifyJobs | [apply](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=5cea6a83-65fd-415d-b9da-adfb5867aaca) |
+Nothing new this run.
 
 ## Watched company portals
 
