@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 16:00 UTC · 3 new listings_
+_Updated 2026-12-24 16:30 UTC · 1 new listing_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **JLL** | Data Center Engineering & Project Management Summer 2027 Internship - Bear, DE | Bear, DE | zapplyjobs | [apply](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bear-DE/Data-Center-Engineering---Project-Management-Summer-2027-Internship---Bear--DE_REQ556266-1?utm_source=zapply) |
-| today | **Summit Credit Union** | Data Analyst Intern | Cottage Grove, WI (+1 more) | SimplifyJobs | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) |
-| today | **Summit Credit Union** | Software/Application Engineer Intern | Cottage Grove, WI (+1 more) | SimplifyJobs | [apply](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) |
+| today | **Evolve Technology** | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA (+1 more) | SimplifyJobs | [apply](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply) |
 
 ## Watched company portals
 
