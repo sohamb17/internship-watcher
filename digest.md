@@ -1,18 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 01:00 UTC · 7 new listings_
+_Updated 2026-12-24 01:30 UTC · 1 new listing_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Internship, Equipment Engineer, Lithography, Terafab (Summer 2027) | AUSTIN, TX, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293825?utm_source=zapply) |
-| 1d ago | **Amperesand** | Software Intern, Factory & Ops | Reno, NV, United States | Jobright | [apply](https://jobright.ai/jobs/info/6abc3f35a9a644f96568b1cb?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Cornell Fitness Centers** | Software Engineering Intern | Newport News, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c56377906d2159fe4a9d1?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Cornell Fitness Centers** | Web Marketing Intern - Front-end Developer | Waco, TX, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c563ba09435ffa57723cd?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Pegasystems** | Cloud Engineering Intern | Waltham, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c2f8e3e6a59afa76cc4a2?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Pegasystems** | UI Engineering Intern | Waltham, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2c2f94a09435ffa57711ce?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Silna Health** | AI Deployment Analyst Intern | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) |
+| today | ⭐ **ByteDance** | Software Engineer Project Intern, AI Agent Security | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/28L) |
 
 ## Watched company portals
 
