@@ -1439,6 +1439,16 @@
 "src": "zapply",
 "url": "https://amgen.wd1.myworkdayjobs.com/en-US/careers?q=R-264802"
 },
+"amperesand|factory ops software": {
+"company": "Amperesand",
+"degrees": [],
+"found": 20811,
+"loc": "Reno, NV, United States",
+"posted": 20810,
+"role": "Software Intern, Factory & Ops",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6abc3f35a9a644f96568b1cb?utm_campaign=1079&utm_source=git"
+},
 "amtrak|engineer system": {
 "company": "Amtrak",
 "degrees": [
@@ -7231,6 +7241,26 @@
 "role": "Software Development Intern",
 "src": "simplify",
 "url": "https://campus-us-corgan.icims.com/jobs/4109/job?mobile=true&needsRedirect=false"
+},
+"cornellfitnesscenters|developer end front marketing web": {
+"company": "Cornell Fitness Centers",
+"degrees": [],
+"found": 20811,
+"loc": "Waco, TX, United States",
+"posted": 20810,
+"role": "Web Marketing Intern - Front-end Developer",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2c563ba09435ffa57723cd?utm_campaign=1079&utm_source=git"
+},
+"cornellfitnesscenters|engineering software": {
+"company": "Cornell Fitness Centers",
+"degrees": [],
+"found": 20811,
+"loc": "Newport News, VA, United States",
+"posted": 20810,
+"role": "Software Engineering Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2c56377906d2159fe4a9d1?utm_campaign=1079&utm_source=git"
 },
 "cornerstonepartners|ai automation": {
 "company": "CornerStone Partners",
@@ -21645,6 +21675,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b2c03c2b9c5ea21ace0a5b3?utm_campaign=1079&utm_source=git"
 },
+"pegasystems|cloud engineering": {
+"company": "Pegasystems",
+"degrees": [],
+"found": 20811,
+"loc": "Waltham, MA, United States",
+"posted": 20810,
+"role": "Cloud Engineering Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2c2f8e3e6a59afa76cc4a2?utm_campaign=1079&utm_source=git"
+},
 "pegasystems|engineer genai software": {
 "company": "Pegasystems",
 "degrees": [],
@@ -21664,6 +21704,16 @@
 "role": "Software Engineer Intern",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b2c03c4b9c5ea21ace0a5b5?utm_campaign=1079&utm_source=git"
+},
+"pegasystems|engineering ui": {
+"company": "Pegasystems",
+"degrees": [],
+"found": 20811,
+"loc": "Waltham, MA, United States",
+"posted": 20810,
+"role": "UI Engineering Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b2c2f94a09435ffa57711ce?utm_campaign=1079&utm_source=git"
 },
 "pella|software": {
 "company": "Pella",
@@ -25664,6 +25714,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1MF"
 },
+"silnahealth|ai analyst deployment": {
+"company": "Silna Health",
+"degrees": [],
+"found": 20811,
+"loc": "NYC",
+"posted": 20810,
+"role": "AI Deployment Analyst Intern",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true"
+},
 "silnahealth|ai applied engineer": {
 "company": "Silna Health",
 "degrees": [],
@@ -27632,6 +27692,16 @@
 "role": "Software Engineer Intern - Service Engineering Toolbox Team",
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/293239"
+},
+"tesla|engineer equipment lithography terafab": {
+"company": "Tesla",
+"degrees": [],
+"found": 20811,
+"loc": "AUSTIN, TX, United States",
+"posted": 20811,
+"role": "Internship, Equipment Engineer, Lithography, Terafab (Summer 2027)",
+"src": "zapply",
+"url": "https://www.tesla.com/careers/search/job/293825?utm_source=zapply"
 },
 "tesla|engineer equipment subfab systems terafab": {
 "company": "Tesla",
