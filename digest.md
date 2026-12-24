@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 19:30 UTC · 0 new listings_
+_Updated 2026-12-24 20:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **ZOVU** | Mobile Application Developer Internship (Remote) | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2d5e0c7dc005e5d757556f?utm_campaign=1079&utm_source=git) |
+| 78d ago | **Lansing Board of Water & Light** | Geographical Information System Intern | Lansing, MI | SimplifyJobs | [apply](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506) |
 
 ## Watched company portals
 
