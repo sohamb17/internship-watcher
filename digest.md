@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 14:30 UTC · 1 new listing_
+_Updated 2026-12-24 15:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Guardant Health** | AI/Data Science Intern | Palo Alto, CA | SimplifyJobs | [apply](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) |
+| today | **SAP** | SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud | Shanghai, VA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2d108ec470f06583e47a8b?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
