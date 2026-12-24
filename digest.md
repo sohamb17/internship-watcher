@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 02:30 UTC · 1 new listing_
+_Updated 2026-12-24 03:00 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **Evolve Technology** | ML Engineer Intern, Edge AI & Model Optimization (Summer 27) | Waltham, Massachusetts, United States | zshah101 | [apply](https://apply.workable.com/evolv-technology/j/46D1F60503/) |
+| today | **CLO Virtual Fashion** | R&D Intern<br>Master's/PhD | United States | SimplifyJobs | [apply](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) |
+| today | **Consumers Credit Union** | Enterprise Data Solutions Intern | Lake Forest, IL | SimplifyJobs | [apply](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) |
 
 ## Watched company portals
 
