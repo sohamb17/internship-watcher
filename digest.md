@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 03:00 UTC · 1 new listing_
+_Updated 2026-12-25 03:30 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **American Trim** | Artificial Intelligence Co-op | Sidney, OH | SimplifyJobs | [apply](https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d) |
+| today | **Airborne Maintenance and Engineering Services** | Software Engineer Intern | Wilmington, OH (+1 more) | SimplifyJobs | [apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
 
 ## Watched company portals
 
