@@ -1,31 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 20:30 UTC · 20 new listings_
+_Updated 2026-12-25 21:00 UTC · 10 new listings_
 
-## New listings (20) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| no date · seen today | **Astera Labs** | Product Applications Engineer Intern (Custom Silicon) | San Jose, CA | Company portals | [apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) |
-| today | **BetaNXT** | Product Engineering Intern | Cary, NC | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99) |
-| today | **Drive Medical** | Software Engineer 1 Intern | Somerset, PA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) |
-| today | **Glenmede** | Automation and AI Co-op | Philadelphia, PA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403) |
-| today | **ITC Holdings** | GIS Intern | Novi, MI | SimplifyJobs | [apply](https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223) |
-| today | **Lockheed Martin** | AI Software Engineer Intern - Enterprise Business Services | Atlanta, GA (+2 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478497993) |
-| today | **Lockheed Martin** | Computer Vision Summer Intern - Space<br>Master's | Littleton, CO | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478412396) |
-| today | **Lockheed Martin** | Cyber Software Engineer Intern - Space | Herndon, VA (+2 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477642584) |
-| today | **Lockheed Martin** | Data Engineer Intern - Enterprise Business Services | Colorado (+1 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478360352) |
-| today | **Lockheed Martin** | Engineering Intern - RMS Core | Mt Laurel Township, NJ (+1 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
-| today | **Lockheed Martin** | Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services | Fort Worth, TX | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477363194) |
-| today | **Lockheed Martin** | Software Engineer Intern - RMS Core | Orlando, FL (+2 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923) |
-| today | **Lockheed Martin** | Software Engineer Intern - Simulation, RMS Core | Orlando, FL | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478289395) |
-| today | **Lockheed Martin** | Software Engineer Intern - Space | Littleton, CO (+2 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477854794) |
-| today | **Lockheed Martin** | Software Engineer Intern - Technical, Space | Herndon, VA (+1 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477645556) |
-| today | **Lockheed Martin** | Software Intern - Technical, RMS Sikorsky Core | Jupiter, FL | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478410895) |
-| today | **Los Angeles Capital** | Business Systems Engineering Intern | LA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071757717_5&requisitionId=9201071757717_5) |
-| today | **Mapei** | Analytics Specialist Intern | Deerfield Beach, FL (+1 more) | SimplifyJobs | [apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) |
-| today | **Northrop Grumman Federal Credit Union** | Data Analyst Intern | Gardena, CA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23) |
-| 189d ago | **PHI Aviation** | HSEQ Intern | Lafayette, LA | SimplifyJobs | [apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/HSEQ-Intern_REQ002034-1) |
+| 1d ago | ⭐ **ByteDance** | Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start | San Jose, California | zapplyjobs | [apply](https://joinbytedance.com/search/7673617571165620533?utm_source=zapply) |
+| today | **Areté Associates** | Physics and Scientific Computing Intern - Math | Northridge, LA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201091522967_126&requisitionId=9201091522967_126) |
+| today | **Areté Associates** | Science & Software Development Intern | Falls Church, VA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368) |
+| today | **Areté Associates** | Scientific Computing Intern | Northridge, LA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1) |
+| today | **Randa Apparel & Accessories** | Data Analyst Intern | Farmers Branch, TX | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1) |
+| today | **Randa Apparel & Accessories** | IT Product/Project Management Intern | Rosemont, IL | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) |
+| today | **SMS group** | Systems Engineering Co-op Intern | Pittsburgh, PA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58) |
+| 1d ago | **Chartway Federal Credit Union** | Core Developer Intern | Virginia Beach, VA | vanshb03 | [apply](https://go.vansh.nyc/29X) |
+| 70d ago | **MS Transverse Insurance Group** | Data Engineer Intern | NYC | SimplifyJobs | [apply](https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089) |
+| 71d ago | **Fossil Group** | People Analytics Intern | Richardson, TX | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/fossil/CANDIDATEPORTAL/jobs/7301) |
 
 ## Watched company portals
 

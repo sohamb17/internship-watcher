@@ -2343,6 +2343,45 @@
 "src": "simplify",
 "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Data-Scientist-Intern---February-2027---NYC_JR1002271"
 },
+"aretassociates|computing math physics scientific": {
+"company": "Areté Associates",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Northridge, LA",
+"posted": 20812,
+"role": "Physics and Scientific Computing Intern - Math",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201091522967_126&requisitionId=9201091522967_126"
+},
+"aretassociates|computing scientific": {
+"company": "Areté Associates",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Northridge, LA",
+"posted": 20812,
+"role": "Scientific Computing Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1"
+},
+"aretassociates|development science software": {
+"company": "Areté Associates",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Falls Church, VA",
+"posted": 20812,
+"role": "Science & Software Development Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368"
+},
 "arete|development science software": {
 "company": "Arete",
 "degrees": [],
@@ -5190,6 +5229,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1s7"
 },
+"bytedance|data edge engineer engineering global reliability site start video": {
+"company": "ByteDance",
+"degrees": [],
+"found": 20812,
+"loc": "San Jose, California",
+"posted": 20811,
+"role": "Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
+"src": "zapply",
+"url": "https://joinbytedance.com/search/7673617571165620533?utm_source=zapply"
+},
 "bytedance|database engineer relational software": {
 "company": "ByteDance",
 "degrees": [],
@@ -6133,6 +6182,16 @@
 "role": "Digital Integration Intern",
 "src": "simplify",
 "url": "https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Digital-Integration-Intern--Year-Round-_R08129"
+},
+"chartwayfederalcreditunion|core developer": {
+"company": "Chartway Federal Credit Union",
+"degrees": [],
+"found": 20812,
+"loc": "Virginia Beach, VA",
+"posted": 20811,
+"role": "Core Developer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/29X"
 },
 "chicagotransitauthority|analysis asset computer data safety": {
 "company": "Chicago Transit Authority",
@@ -10311,6 +10370,19 @@
 "role": "Productivity Engineering Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003"
+},
+"fossil|analytics people": {
+"company": "Fossil Group",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Richardson, TX",
+"posted": 20741,
+"role": "People Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/fossil/CANDIDATEPORTAL/jobs/7301"
 },
 "foundenergy|data engineer": {
 "company": "Found Energy",
@@ -19583,6 +19655,19 @@
 "src": "simplify",
 "url": "https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors"
 },
+"mstransverseinsurance|data engineer": {
+"company": "MS Transverse Insurance Group",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "NYC",
+"posted": 20742,
+"role": "Data Engineer Intern",
+"src": "simplify",
+"url": "https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089"
+},
 "mtbank|analytics corporate mortgage servicing": {
 "company": "M&T Bank",
 "degrees": [],
@@ -23739,6 +23824,28 @@
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04"
 },
+"randaapparelaccessories|analyst data": {
+"company": "Randa Apparel & Accessories",
+"degrees": [],
+"found": 20812,
+"loc": "Farmers Branch, TX",
+"posted": 20812,
+"role": "Data Analyst Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1"
+},
+"randaapparelaccessories|it management product project": {
+"company": "Randa Apparel & Accessories",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Rosemont, IL",
+"posted": 20812,
+"role": "IT Product/Project Management Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1"
+},
 "raveaerospace|automation engineering software test": {
 "company": "RAVE Aerospace",
 "degrees": [],
@@ -26751,6 +26858,19 @@
 "role": "AI Engineer Intern, R&D",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1gP"
+},
+"sms|engineering systems": {
+"company": "SMS group",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Pittsburgh, PA",
+"posted": 20812,
+"role": "Systems Engineering Co-op Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58"
 },
 "smule|applied research scientist": {
 "company": "Smule",

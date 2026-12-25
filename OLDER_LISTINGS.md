@@ -920,6 +920,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **AiDash** | Software Engineer Intern - Backend | Palo Alto, CA | [Apply](https://job-boards.greenhouse.io/aidashinc/jobs/4436057009) | 70d |
 | **Healthpeak Properties** | Forward Deployed Software Engineer Intern | NYC | [Apply](https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship) | 70d |
 | **Hilb Group** | Benefits Analytics Intern | Hunt Valley, Cockeysville, MD | [Apply](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Hunt-Valley-MD/Benefits-Analytics-Intern_JR100866) | 70d |
+| **MS Transverse Insurance Group** | Data Engineer Intern | NYC | [Apply](https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089) | 70d |
 | **Ryan** | Application Development Intern | Plano, TX | [Apply](https://ryan.wd1.myworkdayjobs.com/Students-Graduates/job/Plano/Summer-2027-Intern--Application-Development_R0020820) | 70d |
 | ↳ | Software Development Intern | Plano, TX | [Apply](https://ryan.wd1.myworkdayjobs.com/Students-Graduates/job/Plano/Summer-2027-Intern--Software-Development_R0020822) | 70d |
 | **T-Mobile** | Summer 2027 Software Engineering Intern | Bellevue, Washington | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Intern_REQ368322) | 70d |
@@ -931,6 +932,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Engramme** | Back-End Software Engineer Co-op Intern | SF | [Apply](https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696/application?embed=true) | 71d |
 | ↳ | Full-Stack Software Engineer Co-op Intern | SF | [Apply](https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2/application?embed=true) | 71d |
 | ↳ | Machine Learning Engineer Co-op Intern | SF | [Apply](https://jobs.ashbyhq.com/engramme/36691537-e0fd-4aa9-9fcd-2618b433fac1/application?embed=true) | 71d |
+| **Fossil Group** | People Analytics Intern | Richardson, TX | [Apply](https://jobs.dayforcehcm.com/en-US/fossil/CANDIDATEPORTAL/jobs/7301) | 71d |
 | **General Motors** | AI/ML Engineer Intern - Mapping - Masters 🎓 | Warren, MI | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-ML-Engineer--Mapping--Masters-_JR-202622539) | 71d |
 | ↳ | Embodied AI Research Intern 🎓 | Sunnyvale, CA | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--AI-Research--Embodied-AI--Masters-_JR-202622535) | 71d |
 | **Hewlett Packard Enterprise** | AI & HPC Performance Engineering Intern | Spring, TX | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/AI---HPC-Performance-Engineering-Intern_1213397) | 71d |
