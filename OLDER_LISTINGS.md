@@ -643,6 +643,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Smith+Nephew** | AI Engineer Intern, R&D | Andover, MA | [Apply](https://go.vansh.nyc/1gP) | 51d |
 | **STARKEY DE MÉXICO S.A. DE C.V.** | Software Engineering Intern | Eden Prairie, MN | [Apply](https://go.vansh.nyc/1j1) | 51d |
 | **Stevens Capital Management** | Developer Internship | Radnor, PA | [Apply](https://job-boards.greenhouse.io/scm/jobs/721888) | 51d |
+| **Tepa** | Environmental GIS Intern | Denver, CO | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) | 51d |
 | **Toyota Research Institute** | Human-Centered AI Research Intern, Human Language Models | Los Altos, CA | [Apply](https://jobs.lever.co/tri/d4184c04-b963-489a-9a0b-91bc57d6267e) | 51d |
 | ↳ | Robotics Research Intern, Manipulation | Los Altos, CA | [Apply](https://jobs.lever.co/tri/17acdd1f-f234-4a30-a313-34be94a1adcd) | 51d |
 | **Vizient** | Pharmacy Aggregation Intern | Washington, DC / Centennial, CO / Remote in USA / Edina, MN | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Pharmacy-Aggregation_35995R-1) | 51d |
@@ -680,6 +681,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Orange County Transportation Authority** | Bus Operations & Scheduling Intern | Orange, CA | [Apply](https://wd1.myworkdaysite.com/recruiting/octa/OCTA_Careers/job/Orange-CA/Intern--Bus-Operations---Scheduling_JR309-1) | 52d |
 | **REGENT** | Commercial Business Development Data Intern | North Kingstown, RI | [Apply](https://jobs.ashbyhq.com/regent/c32af35c-d7bc-4124-834b-7d35cf51dc7b/application?embed=true) | 52d |
 | **T-Mobile** | Summer 2027 T-Ads Software Engineering Internship | Philadelphia, Pennsylvania | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381234) | 52d |
+| **Tepa** | Environmental Data Analyst Intern | Denver, CO | [Apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274) | 52d |
 | **The Mosaic Company** | Artificial Intelligence Co-op | Tampa, FL | [Apply](https://go.vansh.nyc/1dB) | 52d |
 | **Tria Federal** | Growth Operations Intern | Arlington County, Arlington, VA | [Apply](https://triafed.com/jobs/?gh_jid=5470246008) | 52d |
 | **Trilogy Health Services** | Value Based Care Finance Intern | Louisville, KY | [Apply](https://jobs.trilogyhs.com/jobs/213634?icims=1&lang=en-us) | 52d |
@@ -789,6 +791,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **JP Morgan Chase** | Quant AI Associate Intern 🎓 | Palo Alto, CA | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803936) | 59d |
 | **Keysight Technologies** | Application Development Intern | Santa Rosa, CA | [Apply](https://jobs.keysight.com/jobs/55157?icims=1) | 59d |
 | **Lila Sciences** | Reaction Prediction & Benchmarking Co-op 🎓 | Cambridge, MA / SF | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4465064009) | 59d |
+| **Lindt & Sprüngli** | Environmental Intern | Stratham, NH | [Apply](https://lindtspruengli.wd103.myworkdayjobs.com/lindtspruengligroupcareers/job/Stratham-New-Hampshire/Environmental-Intern_JR104131) | 59d |
 | **Mayo Clinic** | Graduate Engineer Intern - Software Development | Rochester, MN | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190) | 59d |
 | **Mercor** | Research Engineer Intern - Benchmarking | SF | [Apply](https://jobs.ashbyhq.com/mercor/2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae/application?embed=true) | 59d |
 | ↳ | Research Engineer Intern - Multiple Teams | SF | [Apply](https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca/application?embed=true) | 59d |

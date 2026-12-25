@@ -1,13 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 00:00 UTC · 2 new listings_
+_Updated 2026-12-25 00:30 UTC · 3 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Evolv Technologies** | Applied Scientist Intern, CV & Sensor Fusion | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/298) |
-| 108d ago | **Meijer** | Data Science Intern | Grand Rapids, MI | SimplifyJobs | [apply](https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579) |
+| 51d ago | **Tepa** | Environmental GIS Intern | Denver, CO | SimplifyJobs | [apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
+| 52d ago | **Tepa** | Environmental Data Analyst Intern | Denver, CO | SimplifyJobs | [apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274) |
+| 59d ago | **Lindt & Sprüngli** | Environmental Intern | Stratham, NH | SimplifyJobs | [apply](https://lindtspruengli.wd103.myworkdayjobs.com/lindtspruengligroupcareers/job/Stratham-New-Hampshire/Environmental-Intern_JR104131) |
 
 ## Watched company portals
 
