@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 01:00 UTC · 1 new listing_
+_Updated 2026-12-25 01:30 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 2d ago | **Primordiant** | Robot Software Intern | Menlo Park, CA (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true) |
+| today | 🔥 **Tesla** | Internship, Drive Systems Engineering, Fault Response (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/292191?utm_source=zapply) |
+| today | 🔥 **Tesla** | Internship, Robotics CAE Mechanical Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/292290?utm_source=zapply) |
 
 ## Watched company portals
 
