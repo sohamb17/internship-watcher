@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 15:00 UTC · 0 new listings_
+_Updated 2026-12-25 15:30 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 2d ago | **Takeda** | Manufacturing Science AI/ML Intern | Round Lake, IL | SimplifyJobs | [apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740) |
+| 3d ago | **Takeda** | Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | SimplifyJobs | [apply](https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743) |
+| 4d ago | **Takeda** | Business Excellence Intern | Round Lake, IL | SimplifyJobs | [apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739) |
+| 9d ago | **Takeda** | Quality Systems Improvement Intern | Lexington, MA | SimplifyJobs | [apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710) |
+| 9d ago | **Takeda** | Quality Systems Intern | Lexington, MA | SimplifyJobs | [apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999) |
 
 ## Watched company portals
 
