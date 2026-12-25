@@ -11852,6 +11852,18 @@
 "src": "simplify",
 "url": "https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1"
 },
+"greatwestcasualty|developer it systems": {
+"company": "Great West Casualty Company",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Iowa / South Dakota / Minnesota / Nebraska / South Sioux Cit",
+"posted": 20812,
+"role": "Systems Developer Intern - IT",
+"src": "simplify",
+"url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106"
+},
 "greenlancer|engineer software": {
 "company": "GreenLancer",
 "degrees": [
@@ -25908,6 +25920,16 @@
 "src": "simplify",
 "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094"
 },
+"siemens|ai design driven engineer simulation system": {
+"company": "Siemens",
+"degrees": [],
+"found": 20812,
+"loc": "Remote in USA / Princeton, NJ",
+"posted": 20812,
+"role": "System Simulation and AI-driven Design Engineer Intern",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763"
+},
 "siemens|ai developer i software t": {
 "company": "Siemens",
 "degrees": [],
@@ -25940,6 +25962,18 @@
 "src": "simplify",
 "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442"
 },
+"siemens|collaboration development lifecycle software": {
+"company": "Siemens",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Troy, MI / Livonia, MI",
+"posted": 20812,
+"role": "Software Development Intern - Lifecycle Collaboration Software",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096"
+},
 "siemens|design eda engineering physical product": {
 "company": "Siemens",
 "degrees": [],
@@ -25949,6 +25983,20 @@
 "role": "Physical Design & Product Engineering Intern, EDA",
 "src": "vansh",
 "url": "https://go.vansh.nyc/29p"
+},
+"siemens|developer software": {
+"company": "Siemens",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20812,
+"loc": "Burlington, MA",
+"posted": 20812,
+"role": "Software Developer Intern",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925"
 },
 "siemens|development eda software": {
 "company": "Siemens",
@@ -25999,6 +26047,19 @@
 "role": "Software Development Intern - Simulation and Test Solutions",
 "src": "simplify",
 "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928"
+},
+"siemens|dynamics fluid ml scientific simulations": {
+"company": "Siemens",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20812,
+"loc": "Remote in USA / Princeton, NJ",
+"posted": 20812,
+"role": "Scientific ML for Fluid Dynamics Simulations Intern",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764"
 },
 "siemens|engineer engineering product software": {
 "company": "Siemens",
