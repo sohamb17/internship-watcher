@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 14:00 UTC · 2 new listings_
+_Updated 2026-12-25 14:30 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Kent Worldwide** | Marketing Analyst Intern | Muscatine, IA | SimplifyJobs | [apply](https://recruiting2.ultipro.com/KEN1011KENT/JobBoard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/OpportunityDetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71) |
-| today | **Metropolitan Family Services** | Business Intelligence Intern - Information Systems Department | Chicago, IL | SimplifyJobs | [apply](https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981) |
+Nothing new this run.
 
 ## Watched company portals
 
