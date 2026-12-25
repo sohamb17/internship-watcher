@@ -1,8 +1,39 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 16:01 UTC · 0 new listings_
+_Updated 2026-12-25 16:30 UTC · 28 new listings_
 
-Nothing new this run.
+## New listings (28) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | ⭐ **IBM** | AI Foundations Research Co-op | Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632) |
+| today | ⭐ **IBM** | AI Foundations Research Intern - Research Scientist | Cambridge, MA / San Jose, CA / Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827) |
+| today | ⭐ **IBM** | AI Foundations Research Intern - Software Engineer | Cambridge, MA / San Jose, CA / Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307) |
+| today | ⭐ **IBM** | AI Software Engineer Intern | San Jose, CA / Durham, NC / NYC / Poughkeepsie, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214) |
+| today | ⭐ **IBM** | AI-Native Hardware-Software Co-design Research Intern<br>Master's/PhD | San Jose, CA / Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725) |
+| today | ⭐ **IBM** | Application Developer Intern | Buffalo, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797) |
+| today | ⭐ **IBM** | Data Engineer Intern - AI & Analytics | Baton Rouge, LA (+1 more) | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818) |
+| today | ⭐ **IBM** | Data Engineer Intern - Data Services | Baton Rouge, LA | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824) |
+| today | ⭐ **IBM** | Quantum Algorithms and Quantum Machine Learning Intern | Chicago, IL | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433) |
+| today | ⭐ **IBM** | Quantum Control Distributed Runtime Intern | Cambridge, MA / Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145) |
+| today | ⭐ **IBM** | Quantum Data Analyst Intern<br>Master's/PhD | Cambridge, MA / San Jose, CA / Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431) |
+| today | ⭐ **IBM** | Quantum Data Scientist Intern | Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776) |
+| today | ⭐ **IBM** | Quantum Error Correction Theory Intern | Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910) |
+| today | ⭐ **IBM** | Quantum Performance and Demonstrations Intern<br>Master's/PhD | Cambridge, MA / San Jose, CA / Yorktown Heights, NY | SimplifyJobs | [apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798) |
+| today | **Hendrickson** | Artificial Intelligence Engineering Intern Co-op | Woodridge, IL | SimplifyJobs | [apply](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906) |
+| today | **Hendrickson** | Machine Learning Co-op | Canton, OH (+1 more) | SimplifyJobs | [apply](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106) |
+| today | **iA** | Data Analyst Intern | Binghamton, NY | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1) |
+| today | **Shape Corp** | Digital Transformation Engineer Intern | Grand Haven, MI | SimplifyJobs | [apply](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900) |
+| today | **Siemens** | 3D Tech Intern | Huntsville, AL | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532094) |
+| today | **Siemens** | AI Software Developer Intern - T&I | Mason, OH | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531443) |
+| today | **Siemens** | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote in USA (+1 more) | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532871) |
+| today | **Siemens** | Physical Design & Product Engineering Intern, EDA | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/29p) |
+| today | **Siemens** | Software Developer Intern - Lifecycle Collaboration Software | Mason, OH (+1 more) | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531442) |
+| today | **Siemens** | Software Development Intern - EDA | Burlington, MA (+1 more) | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531926) |
+| today | **Siemens** | Software Development Intern - LCS | Mason, OH (+2 more) | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532095) |
+| today | **Siemens** | Software Development Intern - Simulation and Test Solutions | Remote in USA (+1 more) | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531928) |
+| today | **Siemens** | Software Engineer Intern - Product Engineering Software | Costa Mesa, CA (+1 more) | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532917) |
+| today | **Southern First Bank** | Information Technology Intern | Greenville, SC | SimplifyJobs | [apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783) |
 
 ## Watched company portals
 

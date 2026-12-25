@@ -12153,6 +12153,28 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Ds"
 },
+"hendrickson|artificial engineering intelligence": {
+"company": "Hendrickson",
+"degrees": [],
+"found": 20812,
+"loc": "Woodridge, IL",
+"posted": 20812,
+"role": "Artificial Intelligence Engineering Intern Co-op",
+"src": "simplify",
+"url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906"
+},
+"hendrickson|learning machine": {
+"company": "Hendrickson",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Canton, OH",
+"posted": 20812,
+"role": "Machine Learning Co-op",
+"src": "simplify",
+"url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106"
+},
 "henryfordhealth|analytics college data": {
 "company": "Henry Ford Health",
 "degrees": [
@@ -13060,6 +13082,175 @@
 "role": "Data & Integration Intern",
 "src": "simplify",
 "url": "https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Milwaukee-WI/Data---Integration-Internship_JR100404"
+},
+"ia|analyst data": {
+"company": "iA",
+"degrees": [],
+"found": 20812,
+"loc": "Binghamton, NY",
+"posted": 20812,
+"role": "Data Analyst Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1"
+},
+"ibm|ai analytics data engineer": {
+"company": "IBM",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Baton Rouge, LA",
+"posted": 20812,
+"role": "Data Engineer Intern - AI & Analytics",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818"
+},
+"ibm|ai design hardware native research software": {
+"company": "IBM",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20812,
+"loc": "San Jose, CA / Yorktown Heights, NY",
+"posted": 20812,
+"role": "AI-Native Hardware-Software Co-design Research Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725"
+},
+"ibm|ai engineer foundations research software": {
+"company": "IBM",
+"degrees": [],
+"found": 20812,
+"loc": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+"posted": 20812,
+"role": "AI Foundations Research Intern - Software Engineer",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307"
+},
+"ibm|ai engineer software": {
+"company": "IBM",
+"degrees": [],
+"found": 20812,
+"loc": "San Jose, CA / Durham, NC / NYC / Poughkeepsie, NY",
+"posted": 20812,
+"role": "AI Software Engineer Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214"
+},
+"ibm|ai foundations research": {
+"company": "IBM",
+"degrees": [],
+"found": 20812,
+"loc": "Yorktown Heights, NY",
+"posted": 20812,
+"role": "AI Foundations Research Co-op",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632"
+},
+"ibm|ai foundations research scientist": {
+"company": "IBM",
+"degrees": [],
+"found": 20812,
+"loc": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+"posted": 20812,
+"role": "AI Foundations Research Intern - Research Scientist",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827"
+},
+"ibm|algorithms learning machine quantum": {
+"company": "IBM",
+"degrees": [],
+"found": 20812,
+"loc": "Chicago, IL",
+"posted": 20812,
+"role": "Quantum Algorithms and Quantum Machine Learning Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433"
+},
+"ibm|analyst data quantum": {
+"company": "IBM",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20812,
+"loc": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+"posted": 20812,
+"role": "Quantum Data Analyst Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431"
+},
+"ibm|application developer": {
+"company": "IBM",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Buffalo, NY",
+"posted": 20812,
+"role": "Application Developer Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797"
+},
+"ibm|control distributed quantum runtime": {
+"company": "IBM",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20812,
+"loc": "Cambridge, MA / Yorktown Heights, NY",
+"posted": 20812,
+"role": "Quantum Control Distributed Runtime Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145"
+},
+"ibm|correction error quantum theory": {
+"company": "IBM",
+"degrees": [],
+"found": 20812,
+"loc": "Yorktown Heights, NY",
+"posted": 20812,
+"role": "Quantum Error Correction Theory Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910"
+},
+"ibm|data engineer services": {
+"company": "IBM",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Baton Rouge, LA",
+"posted": 20812,
+"role": "Data Engineer Intern - Data Services",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824"
+},
+"ibm|data quantum scientist": {
+"company": "IBM",
+"degrees": [],
+"found": 20812,
+"loc": "Yorktown Heights, NY",
+"posted": 20812,
+"role": "Quantum Data Scientist Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776"
+},
+"ibm|demonstrations performance quantum": {
+"company": "IBM",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20812,
+"loc": "Cambridge, MA / San Jose, CA / Yorktown Heights, NY",
+"posted": 20812,
+"role": "Quantum Performance and Demonstrations Intern",
+"src": "simplify",
+"url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798"
 },
 "ibotta|business intelligence": {
 "company": "ibotta",
@@ -25429,6 +25620,18 @@
 "src": "simplify",
 "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df"
 },
+"shape|digital engineer transformation": {
+"company": "Shape Corp",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Grand Haven, MI",
+"posted": 20812,
+"role": "Digital Transformation Engineer Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900"
+},
 "sharkninja|advanced august development engineering firmware may to": {
 "company": "SharkNinja",
 "degrees": [],
@@ -25695,6 +25898,83 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/26y"
 },
+"siemens|3d tech": {
+"company": "Siemens",
+"degrees": [],
+"found": 20812,
+"loc": "Huntsville, AL",
+"posted": 20812,
+"role": "3D Tech Intern",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094"
+},
+"siemens|ai developer i software t": {
+"company": "Siemens",
+"degrees": [],
+"found": 20812,
+"loc": "Mason, OH",
+"posted": 20812,
+"role": "AI Software Developer Intern - T&I",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443"
+},
+"siemens|board electronic engineer infrastructure security software systems": {
+"company": "Siemens",
+"degrees": [],
+"found": 20812,
+"loc": "Remote in USA",
+"posted": 20812,
+"role": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871"
+},
+"siemens|collaboration developer lifecycle software": {
+"company": "Siemens",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Mason, OH",
+"posted": 20812,
+"role": "Software Developer Intern - Lifecycle Collaboration Software",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442"
+},
+"siemens|design eda engineering physical product": {
+"company": "Siemens",
+"degrees": [],
+"found": 20812,
+"loc": "Santa Clara, CA",
+"posted": 20812,
+"role": "Physical Design & Product Engineering Intern, EDA",
+"src": "vansh",
+"url": "https://go.vansh.nyc/29p"
+},
+"siemens|development eda software": {
+"company": "Siemens",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Burlington, MA",
+"posted": 20812,
+"role": "Software Development Intern - EDA",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926"
+},
+"siemens|development lcs software": {
+"company": "Siemens",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Mason, OH",
+"posted": 20812,
+"role": "Software Development Intern - LCS",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095"
+},
 "siemens|development ops research software sw": {
 "company": "Siemens",
 "degrees": [
@@ -25707,6 +25987,31 @@
 "role": "Graduate Research and Software Development Intern - Ops-Sw",
 "src": "simplify",
 "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027"
+},
+"siemens|development simulation software solutions test": {
+"company": "Siemens",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Remote in USA",
+"posted": 20812,
+"role": "Software Development Intern - Simulation and Test Solutions",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928"
+},
+"siemens|engineer engineering product software": {
+"company": "Siemens",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Costa Mesa, CA",
+"posted": 20812,
+"role": "Software Engineer Intern - Product Engineering Software",
+"src": "simplify",
+"url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917"
 },
 "sierranevada|ai": {
 "company": "Sierra Nevada Corporation",
@@ -26344,6 +26649,19 @@
 "role": "Data Engineer Intern",
 "src": "simplify",
 "url": "https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=87bde30a-d527-4d94-880d-db1a93afa941"
+},
+"southernfirstbank|information technology": {
+"company": "Southern First Bank",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Greenville, SC",
+"posted": 20812,
+"role": "Information Technology Intern",
+"src": "simplify",
+"url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783"
 },
 "southernmississippitrading|ai analytics business": {
 "company": "Southern Mississippi Trading",
