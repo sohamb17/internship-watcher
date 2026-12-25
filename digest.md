@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 17:00 UTC · 5 new listings_
+_Updated 2026-12-25 17:30 UTC · 0 new listings_
 
-## New listings (5) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Great West Casualty Company** | Systems Developer Intern - IT | Iowa / South Dakota / Minnesota / Nebraska / South Sioux Cit | SimplifyJobs | [apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106) |
-| today | **Siemens** | Scientific ML for Fluid Dynamics Simulations Intern<br>Master's/PhD | Remote in USA / Princeton, NJ | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) |
-| today | **Siemens** | Software Developer Intern | Burlington, MA (+1 more) | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531925) |
-| today | **Siemens** | Software Development Intern - Lifecycle Collaboration Software | Troy, MI / Livonia, MI (+1 more) | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/532096) |
-| today | **Siemens** | System Simulation and AI-driven Design Engineer Intern | Remote in USA / Princeton, NJ | SimplifyJobs | [apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763) |
+Nothing new this run.
 
 ## Watched company portals
 
