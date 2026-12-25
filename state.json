@@ -429,7 +429,7 @@
 "workday:https://danaher.wd1.myworkdayjobs.com/danaherjobs": 20773,
 "workday:https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career": 20812,
 "workday:https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal": 20812,
-"workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers": 20811,
+"workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers": 20812,
 "workday:https://etsy.wd5.myworkdayjobs.com/Etsy_Careers": 20812,
 "workday:https://flir.wd1.myworkdayjobs.com/flircareers": 20773,
 "workday:https://gaig.wd1.myworkdayjobs.com/GAIG_External": 20777,
@@ -457,7 +457,7 @@
 "workday:https://kla.wd1.myworkdayjobs.com/UR": 20777,
 "workday:https://kla.wd1.myworkdayjobs.com/search": 20773,
 "workday:https://leidos.wd5.myworkdayjobs.com/External": 20773,
-"workday:https://lifefitness.wd1.myworkdayjobs.com/searchLFN": 20808,
+"workday:https://lifefitness.wd1.myworkdayjobs.com/searchLFN": 20812,
 "workday:https://marvell.wd1.myworkdayjobs.com/MarvellCareers2": 20805,
 "workday:https://mastercard.wd1.myworkdayjobs.com/CorporateCareers": 20773,
 "workday:https://mckesson.wd3.myworkdayjobs.com/External_Careers": 20796,
@@ -503,7 +503,41 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20810
 },
-"held": [],
+"held": [
+{
+"company": "Kent Worldwide",
+"degrees": [
+"Bachelor's"
+],
+"dk": "kentworldwide|analyst marketing",
+"found": 20812,
+"loc": "Muscatine, IA",
+"more": null,
+"night": true,
+"posted": 20812,
+"role": "Marketing Analyst Intern",
+"sk": "06ab921c-1662-4672-aa47-bf1adc41bbeb",
+"src": "simplify",
+"url": "https://recruiting2.ultipro.com/KEN1011KENT/JobBoard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/OpportunityDetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71"
+},
+{
+"company": "Metropolitan Family Services",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"dk": "metropolitanfamilyservices|business department information intelligence systems",
+"found": 20812,
+"loc": "Chicago, IL",
+"more": null,
+"night": true,
+"posted": 20812,
+"role": "Business Intelligence Intern - Information Systems Department",
+"sk": "c8cc6bd8-f9fa-49ed-8329-99ba3685528f",
+"src": "simplify",
+"url": "https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -5856,6 +5890,7 @@
 "kentuckyfarmbureauinsurance|analyst application programmer": 20796,
 "kentuckyfarmbureau|analyst application programmer": 20812,
 "kentuckyfarmbureau|assistant business research": 20812,
+"kentworldwide|analyst marketing": 20812,
 "kenworthtruck|advanced engineering mobility tech": 20804,
 "kenworthtruck|autonomous design engineer platform vehicle": 20760,
 "kenworthtruck|data engineering management product resident": 20760,
@@ -6808,6 +6843,7 @@
 "metlife|global metx technology": 20776,
 "metlife|global technology": 20788,
 "metovafederal|ai": 20787,
+"metropolitanfamilyservices|business department information intelligence systems": 20812,
 "metropolitantransportationauthority|analysis emerging modeling ridership talent": 20759,
 "metropolitantransportationauthority|analysis modeling ridership": 20812,
 "metropolitantransportationauthority|analyst center control data power": 20775,
@@ -14093,7 +14129,7 @@
 "workday:https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal:JR15148": 20788,
 "workday:https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal:JR15464": 20812,
 "workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers:R004397": 20805,
-"workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers:R004419": 20811,
+"workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers:R004419": 20812,
 "workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers:R004425": 20805,
 "workday:https://flir.wd1.myworkdayjobs.com/flircareers:REQ29119": 20770,
 "workday:https://flir.wd1.myworkdayjobs.com/flircareers:REQ36193": 20773,
@@ -19599,6 +19635,7 @@
 "0675d97c-b26c-431e-bdde-defc83f8f5d2": 20812,
 "06935586-35ad-484e-8bb6-8a1deb7a0c41": 20812,
 "069dfa9c-8d02-4151-9206-14b22adce975": 20768,
+"06ab921c-1662-4672-aa47-bf1adc41bbeb": 20812,
 "06c059c8-97ea-4a18-89f3-647a18372e06": 20812,
 "06c11bb5-43c4-40be-8e95-f79d8f4b6ee6": 20812,
 "06cae492-38dc-4006-8d0c-4e89e122c1f5": 20761,
@@ -23259,6 +23296,7 @@
 "c8b511a6-31c5-4ba5-843a-97f6c293304c": 20812,
 "c8c7f423-8401-4ef2-a8d6-cab40eedbb2b": 20812,
 "c8c804f9-c25c-4c84-92f3-f6d5d3544b52": 20799,
+"c8cc6bd8-f9fa-49ed-8329-99ba3685528f": 20812,
 "c8e23a58-3dd6-4df5-8717-0a5d2b3ec7fa": 20777,
 "c8f21f2d-6090-47e0-9b3c-d232b71af4e6": 20792,
 "c8f3d852-27aa-4357-9ecb-494029e75b1f": 20759,
