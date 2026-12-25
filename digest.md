@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-24 23:30 UTC · 0 new listings_
+_Updated 2026-12-25 00:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Evolv Technologies** | Applied Scientist Intern, CV & Sensor Fusion | Waltham, MA | vanshb03 | [apply](https://go.vansh.nyc/298) |
+| 108d ago | **Meijer** | Data Science Intern | Grand Rapids, MI | SimplifyJobs | [apply](https://meijer.wd5.myworkdayjobs.com/en-US/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579) |
 
 ## Watched company portals
 
