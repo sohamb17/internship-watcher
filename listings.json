@@ -4900,6 +4900,18 @@
 "src": "ats",
 "url": "https://bostonscientific.eightfold.ai/careers/job/563602814061948"
 },
+"brady|development software": {
+"company": "Brady",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Milwaukee, WI",
+"posted": 20812,
+"role": "Software Development Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506"
+},
 "braze|application security": {
 "company": "Braze",
 "degrees": [],
@@ -11996,6 +12008,19 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e/application?embed=true"
 },
+"halff|analytics data gis infrastructure management": {
+"company": "Halff",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Austin, TX",
+"posted": 20812,
+"role": "GIS Intern - Infrastructure Management & Data Analytics",
+"src": "simplify",
+"url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088"
+},
 "handshake|engineer software": {
 "company": "Handshake",
 "degrees": [],
@@ -15801,6 +15826,67 @@
 "role": "AI Scientist/Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1q2"
+},
+"lgenergysolutionvertech|analyst bess": {
+"company": "LG Energy Solution Vertech",
+"degrees": [],
+"found": 20812,
+"loc": "Westborough, MA",
+"posted": 20812,
+"role": "BESS Analyst Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1"
+},
+"lgenergysolutionvertech|analyst product": {
+"company": "LG Energy Solution Vertech",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Westborough, MA",
+"posted": 20812,
+"role": "Product Analyst Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1"
+},
+"lgenergysolutionvertech|data quality": {
+"company": "LG Energy Solution Vertech",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Westborough, MA",
+"posted": 20812,
+"role": "Data Quality Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1"
+},
+"lgenergysolutionvertech|data science": {
+"company": "LG Energy Solution Vertech",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20812,
+"loc": "Westborough, MA",
+"posted": 20812,
+"role": "Data Science Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1"
+},
+"lgenergysolutionvertech|fleet performance": {
+"company": "LG Energy Solution Vertech",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Westborough, MA",
+"posted": 20812,
+"role": "Fleet Performance Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1"
 },
 "lifefitness|android engineer software": {
 "company": "Life Fitness",
@@ -24155,6 +24241,16 @@
 "src": "simplify",
 "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566"
 },
+"ruan|application development": {
+"company": "Ruan",
+"degrees": [],
+"found": 20812,
+"loc": "Des Moines, IA",
+"posted": 20812,
+"role": "Application Development Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306"
+},
 "rubrik|engineering software": {
 "company": "Rubrik",
 "degrees": [],
@@ -29079,6 +29175,26 @@
 "role": "Software Development Intern (Summer 2027)",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b0745adfbcb892eea5e1e52?utm_campaign=1079&utm_source=git"
+},
+"townebank|customer information multiple systems teams": {
+"company": "TowneBank",
+"degrees": [],
+"found": 20812,
+"loc": "Suffolk, VA",
+"posted": 20812,
+"role": "Customer Information Systems Intern - Multiple Teams",
+"src": "simplify",
+"url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc"
+},
+"townebank|data": {
+"company": "TowneBank",
+"degrees": [],
+"found": 20812,
+"loc": "Raleigh, NC / Norfolk, VA",
+"posted": 20812,
+"role": "Summer Intern - Data",
+"src": "simplify",
+"url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0"
 },
 "townefamilyofcompanies|information security": {
 "company": "Towne Family of Companies",
