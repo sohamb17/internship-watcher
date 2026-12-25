@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 03:30 UTC · 1 new listing_
+_Updated 2026-12-25 04:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Airborne Maintenance and Engineering Services** | Software Engineer Intern | Wilmington, OH (+1 more) | SimplifyJobs | [apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1) |
+| today | **Grande Cheese Company** | Sales Analytics Intern | Fond du Lac, WI | SimplifyJobs | [apply](https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf) |
 
 ## Watched company portals
 
