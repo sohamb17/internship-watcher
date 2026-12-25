@@ -1463,6 +1463,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Odyssey** | Research Intern | Palo Alto, CA / London, UK | [Apply](https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be/application?embed=true) | 173d |
 | **CTGT** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155/application) | 174d |
 | **Tencent** | Multimodal Algorithm Researcher Intern - Omni-Modal | Palo Alto, CA | [Apply](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051) | 174d |
+| **PHI Aviation** | HSEQ Intern | Lafayette, LA | [Apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/HSEQ-Intern_REQ002034-1) | 189d |
 | **Anduril** | Software Engineer Intern | Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007) | 197d |
 | **Etched** | Chip Simulation Software Intern | San Jose, CA | [Apply](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8/application?embed=true) | 219d |
 | **Brookfield** | Artificial Intelligence Intern - Renewable Power & Transition | Toronto, ON, Canada / NYC | [Apply](https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741) | 222d |

@@ -2923,6 +2923,16 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731995005"
 },
+"astera|applications custom engineer product silicon": {
+"company": "Astera Labs",
+"degrees": [],
+"found": 20812,
+"loc": "San Jose, CA",
+"posted": null,
+"role": "Product Applications Engineer Intern (Custom Silicon)",
+"src": "ats",
+"url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005"
+},
 "astera|lifting platforms robotics systems wheeled": {
 "company": "Astera",
 "degrees": [],
@@ -4064,6 +4074,16 @@
 "role": "Intern - Cloud &Technology Infrastructure",
 "src": "speedy",
 "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270"
+},
+"betanxt|engineering product": {
+"company": "BetaNXT",
+"degrees": [],
+"found": 20812,
+"loc": "Cary, NC",
+"posted": 20812,
+"role": "Product Engineering Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99"
 },
 "betasummer2027|autonomy controls software": {
 "company": "BETA Technologies Summer 2027",
@@ -8507,6 +8527,16 @@
 "src": "zapply",
 "url": "https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1"
 },
+"drivemedical|1 engineer software": {
+"company": "Drive Medical",
+"degrees": [],
+"found": 20812,
+"loc": "Somerset, PA",
+"posted": 20812,
+"role": "Software Engineer 1 Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101"
+},
 "drivetime|analytics data": {
 "company": "DriveTime",
 "degrees": [],
@@ -11353,6 +11383,16 @@
 "role": "Power System Intern",
 "src": "simplify",
 "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-2"
+},
+"glenmede|ai automation": {
+"company": "Glenmede",
+"degrees": [],
+"found": 20812,
+"loc": "Philadelphia, PA",
+"posted": 20812,
+"role": "Automation and AI Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403"
 },
 "globalfoundries|ai analytics pricing strategic": {
 "company": "GlobalFoundries",
@@ -14305,6 +14345,18 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4454673009"
 },
+"itc|gis": {
+"company": "ITC Holdings",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Novi, MI",
+"posted": 20812,
+"role": "GIS Intern",
+"src": "simplify",
+"url": "https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223"
+},
 "itw|development software": {
 "company": "ITW",
 "degrees": [],
@@ -16361,6 +16413,28 @@
 "src": "ats",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478549532"
 },
+"lockheedmartin|ai business digital enterprise health information services solutions technology": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Fort Worth, TX",
+"posted": 20812,
+"role": "Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477363194"
+},
+"lockheedmartin|ai business engineer enterprise services software": {
+"company": "Lockheed Martin",
+"degrees": [],
+"found": 20812,
+"loc": "Atlanta, GA",
+"posted": 20812,
+"role": "AI Software Engineer Intern - Enterprise Business Services",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478497993"
+},
 "lockheedmartin|ai digital health it solutions": {
 "company": "Lockheed Martin",
 "degrees": [],
@@ -16380,6 +16454,19 @@
 "role": "Multifunctional IS Analyst - Intern",
 "src": "ats",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996477501057"
+},
+"lockheedmartin|business data engineer enterprise services": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Colorado",
+"posted": 20812,
+"role": "Data Engineer Intern - Enterprise Business Services",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478360352"
 },
 "lockheedmartin|classified cyber fl orlando security": {
 "company": "Lockheed Martin",
@@ -16411,6 +16498,18 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Xx"
 },
+"lockheedmartin|computer space vision": {
+"company": "Lockheed Martin",
+"degrees": [
+"Master's"
+],
+"found": 20812,
+"loc": "Littleton, CO",
+"posted": 20812,
+"role": "Computer Vision Summer Intern - Space",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396"
+},
 "lockheedmartin|computer vision": {
 "company": "Lockheed Martin",
 "degrees": [],
@@ -16420,6 +16519,54 @@
 "role": "Computer Vision Summer Intern",
 "src": "ats",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396"
+},
+"lockheedmartin|core engineer rms simulation software": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Orlando, FL",
+"posted": 20812,
+"role": "Software Engineer Intern - Simulation, RMS Core",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395"
+},
+"lockheedmartin|core engineer rms software": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Orlando, FL",
+"posted": 20812,
+"role": "Software Engineer Intern - RMS Core",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923"
+},
+"lockheedmartin|core engineering rms": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Mt Laurel Township, NJ",
+"posted": 20812,
+"role": "Engineering Intern - RMS Core",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488"
+},
+"lockheedmartin|core rms sikorsky software technical": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Jupiter, FL",
+"posted": 20812,
+"role": "Software Intern - Technical, RMS Sikorsky Core",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996478410895"
 },
 "lockheedmartin|cyber engineer information software systems": {
 "company": "Lockheed Martin",
@@ -16440,6 +16587,18 @@
 "role": "Software Engineer (Cyber) - Intern",
 "src": "ats",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478571656"
+},
+"lockheedmartin|cyber engineer software space": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Herndon, VA",
+"posted": 20812,
+"role": "Cyber Software Engineer Intern - Space",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584"
 },
 "lockheedmartin|cyber security": {
 "company": "Lockheed Martin",
@@ -16541,6 +16700,30 @@
 "src": "zapply",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395"
 },
+"lockheedmartin|engineer software space": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Littleton, CO",
+"posted": 20812,
+"role": "Software Engineer Intern - Space",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794"
+},
+"lockheedmartin|engineer software space technical": {
+"company": "Lockheed Martin",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Herndon, VA",
+"posted": 20812,
+"role": "Software Engineer Intern - Technical, Space",
+"src": "simplify",
+"url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556"
+},
 "lockheedmartin|engineering flight test": {
 "company": "Lockheed Martin",
 "degrees": [],
@@ -16600,6 +16783,19 @@
 "role": "Earth System Modeling and Data Analyst Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Rw"
+},
+"losangelescapital|business engineering systems": {
+"company": "Los Angeles Capital",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "LA",
+"posted": 20812,
+"role": "Business Systems Engineering Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071757717_5&requisitionId=9201071757717_5"
 },
 "lowesfoodsgrocerystores|analytics data": {
 "company": "Lowes Foods Grocery Stores",
@@ -17098,6 +17294,19 @@
 "role": "Software Engineering Intern",
 "src": "simplify",
 "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Software-Engineering_JR26081684"
+},
+"mapei|analytics specialist": {
+"company": "Mapei",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20812,
+"loc": "Deerfield Beach, FL",
+"posted": 20812,
+"role": "Analytics Specialist Intern",
+"src": "simplify",
+"url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868"
 },
 "marathonpetroleum|digital information technology": {
 "company": "Marathon Petroleum Corporation",
@@ -20472,6 +20681,18 @@
 "src": "simplify",
 "url": "https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354"
 },
+"northropgrummanfederalcreditunion|analyst data": {
+"company": "Northrop Grumman Federal Credit Union",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Gardena, CA",
+"posted": 20812,
+"role": "Data Analyst Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23"
+},
 "northropgrumman|ai analyst data": {
 "company": "Northrop Grumman",
 "degrees": [
@@ -22234,6 +22455,18 @@
 "role": "Software Engineering Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/perpay/jobs/4076988007"
+},
+"phiaviation|hseq": {
+"company": "PHI Aviation",
+"degrees": [
+"Bachelor's"
+],
+"found": 20812,
+"loc": "Lafayette, LA",
+"posted": 20623,
+"role": "HSEQ Intern",
+"src": "simplify",
+"url": "https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/HSEQ-Intern_REQ002034-1"
 },
 "philadelphiagasworks|data engineering science services": {
 "company": "Philadelphia Gas Works",

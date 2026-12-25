@@ -1,16 +1,31 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 20:00 UTC · 5 new listings_
+_Updated 2026-12-25 20:30 UTC · 20 new listings_
 
-## New listings (5) — FAANG+ first, then newest
+## New listings (20) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Hikma Pharmaceuticals** | Intern - Software Engineer, IT Manufacturing Ops Job Details / Hikma Pharmaceuticals PLC | Columbus, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c6330c556152b40921f37?utm_campaign=1079&utm_source=git) |
-| today | **Stellantis** | Planning Student Program Intern - Data Analytics | Auburn Hills, MI / Remote in USA | SimplifyJobs | [apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300) |
-| today | **Stellantis** | Product Design Office – AI Design Intern - PDO | Auburn Hills, MI | SimplifyJobs | [apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206) |
-| today | **Stellantis** | Value Creation Program Student Intern - VCP<br>Master's/MBA | Auburn Hills, MI | SimplifyJobs | [apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200) |
-| 21d ago | **Vanderbilt Mortgage and Finance** | Business Analytics Intern | Maryville, TN | SimplifyJobs | [apply](https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450) |
+| no date · seen today | **Astera Labs** | Product Applications Engineer Intern (Custom Silicon) | San Jose, CA | Company portals | [apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) |
+| today | **BetaNXT** | Product Engineering Intern | Cary, NC | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99) |
+| today | **Drive Medical** | Software Engineer 1 Intern | Somerset, PA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) |
+| today | **Glenmede** | Automation and AI Co-op | Philadelphia, PA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403) |
+| today | **ITC Holdings** | GIS Intern | Novi, MI | SimplifyJobs | [apply](https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223) |
+| today | **Lockheed Martin** | AI Software Engineer Intern - Enterprise Business Services | Atlanta, GA (+2 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478497993) |
+| today | **Lockheed Martin** | Computer Vision Summer Intern - Space<br>Master's | Littleton, CO | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478412396) |
+| today | **Lockheed Martin** | Cyber Software Engineer Intern - Space | Herndon, VA (+2 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477642584) |
+| today | **Lockheed Martin** | Data Engineer Intern - Enterprise Business Services | Colorado (+1 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478360352) |
+| today | **Lockheed Martin** | Engineering Intern - RMS Core | Mt Laurel Township, NJ (+1 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
+| today | **Lockheed Martin** | Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services | Fort Worth, TX | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477363194) |
+| today | **Lockheed Martin** | Software Engineer Intern - RMS Core | Orlando, FL (+2 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923) |
+| today | **Lockheed Martin** | Software Engineer Intern - Simulation, RMS Core | Orlando, FL | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478289395) |
+| today | **Lockheed Martin** | Software Engineer Intern - Space | Littleton, CO (+2 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477854794) |
+| today | **Lockheed Martin** | Software Engineer Intern - Technical, Space | Herndon, VA (+1 more) | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477645556) |
+| today | **Lockheed Martin** | Software Intern - Technical, RMS Sikorsky Core | Jupiter, FL | SimplifyJobs | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478410895) |
+| today | **Los Angeles Capital** | Business Systems Engineering Intern | LA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071757717_5&requisitionId=9201071757717_5) |
+| today | **Mapei** | Analytics Specialist Intern | Deerfield Beach, FL (+1 more) | SimplifyJobs | [apply](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868) |
+| today | **Northrop Grumman Federal Credit Union** | Data Analyst Intern | Gardena, CA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23) |
+| 189d ago | **PHI Aviation** | HSEQ Intern | Lafayette, LA | SimplifyJobs | [apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/HSEQ-Intern_REQ002034-1) |
 
 ## Watched company portals
 
