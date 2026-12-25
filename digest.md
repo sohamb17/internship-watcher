@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 19:30 UTC · 0 new listings_
+_Updated 2026-12-25 20:00 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Hikma Pharmaceuticals** | Intern - Software Engineer, IT Manufacturing Ops Job Details / Hikma Pharmaceuticals PLC | Columbus, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1c6330c556152b40921f37?utm_campaign=1079&utm_source=git) |
+| today | **Stellantis** | Planning Student Program Intern - Data Analytics | Auburn Hills, MI / Remote in USA | SimplifyJobs | [apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300) |
+| today | **Stellantis** | Product Design Office – AI Design Intern - PDO | Auburn Hills, MI | SimplifyJobs | [apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206) |
+| today | **Stellantis** | Value Creation Program Student Intern - VCP<br>Master's/MBA | Auburn Hills, MI | SimplifyJobs | [apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200) |
+| 21d ago | **Vanderbilt Mortgage and Finance** | Business Analytics Intern | Maryville, TN | SimplifyJobs | [apply](https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450) |
 
 ## Watched company portals
 
