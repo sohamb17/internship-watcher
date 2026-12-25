@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 04:00 UTC · 1 new listing_
+_Updated 2026-12-25 04:30 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Grande Cheese Company** | Sales Analytics Intern | Fond du Lac, WI | SimplifyJobs | [apply](https://recruiting2.ultipro.com/GRA1007GRAND/JobBoard/54e3f493-e093-4bb2-8a28-7a5bdf4d375f/OpportunityDetail?opportunityId=a23ae787-1978-4fa4-b5f8-5f05a78fe6cf) |
+Nothing new this run.
 
 ## Watched company portals
 
