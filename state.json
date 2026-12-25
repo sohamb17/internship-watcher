@@ -503,41 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20810
 },
-"held": [
-{
-"company": "Kent Worldwide",
-"degrees": [
-"Bachelor's"
-],
-"dk": "kentworldwide|analyst marketing",
-"found": 20812,
-"loc": "Muscatine, IA",
-"more": null,
-"night": true,
-"posted": 20812,
-"role": "Marketing Analyst Intern",
-"sk": "06ab921c-1662-4672-aa47-bf1adc41bbeb",
-"src": "simplify",
-"url": "https://recruiting2.ultipro.com/KEN1011KENT/JobBoard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/OpportunityDetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71"
-},
-{
-"company": "Metropolitan Family Services",
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"dk": "metropolitanfamilyservices|business department information intelligence systems",
-"found": 20812,
-"loc": "Chicago, IL",
-"more": null,
-"night": true,
-"posted": 20812,
-"role": "Business Intelligence Intern - Information Systems Department",
-"sk": "c8cc6bd8-f9fa-49ed-8329-99ba3685528f",
-"src": "simplify",
-"url": "https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
