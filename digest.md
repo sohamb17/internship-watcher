@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 00:30 UTC · 3 new listings_
+_Updated 2026-12-25 01:00 UTC · 1 new listing_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 51d ago | **Tepa** | Environmental GIS Intern | Denver, CO | SimplifyJobs | [apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277) |
-| 52d ago | **Tepa** | Environmental Data Analyst Intern | Denver, CO | SimplifyJobs | [apply](https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274) |
-| 59d ago | **Lindt & Sprüngli** | Environmental Intern | Stratham, NH | SimplifyJobs | [apply](https://lindtspruengli.wd103.myworkdayjobs.com/lindtspruengligroupcareers/job/Stratham-New-Hampshire/Environmental-Intern_JR104131) |
+| 2d ago | **Primordiant** | Robot Software Intern | Menlo Park, CA (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true) |
 
 ## Watched company portals
 
