@@ -1,21 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 21:00 UTC · 10 new listings_
+_Updated 2026-12-25 21:23 UTC · 0 new listings_
 
-## New listings (10) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 1d ago | ⭐ **ByteDance** | Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start | San Jose, California | zapplyjobs | [apply](https://joinbytedance.com/search/7673617571165620533?utm_source=zapply) |
-| today | **Areté Associates** | Physics and Scientific Computing Intern - Math | Northridge, LA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201091522967_126&requisitionId=9201091522967_126) |
-| today | **Areté Associates** | Science & Software Development Intern | Falls Church, VA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368) |
-| today | **Areté Associates** | Scientific Computing Intern | Northridge, LA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1) |
-| today | **Randa Apparel & Accessories** | Data Analyst Intern | Farmers Branch, TX | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1) |
-| today | **Randa Apparel & Accessories** | IT Product/Project Management Intern | Rosemont, IL | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) |
-| today | **SMS group** | Systems Engineering Co-op Intern | Pittsburgh, PA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58) |
-| 1d ago | **Chartway Federal Credit Union** | Core Developer Intern | Virginia Beach, VA | vanshb03 | [apply](https://go.vansh.nyc/29X) |
-| 70d ago | **MS Transverse Insurance Group** | Data Engineer Intern | NYC | SimplifyJobs | [apply](https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089) |
-| 71d ago | **Fossil Group** | People Analytics Intern | Richardson, TX | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/fossil/CANDIDATEPORTAL/jobs/7301) |
+Nothing new this run.
 
 ## Watched company portals
 
