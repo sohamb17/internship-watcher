@@ -1,18 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 19:00 UTC · 7 new listings_
+_Updated 2026-12-25 19:30 UTC · 0 new listings_
 
-## New listings (7) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **RoboNexis** | Firmware and Software Test Intern | Mequon, WI, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b2ea1f076ff64cd1eb48255?utm_campaign=1079&utm_source=git) |
-| today | **Ventrilo.ai** | Software Engineer Intern | Palo Alto, CA | speedyapply | [apply](https://ventrilo.rippling-ats.com/job/690576) |
-| 1d ago | **Dalio Family Office** | Data & AI Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/29x) |
-| 1d ago | **Linde** | Generative Artificial Intelligence & Machine Learning Intern | Tonawanda, NY | vanshb03 | [apply](https://go.vansh.nyc/29z) |
-| 15d ago | **Cypherpunk Technologies** | Software Engineering Intern | New York City, NY | speedyapply | [apply](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5) |
-| 37d ago | **Nabors** | AI Center of Excellence Intern | Houston, TX | vanshb03 | [apply](https://go.vansh.nyc/29w) |
-| 111d ago | **Solidigm** | 2027 Graduate Software - Firmware & AI Engineering Internships - US | Rancho Cordova, CA | speedyapply | [apply](https://jobs.smartrecruiters.com/Solidigm/744000147613769-2027-graduate-software-firmware-ai-engineering-internships-us?oga=true) |
+Nothing new this run.
 
 ## Watched company portals
 
