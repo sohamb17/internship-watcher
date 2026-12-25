@@ -1,21 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 15:49 UTC · 10 new listings_
+_Updated 2026-12-25 16:01 UTC · 0 new listings_
 
-## New listings (10) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Brady** | Software Development Intern | Milwaukee, WI (+1 more) | SimplifyJobs | [apply](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506) |
-| today | **Halff** | GIS Intern - Infrastructure Management & Data Analytics | Austin, TX | SimplifyJobs | [apply](https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088) |
-| today | **LG Energy Solution Vertech** | BESS Analyst Co-op | Westborough, MA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1) |
-| today | **LG Energy Solution Vertech** | Data Quality Co-op | Westborough, MA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855994081_1&requisitionId=9201855994081_1) |
-| today | **LG Energy Solution Vertech** | Data Science Co-op<br>Master's/PhD | Westborough, MA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1) |
-| today | **LG Energy Solution Vertech** | Fleet Performance Co-op | Westborough, MA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1) |
-| today | **LG Energy Solution Vertech** | Product Analyst Co-op | Westborough, MA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1) |
-| today | **Ruan** | Application Development Intern | Des Moines, IA | SimplifyJobs | [apply](https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306) |
-| today | **TowneBank** | Customer Information Systems Intern - Multiple Teams | Suffolk, VA | SimplifyJobs | [apply](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc) |
-| today | **TowneBank** | Summer Intern - Data | Raleigh, NC / Norfolk, VA | SimplifyJobs | [apply](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0) |
+Nothing new this run.
 
 ## Watched company portals
 
