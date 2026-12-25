@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 01:30 UTC · 2 new listings_
+_Updated 2026-12-25 02:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Internship, Drive Systems Engineering, Fault Response (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/292191?utm_source=zapply) |
-| today | 🔥 **Tesla** | Internship, Robotics CAE Mechanical Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/292290?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
