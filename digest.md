@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-25 02:30 UTC · 0 new listings_
+_Updated 2026-12-25 03:00 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **American Trim** | Artificial Intelligence Co-op | Sidney, OH | SimplifyJobs | [apply](https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d) |
 
 ## Watched company portals
 
