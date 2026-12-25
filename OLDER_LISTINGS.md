@@ -214,6 +214,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **KLA** | Marketing Analyst Intern | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982) | 37d |
 | ↳ | PROLITH Applications Intern | Austin, TX | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/PROLITH-Applications-Intern_2643111-1) | 37d |
 | **Legend Biotech** | Research & Development Intern | Somerset, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4755562005) | seen 37d |
+| **Nabors** | AI Center of Excellence Intern | Houston, TX | [Apply](https://go.vansh.nyc/29w) | 37d |
 | **National Interstate Insurance** | Data Engineer Developer Intern – Summer 2027 | Cincinnati, OH | [Apply](https://www.google.com/search?q=National+Interstate+Insurance+%22Data+Engineer+Developer+Intern+%E2%80%93+Summer+2027%22+R9919) | 37d |
 | **Nike** | Computational Materials Innovation Intern - Apparel - Innovation 🎓 | Beaverton, OR | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Computational-Materials-Innovation--Apparel--Innovation--Graduate-Internship_R-97647) | 37d |
 | **Paccar** | Data Scientist Intern | Denton, TX | [Apply](https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Data-Scientist-TX-76205-7864/1458178433/?ats=successfactors) | 37d |
@@ -1324,6 +1325,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Ernst & Young** | Data and Intelligence Delivery Intern - Assurance | Salt Lake City, UT / Indianapolis, IN / Houston, TX / Des Mo | [Apply](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q) | 109d |
 | **Powertown** | Forward Deployed Engineer Intern | Boston, MA | [Apply](https://jobs.ashbyhq.com/powertown/642bc3ac-1d1f-400a-975e-a80e745f277b/application?embed=true) | 111d |
 | ↳ | Machine Learning Engineer Intern | Boston, MA | [Apply](https://jobs.ashbyhq.com/powertown/754a7189-5505-459d-a7d3-dda2e0eaf38b/application?embed=true) | 111d |
+| **Solidigm** | 2027 Graduate Software - Firmware & AI Engineering Internships - US | Rancho Cordova, CA | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000147613769-2027-graduate-software-firmware-ai-engineering-internships-us?oga=true) | 111d |
 | **Apex** | Ground Software Intern - Spring or Summer 2027 | LA | [Apply](https://jobs.ashbyhq.com/apex-technology-inc/2d5ad921-241f-4e7a-b9ff-9d01763da88c/application?embed=true) | 112d |
 | **Applied Materials** | Summer 2027 Global Technical Learning Center Data Analyst Intern- Bachelor's/Master's (Albany, NY) | Albany,NY | [Apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/AlbanyNY/Summer-2027-Global-Technical-Learning-Center-Data-Analyst-Intern--Bachelor-s-Master-s--Albany--NY-_R2627551) | 112d |
 | **Aspida** | IT Intern | Durham, NC | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111) | 112d |
