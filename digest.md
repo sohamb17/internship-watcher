@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 00:30 UTC · 1 new listing_
+_Updated 2026-12-26 01:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 101d ago | **ATB Technologies** | AI Agent & Data Quality Intern | Chesterfield, MO | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169) |
+Nothing new this run.
 
 ## Watched company portals
 
