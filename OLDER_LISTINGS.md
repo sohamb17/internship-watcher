@@ -1239,6 +1239,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | ↳ | Data Engineering Intern - Summer 2027 | Greensboro, NC | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/52353bce-cb36-423f-ae0a-f2057ef3b5d9) | 101d |
 | ↳ | Data Science Intern | Greensboro, NC | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0cfde729-9d23-4186-91a7-464a4b87af53) | 101d |
 | **AspenTech** | Software Development Intern | Medina, MN | [Apply](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Medina-Minnesota/Software-Development-Intern---Digital-Grid-Management---Summer-2027_R9456) | 101d |
+| **ATB Technologies** | AI Agent & Data Quality Intern | Chesterfield, MO | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169) | 101d |
 | **Bass Pro Shops** | IT Developer Intern | Springfield, MO | [Apply](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1) | 101d |
 | **Bedrock Robotics** | Software Engineer Intern - Fleet Platform | NYC | [Apply](https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4/application?embed=true) | 101d |
 | **Cisco** | Business Analyst I (Intern) United States | San Jose California US | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Business-Analyst-I--Intern--United-States_2024552-1) | 101d |
