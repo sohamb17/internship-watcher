@@ -1260,6 +1260,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **F&G** | IT Software Engineer Intern - Summer | Des Moines, IA | [Apply](https://www.fglife.com/about/careers/intern/apply.html?gh_jid=7996103003) | 101d |
 | **Gecko Robotics** | AI/Machine Learning Engineer Intern | NYC | [Apply](https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8/application?embed=true) | 101d |
 | ↳ | Full Stack Software Engineer Intern | NYC | [Apply](https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082/application?embed=true) | 101d |
+| **Greystar Worldwide** | Analytics Engineering Intern | Texas / South Carolina / Georgia / Michigan | [Apply](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258) | 101d |
 | **Lawrence Livermore National Laboratory (LLNL)** | Data Science Undergraduate Student Intern - Summer 2027 | Livermore, CA | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990015289136) | 101d |
 | **LLNL** | Data Science Institute Undergraduate Intern | Livermore, CA | [Apply](https://go.vansh.nyc/1tp) | 101d |
 | **Lunar Outpost** | Ground Software Engineer Intern - Summer 2027 | Golden, CO | [Apply](https://lunaroutpost.bamboohr.com/careers/398/) | 101d |
@@ -1290,6 +1291,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Awardco** | Back-End Software Engineer Intern | Lindon, UT | [Apply](https://award.co/position?gh_jid=4322220004) | 103d |
 | **Constellation Energy** | PMO/Data Analyst Intern | Chicago, IL | [Apply](https://jobs.constellationenergy.com/jobs/138735?icims=1) | 103d |
 | **Ernst & Young** | Data Engineer Intern - Multiple Teams | Chicago, IL / NYC | [Apply](https://eyglobal.yello.co/jobs/nuM1c7MBNjknCC8oSMvZMg?job_board_id=c1riT--B2O-KySgYWsZO1Q) | 103d |
+| **Greystar Worldwide** | Data Engineering Intern | Michigan | [Apply](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240) | 103d |
 | **ibotta** | Data Engineer Intern | Denver, CO | [Apply](https://jobs.ashbyhq.com/ibotta/666cac72-9e06-46ee-aea0-576f766338b2/application?embed=true) | 103d |
 | **Intuit** | AI Scientist Intern | NYC / Mountain View, CA / Atlanta, GA / San Diego, CA | [Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536) | 103d |
 | ↳ | Software Engineer Intern - Cybersecurity | Mountain View, CA | [Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616) | 103d |

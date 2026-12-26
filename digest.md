@@ -1,27 +1,26 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 16:00 UTC · 16 new listings_
+_Updated 2026-12-26 16:30 UTC · 15 new listings_
 
-## New listings (16) — FAANG+ first, then newest
+## New listings (15) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Edible Brands** | Data Analytics Intern | Sandy Springs, GA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60) |
-| today | **Electronic Theatre Controls (ETC)** | Software Engineer Intern | Middleton, WI | SimplifyJobs | [apply](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply) |
-| today | **Farm Bureau Financial Services** | Information Technology Intern | West Des Moines, IA | SimplifyJobs | [apply](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs) |
-| today | **Mitsubishi Electric Research Laboratories** | Anomaly Localization for Industrial Inspection Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Audio Research Intern - Multiple Teams | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Embodied AI & Humanoid Robotics Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Embodied Multi-Agent Cooperation Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Human-Robot Interaction Based on Multimodal Scene Understanding Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Multi-Modal Sensing and Understanding Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Multimodal Algorithmic Reasoning Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/f9569200-1b1b-fae1-dd3d-beab1b4ec3f9/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Multimodal Tracking and Imaging Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/1cf7cd2d-0b32-d0a1-3965-55aeeef98905/apply) |
-| today | **Mitsubishi Electric Research Laboratories** | Radar/Sensor Reasoning Models Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply) |
-| today | **SLB** | Student Intern - Human Resources | Houston, TX (+1 more) | SimplifyJobs | [apply](https://slb.eightfold.ai/careers/job/563499734370972) |
-| 78d ago | **Greater New York Mutual Insurance Company** | Data Science Intern - Summer 2027 | NYC | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575) |
-| 180d ago | **State of Michigan** | Evaluation Intern | Lansing, MI | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/michigan/jobs/5392048-0) |
+| today | **Allen Institute** | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health | Seattle, WA | SimplifyJobs | [apply](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply) |
+| today | **Barge Design Solutions** | Digital Data and Analytics Intern | Nashville, TN | SimplifyJobs | [apply](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge) |
+| today | **Chartway Credit Union** | Core Developer Intern - Core Developer | Virginia Beach, VA | SimplifyJobs | [apply](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway) |
+| today | **Chartway Credit Union** | Data Engineering Intern | Virginia Beach, VA | SimplifyJobs | [apply](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway) |
+| today | **Elmington** | Data Analytics Intern - Business Intelligence | Nashville, TN | SimplifyJobs | [apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9) |
+| today | **Henkel** | Business Analytics Intern | Culver City, CA | SimplifyJobs | [apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel) |
+| today | **Henkel** | Pricing and Analytics Intern | Rocky Hill, CT | SimplifyJobs | [apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel) |
+| today | **Henkel** | R&D Consumer Technology & Insights Intern - Summer 2027 | Darien, CT | SimplifyJobs | [apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel) |
+| today | **Linde** | AI/Digital Intern | Tonawanda, NY | SimplifyJobs | [apply](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde) |
+| today | **StataCorp** | Econometrics Intern | College Station, TX | SimplifyJobs | [apply](https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply) |
+| 3d ago | **Midwest Heritage** | Financial Data Analyst Intern | West Des Moines, IA | SimplifyJobs | [apply](https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755) |
+| 5d ago | **VSE Aviation** | Data Management and Governance Intern | Miramar, FL | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263) |
+| 24d ago | **State of Iowa** | Data Analytics and Visualization Intern | Des Moines, IA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) |
+| 101d ago | **Greystar Worldwide** | Analytics Engineering Intern | Texas / South Carolina / Georgia / Michigan | SimplifyJobs | [apply](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258) |
+| 103d ago | **Greystar Worldwide** | Data Engineering Intern | Michigan | SimplifyJobs | [apply](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240) |
 
 ## Watched company portals
 
