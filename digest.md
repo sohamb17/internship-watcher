@@ -1,16 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 21:00 UTC · 5 new listings_
+_Updated 2026-12-26 21:30 UTC · 0 new listings_
 
-## New listings (5) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 3d ago | **City of Huntsville** | GIS Technical Assistant Intern | Huntsville, AL | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0) |
-| 5d ago | **City of Mountain View** | Information Technology Intern - GIS | Mountain View, CA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0) |
-| 18d ago | **City of Eagan** | Geographic Information Systems Intern - GIS, Utilities | Eagan, MN | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0) |
-| 99d ago | **City of Panama City Beach** | GIS Intern | Panama City Beach, FL | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/pcbgov/jobs/5488272-0) |
-| 103d ago | **MP+F** | Data Analytics Intern | Nashville, TN | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067) |
+Nothing new this run.
 
 ## Watched company portals
 
