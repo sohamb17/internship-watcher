@@ -1,14 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 17:00 UTC · 3 new listings_
+_Updated 2026-12-26 17:30 UTC · 4 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **NorthPoint Development** | Software Engineer Intern | Kansas City, MO | SimplifyJobs | [apply](https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply) |
-| today | **RevSpring** | Software Co-op | Boston, MA | SimplifyJobs | [apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) |
-| 16d ago | **City of Lawrence, Kansas** | Homeless Solutions Data and Performance Intern | Lawrence, KS | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865) |
+| today | **STMicroelectronics** | ASIC Design Verification Intern, Mixed Verification Engineering | Coppell, TX | vanshb03 | [apply](https://go.vansh.nyc/2aK) |
+| today | **STMicroelectronics** | Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | vanshb03 | [apply](https://go.vansh.nyc/2aI) |
+| today | **STMicroelectronics** | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/2aL) |
+| today | **STMicroelectronics** | Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/2aH) |
 
 ## Watched company portals
 
