@@ -1,8 +1,27 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 15:30 UTC · 0 new listings_
+_Updated 2026-12-26 16:00 UTC · 16 new listings_
 
-Nothing new this run.
+## New listings (16) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Edible Brands** | Data Analytics Intern | Sandy Springs, GA | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60) |
+| today | **Electronic Theatre Controls (ETC)** | Software Engineer Intern | Middleton, WI | SimplifyJobs | [apply](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply) |
+| today | **Farm Bureau Financial Services** | Information Technology Intern | West Des Moines, IA | SimplifyJobs | [apply](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs) |
+| today | **Mitsubishi Electric Research Laboratories** | Anomaly Localization for Industrial Inspection Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Audio Research Intern - Multiple Teams | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Embodied AI & Humanoid Robotics Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Embodied Multi-Agent Cooperation Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Human-Robot Interaction Based on Multimodal Scene Understanding Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Multi-Modal Sensing and Understanding Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Multimodal Algorithmic Reasoning Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/f9569200-1b1b-fae1-dd3d-beab1b4ec3f9/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Multimodal Tracking and Imaging Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/1cf7cd2d-0b32-d0a1-3965-55aeeef98905/apply) |
+| today | **Mitsubishi Electric Research Laboratories** | Radar/Sensor Reasoning Models Intern | Cambridge, MA | SimplifyJobs | [apply](https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply) |
+| today | **SLB** | Student Intern - Human Resources | Houston, TX (+1 more) | SimplifyJobs | [apply](https://slb.eightfold.ai/careers/job/563499734370972) |
+| 78d ago | **Greater New York Mutual Insurance Company** | Data Science Intern - Summer 2027 | NYC | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575) |
+| 180d ago | **State of Michigan** | Evaluation Intern | Lansing, MI | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/michigan/jobs/5392048-0) |
 
 ## Watched company portals
 

@@ -1038,6 +1038,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **General Motors** | Data Scaling Intern - Data Scaling - Embodied AI 🎓 | Sunnyvale, CA | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Data-Scaling--Embodied-AI_JR-202622132) | 78d |
 | ↳ | Seam Intern - Embodied AI 🎓 | Sunnyvale, CA | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143) | 78d |
 | ↳ | Summer Intern - Onboard Autonomy - Embodied AI 🎓 | Sunnyvale, CA | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI_JR-202622135) | 78d |
+| **Greater New York Mutual Insurance Company** | Data Science Intern - Summer 2027 | NYC | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575) | 78d |
 | **Micron Technology** | Intern - SSD Firmware - CICD | Longmont-MAX- Office, CO | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Longmont-MAX--Office-CO/Intern---SSD-Firmware---CICD_JR114542) | 78d |
 | **Nissan Global** | EA & Cloud Intern | Franklin, TN | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/EA---Cloud-Intern---Summer-2027---Franklin--TN_R00214214) | 78d |
 | **Panasonic Holdings** | Panasonic Transformation Group Intern | Sparks, NV | [Apply](https://careers.na.panasonic.com/jobs/51646?icims=1) | 78d |
@@ -1499,6 +1500,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **AMEND Consulting** | Quality Assurance Analyst Co-op Intern | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/amendconsulting/jobs/4113831009) | 170d |
 | **Odyssey** | Research Intern | Palo Alto, CA / London, UK | [Apply](https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be/application?embed=true) | 174d |
 | **CTGT** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155/application) | 175d |
+| **State of Michigan** | Evaluation Intern | Lansing, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5392048-0) | 180d |
 | **PHI Aviation** | HSEQ Intern | Lafayette, LA | [Apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/HSEQ-Intern_REQ002034-1) | 190d |
 | **Anduril** | Software Engineer Intern | Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007) | 198d |
 | **Etched** | Chip Simulation Software Intern | San Jose, CA | [Apply](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8/application?embed=true) | 220d |

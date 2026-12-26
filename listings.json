@@ -8735,6 +8735,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1pE"
 },
+"ediblebrands|analytics data": {
+"company": "Edible Brands",
+"degrees": [],
+"found": 20813,
+"loc": "Sandy Springs, GA",
+"posted": 20813,
+"role": "Data Analytics Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60"
+},
 "egineering|development software": {
 "company": "E-gineering",
 "degrees": [
@@ -8799,6 +8809,18 @@
 "role": "Anticheat Engineer Intern",
 "src": "simplify",
 "url": "https://jobs.ea.com/en_US/careers/JobDetail/Anticheat-Engineer-Intern-Summer-2027/216242"
+},
+"electronictheatrecontrolsetc|engineer software": {
+"company": "Electronic Theatre Controls (ETC)",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Middleton, WI",
+"posted": 20813,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply"
 },
 "elementbiosciences|ai": {
 "company": "Element Biosciences",
@@ -9888,6 +9910,18 @@
 "role": "Data Science Intern - Analytics & Modeling Program",
 "src": "simplify",
 "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815"
+},
+"farmbureaufinancialservices|information technology": {
+"company": "Farm Bureau Financial Services",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "West Des Moines, IA",
+"posted": 20813,
+"role": "Information Technology Intern",
+"src": "simplify",
+"url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs"
 },
 "farmcreditbankoftexas|ai cloud data engineer ml platform": {
 "company": "Farm Credit Bank of Texas",
@@ -11923,6 +11957,19 @@
 "role": "Extreme Programming Engineer Intern",
 "src": "simplify",
 "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Extreme-Programming-Engineer-Intern---Summer-2027_R9821"
+},
+"greaternewyorkmutualinsurance|data science": {
+"company": "Greater New York Mutual Insurance Company",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "NYC",
+"posted": 20735,
+"role": "Data Science Intern - Summer 2027",
+"src": "simplify",
+"url": "https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575"
 },
 "greatsouthernwoodpreserving|analyst data engineering": {
 "company": "Great Southern Wood Preserving",
@@ -19735,6 +19782,106 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=MITRE+%22Embedded+Security+Intern+-+Electronics+Prototype%22+R117380"
 },
+"mitsubishielectricresearchlaboratories|agent cooperation embodied multi": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Embodied Multi-Agent Cooperation Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply"
+},
+"mitsubishielectricresearchlaboratories|ai embodied humanoid robotics": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Embodied AI & Humanoid Robotics Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply"
+},
+"mitsubishielectricresearchlaboratories|algorithmic multimodal reasoning": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Multimodal Algorithmic Reasoning Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/f9569200-1b1b-fae1-dd3d-beab1b4ec3f9/apply"
+},
+"mitsubishielectricresearchlaboratories|anomaly industrial inspection localization": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Anomaly Localization for Industrial Inspection Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply"
+},
+"mitsubishielectricresearchlaboratories|audio multiple research teams": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Audio Research Intern - Multiple Teams",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply"
+},
+"mitsubishielectricresearchlaboratories|based human interaction multimodal on robot scene understanding": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Human-Robot Interaction Based on Multimodal Scene Understanding Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply"
+},
+"mitsubishielectricresearchlaboratories|control data driven dynamics estimation spatiotemporal": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply"
+},
+"mitsubishielectricresearchlaboratories|imaging multimodal tracking": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Multimodal Tracking and Imaging Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/1cf7cd2d-0b32-d0a1-3965-55aeeef98905/apply"
+},
+"mitsubishielectricresearchlaboratories|modal multi sensing understanding": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Multi-Modal Sensing and Understanding Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply"
+},
+"mitsubishielectricresearchlaboratories|models radar reasoning sensor": {
+"company": "Mitsubishi Electric Research Laboratories",
+"degrees": [],
+"found": 20813,
+"loc": "Cambridge, MA",
+"posted": 20813,
+"role": "Radar/Sensor Reasoning Models Intern",
+"src": "simplify",
+"url": "https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply"
+},
 "mobiuslogic|autonomous computational research systems": {
 "company": "Mobius Logic, Inc.",
 "degrees": [],
@@ -27236,6 +27383,18 @@
 "src": "simplify",
 "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors"
 },
+"slb|human resources": {
+"company": "SLB",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Houston, TX",
+"posted": 20813,
+"role": "Student Intern - Human Resources",
+"src": "simplify",
+"url": "https://slb.eightfold.ai/careers/job/563499734370972"
+},
 "smithnephew|ai center data excellence science": {
 "company": "Smith+Nephew",
 "degrees": [],
@@ -27906,6 +28065,18 @@
 "role": "Quantitative Analyst Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1zI"
+},
+"stateofmichigan|evaluation": {
+"company": "State of Michigan",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Lansing, MI",
+"posted": 20633,
+"role": "Evaluation Intern",
+"src": "simplify",
+"url": "https://www.governmentjobs.com/careers/michigan/jobs/5392048-0"
 },
 "stateofnorthcarolina|advancing based gis management natural nc parks resource state": {
 "company": "State of North Carolina",
