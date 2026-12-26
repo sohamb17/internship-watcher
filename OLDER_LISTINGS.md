@@ -1232,6 +1232,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **American Equity Investment Life Insurance Company** | IT Intern - Information Security | Des Moines, IA | [Apply](https://go.vansh.nyc/1tq) | 99d |
 | ↳ | IT Intern - SAP Security | Des Moines, IA | [Apply](https://go.vansh.nyc/1tr) | 99d |
 | **Bitmovin** | Technical Graduate Intern | Denver, CO | [Apply](https://bitmovin.com/careers/8660599002?gh_jid=8660599002) | 99d |
+| **City of Panama City Beach** | GIS Intern | Panama City Beach, FL | [Apply](https://www.governmentjobs.com/careers/pcbgov/jobs/5488272-0) | 99d |
 | **Honeywell** | Software Engineer Co-op | Pittsford, NY | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158088) | 99d |
 | **Lennox International** | AI & Analytics Intern | Richardson, TX | [Apply](https://uscareers-lennox.icims.com/jobs/54804/job?mobile=true&needsRedirect=false) | 99d |
 | ↳ | AI Engineering Intern - Summer 2027 🎓 | Richardson, TX | [Apply](https://uscareers-lennox.icims.com/jobs/54897/job?mobile=true&needsRedirect=false) | 99d |
@@ -1300,6 +1301,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Intuit** | AI Scientist Intern | NYC / Mountain View, CA / Atlanta, GA / San Diego, CA | [Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536) | 103d |
 | ↳ | Software Engineer Intern - Cybersecurity | Mountain View, CA | [Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616) | 103d |
 | **Lynco Products** | Front End Developer Intern | Milan, IL | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460) | 103d |
+| **MP+F** | Data Analytics Intern | Nashville, TN | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067) | 103d |
 | **Oshkosh** | Autonomy Engineering Intern - Summer 2027 | New Hudson, MI | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320) | 103d |
 | ↳ | Software Engineer Intern | Huntersville, NC | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Huntersville-North-Carolina-United-States/Software-Engineer-Intern---Summer-2027_R50321) | 103d |
 | **Pace** | Member of Technical Staff Intern | NYC | [Apply](https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b/application?embed=true) | 103d |
