@@ -2452,6 +2452,19 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b/application?embed=true"
 },
+"arrowseniorliving|analytics": {
+"company": "Arrow Senior Living",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "St Charles, MO",
+"posted": 20813,
+"role": "Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/arrowseniorliving/job/ogK7Afwr?nl=1&nl=1&fr=false"
+},
 "arrowstreetcapital|engineer software": {
 "company": "Arrowstreet Capital",
 "degrees": [],
@@ -6163,6 +6176,43 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/23J"
 },
+"chiesi|analyst compliance": {
+"company": "Chiesi",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Cary, NC",
+"posted": 20813,
+"role": "Compliance Analyst Intern",
+"src": "simplify",
+"url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors"
+},
+"chiesi|analytics data science": {
+"company": "Chiesi",
+"degrees": [
+"Master's"
+],
+"found": 20813,
+"loc": "Boston, MA",
+"posted": 20813,
+"role": "Data Science & Analytics Intern",
+"src": "simplify",
+"url": "https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors"
+},
+"chiesi|data governance": {
+"company": "Chiesi",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Cary, NC",
+"posted": 20813,
+"role": "Data Governance Intern",
+"src": "simplify",
+"url": "https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors"
+},
 "cibc|buy chicago equity research side": {
 "company": "CIBC",
 "degrees": [],
@@ -7008,6 +7058,18 @@
 "src": "simplify",
 "url": "https://jobs.constellationenergy.com/jobs/141851?icims=1&lang=en-us"
 },
+"constellis|ai engineering": {
+"company": "Constellis",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Remote in USA / Herndon, VA",
+"posted": 20813,
+"role": "AI Engineering Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506"
+},
 "consumerscreditunion|data enterprise solutions": {
 "company": "Consumers Credit Union",
 "degrees": [
@@ -7547,6 +7609,19 @@
 "role": "Data Analytics Intern",
 "src": "simplify",
 "url": "https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391"
+},
+"crh|data engineering": {
+"company": "CRH",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Atlanta, GA",
+"posted": 20813,
+"role": "Data Engineering Intern",
+"src": "simplify",
+"url": "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors"
 },
 "crocsandheydude|business intelligence": {
 "company": "Crocs and HEYDUDE",
@@ -8919,6 +8994,19 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6af3ceecf6053e296fc80180?utm_campaign=1079&utm_source=git"
 },
+"endeavour|ai automation bim vdc": {
+"company": "Endeavour",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Remote in USA",
+"posted": 20804,
+"role": "BIM & VDC AI Automation Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009"
+},
 "energysolutions|clean transportation": {
 "company": "Energy Solutions",
 "degrees": [],
@@ -8938,6 +9026,18 @@
 "role": "Solar Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007"
+},
+"energytransferpartners|engineering": {
+"company": "Energy Transfer Partners",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Houston, TX",
+"posted": 20805,
+"role": "Engineering Intern",
+"src": "simplify",
+"url": "https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Intern---Engineering---DIG_JR_2610003882-1"
 },
 "enfos|engineer software": {
 "company": "ENFOS",
@@ -9389,6 +9489,30 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5286753007"
+},
+"essilorluxottica|analytics business transformation": {
+"company": "EssilorLuxottica",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Mason, OH",
+"posted": 20813,
+"role": "Business Transformation & Analytics Intern",
+"src": "simplify",
+"url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors"
+},
+"essilorluxottica|claims innovation operations strategy": {
+"company": "EssilorLuxottica",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Mason, OH",
+"posted": 20813,
+"role": "Claims Operations Strategy & Innovation Intern",
+"src": "simplify",
+"url": "https://careers.essilorluxottica.com/job/Mason-EyeMed-Claims-Operations-Strategy-&-Innovation-Summer-2027-Intern-OH-45040/1457797533/?ats=successfactors"
 },
 "etched|chip simulation software": {
 "company": "Etched",
@@ -12798,6 +12922,84 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b00ee122ad6cde5ef250374?utm_campaign=1079&utm_source=git"
 },
+"hubbell|ai engineering software": {
+"company": "Hubbell",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Herndon, VA",
+"posted": 20813,
+"role": "Engineering Intern - AI Software",
+"src": "simplify",
+"url": "https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors"
+},
+"hubbell|analytics data finance pricing": {
+"company": "Hubbell",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "St. Louis, MO",
+"posted": 20813,
+"role": "Finance – Pricing Data Analytics Intern",
+"src": "simplify",
+"url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors"
+},
+"hubbell|analytics data operations sap": {
+"company": "Hubbell",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "St. Louis, MO",
+"posted": 20813,
+"role": "Operations Intern - SAP Data Analytics",
+"src": "simplify",
+"url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors"
+},
+"hubbell|analytics digital marketing": {
+"company": "Hubbell",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Greenville, SC",
+"posted": 20813,
+"role": "Marketing Intern - Digital Analytics",
+"src": "simplify",
+"url": "https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors"
+},
+"hubbell|analytics finance reporting": {
+"company": "Hubbell",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "St. Louis, MO",
+"posted": 20813,
+"role": "Finance Intern - Analytics & Reporting",
+"src": "simplify",
+"url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors"
+},
+"hubbell|automation finance reporting": {
+"company": "Hubbell",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "St. Louis, MO",
+"posted": 20813,
+"role": "Finance Intern - Reporting & Automation",
+"src": "simplify",
+"url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200/?ats=successfactors"
+},
 "hubinternational|ai engineering": {
 "company": "HUB International",
 "degrees": [],
@@ -14997,6 +15199,18 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1pX"
 },
+"kimballinternational|engineer information integration technology": {
+"company": "Kimball International",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Jasper, IN",
+"posted": 20813,
+"role": "Information Technology Integration Engineer Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006"
+},
 "kindermorgan|application development information technology": {
 "company": "Kinder Morgan",
 "degrees": [],
@@ -16604,6 +16818,16 @@
 "role": "Technical Engineering - Intern",
 "src": "ats",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996477103414"
+},
+"londoncomputer|development software": {
+"company": "London Computer Systems",
+"degrees": [],
+"found": 20813,
+"loc": "Cincinnati, OH",
+"posted": 20813,
+"role": "Software Development Co-op Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202089036254_22&requisitionId=9202089036254_22"
 },
 "losalamosnationallaboratory|analyst data earth modeling system": {
 "company": "Los Alamos National Laboratory",
@@ -20898,6 +21122,16 @@
 "src": "simplify",
 "url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45917"
 },
+"nsight|analytics marketing": {
+"company": "Nsight",
+"degrees": [],
+"found": 20813,
+"loc": "Green Bay, WI",
+"posted": 20808,
+"role": "Marketing Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720"
+},
 "nuro|reconstruction scenario": {
 "company": "Nuro",
 "degrees": [
@@ -23826,6 +24060,19 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true"
 },
+"regeneronpharmaceuticals|analytics data digital tools": {
+"company": "Regeneron Pharmaceuticals",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Rensselaer, NY",
+"posted": 20728,
+"role": "Data Analytics & Digital Tools Co-op",
+"src": "simplify",
+"url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983"
+},
 "regeneronpharmaceuticals|analytics environment health safety training": {
 "company": "Regeneron Pharmaceuticals",
 "degrees": [],
@@ -23835,6 +24082,19 @@
 "role": "Environment Intern - Health & Safety Training & Analytics",
 "src": "simplify",
 "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2"
+},
+"regeneronpharmaceuticals|iops it systems": {
+"company": "Regeneron Pharmaceuticals",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Rensselaer, NY",
+"posted": 20754,
+"role": "IT & Systems Intern - IOPS",
+"src": "simplify",
+"url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1"
 },
 "regent|business commercial data development": {
 "company": "REGENT",
@@ -28788,6 +29048,20 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1SW"
 },
+"tgs|data r science t": {
+"company": "TGS",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Houston, TX",
+"posted": 20813,
+"role": "Data Science Intern - R&T",
+"src": "simplify",
+"url": "https://careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855/?ats=successfactors"
+},
 "theaerospace|acquisition engineer software systems": {
 "company": "The Aerospace Corporation",
 "degrees": [],
@@ -30080,6 +30354,16 @@
 "src": "ats",
 "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149"
 },
+"toyota|data technology tfs": {
+"company": "Toyota",
+"degrees": [],
+"found": 20813,
+"loc": "Plano, TX",
+"posted": 20700,
+"role": "TFS Data & Technology Intern",
+"src": "simplify",
+"url": "https://toyota.wd503.myworkdayjobs.com/TMNA_College/job/Plano-Texas/Toyota-Financial-Services-2027-Internship-Opportunities---Internal-Referral_10334324"
+},
 "tpicap|analytics business management": {
 "company": "TP-ICAP",
 "degrees": [
@@ -30896,6 +31180,48 @@
 "role": "Software Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1yC"
+},
+"valleynationalbank|ai data science": {
+"company": "Valley National Bank",
+"degrees": [],
+"found": 20813,
+"loc": "Morristown, NJ",
+"posted": 20813,
+"role": "AI & Data Science Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244033300"
+},
+"valleynationalbank|analytics consumer data": {
+"company": "Valley National Bank",
+"degrees": [],
+"found": 20813,
+"loc": "Morristown, NJ",
+"posted": 20813,
+"role": "Consumer Data Analytics Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244242606"
+},
+"valleynationalbank|corporate responsibility social": {
+"company": "Valley National Bank",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Morristown, NJ",
+"posted": 20813,
+"role": "Corporate Social Responsibility Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001243963200"
+},
+"valleynationalbank|data engineering": {
+"company": "Valley National Bank",
+"degrees": [],
+"found": 20813,
+"loc": "Morristown, NJ / NYC",
+"posted": 20813,
+"role": "Data Engineering Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001239933000"
 },
 "vallourec|analyst data": {
 "company": "Vallourec",
@@ -32199,6 +32525,16 @@
 "role": "Software Engineering Intern - Wit",
 "src": "simplify",
 "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5242287007"
+},
+"willisre|advisory analytics catastrophe": {
+"company": "Willis Re",
+"degrees": [],
+"found": 20813,
+"loc": "Atlanta, GA",
+"posted": 20811,
+"role": "Catastrophe Analytics & Advisory Intern",
+"src": "simplify",
+"url": "https://willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309"
 },
 "winklevosscapital|engineering software": {
 "company": "Winklevoss Capital",

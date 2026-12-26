@@ -805,6 +805,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Nomad GCS** | Software Engineer Intern | Columbia Falls, MT | [Apply](https://nomadgcs.bamboohr.com/careers/506/) | 59d |
 | **Paccar** | Data Engineer Intern | Chillicothe, OH | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Data-Engineer-Intern-(OH) | 59d |
 | **Protagonist** | Software Engineer Intern | Washington, DC | [Apply](https://job-boards.greenhouse.io/protagonist/jobs/6236620004) | 59d |
+| **Regeneron Pharmaceuticals** | IT & Systems Intern - IOPS | Rensselaer, NY | [Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1) | 59d |
 | **Revantage Corporate Services** | Insurance Technology & AI Analytics Intern | Dallas, TX / Chicago, IL | [Apply](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539) | 59d |
 | **RosaicLabs** | Software Engineering Intern | Austin, TX / Santa Clara, CA | [Apply](https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8/apply) | 59d |
 | **SageSure** | Data Science Product Analyst Intern | Fairfield, CA | [Apply](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719503006) | 59d |
@@ -1119,6 +1120,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **General Motors** | Machine Learning Engineer Intern - AV/AI Platform | Sunnyvale, CA | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695) | 85d |
 | ↳ | Software Engineer Intern - AV/AI Platform | Sunnyvale, CA / Warren, MI | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696) | 85d |
 | **New York Mets** | Data Science Intern | Queens, NY | [Apply](https://sterlingmets.wd5.myworkdayjobs.com/Mets/job/Citi-Field--Queens-New-York/Intern--Data-Science_R1508) | 85d |
+| **Regeneron Pharmaceuticals** | Data Analytics & Digital Tools Co-op | Rensselaer, NY | [Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983) | 85d |
 | **Relling** | Robotics Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e/application?embed=true) | 85d |
 | **Vanguard** | College to Corporate Investment Systems Intern | Malvern, PA | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782) | 85d |
 | ↳ | College to Corporate IT Intern - Application Development | Malvern, PA | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757) | 85d |
@@ -1370,6 +1372,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Skydio** | Autonomy Engineer Intern - Computer Vision / Deep Learning - Summer 2027 | San Mateo, CA | [Apply](https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9/application?embed=true) | 113d |
 | **The Exploration Company** | Engineering Intern - Software | LA | [Apply](https://jobs.ashbyhq.com/the-exploration-company/86270058-8eec-4692-b49d-97ce59fd54ac/application?embed=true) | 113d |
 | ↳ | Software Intern - Software | LA | [Apply](https://jobs.ashbyhq.com/the-exploration-company/e23f19f1-b5fa-408a-822c-c6c37631a2fe/application?embed=true) | 113d |
+| **Toyota** | TFS Data & Technology Intern | Plano, TX | [Apply](https://toyota.wd503.myworkdayjobs.com/TMNA_College/job/Plano-Texas/Toyota-Financial-Services-2027-Internship-Opportunities---Internal-Referral_10334324) | 113d |
 | **DriveTime** | Data Science Intern - Summer 2027 | Dallas, TX / Tempe, AZ | [Apply](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Science-Intern--Summer-2027-_R16301) | 114d |
 | **Hadrian** | Data Science/Data Engineer Intern | LA / Torrance, CA | [Apply](https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813/application?embed=true) | 114d |
 | ↳ | Software Engineer Intern | LA / Torrance, CA | [Apply](https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e/application?embed=true) | 114d |
