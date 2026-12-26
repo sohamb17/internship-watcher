@@ -1,15 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 17:30 UTC · 4 new listings_
+_Updated 2026-12-26 17:45 UTC · 0 new listings_
 
-## New listings (4) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **STMicroelectronics** | ASIC Design Verification Intern, Mixed Verification Engineering | Coppell, TX | vanshb03 | [apply](https://go.vansh.nyc/2aK) |
-| today | **STMicroelectronics** | Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | vanshb03 | [apply](https://go.vansh.nyc/2aI) |
-| today | **STMicroelectronics** | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/2aL) |
-| today | **STMicroelectronics** | Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer | Santa Clara, CA | vanshb03 | [apply](https://go.vansh.nyc/2aH) |
+Nothing new this run.
 
 ## Watched company portals
 
