@@ -1,26 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 16:30 UTC · 15 new listings_
+_Updated 2026-12-26 17:00 UTC · 3 new listings_
 
-## New listings (15) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Allen Institute** | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health | Seattle, WA | SimplifyJobs | [apply](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply) |
-| today | **Barge Design Solutions** | Digital Data and Analytics Intern | Nashville, TN | SimplifyJobs | [apply](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge) |
-| today | **Chartway Credit Union** | Core Developer Intern - Core Developer | Virginia Beach, VA | SimplifyJobs | [apply](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway) |
-| today | **Chartway Credit Union** | Data Engineering Intern | Virginia Beach, VA | SimplifyJobs | [apply](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway) |
-| today | **Elmington** | Data Analytics Intern - Business Intelligence | Nashville, TN | SimplifyJobs | [apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9) |
-| today | **Henkel** | Business Analytics Intern | Culver City, CA | SimplifyJobs | [apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel) |
-| today | **Henkel** | Pricing and Analytics Intern | Rocky Hill, CT | SimplifyJobs | [apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel) |
-| today | **Henkel** | R&D Consumer Technology & Insights Intern - Summer 2027 | Darien, CT | SimplifyJobs | [apply](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel) |
-| today | **Linde** | AI/Digital Intern | Tonawanda, NY | SimplifyJobs | [apply](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde) |
-| today | **StataCorp** | Econometrics Intern | College Station, TX | SimplifyJobs | [apply](https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply) |
-| 3d ago | **Midwest Heritage** | Financial Data Analyst Intern | West Des Moines, IA | SimplifyJobs | [apply](https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755) |
-| 5d ago | **VSE Aviation** | Data Management and Governance Intern | Miramar, FL | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263) |
-| 24d ago | **State of Iowa** | Data Analytics and Visualization Intern | Des Moines, IA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) |
-| 101d ago | **Greystar Worldwide** | Analytics Engineering Intern | Texas / South Carolina / Georgia / Michigan | SimplifyJobs | [apply](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258) |
-| 103d ago | **Greystar Worldwide** | Data Engineering Intern | Michigan | SimplifyJobs | [apply](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240) |
+| today | **NorthPoint Development** | Software Engineer Intern | Kansas City, MO | SimplifyJobs | [apply](https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply) |
+| today | **RevSpring** | Software Co-op | Boston, MA | SimplifyJobs | [apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) |
+| 16d ago | **City of Lawrence, Kansas** | Homeless Solutions Data and Performance Intern | Lawrence, KS | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865) |
 
 ## Watched company portals
 
