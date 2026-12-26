@@ -1,8 +1,43 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 10:30 UTC · 0 new listings_
+_Updated 2026-12-26 11:00 UTC · 32 new listings_
 
-Nothing new this run.
+## New listings (32) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Miller Industries, LLC** | Design Automation Development Intern | Fenton, MI | SimplifyJobs | [apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) |
+| today | **MIT Lincoln Laboratory** | Biomedical Image Processing & Machine Learning Co-op<br>Master's/PhD | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Human Health and Performance Systems Co-op | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Human Health and Performance Systems Co-op - Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Research Program Graduate Intern - Integrated Missile Defense Technology Group<br>Master's/PhD | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Student Technical Assistant Intern - Computational Scientist/Engineer | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Student-Technical-Assistant,-Computational-ScientistEngineer-(Supercomputing-Center-Group-05-99)-MA-02420/1449397400/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Student-Applied AI Engineer Co-op - Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Advanced Quantum Technologies Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Quantum-Technologies-(Group-09-98)-MA-02420/1459566700/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Advanced Undersea Systems and Technology Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - AI & Machine Learning Researcher, Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Embedded and AI Systems Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Homeland Sensors and Analytics Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Multiple Teams | Lexington, MA (+1 more) | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Systems & Architectures, Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-(Group-03-31)-MA-02420/1434252800/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Tactical Autonomy Group | Lexington, MA (+1 more) | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Transportation Safety and Resilience Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors) |
+| today | **SPX Technologies** | Business Development Analyst Intern | Brentwood, MO / Burr Ridge, IL | SimplifyJobs | [apply](https://careers.spx.com/job/Burr-Ridge-Business-Analytics-Intern-Illi-60527/1448884300/?ats=successfactors) |
+| today | **SPX Technologies** | Procurement Analytics Intern | Elk Grove Village, IL | SimplifyJobs | [apply](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
+| today | **SPX Technologies** | Software Engineer Generative AI Intern | Elk Grove Village, IL | SimplifyJobs | [apply](https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors) |
+| today | **Yazaki** | Data Management Intern - General Purchasing | Canton, MI | SimplifyJobs | [apply](https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors) |
+| 8d ago | **Take Two** | Analytics Intern | NYC | SimplifyJobs | [apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689) |
+| 8d ago | **Take Two** | Data Intelligence Analyst Intern | NYC | SimplifyJobs | [apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569) |
+| 10d ago | **iManage** | Applied AI Intern<br>Master's/PhD | Chicago, IL | SimplifyJobs | [apply](https://job-boards.greenhouse.io/imanage/jobs/4551811009) |
+| 15d ago | **MiTek** | AI Intern | Greenwood Village, CO | SimplifyJobs | [apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6) |
+| 26d ago | **Lennar** | Data Engineer Intern - Growth Specialist | Miami, FL | SimplifyJobs | [apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516) |
+| 33d ago | **Mazda Toyota Manufacturing USA** | Paint Department Intern | Huntsville, AL | SimplifyJobs | [apply](https://mtmus.wd5.myworkdayjobs.com/MTM-Internships/job/Huntsville/Intern--Paint-Department_REQ003403) |
+| 45d ago | **Lennar** | Data Engineer Intern | Miami, FL | SimplifyJobs | [apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248) |
+| 54d ago | **MiTek** | Data Scientist Intern | Earth City, MO | SimplifyJobs | [apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6) |
+| 54d ago | **MiTek** | Software Engineer Intern | Greenwood Village, CO (+1 more) | SimplifyJobs | [apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1) |
+| 79d ago | **Lennar** | AI Engineer Intern | Irving, TX | SimplifyJobs | [apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288) |
 
 ## Watched company portals
 

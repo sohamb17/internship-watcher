@@ -101,6 +101,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Jabil** | IT Programmer Analyst Intern | Florence, KY | [Apply](https://jabil.wd5.myworkdayjobs.com/en-US/jabil_careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386) | 33d |
 | **Lifeway** | Summer Internship - Business Intelligence | Remote in USA | [Apply](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) | 33d |
 | **ManTech** | CNO Developer Intern | Remote / United States | [Apply](https://go.vansh.nyc/1H5) | 33d |
+| **Mazda Toyota Manufacturing USA** | Paint Department Intern | Huntsville, AL | [Apply](https://mtmus.wd5.myworkdayjobs.com/MTM-Internships/job/Huntsville/Intern--Paint-Department_REQ003403) | 33d |
 | **MITRE** | Cyber Operations Engineer Intern | McLean, Virginia | [Apply](https://www.google.com/search?q=MITRE+%22Cyber+Operations+Engineer+Intern%22+R117737) | 33d |
 | ↳ | Cybersecurity and Information Security Intern | McLean, VA | [Apply](https://go.vansh.nyc/1GC) | 33d |
 | **National Laboratory of the Rockies** | Graduate Student Intern - Commercial Vehicle Logistics and Data Science | Golden, CO | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649) | 33d |
@@ -454,6 +455,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Ingersoll Rand** | AI Engineer Intern | United States | [Apply](https://go.vansh.nyc/1x4) | 45d |
 | **Johnson Controls** | Software Engineering Co-Op | Burlington-Massachusetts-United... | [Apply](https://jci.wd5.myworkdayjobs.com/en-US/jci/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) | 45d |
 | **Koniag Cyber Solutions** | AI Operations Intern | Minneapolis, MN | [Apply](https://go.vansh.nyc/1x7) | 45d |
+| **Lennar** | Data Engineer Intern | Miami, FL | [Apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248) | 45d |
 | **Lynco Products** | Front End Development Intern | West Milan, IL | [Apply](https://go.vansh.nyc/1x8) | 45d |
 | **Martin Marietta** | Intern, IS Infrastructure (Summer 2027) | Raleigh, NC | [Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Raleigh-NC/Intern--IS-Infrastructure_JR023723) | 45d |
 | **Minitab** | Software Quality Engineer Intern | State College, Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200698003) | 45d |
@@ -732,6 +734,8 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Entrust** | AI Developer Intern | Remote in Germany / Shakopee, MN | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397) | 54d |
 | **Flagship Pioneering** | Machine Learning Intern | Cambridge, MA | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002) | 54d |
 | **GlobalFoundries** | Design Verification Engineer Intern (Summer 2027) | USA - Texas - Richardson | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/Design-Verification-Engineer-Intern--Summer-2027-_JR-2604024) | 54d |
+| **MiTek** | Data Scientist Intern | Earth City, MO | [Apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6) | 54d |
+| ↳ | Software Engineer Intern | Greenwood Village, CO | [Apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1) | 54d |
 | **Sierra Nevada Corporation** | Data Science Intern - Summer 2027 | Sparks, NV | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Sparks-NV/Data-Science-Intern--Summer-2027-_R0031257) | 54d |
 | **Signet Jewelers** | Data Analytics Intern | Akron, OH | [Apply](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84317) | 54d |
 | **Valmont** | Embedded Systems Engineer Intern | Valley, NE | [Apply](https://go.vansh.nyc/1br) | 54d |
@@ -1047,6 +1051,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Happyrobot** | Product Operations Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/happyrobot.ai/875c5335-97a5-4408-a9ae-9fdefdd3b768/application?embed=true) | 79d |
 | **Illinois Tool Works** | Software Engineer Intern - Application Software | Eden Prairie, MN | [Apply](https://careers.itw.com/global/en/job/JR10491) | 79d |
 | **Leidos** | Systems Integration and Software Engineer Intern | Atlantic City, NJ | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Atlantic-City-NJ/Systems--Integration-and-Software-Engineer-Intern_R-00194152) | 79d |
+| **Lennar** | AI Engineer Intern | Irving, TX | [Apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288) | 79d |
 | **Modernizing Medicine** | Software Engineer Intern 🎓 | Boca Raton, FL | [Apply](https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148) | 79d |
 | **Nissan Global** | AI Agent Architect Intern | Farmington Hills, MI | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Farmington-Hills-Michigan---United-States-of-America/AI-Agent-Architect---Summer-2027---Farmington-Hills--MI_R00214218) | 79d |
 | ↳ | Manufacturing Digital Data Intern | Decherd, TN | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Decherd-Tennessee---United-States-of-America/Manufacturing-Digital-Data-Intern---Summer-2027---Decherd--TN_R00214881) | 79d |

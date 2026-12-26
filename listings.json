@@ -13528,6 +13528,19 @@
 "src": "zapply",
 "url": "https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e"
 },
+"imanage|ai applied": {
+"company": "iManage",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Chicago, IL",
+"posted": 20803,
+"role": "Applied AI Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/imanage/jobs/4551811009"
+},
 "imctrading|analyst research": {
 "company": "IMC Trading",
 "degrees": [],
@@ -15852,6 +15865,42 @@
 "src": "zshah",
 "url": "https://jobs.ashbyhq.com/leland/94347c0b-273b-4c17-9987-563912629633"
 },
+"lennar|ai engineer": {
+"company": "Lennar",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Irving, TX",
+"posted": 20734,
+"role": "AI Engineer Intern",
+"src": "simplify",
+"url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288"
+},
+"lennar|data engineer": {
+"company": "Lennar",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Miami, FL",
+"posted": 20768,
+"role": "Data Engineer Intern",
+"src": "simplify",
+"url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248"
+},
+"lennar|data engineer growth specialist": {
+"company": "Lennar",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Miami, FL",
+"posted": 20787,
+"role": "Data Engineer Intern - Growth Specialist",
+"src": "simplify",
+"url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516"
+},
 "lennar|engineering software": {
 "company": "Lennar",
 "degrees": [],
@@ -17474,6 +17523,16 @@
 "src": "simplify",
 "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/392190"
 },
+"mazdatoyotamanufacturingusa|department paint": {
+"company": "Mazda Toyota Manufacturing USA",
+"degrees": [],
+"found": 20813,
+"loc": "Huntsville, AL",
+"posted": 20780,
+"role": "Paint Department Intern",
+"src": "simplify",
+"url": "https://mtmus.wd5.myworkdayjobs.com/MTM-Internships/job/Huntsville/Intern--Paint-Department_REQ003403"
+},
 "mckesson|analyst data": {
 "company": "McKesson",
 "degrees": [],
@@ -18860,6 +18919,18 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1zU"
 },
+"millerindustries|automation design development": {
+"company": "Miller Industries, LLC",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Fenton, MI",
+"posted": 20813,
+"role": "Design Automation Development Intern",
+"src": "simplify",
+"url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12"
+},
 "millerknoll|ai engineering solutions": {
 "company": "MillerKnoll",
 "degrees": [],
@@ -18981,6 +19052,253 @@
 "role": "Applied Scientist  (Internship)",
 "src": "zapply",
 "url": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e"
+},
+"mitek|ai": {
+"company": "MiTek",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Greenwood Village, CO",
+"posted": 20798,
+"role": "AI Intern",
+"src": "simplify",
+"url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6"
+},
+"mitek|data scientist": {
+"company": "MiTek",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Earth City, MO",
+"posted": 20759,
+"role": "Data Scientist Intern",
+"src": "simplify",
+"url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6"
+},
+"mitek|engineer software": {
+"company": "MiTek",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Greenwood Village, CO",
+"posted": 20759,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1"
+},
+"mitlincolnlaboratory|advanced group quantum research technologies": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Advanced Quantum Technologies Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Quantum-Technologies-(Group-09-98)-MA-02420/1459566700/?ats=successfactors"
+},
+"mitlincolnlaboratory|advanced group research systems technology undersea": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Advanced Undersea Systems and Technology Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors"
+},
+"mitlincolnlaboratory|ai analysis geospatial hazards natural research": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors"
+},
+"mitlincolnlaboratory|ai applied engineer group": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Student-Applied AI Engineer Co-op - Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors"
+},
+"mitlincolnlaboratory|ai embedded group research systems": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Embedded and AI Systems Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors"
+},
+"mitlincolnlaboratory|ai group learning machine research researcher": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors"
+},
+"mitlincolnlaboratory|air control group research systems traffic": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Air Traffic Control Systems, Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors"
+},
+"mitlincolnlaboratory|analytics group homeland research sensors": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Homeland Sensors and Analytics Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors"
+},
+"mitlincolnlaboratory|architectures group research systems": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Systems & Architectures, Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-(Group-03-31)-MA-02420/1434252800/?ats=successfactors"
+},
+"mitlincolnlaboratory|assistant computational engineer scientist technical": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Student Technical Assistant Intern - Computational Scientist/Engineer",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Student-Technical-Assistant,-Computational-ScientistEngineer-(Supercomputing-Center-Group-05-99)-MA-02420/1449397400/?ats=successfactors"
+},
+"mitlincolnlaboratory|autonomy group research tactical": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Tactical Autonomy Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors"
+},
+"mitlincolnlaboratory|biomedical image learning machine processing": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Biomedical Image Processing & Machine Learning Co-op",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors"
+},
+"mitlincolnlaboratory|defense group integrated missile research technology": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors"
+},
+"mitlincolnlaboratory|group health human performance systems": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Human Health and Performance Systems Co-op - Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors"
+},
+"mitlincolnlaboratory|group research resilience safety transportation": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Transportation Safety and Resilience Group",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors"
+},
+"mitlincolnlaboratory|health human performance systems": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Human Health and Performance Systems Co-op",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors"
+},
+"mitlincolnlaboratory|multiple research teams": {
+"company": "MIT Lincoln Laboratory",
+"degrees": [],
+"found": 20813,
+"loc": "Lexington, MA",
+"posted": 20813,
+"role": "Summer Research Program Intern - Multiple Teams",
+"src": "simplify",
+"url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors"
 },
 "mitre|cyber engineer operations": {
 "company": "MITRE",
@@ -26785,6 +27103,44 @@
 "src": "simplify",
 "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621"
 },
+"spx|ai engineer generative software": {
+"company": "SPX Technologies",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Elk Grove Village, IL",
+"posted": 20813,
+"role": "Software Engineer Generative AI Intern",
+"src": "simplify",
+"url": "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors"
+},
+"spx|analyst business development": {
+"company": "SPX Technologies",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Brentwood, MO / Burr Ridge, IL",
+"posted": 20813,
+"role": "Business Development Analyst Intern",
+"src": "simplify",
+"url": "https://careers.spx.com/job/Burr-Ridge-Business-Analytics-Intern-Illi-60527/1448884300/?ats=successfactors"
+},
+"spx|analytics procurement": {
+"company": "SPX Technologies",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Elk Grove Village, IL",
+"posted": 20813,
+"role": "Procurement Analytics Intern",
+"src": "simplify",
+"url": "https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors"
+},
 "ssr|gis": {
 "company": "SSR",
 "degrees": [],
@@ -27695,6 +28051,30 @@
 "role": "Quality Systems Intern",
 "src": "simplify",
 "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999"
+},
+"taketwo|analyst data intelligence": {
+"company": "Take Two",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "NYC",
+"posted": 20805,
+"role": "Data Intelligence Analyst Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569"
+},
+"taketwo|analytics": {
+"company": "Take Two",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "NYC",
+"posted": 20805,
+"role": "Analytics Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689"
 },
 "taleosocialsourcing|development software": {
 "company": "Taleo Social Sourcing",
@@ -32191,6 +32571,16 @@
 "role": "Intern, Computer Science Engineer, Ford Business Unit Job Details / Yazaki International Corporation",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b0e181a3b4fc075c775cadf?utm_campaign=1079&utm_source=git"
+},
+"yazaki|data general management purchasing": {
+"company": "Yazaki",
+"degrees": [],
+"found": 20813,
+"loc": "Canton, MI",
+"posted": 20813,
+"role": "Data Management Intern - General Purchasing",
+"src": "simplify",
+"url": "https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors"
 },
 "zebra|computing engineer learning machine mobile wlan": {
 "company": "Zebra Technologies",
