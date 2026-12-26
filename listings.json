@@ -4024,6 +4024,18 @@
 "src": "simplify",
 "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006008"
 },
+"berkshirehathawayspecialtyinsurance|technology": {
+"company": "Berkshire Hathaway Specialty Insurance",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Stevens Point, WI",
+"posted": 20813,
+"role": "Technology Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1"
+},
 "bertelsmann|data science": {
 "company": "Bertelsmann",
 "degrees": [
@@ -13067,6 +13079,18 @@
 "src": "ats",
 "url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb"
 },
+"huntingtoningallsindustries|engineer software": {
+"company": "Huntington Ingalls Industries",
+"degrees": [
+"Bachelor's"
+],
+"found": 20813,
+"loc": "Columbia, MD",
+"posted": 20813,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors"
+},
 "huntoil|application developer": {
 "company": "Hunt Oil Company",
 "degrees": [],
@@ -13772,6 +13796,36 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823924101"
+},
+"imerys|data engineering industrial intelligence process": {
+"company": "Imerys",
+"degrees": [],
+"found": 20813,
+"loc": "Marble Hill, GA",
+"posted": 20796,
+"role": "Industrial Engineering Intern - Process Data Intelligence",
+"src": "simplify",
+"url": "https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Marble-Hill-Georgia-USA/Industrial-Engineering-Intern_REQ-12361"
+},
+"imerys|engineering": {
+"company": "Imerys",
+"degrees": [],
+"found": 20813,
+"loc": "Johns Creek, GA",
+"posted": 20803,
+"role": "Engineering Intern",
+"src": "simplify",
+"url": "https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379"
+},
+"imerys|geology": {
+"company": "Imerys",
+"degrees": [],
+"found": 20813,
+"loc": "Johns Creek, GA",
+"posted": 20796,
+"role": "Geology Intern",
+"src": "simplify",
+"url": "https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Geology-Intern_REQ-12358"
 },
 "immuta|engineering platform reliability site": {
 "company": "Immuta",
@@ -15820,6 +15874,19 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Wb"
 },
+"lanterisspace|infrastructure validation verification": {
+"company": "Lanteris Space Systems",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "San Jose, CA",
+"posted": 20803,
+"role": "Verification and Validation Infrastructure Intern",
+"src": "simplify",
+"url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639"
+},
 "latentdefense|engineer software": {
 "company": "Latent Defense",
 "degrees": [],
@@ -17206,6 +17273,32 @@
 "role": "Engineering Intern",
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/machinacognita/c36e9f62-9bbe-45e7-8bff-d52affacbe81/application?embed=true"
+},
+"macom|analytics opportunity sales": {
+"company": "MACOM",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Lowell, MA",
+"posted": 20813,
+"role": "Sales Opportunity Analytics Intern",
+"src": "simplify",
+"url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3711/application?c=macomtech"
+},
+"macom|automation big data factory": {
+"company": "MACOM",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20813,
+"loc": "Durham, NC",
+"posted": 20813,
+"role": "Big Data Factory Automation Intern",
+"src": "simplify",
+"url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3731/application?c=macomtech"
 },
 "macom|engineering linear photonics software": {
 "company": "MACOM",
@@ -19577,6 +19670,16 @@
 "src": "simplify",
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148"
 },
+"modine|engineering management": {
+"company": "Modine",
+"degrees": [],
+"found": 20813,
+"loc": "Remote in USA",
+"posted": 20813,
+"role": "Engineering/Program Management Intern",
+"src": "simplify",
+"url": "https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors"
+},
 "molinahealthcare|improvement quality": {
 "company": "Molina Healthcare",
 "degrees": [],
@@ -21079,6 +21182,16 @@
 "role": "Software Engineering Intern, iOS (Summer 2027)",
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947"
+},
+"novacore|analytics business": {
+"company": "Novacore",
+"degrees": [],
+"found": 20813,
+"loc": "Conshohocken, PA",
+"posted": 20762,
+"role": "Business Analytics Intern",
+"src": "simplify",
+"url": "https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105"
 },
 "novelis|automotive engineering": {
 "company": "Novelis",
@@ -29237,6 +29350,16 @@
 "src": "simplify",
 "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259"
 },
+"thedaveytreeexpert|gis": {
+"company": "The Davey Tree Expert Company",
+"degrees": [],
+"found": 20813,
+"loc": "Richfield, OH",
+"posted": 20813,
+"role": "GIS Intern",
+"src": "simplify",
+"url": "https://jobs.davey.com/job/Richfield-GIS-Intern-OH-44286/1268649600/?ats=successfactors"
+},
 "theexploration|engineering software": {
 "company": "The Exploration Company",
 "degrees": [],
@@ -31437,6 +31560,16 @@
 "role": "Energy Management Co-op",
 "src": "simplify",
 "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163751559"
+},
+"veracityinsurancesolutions|automation specialist": {
+"company": "Veracity Insurance Solutions",
+"degrees": [],
+"found": 20813,
+"loc": "Remote in USA / Pleasant Grove, UT",
+"posted": 20770,
+"role": "Automation Specialist Intern",
+"src": "simplify",
+"url": "https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f"
 },
 "veradigm|development software": {
 "company": "Veradigm®",

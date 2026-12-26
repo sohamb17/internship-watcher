@@ -376,6 +376,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Trace3** | Security Intern | Irvine, CA, United States | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8274792) | seen 43d |
 | **Valeo** | Software Engineer Intern | Troy, MI | [Apply](https://go.vansh.nyc/1yC) | 43d |
 | ↳ | Software Engineer Intern (Year-Round) | Troy, MI | [Apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Troy-MI/Software-Engineer-Intern--Year-Round-_REQ2026081794) | 43d |
+| **Veracity Insurance Solutions** | Automation Specialist Intern | Remote in USA / Pleasant Grove, UT | [Apply](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) | 43d |
 | **Zoox** | Systems & Safety Engineering Intern [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) | 43d |
 | **Acuity Insurance** | Software Engineer Intern | Sheboygan, WI, United States | [Apply](https://jobright.ai/jobs/info/6ad92a9354bbabbab070d69c?utm_campaign=1079&utm_source=git) | 44d |
 | **Ancestry** | Software Engineer – Observability, Co-op | Draper, Utah | [Apply](https://ancestry.wd501.myworkdayjobs.com/en-US/careers/job/Draper-Utah/Software-Engineer---Observability--Co-op_R003434) | 44d |
@@ -636,6 +637,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | ↳ | Front-End Engineering Intern | Atlanta, GA | [Apply](https://go.vansh.nyc/1i7) | 51d |
 | ↳ | Web Development Intern | Atlanta, GA | [Apply](https://go.vansh.nyc/1i6) | 51d |
 | **Nooks** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true) | 51d |
+| **Novacore** | Business Analytics Intern | Conshohocken, PA | [Apply](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105) | 51d |
 | **Novelis** | Automotive Engineering Co-op | Kennesaw, GA | [Apply](https://careers-novelis.icims.com/jobs/53836/job?mobile=true&needsRedirect=false) | 51d |
 | **Peraton** | Cyber Research Intern | West Lafayette, IN / Basking Ridge, Bernards, NJ / Silver Sp | [Apply](https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false) | 51d |
 | ↳ | Social Media & Marketing Analyst Intern | San Diego, CA | [Apply](https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false) | 51d |
