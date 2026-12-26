@@ -107,6 +107,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **National Laboratory of the Rockies** | Graduate Student Intern - Commercial Vehicle Logistics and Data Science | Golden, CO | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649) | 33d |
 | **Oscar** | Software Engineering Intern | New York City, NY | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472) | 33d |
 | **Oscar Health** | Software Engineering Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/oscar/jobs/8407472) | 33d |
+| **Publishers Circulation Fulfillment** | Geographic Information System Intern | Belleville, NJ | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/195412) | 33d |
 | **Samsung** | 5G vRAN Automation Intern | Plano, TX | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/XMLNAME-5G-vRAN-Automation-Intern_R122025) | 33d |
 | **Servco** | Summer Intern - Digital Solutions | Honolulu, HI | [Apply](https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Digital-Solutions_R4075) | 33d |
 | ↳ | Summer Intern - Vehicle Data | Honolulu, HI | [Apply](https://servco.wd5.myworkdayjobs.com/Servco_Careers/job/Honolulu/XMLNAME-2027-Summer-Intern---Vehicle-Data_R4085) | 33d |
@@ -1295,6 +1296,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **ibotta** | Data Engineer Intern | Denver, CO | [Apply](https://jobs.ashbyhq.com/ibotta/666cac72-9e06-46ee-aea0-576f766338b2/application?embed=true) | 103d |
 | **Intuit** | AI Scientist Intern | NYC / Mountain View, CA / Atlanta, GA / San Diego, CA | [Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536) | 103d |
 | ↳ | Software Engineer Intern - Cybersecurity | Mountain View, CA | [Apply](https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616) | 103d |
+| **Lynco Products** | Front End Developer Intern | Milan, IL | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460) | 103d |
 | **Oshkosh** | Autonomy Engineering Intern - Summer 2027 | New Hudson, MI | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320) | 103d |
 | ↳ | Software Engineer Intern | Huntersville, NC | [Apply](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Huntersville-North-Carolina-United-States/Software-Engineer-Intern---Summer-2027_R50321) | 103d |
 | **Pace** | Member of Technical Staff Intern | NYC | [Apply](https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b/application?embed=true) | 103d |
@@ -1461,6 +1463,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Esri** | GIS Engineer Intern | Redlands, CA | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217904007) | 122d |
 | ↳ | Software Development Engineer Intern | Redlands, CA | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217883007) | 122d |
 | **Brunswick** | G3 Software Engineer Intern | Oshkosh, WI | [Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160) | 123d |
+| **Lynco Products** | Full Stack Software Development Intern | Milan, IL | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363) | 123d |
 | **Analog Devices** | Digital Design Engineer Intern | US NC Durham | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-NC-Durham/Digital-Design-Engineer-Intern_R265298) | 124d |
 | **Procter & Gamble** | IT Engineering Internship - Software, Platform, Network | Cincinnati, OH | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503) | 124d |
 | **Abundant** | Member of Technical Staff Intern - Research | SF | [Apply](https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996/application?embed=true) | 127d |
