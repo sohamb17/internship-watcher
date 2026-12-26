@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 13:00 UTC · 88 new listings_
+_Updated 2026-12-26 13:30 UTC · 92 new listings_
 
-## New listings (88) — FAANG+ first, then newest
+## New listings (92) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -32,6 +32,10 @@ _Updated 2026-12-26 13:00 UTC · 88 new listings_
 | today | **MIT Lincoln Laboratory** | Human Health and Performance Systems Co-op | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors) |
 | today | **MIT Lincoln Laboratory** | Human Health and Performance Systems Co-op - Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors) |
 | today | **MIT Lincoln Laboratory** | Research Program Graduate Intern - Integrated Missile Defense Technology Group<br>Master's/PhD | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors) |
+| today | **MIT Lincoln Laboratory** | Research Program Intern, AI & Machine Learning Researcher | Lexington, MA | vanshb03 | [apply](https://go.vansh.nyc/2ac) |
+| today | **MIT Lincoln Laboratory** | Research Program Intern, Air Traffic Control Systems | Lexington, MA | vanshb03 | [apply](https://go.vansh.nyc/2ad) |
+| today | **MIT Lincoln Laboratory** | Research Program Intern, Embedded and AI Systems | Lexington, MA | vanshb03 | [apply](https://go.vansh.nyc/2ab) |
+| today | **MIT Lincoln Laboratory** | Research Program Intern, Homeland Sensors and Analytics | Lexington, MA | vanshb03 | [apply](https://go.vansh.nyc/2ae) |
 | today | **MIT Lincoln Laboratory** | Student Technical Assistant Intern - Computational Scientist/Engineer | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Student-Technical-Assistant,-Computational-ScientistEngineer-(Supercomputing-Center-Group-05-99)-MA-02420/1449397400/?ats=successfactors) |
 | today | **MIT Lincoln Laboratory** | Student-Applied AI Engineer Co-op - Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) |
 | today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Advanced Quantum Technologies Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Quantum-Technologies-(Group-09-98)-MA-02420/1459566700/?ats=successfactors) |
