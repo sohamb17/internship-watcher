@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 20:01 UTC · 12 new listings_
+_Updated 2026-12-26 20:30 UTC · 17 new listings_
 
-## New listings (12) — FAANG+ first, then newest
+## New listings (17) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,12 +10,17 @@ _Updated 2026-12-26 20:01 UTC · 12 new listings_
 | today | **Air Transport Services Group** | Data Analytics AI Intern | Wilmington, OH | SimplifyJobs | [apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685) |
 | today | **Air Transport Services Group** | Talent Acquisition Systems and Analytics Intern | Wilmington, OH | SimplifyJobs | [apply](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4) |
 | 8d ago | **Publishers Circulation Fulfillment** | IT Intern - Software Development | Remote in USA | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470) |
+| 9d ago | **Central Arizona Project** | Data Science Intern - Water Resources | Phoenix, AZ | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/capaz/jobs/5582298-0) |
 | 9d ago | **Endeavour** | Edged Energy - 2027 Summer Infrastructure Engineering Intern | United States (Remote) | zshah101 | [apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009) |
 | 10d ago | **Merced County** | Geographic Information Systems (GIS) Intern | Merced, CA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/merced/jobs/5583123-0) |
 | 12d ago | **City of Altamonte Springs** | Geographical Information System Intern | Altamonte Springs, FL | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/altamontespringsfl/jobs/5578691-0) |
+| 17d ago | **City of Redlands** | Work Experience Program Intern - Geographic Information Systems, GIS | Redlands, CA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/redlands/jobs/5529500-0) |
 | 24d ago | **City of Saint Paul** | GIS Engineering Intern | St Paul, MN | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/stpaul/jobs/5563764-0) |
 | 25d ago | **Girl Scouts of Eastern Missouri** | Data Quality Intern | St. Louis, MO | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/1dd871d3f35d320c2e0886b85a9ba42e/jobs/291679) |
+| 32d ago | **Fairfax Water** | Technical Services Aide Intern | Fairfax, VA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0) |
 | 33d ago | **Publishers Circulation Fulfillment** | Geographic Information System Intern | Belleville, NJ | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/195412) |
+| 88d ago | **Dimensional Innovations** | Creative Technology Intern | Overland Park, KS | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288) |
+| 102d ago | **Navitas Semiconductor** | Wafer Yield & Data Analytics Intern | Torrance, CA | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/357156) |
 | 103d ago | **Lynco Products** | Front End Developer Intern | Milan, IL | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460) |
 | 123d ago | **Lynco Products** | Full Stack Software Development Intern | Milan, IL | SimplifyJobs | [apply](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363) |
 

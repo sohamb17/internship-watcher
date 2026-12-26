@@ -59,6 +59,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Culver's** | Business Analytics Intern | Prairie du Sac, WI | [Apply](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) | 32d |
 | **Danaher** | IT Data Analyst Intern | Brea, California, United States | [Apply](https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675) | 32d |
 | **Draper** | Simulation Engineering Intern (Summer 2027) | Cambridge, MA | [Apply](https://www.google.com/search?q=Draper+%22Simulation+Engineering+Intern+%28Summer+2027%29%22+JR003181) | 32d |
+| **Fairfax Water** | Technical Services Aide Intern | Fairfax, VA | [Apply](https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0) | 32d |
 | **Federal Home Loan Bank of Indianapolis** | Data Platform Engineer Intern | Indianapolis, IN | [Apply](https://go.vansh.nyc/1I0) | 32d |
 | **Genentech** | Service Data and Analytics Intern | Indianapolis, IN | [Apply](https://go.vansh.nyc/1L0) | 32d |
 | **General Dynamics Information Technology** | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) | 32d |
@@ -1154,6 +1155,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Lennar** | Intern - Software Engineering | Miami, FL | [Apply](https://lennar.wd1.myworkdayjobs.com/en-US/early_careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291) | 87d |
 | **Marvell** | Firmware Engineer Intern, BS - Summer 2027 | Santa Clara CA | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461-1) | 87d |
 | **Bedrock Robotics** | Simulation Engineer Intern - Neural Rendering | SF | [Apply](https://jobs.ashbyhq.com/bedrock-robotics/77759050-75f5-45ed-a3a8-35b665daaadc/application?embed=true) | 88d |
+| **Dimensional Innovations** | Creative Technology Intern | Overland Park, KS | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288) | 88d |
 | **ICF International** | AI Engineer Intern | Reston, VA | [Apply](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1) | 88d |
 | **Lawrence Livermore National Laboratory (LLNL)** | Defense Science and Technology Intern | Livermore, CA | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990015740565) | 88d |
 | **LG AI Research** | AI Scientist/Engineer Intern | Ann Arbor, MI | [Apply](https://go.vansh.nyc/1q2) | 88d |
@@ -1283,6 +1285,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **HF Sinclair** | IT Data Analytics Intern | Dallas, TX | [Apply](https://careers.hfsinclair.com/job/Dallas-IT-Data-Analytics-Intern-TX-75219/1430072400/?ats=successfactors) | 102d |
 | **Micron Technology** | Intern - Design Engineer, HBM | Richardson, TX | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR110452) | 102d |
 | **National Life** | Market Research Intern | Montpelier, VT / Addison, TX | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) | 102d |
+| **Navitas Semiconductor** | Wafer Yield & Data Analytics Intern | Torrance, CA | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/357156) | 102d |
 | **Q2** | Data Science Intern | Austin, TX | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12796) | 102d |
 | ↳ | Machine Learning Intern | Austin, TX | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Machine-Learning-Engineer_REQ-12797) | 102d |
 | ↳ | Software Engineer Intern | Austin, TX | [Apply](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-Texas/XMLNAME-2027-Summer-Internship---Software-Engineer_REQ-12794) | 102d |
