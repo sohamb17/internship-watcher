@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 12:00 UTC · 72 new listings_
+_Updated 2026-12-26 12:30 UTC · 88 new listings_
 
-## New listings (72) — FAANG+ first, then newest
+## New listings (88) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -22,6 +22,7 @@ _Updated 2026-12-26 12:00 UTC · 72 new listings_
 | today | **Hubbell** | Marketing Intern - Digital Analytics | Greenville, SC | SimplifyJobs | [apply](https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors) |
 | today | **Hubbell** | Operations Intern - SAP Data Analytics | St. Louis, MO | SimplifyJobs | [apply](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors) |
 | today | **Huntington Ingalls Industries** | Software Engineer Intern | Columbia, MD (+2 more) | SimplifyJobs | [apply](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors) |
+| today | **IPG Photonics** | Data Quality Analyst Co-op Intern | Marlborough, MA | SimplifyJobs | [apply](https://myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800) |
 | today | **Kimball International** | Information Technology Integration Engineer Intern | Jasper, IN | SimplifyJobs | [apply](https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006) |
 | today | **London Computer Systems** | Software Development Co-op Intern | Cincinnati, OH | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202089036254_22&requisitionId=9202089036254_22) |
 | today | **MACOM** | Big Data Factory Automation Intern | Durham, NC | SimplifyJobs | [apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3731/application?c=macomtech) |
@@ -45,6 +46,12 @@ _Updated 2026-12-26 12:00 UTC · 72 new listings_
 | today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Tactical Autonomy Group | Lexington, MA (+1 more) | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors) |
 | today | **MIT Lincoln Laboratory** | Summer Research Program Intern - Transportation Safety and Resilience Group | Lexington, MA | SimplifyJobs | [apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors) |
 | today | **Modine** | Engineering/Program Management Intern | Remote in USA | SimplifyJobs | [apply](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) |
+| today | **National Basketball Players Association** | Data & Analytics Intern | NYC | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157) |
+| today | **National Basketball Players Association** | Player Operations, Research & Analytics Intern | NYC | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12) |
+| today | **New York Power Authority** | AI Engineer Intern | White Plains, NY | SimplifyJobs | [apply](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors) |
+| today | **New York Power Authority** | Data Management Intern | White Plains, NY | SimplifyJobs | [apply](https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors) |
+| today | **Schaeffler** | Pricing Co-op | Fort Mill, SC | SimplifyJobs | [apply](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) |
+| today | **Southwire** | Senior Analyst Intern - Quality Data & Systems | Carrollton, GA | SimplifyJobs | [apply](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors) |
 | today | **SPX Technologies** | Business Development Analyst Intern | Brentwood, MO / Burr Ridge, IL | SimplifyJobs | [apply](https://careers.spx.com/job/Burr-Ridge-Business-Analytics-Intern-Illi-60527/1448884300/?ats=successfactors) |
 | today | **SPX Technologies** | Procurement Analytics Intern | Elk Grove Village, IL | SimplifyJobs | [apply](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
 | today | **SPX Technologies** | Software Engineer Generative AI Intern | Elk Grove Village, IL | SimplifyJobs | [apply](https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors) |
@@ -57,26 +64,35 @@ _Updated 2026-12-26 12:00 UTC · 72 new listings_
 | today | **Yazaki** | Data Management Intern - General Purchasing | Canton, MI | SimplifyJobs | [apply](https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors) |
 | 2d ago | **Willis Re** | Catastrophe Analytics & Advisory Intern | Atlanta, GA | SimplifyJobs | [apply](https://willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309) |
 | 5d ago | **Nsight** | Marketing Analytics Intern | Green Bay, WI | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1720) |
+| 5d ago | **PADNOS** | Business Analyst Intern | Livonia, MI | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692) |
+| 5d ago | **Sargent & Lundy** | AI & Automation Intern | Chicago, IL (+1 more) | SimplifyJobs | [apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986) |
+| 5d ago | **Sargent & Lundy** | Software Engineer Intern - Summer 2027 | Chicago, IL | SimplifyJobs | [apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889) |
 | 8d ago | **Energy Transfer Partners** | Engineering Intern | Houston, TX | SimplifyJobs | [apply](https://energytransfer.wd503.myworkdayjobs.com/ET/job/Houston-Texas/Intern---Engineering---DIG_JR_2610003882-1) |
 | 8d ago | **Take Two** | Analytics Intern | NYC | SimplifyJobs | [apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689) |
 | 8d ago | **Take Two** | Data Intelligence Analyst Intern | NYC | SimplifyJobs | [apply](https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569) |
 | 9d ago | **Endeavour** | BIM & VDC AI Automation Intern | Remote in USA | SimplifyJobs | [apply](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) |
+| 9d ago | **Selective Insurance** | IT Data Engineering Intern | Charlotte, NC | SimplifyJobs | [apply](https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029) |
 | 10d ago | **iManage** | Applied AI Intern<br>Master's/PhD | Chicago, IL | SimplifyJobs | [apply](https://job-boards.greenhouse.io/imanage/jobs/4551811009) |
 | 10d ago | **Imerys** | Engineering Intern | Johns Creek, GA | SimplifyJobs | [apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379) |
 | 10d ago | **Lanteris Space Systems** | Verification and Validation Infrastructure Intern | San Jose, CA | SimplifyJobs | [apply](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639) |
 | 15d ago | **MiTek** | AI Intern | Greenwood Village, CO | SimplifyJobs | [apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6) |
+| 16d ago | **Tepper Sports & Entertainment** | Marketing Analytics Intern | Charlotte, NC | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/cp87/CANDIDATEPORTAL/jobs/6083) |
 | 17d ago | **Imerys** | Geology Intern | Johns Creek, GA | SimplifyJobs | [apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Johns-Creek-Georgia-USA/Geology-Intern_REQ-12358) |
 | 17d ago | **Imerys** | Industrial Engineering Intern - Process Data Intelligence | Marble Hill, GA | SimplifyJobs | [apply](https://imerys.wd3.myworkdayjobs.com/IMERYS-Careers/job/Marble-Hill-Georgia-USA/Industrial-Engineering-Intern_REQ-12361) |
+| 25d ago | **E-gineering** | Software Development Intern | Indianapolis, IN | SimplifyJobs | [apply](https://job-boards.greenhouse.io/eginterns/jobs/8770427002) |
 | 26d ago | **Lennar** | Data Engineer Intern - Growth Specialist | Miami, FL | SimplifyJobs | [apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516) |
 | 33d ago | **Mazda Toyota Manufacturing USA** | Paint Department Intern | Huntsville, AL | SimplifyJobs | [apply](https://mtmus.wd5.myworkdayjobs.com/MTM-Internships/job/Huntsville/Intern--Paint-Department_REQ003403) |
+| 36d ago | **Fund for Public Health in New York City** | Food Access Data Intern<br>Master's | Brooklyn, NY | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882) |
 | 43d ago | **Veracity Insurance Solutions** | Automation Specialist Intern | Remote in USA / Pleasant Grove, UT | SimplifyJobs | [apply](https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f) |
 | 45d ago | **Lennar** | Data Engineer Intern | Miami, FL | SimplifyJobs | [apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248) |
 | 51d ago | **Novacore** | Business Analytics Intern | Conshohocken, PA | SimplifyJobs | [apply](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105) |
+| 53d ago | **Millennial Software Solutions** | Engineering Intern - Crucible Synthetic NEI | Chantilly, VA | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634167) |
 | 54d ago | **MiTek** | Data Scientist Intern | Earth City, MO | SimplifyJobs | [apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6) |
 | 54d ago | **MiTek** | Software Engineer Intern | Greenwood Village, CO (+1 more) | SimplifyJobs | [apply](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1) |
 | 59d ago | **Regeneron Pharmaceuticals** | IT & Systems Intern - IOPS | Rensselaer, NY | SimplifyJobs | [apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1) |
 | 79d ago | **Lennar** | AI Engineer Intern | Irving, TX | SimplifyJobs | [apply](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288) |
 | 85d ago | **Regeneron Pharmaceuticals** | Data Analytics & Digital Tools Co-op | Rensselaer, NY | SimplifyJobs | [apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983) |
+| 85d ago | **The Imagine Group** | Software Development Intern | Shakopee, MN | SimplifyJobs | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538) |
 | 113d ago | **Toyota** | TFS Data & Technology Intern | Plano, TX | SimplifyJobs | [apply](https://toyota.wd503.myworkdayjobs.com/TMNA_College/job/Plano-Texas/Toyota-Financial-Services-2027-Internship-Opportunities---Internal-Referral_10334324) |
 
 ## Watched company portals

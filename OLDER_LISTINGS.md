@@ -174,6 +174,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **enGen** | Data Engineer & Analyst Undergraduate Intern | Pittsburgh, PA | [Apply](https://go.vansh.nyc/1DQ) | 36d |
 | **First PREMIER Bank** | Analytics Intern | Sioux Falls, SD | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Analytics-Internship_R-507-1) | 36d |
 | **Ford Motor Company** | Vehicle Access System Engineering Intern - Advanced EV | Allen Park, MI | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74636) | 36d |
+| **Fund for Public Health in New York City** | Food Access Data Intern 🎓 | Brooklyn, NY | [Apply](https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882) | 36d |
 | **GlobalFoundries** | AI-Enabled Device Modeling Intern (Summer 2027) | USA - New York - Malta | [Apply](https://www.google.com/search?q=GlobalFoundries+%22AI-Enabled+Device+Modeling+Intern+%28Summer+2027%29%22+2604437) | 36d |
 | **Gorbel** | Front-End Web Developer Co-op | Victor, NY | [Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1) | 36d |
 | **Highmark Health** | Network Cybersecurity Engineer Undergraduate Intern | United States | [Apply](https://go.vansh.nyc/1Lg) | 36d |
@@ -713,6 +714,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Martin Marietta** | Telematics Intern | Dallas, TX | [Apply](https://martinmarietta.wd5.myworkdayjobs.com/Martin_Marietta_Careers/job/Dallas-TX/Intern--Telematics--Summer-2027-_JR024021-1) | 53d |
 | **Micron Technology** | Intern - System Engineer, HBM | Boise, ID - Main Site | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR113469) | 53d |
 | **Midland States Bank** | Service Center Engineer Intern, I.A.M. | St. Louis, MO | [Apply](https://go.vansh.nyc/1Rk) | 53d |
+| **Millennial Software Solutions** | Engineering Intern - Crucible Synthetic NEI | Chantilly, VA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634167) | 53d |
 | **onepot** | Machine Learning Researcher Intern - Machine Learning | South SF | [Apply](https://jobs.ashbyhq.com/onepot/5116ee20-adfa-4177-b120-e3f48354e7e8/application?embed=true) | 53d |
 | ↳ | Research Intern, Machine Learning | South San Francisco, CA | [Apply](https://go.vansh.nyc/1cp) | 53d |
 | **Orange County Transportation Authority** | Bus Operations & Scheduling Intern | Orange, CA | [Apply](https://wd1.myworkdaysite.com/recruiting/octa/OCTA_Careers/job/Orange-CA/Intern--Bus-Operations---Scheduling_JR309-1) | 53d |
@@ -1124,6 +1126,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **New York Mets** | Data Science Intern | Queens, NY | [Apply](https://sterlingmets.wd5.myworkdayjobs.com/Mets/job/Citi-Field--Queens-New-York/Intern--Data-Science_R1508) | 85d |
 | **Regeneron Pharmaceuticals** | Data Analytics & Digital Tools Co-op | Rensselaer, NY | [Apply](https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983) | 85d |
 | **Relling** | Robotics Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e/application?embed=true) | 85d |
+| **The Imagine Group** | Software Development Intern | Shakopee, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538) | 85d |
 | **Vanguard** | College to Corporate Investment Systems Intern | Malvern, PA | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782) | 85d |
 | ↳ | College to Corporate IT Intern - Application Development | Malvern, PA | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757) | 85d |
 | **CACI** | AI Prompt Engineer Intern | Ashburn, VA | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Ashburn-VA-US/AI-Prompt-Engineer-High-School-Intern---Summer-2027_332816-1) | 86d |
