@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-27 01:30 UTC · 2 new listings_
+_Updated 2026-12-27 01:41 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/291227?utm_source=zapply) |
-| today | 🔥 **Tesla** | Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/291226?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
