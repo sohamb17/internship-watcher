@@ -1,14 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-27 01:00 UTC · 3 new listings_
+_Updated 2026-12-27 01:30 UTC · 2 new listings_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics | Frankfort, KY | SimplifyJobs | [apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet) |
-| 4d ago | **Village of Hoffman Estates** | Spatial Technology Intern | Hoffman Estates, IL | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0) |
-| 8d ago | **Southern California Regional Rail Authority** | Facilities & Fleet Maintenance Intern | LA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/scrra/jobs/5581819-0) |
+| today | 🔥 **Tesla** | Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/291227?utm_source=zapply) |
+| today | 🔥 **Tesla** | Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027) | Palo Alto, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/291226?utm_source=zapply) |
 
 ## Watched company portals
 
