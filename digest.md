@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-27 14:00 UTC · 3 new listings_
+_Updated 2026-12-27 14:30 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **American Industrial Transport** | Data & Analytics Intern | St Charles, MO | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114) |
-| today | **American Industrial Transport** | Software Development & Quality Assurance Intern | St Charles, MO | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
-| today | **CLEAR** | Engineering Intern | NYC | SimplifyJobs | [apply](https://job-boards.greenhouse.io/clear/jobs/8501848) |
+Nothing new this run.
 
 ## Watched company portals
 
