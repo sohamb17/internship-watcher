@@ -8503,6 +8503,16 @@
 "src": "simplify",
 "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101"
 },
+"drivemedical|firmware i on site": {
+"company": "Drive Medical",
+"degrees": [],
+"found": 20814,
+"loc": "Somerset, PA",
+"posted": 20799,
+"role": "Intern I - Firmware - On Site",
+"src": "speedy",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962880"
+},
 "drivetime|analytics data": {
 "company": "DriveTime",
 "degrees": [],
@@ -14159,6 +14169,16 @@
 "src": "simplify",
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187"
 },
+"interclypse|engineer full junior part software stack time": {
+"company": "Interclypse",
+"degrees": [],
+"found": 20814,
+"loc": "Annapolis Junction, MD",
+"posted": 20745,
+"role": "Junior Full Stack Software Engineer - Part-Time/Internship",
+"src": "speedy",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595767"
+},
 "intercontinentalexchange|agentic ai data science": {
 "company": "Intercontinental Exchange",
 "degrees": [],
@@ -14486,6 +14506,26 @@
 "role": "GIS Intern",
 "src": "simplify",
 "url": "https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223"
+},
+"itw|consultant software": {
+"company": "ITW",
+"degrees": [],
+"found": 20814,
+"loc": "Remote - Texas, USA",
+"posted": 20808,
+"role": "Software Consultant- Summer 2027 Intern",
+"src": "speedy",
+"url": "https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778"
+},
+"itw|devops": {
+"company": "ITW",
+"degrees": [],
+"found": 20814,
+"loc": "Remote - Florida, USA",
+"posted": 20804,
+"role": "DevOps Summer Intern 2027",
+"src": "speedy",
+"url": "https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780"
 },
 "ixana|design embedded engineer fpga hardware": {
 "company": "Ixana",
@@ -17278,6 +17318,16 @@
 "role": "Full Stack Software Development Intern",
 "src": "simplify",
 "url": "https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/147363"
+},
+"lyric|engineering software": {
+"company": "Lyric",
+"degrees": [],
+"found": 20814,
+"loc": "Remote - USA",
+"posted": 20767,
+"role": "Software Engineering Internship",
+"src": "speedy",
+"url": "https://tbc.wd12.myworkdayjobs.com/en-US/c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab/job/Remote---US/Software-Engineering-Internship_JR933"
 },
 "machinacognita|engineering": {
 "company": "Machina Cognita Technologies",
@@ -24375,6 +24425,16 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/regent/8c76e568-34ce-49d0-ade8-fcc6bdf656cf/application?embed=true"
 },
+"reidpetroleum|development paid software": {
+"company": "Reid Petroleum",
+"degrees": [],
+"found": 20814,
+"loc": "Lockport, NY",
+"posted": 20792,
+"role": "Software Development Paid Internship",
+"src": "speedy",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712052"
+},
 "relexsolutions|analyst technical": {
 "company": "Relex Solutions",
 "degrees": [],
@@ -26977,6 +27037,16 @@
 "role": "Software Development Intern",
 "src": "simplify",
 "url": "https://simventions.jibeapply.com/jobs/1631?icims=1"
+},
+"sitime|1805 software validation": {
+"company": "SiTime",
+"degrees": [],
+"found": 20814,
+"loc": "Tempe, AZ",
+"posted": 20742,
+"role": "Intern - Validation and Software - 1805",
+"src": "speedy",
+"url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009"
 },
 "skydio|autonomy computer deep engineer learning vision": {
 "company": "Skydio",
@@ -31148,6 +31218,16 @@
 "role": "Software Development Intern - Summer 2027",
 "src": "simplify",
 "url": "https://jobs.jobvite.com/tylertech/job/oqQJAfwj?nl=1&nl=1&fr=false"
+},
+"tyler|devops engineer": {
+"company": "Tyler Technologies",
+"degrees": [],
+"found": 20814,
+"loc": "Plano, TX",
+"posted": 20814,
+"role": "DevOps Engineer Intern - Summer 2027",
+"src": "speedy",
+"url": "https://jobs.jobvite.com/tylertech/job/o5APAfwO"
 },
 "uber|engineer software": {
 "company": "Uber",

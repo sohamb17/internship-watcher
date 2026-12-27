@@ -1,8 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-27 17:50 UTC · 0 new listings_
+_Updated 2026-12-27 18:00 UTC · 8 new listings_
 
-Nothing new this run.
+## New listings (8) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Tyler Technologies** | DevOps Engineer Intern - Summer 2027 | Plano, TX | speedyapply | [apply](https://jobs.jobvite.com/tylertech/job/o5APAfwO) |
+| 6d ago | **ITW** | Software Consultant- Summer 2027 Intern | Remote - Texas, USA | speedyapply | [apply](https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778) |
+| 10d ago | **ITW** | DevOps Summer Intern 2027 | Remote - Florida, USA | speedyapply | [apply](https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780) |
+| 15d ago | **Drive Medical** | Intern I - Firmware - On Site | Somerset, PA | speedyapply | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=962880) |
+| 22d ago | **Reid Petroleum** | Software Development Paid Internship | Lockport, NY | speedyapply | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712052) |
+| 47d ago | **Lyric** | Software Engineering Internship | Remote - USA | speedyapply | [apply](https://tbc.wd12.myworkdayjobs.com/en-US/c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab/job/Remote---US/Software-Engineering-Internship_JR933) |
+| 69d ago | **Interclypse** | Junior Full Stack Software Engineer - Part-Time/Internship | Annapolis Junction, MD | speedyapply | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595767) |
+| 72d ago | **SiTime** | Intern - Validation and Software - 1805 | Tempe, AZ | speedyapply | [apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009) |
 
 ## Watched company portals
 

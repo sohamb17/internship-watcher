@@ -524,6 +524,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Kiewit** | Machine Learning Intern, Kiewit Data Services | Omaha, NE | [Apply](https://go.vansh.nyc/1pX) | 47d |
 | **Lila Sciences** | Applied AI Platform Engineer Co-op | SF | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4472540009) | 47d |
 | **Lockheed Martin** | Software Development Intern | Bethesda, MD / Rockville, MD | [Apply](https://go.vansh.nyc/1pZ) | 47d |
+| **Lyric** | Software Engineering Internship | Remote - USA | [Apply](https://tbc.wd12.myworkdayjobs.com/en-US/c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab/job/Remote---US/Software-Engineering-Internship_JR933) | 47d |
 | **Mindsmith** | Software Engineering Intern | Lehi, UT | [Apply](https://go.vansh.nyc/1r9) | 47d |
 | **National Grid** | Data, Analytics & Technology Intern | Waltham, MA | [Apply](https://go.vansh.nyc/1Qu) | 47d |
 | **New York Life Insurance** | IBM i Developer Intern | Tampa, FL | [Apply](https://go.vansh.nyc/1v1) | 47d |
@@ -949,6 +950,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Creative Artists Agency** | Data Analytics Intern | Denver, CO | [Apply](https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391) | 69d |
 | **DiDi Global** | Research Intern - Scene Understanding and Planning 🎓 | San Jose, CA | [Apply](https://job-boards.greenhouse.io/didi/jobs/8299748) | 69d |
 | **GlobalFoundries** | AI/ML Systems Engineering Intern (Summer 2027) | USA - Texas - Richardson | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/AI-ML-Systems-Engineering-Intern--Summer-2027-_JR-2604051) | 69d |
+| **Interclypse** | Junior Full Stack Software Engineer - Part-Time/Internship | Annapolis Junction, MD | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595767) | 69d |
 | **Marvell** | AI Data Science Intern, MS - Summer 2027 | Santa Clara, CA | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846) | 69d |
 | **Point72** | Quantitative Developer Intern | New York | [Apply](https://boards.greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002) | seen 69d |
 | **Robert Bosch Venture Capital** | AI Research Intern: Wireless Foundation Models | Pittsburgh, PA | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000156323136) | 69d |
@@ -962,6 +964,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **MS Transverse Insurance Group** | Data Engineer Intern | NYC | [Apply](https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089) | 72d |
 | **Ryan** | Application Development Intern | Plano, TX | [Apply](https://ryan.wd1.myworkdayjobs.com/Students-Graduates/job/Plano/Summer-2027-Intern--Application-Development_R0020820) | 72d |
 | ↳ | Software Development Intern | Plano, TX | [Apply](https://ryan.wd1.myworkdayjobs.com/Students-Graduates/job/Plano/Summer-2027-Intern--Software-Development_R0020822) | 72d |
+| **SiTime** | Intern - Validation and Software - 1805 | Tempe, AZ | [Apply](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009) | 72d |
 | **T-Mobile** | Summer 2027 Software Engineering Intern | Bellevue, Washington | [Apply](https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Intern_REQ368322) | 72d |
 | **American Family Insurance Group** | Enterprise Data Intern - Enablement, Service & Support | Madison, WI | [Apply](https://amfam.wd1.myworkdayjobs.com/en-US/Careers/job/WI-Madison/Enterprise-Data-Intern_R39510) | 73d |
 | **Anduril** | 2027 Flight Test Engineer Intern | Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007) | seen 73d |
