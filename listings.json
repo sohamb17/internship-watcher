@@ -1363,6 +1363,30 @@
 "src": "ats",
 "url": "https://amfam.wd1.myworkdayjobs.com/en-US/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434"
 },
+"americanindustrialtransport|analytics data": {
+"company": "American Industrial Transport",
+"degrees": [
+"Bachelor's"
+],
+"found": 20814,
+"loc": "St Charles, MO",
+"posted": 20814,
+"role": "Data & Analytics Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114"
+},
+"americanindustrialtransport|assurance development quality software": {
+"company": "American Industrial Transport",
+"degrees": [
+"Bachelor's"
+],
+"found": 20814,
+"loc": "St Charles, MO",
+"posted": 20814,
+"role": "Software Development & Quality Assurance Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160"
+},
 "americantrim|artificial intelligence": {
 "company": "American Trim",
 "degrees": [],
@@ -6393,6 +6417,19 @@
 "role": "Conversational AI & Member Experience Intern",
 "src": "zapply",
 "url": "https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=zapply"
+},
+"clear|engineering": {
+"company": "CLEAR",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20814,
+"loc": "NYC",
+"posted": 20814,
+"role": "Engineering Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/clear/jobs/8501848"
 },
 "clickhouse|clickhouse labs research": {
 "company": "ClickHouse",

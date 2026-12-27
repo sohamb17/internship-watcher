@@ -503,7 +503,57 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20814
 },
-"held": [],
+"held": [
+{
+"company": "CLEAR",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"dk": "clear|engineering",
+"found": 20814,
+"loc": "NYC",
+"more": null,
+"night": true,
+"posted": 20814,
+"role": "Engineering Intern",
+"sk": "25c61361-a832-45f9-85f8-46bfb5d38014",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/clear/jobs/8501848"
+},
+{
+"company": "American Industrial Transport",
+"degrees": [
+"Bachelor's"
+],
+"dk": "americanindustrialtransport|assurance development quality software",
+"found": 20814,
+"loc": "St Charles, MO",
+"more": null,
+"night": true,
+"posted": 20814,
+"role": "Software Development & Quality Assurance Intern",
+"sk": "88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160"
+},
+{
+"company": "American Industrial Transport",
+"degrees": [
+"Bachelor's"
+],
+"dk": "americanindustrialtransport|analytics data",
+"found": 20814,
+"loc": "St Charles, MO",
+"more": null,
+"night": true,
+"posted": 20814,
+"role": "Data & Analytics Intern",
+"sk": "2b1ac3f8-c8d7-48a9-aa87-c6865a53c957",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -1049,6 +1099,8 @@
 "americanindustrialtransportaitx|development it qa software": 20792,
 "americanindustrialtransportaitx|development qa software technology": 20813,
 "americanindustrialtransportaitx|governance it technology": 20792,
+"americanindustrialtransport|analytics data": 20814,
+"americanindustrialtransport|assurance development quality software": 20814,
 "americantrim|artificial intelligence": 20814,
 "americofinanciallifeandannuity|artificial intelligence": 20814,
 "americofinanciallifeandannuity|development software": 20814,
@@ -2958,6 +3010,7 @@
 "clearwateranalytics|developer quant": 20814,
 "clearwateranalytics|development software": 20814,
 "clear|ai conversational experience member": 20814,
+"clear|engineering": 20814,
 "clera|engineer mobile product": 20789,
 "clera|engineering full software stack": 20787,
 "clevelandmetroparks|information on rotational site technology": 20803,
@@ -20516,6 +20569,7 @@
 "25838c6f-410b-4027-978e-95e9ce3c2f5d": 20814,
 "259771bc-cf8a-4462-b7eb-ec07d2ea3cbe": 20814,
 "2599beb7-cad8-4b9b-9020-7baf41143bfb": 20814,
+"25c61361-a832-45f9-85f8-46bfb5d38014": 20814,
 "25e34297-e8b4-4e9c-8141-ab4dfc4fac2c": 20774,
 "25e422e0-1299-4ca3-9866-69b81ebe4afa": 20787,
 "25f07d22-2f89-46ac-9f25-c3134e08b023": 20787,
@@ -20616,6 +20670,7 @@
 "2b041c35-8b41-4e11-ab87-232b37636213": 20773,
 "2b0bc99c-7278-4add-aed9-1545d88f374a": 20781,
 "2b0db63e-0733-4a50-aeb4-0225c7c47b66": 20803,
+"2b1ac3f8-c8d7-48a9-aa87-c6865a53c957": 20814,
 "2b21a956-c258-4d06-9442-300f3dc6d5fc": 20814,
 "2b25bc66-c236-4ad6-a4aa-04f781a6f467": 20812,
 "2b2e5210-8084-4fd3-b375-bdd043c7b676": 20759,
@@ -22473,6 +22528,7 @@
 "88ee222e-f092-4c2a-ad37-b63eb0445010": 20801,
 "88f8b67d-73bd-4e7b-8826-5071847f88ec": 20814,
 "88fbea40-e83c-4282-b349-ee92bb29be3f": 20814,
+"88ffd4ee-2656-40f0-9bcd-9d7e37b07e72": 20814,
 "8912f875-586b-4416-9d66-bf20d4607d35": 20814,
 "89284ad4-64a5-4511-8de6-b7f81fabba79": 20814,
 "892a9689-16bc-4820-974a-056fab823d5f": 20802,
