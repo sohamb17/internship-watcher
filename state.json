@@ -503,57 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20814
 },
-"held": [
-{
-"company": "CLEAR",
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"dk": "clear|engineering",
-"found": 20814,
-"loc": "NYC",
-"more": null,
-"night": true,
-"posted": 20814,
-"role": "Engineering Intern",
-"sk": "25c61361-a832-45f9-85f8-46bfb5d38014",
-"src": "simplify",
-"url": "https://job-boards.greenhouse.io/clear/jobs/8501848"
-},
-{
-"company": "American Industrial Transport",
-"degrees": [
-"Bachelor's"
-],
-"dk": "americanindustrialtransport|assurance development quality software",
-"found": 20814,
-"loc": "St Charles, MO",
-"more": null,
-"night": true,
-"posted": 20814,
-"role": "Software Development & Quality Assurance Intern",
-"sk": "88ffd4ee-2656-40f0-9bcd-9d7e37b07e72",
-"src": "simplify",
-"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160"
-},
-{
-"company": "American Industrial Transport",
-"degrees": [
-"Bachelor's"
-],
-"dk": "americanindustrialtransport|analytics data",
-"found": 20814,
-"loc": "St Charles, MO",
-"more": null,
-"night": true,
-"posted": 20814,
-"role": "Data & Analytics Intern",
-"sk": "2b1ac3f8-c8d7-48a9-aa87-c6865a53c957",
-"src": "simplify",
-"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
