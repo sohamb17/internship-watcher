@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-27 03:00 UTC · 1 new listing_
+_Updated 2026-12-27 03:30 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **CLEAR** | Conversational AI & Member Experience Intern | New York, New York, United States | zapplyjobs | [apply](https://job-boards.greenhouse.io/clear/jobs/8507036?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
