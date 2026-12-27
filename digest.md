@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-27 00:30 UTC · 1 new listing_
+_Updated 2026-12-27 01:00 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ACS Technologies** | Software Engineer Intern | Florence, SC / South Carolina / Greenville, SC | SimplifyJobs | [apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
+| today | **Kentucky Personnel Cabinet** | Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics | Frankfort, KY | SimplifyJobs | [apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet) |
+| 4d ago | **Village of Hoffman Estates** | Spatial Technology Intern | Hoffman Estates, IL | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0) |
+| 8d ago | **Southern California Regional Rail Authority** | Facilities & Fleet Maintenance Intern | LA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/scrra/jobs/5581819-0) |
 
 ## Watched company portals
 
