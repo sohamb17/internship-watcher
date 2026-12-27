@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-26 23:30 UTC · 0 new listings_
+_Updated 2026-12-27 00:00 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Advanced Assembly Products** | AI & Automation Engineer Intern | Van Buren Twp, MI | SimplifyJobs | [apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
+| today | **Fishbeck** | Data Science and AI/Machine Learning Intern | Grand Rapids, MI | SimplifyJobs | [apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421) |
+| 11d ago | **Tampa Bay Water** | Demand Management Co-op | Clearwater, FL | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0) |
 
 ## Watched company portals
 
