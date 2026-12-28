@@ -1,17 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 16:00 UTC · 6 new listings_
+_Updated 2026-12-28 16:30 UTC · 1 new listing_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| no date · seen today | **Fussball Club Cincinnati LLC (“FC Cincinnati”)** | Performance Analyst Intern | Cincinnati, OH | Company portals | [apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8243928003) |
-| today | **ICM** | Commercial Analyst Intern | Colwich, KS | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106) |
-| today | **Legrand** | Operations Engineering Intern | Mascoutah, IL, United States | zapplyjobs | [apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2365?utm_source=zapply) |
-| 24d ago | **San Diego Zoo Wildlife Alliance** | Conservation Science Fellow - Population Sustainability, Conservation Technology Lab | Escondido, CA | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/sdzwa/CANDIDATEPORTAL/jobs/26367) |
-| 61d ago | **Micron** | Intern - Strategic Category Analyst | Boise, ID, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/45227633) |
-| 129d ago | **Blackstone** | Data Science Summer Analyst | NYC | SimplifyJobs | [apply](https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862) |
+| today | **TerraForm Power** | Performance Engineering Intern | NYC | SimplifyJobs | [apply](https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8) |
 
 ## Watched company portals
 
