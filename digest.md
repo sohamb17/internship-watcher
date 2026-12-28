@@ -1,15 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 17:00 UTC · 4 new listings_
+_Updated 2026-12-28 17:30 UTC · 0 new listings_
 
-## New listings (4) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - AI Frameworks | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557167996) |
-| today | **CareSource** | 2027 Summer Internship - IT Encounter modernization and Automation | Remote in USA | SimplifyJobs | [apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) |
-| today | **CareSource** | Workforce Analytics Intern | Dayton, OH / United States | SimplifyJobs | [apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766) |
-| today | **Trinzic** | Software Application Developer Intern for GOES-R Series Satellites | Silver Spring Maryland (+2 more) | zapplyjobs | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
