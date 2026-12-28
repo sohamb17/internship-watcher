@@ -1,31 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 20:30 UTC · 20 new listings_
+_Updated 2026-12-28 21:00 UTC · 7 new listings_
 
-## New listings (20) — FAANG+ first, then newest
+## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Amazon** | Economics Apprentice - Amazon Economics | Seattle, WA | SimplifyJobs | [apply](https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics) |
-| today | **Boehringer Ingelheim** | Digital Pathology Intern | Ridgefield, CT | SimplifyJobs | [apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors) |
-| today | **Boehringer Ingelheim** | IT Advanced Applications Co-op - AI | Athens, GA | SimplifyJobs | [apply](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) |
-| today | **Cintas** | Data Analytics Intern | Mason, OH (+1 more) | SimplifyJobs | [apply](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors) |
-| today | **Doosan** | Embedded Software Engineer Intern | Bismarck, ND / Fargo, ND | vanshb03 | [apply](https://go.vansh.nyc/2bL) |
-| today | **Gallo** | Geospatial Data Science Intern | Modesto, CA (+1 more) | SimplifyJobs | [apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) |
-| today | **Keurig Dr Pepper** | Mobile App Development Co-op - Mobile App Development, Information Technology | Burlington, MA (+1 more) | SimplifyJobs | [apply](https://kdrp.eightfold.ai/careers/job/1305713747044) |
-| today | **Keurig Dr Pepper** | Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology | Burlington, MA (+1 more) | SimplifyJobs | [apply](https://kdrp.eightfold.ai/careers/job/1305713746420) |
-| today | **Keurig Dr Pepper** | Quality Data Analytics Co-op - Quality Data Analytics, Research & Development | Frisco, TX (+3 more) | SimplifyJobs | [apply](https://kdrp.eightfold.ai/careers/job/1305714951840) |
-| today | **Keurig Dr Pepper** | Quality Systems Co-op | Burlington, MA | SimplifyJobs | [apply](https://kdrp.eightfold.ai/careers/job/1305713741829) |
-| today | **Knights of Columbus** | Data Analytics & AI Intern | New Haven, CT | SimplifyJobs | [apply](https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors) |
-| today | **Maximus** | Software Engineer Intern - Digital Solutions | Princeton, NJ (+1 more) | SimplifyJobs | [apply](https://maximus.avature.net/careers/Job-Description/45786) |
-| today | **Our National Conversation (ONC)** | Software Development Intern | Los Angeles, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b32b23fa1c613142a3bb92a?utm_campaign=1079&utm_source=git) |
-| today | **RDV Corporation** | IT Data Analyst Intern | Grand Rapids, MI | vanshb03 | [apply](https://go.vansh.nyc/2bO) |
-| today | **Trinzic** | Software Application Developer Intern | Remote in USA / Silver Spring, MD | SimplifyJobs | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570) |
-| today | **Trinzic** | Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA / Silver Spring, MD | SimplifyJobs | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571) |
-| today | **Trinzic** | Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA / Silver Spring, MD | SimplifyJobs | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) |
-| 1d ago | **Epsilon Systems Solutions, Inc.** | Computer Science Intern (Dayton OH) | Dayton, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b32a7e3a1c613142a3bb469?utm_campaign=1079&utm_source=git) |
-| 1d ago | **KBR, Inc.** | Software Application Developer Intern for GOES-R Series Satellites | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b32a41976ff64cd1eb51127?utm_campaign=1079&utm_source=git) |
-| 47d ago | **All Purpose** | Student Researcher Application Intern | SF / NYC | SimplifyJobs | [apply](https://jobs.ashbyhq.com/allpurpose/e345d985-1d90-481b-a0c2-71bca08796fe/application?embed=true) |
+| today | **CoxHealth** | IT Software Engineer Intern | Springfield, MO | vanshb03 | [apply](https://go.vansh.nyc/2bS) |
+| today | **GROWMARK** | MiField Agronomy Intern | Vandalia, IL | SimplifyJobs | [apply](https://jobs.growmark.com/fssystem/job/Vandalia-MiField-Agronomy-Intern-South-Central-FS,-Inc_-Bond,-Marion,-Fayette-County,-IL-IL-62471/1426331700/?ats=successfactors) |
+| today | **Herschend** | Insights & Analytics Intern | Peachtree Corners, GA (+1 more) | SimplifyJobs | [apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312) |
+| today | **J. Wagner** | Analytics and AI Intern | Plymouth, MN | SimplifyJobs | [apply](https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors) |
+| today | **Micron** | Intern - RDA Application Engineer | Boise, ID, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/45050320) |
+| today | **WEC Energy Group** | GIS and Survey Mapping Intern | Green Bay, WI | SimplifyJobs | [apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
+| 31d ago | **Concept** | Member of Technical Staff Intern | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/concept/d1b12245-1be0-4665-a61c-0d43db8804a6/application?embed=true) |
 
 ## Watched company portals
 

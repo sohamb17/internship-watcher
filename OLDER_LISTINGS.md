@@ -4,6 +4,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 
 | Company | Role | Location | Application | Age |
 |---|---|---|---|---|
+| **Concept** | Member of Technical Staff Intern | SF | [Apply](https://jobs.ashbyhq.com/concept/d1b12245-1be0-4665-a61c-0d43db8804a6/application?embed=true) | 31d |
 | **OpenSesame** | Software Engineering Internship - Summer 2027 | Remote | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) | seen 32d |
 | **Revvity** | Software Engineering Intern, In Vivo Imaging | Morrisville, NC | [Apply](https://go.vansh.nyc/1KR) | 32d |
 | **Richmond National** | Cyber Security Intern | Glen Allen, VA | [Apply](https://go.vansh.nyc/1Lu) | 32d |

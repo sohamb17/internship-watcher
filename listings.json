@@ -7016,6 +7016,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1DA"
 },
+"concept|member staff technical": {
+"company": "Concept",
+"degrees": [],
+"found": 20815,
+"loc": "SF",
+"posted": 20784,
+"role": "Member of Technical Staff Intern",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/concept/d1b12245-1be0-4665-a61c-0d43db8804a6/application?embed=true"
+},
 "connectprep|analyst data": {
 "company": "ConnectPrep",
 "degrees": [],
@@ -7739,6 +7749,16 @@
 "role": "General Intern - IT Software Engineer",
 "src": "simplify",
 "url": "https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1"
+},
+"coxhealth|engineer it software": {
+"company": "CoxHealth",
+"degrees": [],
+"found": 20815,
+"loc": "Springfield, MO",
+"posted": 20815,
+"role": "IT Software Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2bS"
 },
 "cox|ai automation": {
 "company": "Cox",
@@ -12303,6 +12323,16 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/gritt/46af6e69-40fc-4e53-940e-a99757137523/application?embed=true"
 },
+"growmark|agronomy mifield": {
+"company": "GROWMARK",
+"degrees": [],
+"found": 20815,
+"loc": "Vandalia, IL",
+"posted": 20815,
+"role": "MiField Agronomy Intern",
+"src": "simplify",
+"url": "https://jobs.growmark.com/fssystem/job/Vandalia-MiField-Agronomy-Intern-South-Central-FS,-Inc_-Bond,-Marion,-Fayette-County,-IL-IL-62471/1426331700/?ats=successfactors"
+},
 "guardanthealth|ai data science": {
 "company": "Guardant Health",
 "degrees": [
@@ -12663,6 +12693,18 @@
 "role": "Intern, Electronics Design Engineer, Fall 2027",
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48"
+},
+"herschend|analytics insights": {
+"company": "Herschend",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Peachtree Corners, GA",
+"posted": 20815,
+"role": "Insights & Analytics Intern",
+"src": "simplify",
+"url": "https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312"
 },
 "hewlettpackardenterprise|ai automation sourcing strategic": {
 "company": "Hewlett Packard Enterprise",
@@ -15318,6 +15360,19 @@
 "role": "Consumer & Community Banking Intern",
 "src": "simplify",
 "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807923"
+},
+"jwagner|ai analytics": {
+"company": "J. Wagner",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20815,
+"loc": "Plymouth, MN",
+"posted": 20815,
+"role": "Analytics and AI Intern",
+"src": "simplify",
+"url": "https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors"
 },
 "k1|ai": {
 "company": "K1",
@@ -19130,6 +19185,16 @@
 "role": "Intern - Strategic Category Analyst",
 "src": "ats",
 "url": "https://micron.eightfold.ai/careers/job/45227633"
+},
+"micron|application engineer rda": {
+"company": "Micron",
+"degrees": [],
+"found": 20815,
+"loc": "Boise, ID, US",
+"posted": 20815,
+"role": "Intern - RDA Application Engineer",
+"src": "ats",
+"url": "https://micron.eightfold.ai/careers/job/45050320"
 },
 "micron|architecture modeling ssd": {
 "company": "Micron Technology",
@@ -33103,6 +33168,18 @@
 "role": "Data Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/28z"
+},
+"wecenergy|gis mapping survey": {
+"company": "WEC Energy Group",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Green Bay, WI",
+"posted": 20815,
+"role": "GIS and Survey Mapping Intern",
+"src": "simplify",
+"url": "https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors"
 },
 "weg|application engineer": {
 "company": "WEG",
