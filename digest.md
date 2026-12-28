@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 11:00 UTC · 2 new listings_
+_Updated 2026-12-28 11:30 UTC · 4 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **Ball** | Sustainability Engineer Intern | Westminster, CO | SimplifyJobs | [apply](https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors) |
 | today | **BMO** | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | zapplyjobs | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply) |
 | 1d ago | **Boston Children's Hospital** | Software Development Intern - Summer 2027 College COACH | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b31f686a1c613142a3b5d13?utm_campaign=1079&utm_source=git) |
+| 194d ago | **Adaption Labs** | Modelling Resident | Remote in USA | SimplifyJobs | [apply](https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application) |
 
 ## Watched company portals
 

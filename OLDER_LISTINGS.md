@@ -1499,6 +1499,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **CTGT** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155/application) | 177d |
 | **State of Michigan** | Evaluation Intern | Lansing, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5392048-0) | 182d |
 | **PHI Aviation** | HSEQ Intern | Lafayette, LA | [Apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/HSEQ-Intern_REQ002034-1) | 192d |
+| **Adaption Labs** | Modelling Resident | Remote in USA | [Apply](https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application) | 194d |
 | **Anduril** | Software Engineer Intern | Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007) | 200d |
 | **Etched** | Chip Simulation Software Intern | San Jose, CA | [Apply](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8/application?embed=true) | 222d |
 | **Brookfield** | Artificial Intelligence Intern - Renewable Power & Transition | Toronto, ON, Canada / NYC | [Apply](https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741) | 225d |

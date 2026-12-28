@@ -531,6 +531,38 @@
 "sk": "jobright:6b31f686a1c613142a3b5d13",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b31f686a1c613142a3b5d13?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "Adaption Labs",
+"degrees": [
+"Bachelor's"
+],
+"dk": "adaption|modelling resident",
+"found": 20815,
+"loc": "Remote in USA",
+"more": null,
+"night": true,
+"posted": 20621,
+"role": "Modelling Resident",
+"sk": "9999c788-4faa-43a0-9300-8fef2f45873d",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application"
+},
+{
+"company": "Ball",
+"degrees": [
+"Bachelor's"
+],
+"dk": "ball|engineer sustainability",
+"found": 20815,
+"loc": "Westminster, CO",
+"more": null,
+"night": true,
+"posted": 20815,
+"role": "Sustainability Engineer Intern",
+"sk": "fcf8c020-5064-42ee-86a2-be3fad6d027a",
+"src": "simplify",
+"url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors"
 }
 ],
 "roles": {
@@ -623,6 +655,7 @@
 "acuityinsurance|information strategic": 20787,
 "acuity|ai engineering finance": 20815,
 "acuity|analyst business data": 20815,
+"adaption|modelling resident": 20815,
 "addepar|ai engineer": 20815,
 "addepar|ai engineering": 20815,
 "addepar|analyst navigator product": 20815,
@@ -1808,6 +1841,7 @@
 "bakerhughes|engineer software": 20759,
 "bakerhughes|engineering field opportunities": 20793,
 "bakerhughes|engineering opportunities technology": 20804,
+"ball|engineer sustainability": 20815,
 "baltimoreaircoil|applications engineer hvac": 20802,
 "baltimoreaircoil|hris": 20794,
 "bandwidth|accounts engineer software": 20815,
@@ -22920,6 +22954,7 @@
 "996e6703-d4cb-4b91-aedc-7456fe639acd": 20815,
 "9984868b-8b2f-4184-b0d6-97a792f99699": 20780,
 "998a2321-93cb-45d3-b32c-7892ecd825c0": 20815,
+"9999c788-4faa-43a0-9300-8fef2f45873d": 20815,
 "99b77642-45fa-477e-ad57-b2d678bf2086": 20815,
 "99d9f40c-43fa-4ed7-9813-99c784ef3e43": 20815,
 "99e0eb62-6ebc-4ab0-b64b-25c8386bcb69": 20815,
@@ -24962,6 +24997,7 @@
 "fcda4098-94ad-4409-96fc-32ee92289e01": 20772,
 "fce07d58-8d51-46a0-9ac2-6f8f9be4da7f": 20815,
 "fce71d08-ec97-468e-aa90-37ca3597e43f": 20805,
+"fcf8c020-5064-42ee-86a2-be3fad6d027a": 20815,
 "fd035325-c111-46c9-b277-51698b00fed9": 20804,
 "fd1af9f8-2356-4f0f-b005-ab9f523e4e24": 20778,
 "fd1bad73-c93e-43d5-a435-af60b2493d7b": 20815,
