@@ -433,6 +433,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **White Cap Supply Holdings** | Product Data Management Intern | Remote in USA | [Apply](https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650) | 46d |
 | **Woolpert** | Aviation Modeling & Simulation Intern | San Rafael, CA / Berkeley, CA | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4430700009) | 46d |
 | **Zoox** | Firmware Engineer Intern, FW Core System Services | Foster City, CA / San Diego, CA / Seattle, WA | [Apply](https://go.vansh.nyc/1QB) | 46d |
+| **All Purpose** | Student Researcher Application Intern | SF / NYC | [Apply](https://jobs.ashbyhq.com/allpurpose/e345d985-1d90-481b-a0c2-71bca08796fe/application?embed=true) | 47d |
 | **Arcesium** | Technology Operations Intern | New York | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257251007) | seen 47d |
 | **Astranis** | Embedded Software Developer, Network/Payload Intern (Summer 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704569006) | seen 47d |
 | **Bask** | Backend Engineering Intern | United States | [Apply](https://go.vansh.nyc/1vi) | 47d |

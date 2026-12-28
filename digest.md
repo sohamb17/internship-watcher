@@ -1,21 +1,31 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 20:00 UTC · 10 new listings_
+_Updated 2026-12-28 20:30 UTC · 20 new listings_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (20) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AriensCo** | Data Scientist Intern | United States | SimplifyJobs | [apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360) |
-| today | **Brightstar Lottery** | AI & Automation Analyst Intern | Providence, RI | SimplifyJobs | [apply](https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors) |
-| today | **CoxHealth** | General Intern - IT Software Engineer | Springfield, MO | SimplifyJobs | [apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
-| today | **Ingersoll Rand** | AI SAP Center of Excellence Intern | Davidson, NC (+1 more) | SimplifyJobs | [apply](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors) |
-| today | **Intuitive Surgical** | Reinforcement Learning Engineer Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
-| today | **MTSI** | Modeling & Simulation Analysis Intern | St. Louis, MO | SimplifyJobs | [apply](https://mtsi-va.eightfold.ai/careers/job/1133916569076) |
-| today | **MTSI** | Software Development Intern | St. Louis, MO (+1 more) | SimplifyJobs | [apply](https://mtsi-va.eightfold.ai/careers/job/1133916568075) |
-| today | **Port Authority NY NJ** | Revenue & Recovery Intern | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false) |
-| today | **Port Authority NY NJ** | Technology & Data Analytics Intern | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false) |
-| today | **RWE** | AI Engineer Intern | Austin, TX / Chicago, IL (+1 more) | SimplifyJobs | [apply](https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors) |
+| today | 🔥 **Amazon** | Economics Apprentice - Amazon Economics | Seattle, WA | SimplifyJobs | [apply](https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics) |
+| today | **Boehringer Ingelheim** | Digital Pathology Intern | Ridgefield, CT | SimplifyJobs | [apply](https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors) |
+| today | **Boehringer Ingelheim** | IT Advanced Applications Co-op - AI | Athens, GA | SimplifyJobs | [apply](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) |
+| today | **Cintas** | Data Analytics Intern | Mason, OH (+1 more) | SimplifyJobs | [apply](https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors) |
+| today | **Doosan** | Embedded Software Engineer Intern | Bismarck, ND / Fargo, ND | vanshb03 | [apply](https://go.vansh.nyc/2bL) |
+| today | **Gallo** | Geospatial Data Science Intern | Modesto, CA (+1 more) | SimplifyJobs | [apply](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) |
+| today | **Keurig Dr Pepper** | Mobile App Development Co-op - Mobile App Development, Information Technology | Burlington, MA (+1 more) | SimplifyJobs | [apply](https://kdrp.eightfold.ai/careers/job/1305713747044) |
+| today | **Keurig Dr Pepper** | Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology | Burlington, MA (+1 more) | SimplifyJobs | [apply](https://kdrp.eightfold.ai/careers/job/1305713746420) |
+| today | **Keurig Dr Pepper** | Quality Data Analytics Co-op - Quality Data Analytics, Research & Development | Frisco, TX (+3 more) | SimplifyJobs | [apply](https://kdrp.eightfold.ai/careers/job/1305714951840) |
+| today | **Keurig Dr Pepper** | Quality Systems Co-op | Burlington, MA | SimplifyJobs | [apply](https://kdrp.eightfold.ai/careers/job/1305713741829) |
+| today | **Knights of Columbus** | Data Analytics & AI Intern | New Haven, CT | SimplifyJobs | [apply](https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors) |
+| today | **Maximus** | Software Engineer Intern - Digital Solutions | Princeton, NJ (+1 more) | SimplifyJobs | [apply](https://maximus.avature.net/careers/Job-Description/45786) |
+| today | **Our National Conversation (ONC)** | Software Development Intern | Los Angeles, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b32b23fa1c613142a3bb92a?utm_campaign=1079&utm_source=git) |
+| today | **RDV Corporation** | IT Data Analyst Intern | Grand Rapids, MI | vanshb03 | [apply](https://go.vansh.nyc/2bO) |
+| today | **Trinzic** | Software Application Developer Intern | Remote in USA / Silver Spring, MD | SimplifyJobs | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570) |
+| today | **Trinzic** | Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA / Silver Spring, MD | SimplifyJobs | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571) |
+| today | **Trinzic** | Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S) | Remote in USA / Silver Spring, MD | SimplifyJobs | [apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) |
+| 1d ago | **Epsilon Systems Solutions, Inc.** | Computer Science Intern (Dayton OH) | Dayton, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b32a7e3a1c613142a3bb469?utm_campaign=1079&utm_source=git) |
+| 1d ago | **KBR, Inc.** | Software Application Developer Intern for GOES-R Series Satellites | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b32a41976ff64cd1eb51127?utm_campaign=1079&utm_source=git) |
+| 47d ago | **All Purpose** | Student Researcher Application Intern | SF / NYC | SimplifyJobs | [apply](https://jobs.ashbyhq.com/allpurpose/e345d985-1d90-481b-a0c2-71bca08796fe/application?embed=true) |
 
 ## Watched company portals
 

@@ -810,6 +810,16 @@
 "src": "simplify",
 "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors"
 },
+"allpurpose|application researcher": {
+"company": "All Purpose",
+"degrees": [],
+"found": 20815,
+"loc": "SF / NYC",
+"posted": 20768,
+"role": "Student Researcher Application Intern",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/allpurpose/e345d985-1d90-481b-a0c2-71bca08796fe/application?embed=true"
+},
 "allyfinancial|engineering software technology": {
 "company": "Ally Financial",
 "degrees": [],
@@ -859,6 +869,18 @@
 "role": "Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
 "src": "ats",
 "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev"
+},
+"amazon|amazon apprentice economics": {
+"company": "Amazon",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Seattle, WA",
+"posted": 20815,
+"role": "Economics Apprentice - Amazon Economics",
+"src": "simplify",
+"url": "https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics"
 },
 "amazon|amazon development embedded engineer leo software systems usa": {
 "company": "Amazon",
@@ -4466,6 +4488,26 @@
 "src": "simplify",
 "url": "https://jobs.ashbyhq.com/bobyard/ae7aa71b-5ed2-4066-b173-fc0618f2ed8f/application?embed=true"
 },
+"boehringeringelheim|advanced ai applications it": {
+"company": "Boehringer Ingelheim",
+"degrees": [],
+"found": 20815,
+"loc": "Athens, GA",
+"posted": 20815,
+"role": "IT Advanced Applications Co-op - AI",
+"src": "simplify",
+"url": "https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors"
+},
+"boehringeringelheim|digital pathology": {
+"company": "Boehringer Ingelheim",
+"degrees": [],
+"found": 20815,
+"loc": "Ridgefield, CT",
+"posted": 20815,
+"role": "Digital Pathology Intern",
+"src": "simplify",
+"url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Digital-Pathology-Intern-Unit/1466523433/?ats=successfactors"
+},
 "boisecascade|data integration": {
 "company": "Boise Cascade",
 "degrees": [],
@@ -6305,6 +6347,18 @@
 "role": "Data Science Intern",
 "src": "simplify",
 "url": "https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063"
+},
+"cintas|analytics data": {
+"company": "Cintas",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Mason, OH",
+"posted": 20815,
+"role": "Data Analytics Intern",
+"src": "simplify",
+"url": "https://careers.cintas.com/job/Mason-Intern-Data-Analytics-OH-45040/1461357600/?ats=successfactors"
 },
 "cintas|engineer it ot software": {
 "company": "Cintas",
@@ -8575,6 +8629,16 @@
 "src": "ats",
 "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111"
 },
+"doosan|embedded engineer software": {
+"company": "Doosan",
+"degrees": [],
+"found": 20815,
+"loc": "Bismarck, ND / Fargo, ND",
+"posted": 20815,
+"role": "Embedded Software Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2bL"
+},
 "dowchemical|data infrastructure mapping quality": {
 "company": "Dow Chemical Company",
 "degrees": [],
@@ -9460,6 +9524,16 @@
 "role": "Data Science Student Employee Intern - Multiple Teams",
 "src": "simplify",
 "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213"
+},
+"epsilonsolutions|computer dayton oh science": {
+"company": "Epsilon Systems Solutions, Inc.",
+"degrees": [],
+"found": 20815,
+"loc": "Dayton, OH, United States",
+"posted": 20814,
+"role": "Computer Science Intern (Dayton OH)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b32a7e3a1c613142a3bb469?utm_campaign=1079&utm_source=git"
 },
 "epwealthadvisors|ai data engineering": {
 "company": "EP Wealth Advisors",
@@ -10740,6 +10814,19 @@
 "role": "Sales Capabilities Data Analyst Intern",
 "src": "simplify",
 "url": "https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1"
+},
+"gallo|data geospatial science": {
+"company": "Gallo",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20815,
+"loc": "Modesto, CA",
+"posted": 20815,
+"role": "Geospatial Data Science Intern",
+"src": "simplify",
+"url": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors"
 },
 "gardacapitalpartners|c engineer software": {
 "company": "Garda Capital Partners",
@@ -15282,6 +15369,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1zx"
 },
+"kbr|application developer goes r satellites series software": {
+"company": "KBR, Inc.",
+"degrees": [],
+"found": 20815,
+"loc": "United States",
+"posted": 20814,
+"role": "Software Application Developer Intern for GOES-R Series Satellites",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b32a41976ff64cd1eb51127?utm_campaign=1079&utm_source=git"
+},
 "kelvion|analytics people": {
 "company": "Kelvion",
 "degrees": [
@@ -15335,6 +15432,50 @@
 "role": "Data Science Intern",
 "src": "simplify",
 "url": "https://albemarle.wd5.myworkdayjobs.com/en-US/ketjenexternal/job/Houston-Texas-United-States-of-America/Ketjen-Summer-2027-Data-Science-Internship_REQ-31411"
+},
+"keurigdrpepper|analytics data development quality research": {
+"company": "Keurig Dr Pepper",
+"degrees": [],
+"found": 20815,
+"loc": "Frisco, TX",
+"posted": 20815,
+"role": "Quality Data Analytics Co-op - Quality Data Analytics, Research & Development",
+"src": "simplify",
+"url": "https://kdrp.eightfold.ai/careers/job/1305714951840"
+},
+"keurigdrpepper|app development information mobile technology": {
+"company": "Keurig Dr Pepper",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Burlington, MA",
+"posted": 20815,
+"role": "Mobile App Development Co-op - Mobile App Development, Information Technology",
+"src": "simplify",
+"url": "https://kdrp.eightfold.ai/careers/job/1305713747044"
+},
+"keurigdrpepper|ecommerce engineering integrations platform technology": {
+"company": "Keurig Dr Pepper",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Burlington, MA",
+"posted": 20815,
+"role": "Platform Integrations/eCommerce Co-op - Platform Integrations/eCommerce, Engineering/Technology",
+"src": "simplify",
+"url": "https://kdrp.eightfold.ai/careers/job/1305713746420"
+},
+"keurigdrpepper|quality systems": {
+"company": "Keurig Dr Pepper",
+"degrees": [],
+"found": 20815,
+"loc": "Burlington, MA",
+"posted": 20815,
+"role": "Quality Systems Co-op",
+"src": "simplify",
+"url": "https://kdrp.eightfold.ai/careers/job/1305713741829"
 },
 "keyfactor|ai analytics development software": {
 "company": "Keyfactor",
@@ -15874,6 +16015,19 @@
 "role": "Software Intern",
 "src": "ats",
 "url": "https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Software-Intern_2642700"
+},
+"knightsofcolumbus|ai analytics data": {
+"company": "Knights of Columbus",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20815,
+"loc": "New Haven, CT",
+"posted": 20815,
+"role": "Data Analytics & AI Intern",
+"src": "simplify",
+"url": "https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors"
 },
 "kochindustries|analytics business insights": {
 "company": "Koch Industries",
@@ -18034,6 +18188,16 @@
 "role": "User Experience Research Intern",
 "src": "ats",
 "url": "https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713"
+},
+"maximus|digital engineer software solutions": {
+"company": "Maximus",
+"degrees": [],
+"found": 20815,
+"loc": "Princeton, NJ",
+"posted": 20815,
+"role": "Software Engineer Intern - Digital Solutions",
+"src": "simplify",
+"url": "https://maximus.avature.net/careers/Job-Description/45786"
 },
 "mayoclinic|development engineer software": {
 "company": "Mayo Clinic",
@@ -22449,6 +22613,16 @@
 "src": "simplify",
 "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Huntersville-North-Carolina-United-States/Software-Engineer-Intern---Summer-2027_R50321"
 },
+"ournationalconversationonc|development software": {
+"company": "Our National Conversation (ONC)",
+"degrees": [],
+"found": 20815,
+"loc": "Los Angeles, CA, United States",
+"posted": 20815,
+"role": "Software Development Intern",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b32b23fa1c613142a3bb92a?utm_campaign=1079&utm_source=git"
+},
 "overlandai|engineering software": {
 "company": "Overland AI",
 "degrees": [],
@@ -24499,6 +24673,16 @@
 "role": "Intern Summer 2027 - Engineering - Agile Software Development - Onsite",
 "src": "speedy",
 "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052"
+},
+"rdv|analyst data it": {
+"company": "RDV Corporation",
+"degrees": [],
+"found": 20815,
+"loc": "Grand Rapids, MI",
+"posted": 20815,
+"role": "IT Data Analyst Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2bO"
 },
 "readyto|development software": {
 "company": "Ready to?",
@@ -31307,6 +31491,16 @@
 "src": "simplify",
 "url": "https://recruiting.ultipro.com/TRI1039TRES/JobBoard/551314d5-926b-4475-808f-39d0e0248aed/OpportunityDetail?opportunityId=d8a1f727-d49d-4e7c-b75b-cc27c1f105e8"
 },
+"trinzic|application developer goes operational r readiness s satellites series software total towr weather": {
+"company": "Trinzic",
+"degrees": [],
+"found": 20815,
+"loc": "Remote in USA / Silver Spring, MD",
+"posted": 20815,
+"role": "Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S)",
+"src": "simplify",
+"url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571"
+},
 "trinzic|application developer goes r satellites series software": {
 "company": "Trinzic",
 "degrees": [],
@@ -31316,6 +31510,26 @@
 "role": "Software Application Developer Intern for GOES-R Series Satellites",
 "src": "zapply",
 "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571?utm_source=zapply"
+},
+"trinzic|application developer operational readiness s satellites software total towr weather": {
+"company": "Trinzic",
+"degrees": [],
+"found": 20815,
+"loc": "Remote in USA / Silver Spring, MD",
+"posted": 20815,
+"role": "Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S)",
+"src": "simplify",
+"url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572"
+},
+"trinzic|application developer software": {
+"company": "Trinzic",
+"degrees": [],
+"found": 20815,
+"loc": "Remote in USA / Silver Spring, MD",
+"posted": 20815,
+"role": "Software Application Developer Intern",
+"src": "simplify",
+"url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570"
 },
 "trinzic|automation development planetary sampling": {
 "company": "Trinzic",
