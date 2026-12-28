@@ -1,18 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 00:30 UTC · 7 new listings_
+_Updated 2026-12-28 01:00 UTC · 1 new listing_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Associated** | Lifecycle Analyst Intern | Hanover Park, IL | SimplifyJobs | [apply](https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106) |
-| today | **Boston Public Health Commission** | AI Engineer Intern | Boston, MA | SimplifyJobs | [apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
-| today | **Boston Public Health Commission** | Health System Navigator Intern - School Based Health Centers | Boston, MA | SimplifyJobs | [apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606) |
-| today | **RouteOne** | Business Intelligence Intern | Farmington Hills, MI | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1) |
-| today | **RouteOne** | Software Engineer Intern | Farmington Hills, MI | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
-| today | **Seminole Electric Cooperative** | Load Forecasting Co-op | Tampa, FL | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1) |
-| today | **TransTech Group** | Business Data Analyst Intern - AI & Fabric | Chagrin Falls, OH | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1) |
+| today | **Milwaukee Bucks** | Business Strategy & Analytics Intern | Milwaukee, WI | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) |
 
 ## Watched company portals
 
