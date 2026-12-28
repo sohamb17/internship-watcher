@@ -2840,6 +2840,18 @@
 "src": "simplify",
 "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982"
 },
+"associated|analyst lifecycle": {
+"company": "Associated",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Hanover Park, IL",
+"posted": 20815,
+"role": "Lifecycle Analyst Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106"
+},
 "assurant|ai data science": {
 "company": "Assurant",
 "degrees": [],
@@ -4738,6 +4750,26 @@
 "role": "VLA Research Intern",
 "src": "simplify",
 "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317"
+},
+"bostonpublichealthcommission|ai engineer": {
+"company": "Boston Public Health Commission",
+"degrees": [],
+"found": 20815,
+"loc": "Boston, MA",
+"posted": 20815,
+"role": "AI Engineer Intern",
+"src": "simplify",
+"url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006"
+},
+"bostonpublichealthcommission|based centers health navigator school system": {
+"company": "Boston Public Health Commission",
+"degrees": [],
+"found": 20815,
+"loc": "Boston, MA",
+"posted": 20815,
+"role": "Health System Navigator Intern - School Based Health Centers",
+"src": "simplify",
+"url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606"
 },
 "bostonscientific|ai data science": {
 "company": "Boston Scientific",
@@ -25040,6 +25072,30 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b05bf9dd43f730eab595b22?utm_campaign=1079&utm_source=git"
 },
+"routeone|business intelligence": {
+"company": "RouteOne",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Farmington Hills, MI",
+"posted": 20815,
+"role": "Business Intelligence Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1"
+},
+"routeone|engineer software": {
+"company": "RouteOne",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Farmington Hills, MI",
+"posted": 20815,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1"
+},
 "rtx|analytics data statistics": {
 "company": "RTX",
 "degrees": [],
@@ -26146,6 +26202,18 @@
 "role": "Data Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1rv"
+},
+"seminoleelectriccooperative|forecasting load": {
+"company": "Seminole Electric Cooperative",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Tampa, FL",
+"posted": 20815,
+"role": "Load Forecasting Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1"
 },
 "sephora|ai analyst merchandising": {
 "company": "Sephora",
@@ -30668,6 +30736,18 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4476288"
+},
+"transtech|ai analyst business data fabric": {
+"company": "TransTech Group",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Chagrin Falls, OH",
+"posted": 20815,
+"role": "Business Data Analyst Intern - AI & Fabric",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1"
 },
 "transunion|analyst data": {
 "company": "TransUnion",
