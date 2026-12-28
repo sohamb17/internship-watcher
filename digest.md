@@ -1,8 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 19:30 UTC · 0 new listings_
+_Updated 2026-12-28 20:00 UTC · 10 new listings_
 
-Nothing new this run.
+## New listings (10) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **AriensCo** | Data Scientist Intern | United States | SimplifyJobs | [apply](https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360) |
+| today | **Brightstar Lottery** | AI & Automation Analyst Intern | Providence, RI | SimplifyJobs | [apply](https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors) |
+| today | **CoxHealth** | General Intern - IT Software Engineer | Springfield, MO | SimplifyJobs | [apply](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) |
+| today | **Ingersoll Rand** | AI SAP Center of Excellence Intern | Davidson, NC (+1 more) | SimplifyJobs | [apply](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors) |
+| today | **Intuitive Surgical** | Reinforcement Learning Engineer Intern | Sunnyvale, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/Intuitive/744000169163197) |
+| today | **MTSI** | Modeling & Simulation Analysis Intern | St. Louis, MO | SimplifyJobs | [apply](https://mtsi-va.eightfold.ai/careers/job/1133916569076) |
+| today | **MTSI** | Software Development Intern | St. Louis, MO (+1 more) | SimplifyJobs | [apply](https://mtsi-va.eightfold.ai/careers/job/1133916568075) |
+| today | **Port Authority NY NJ** | Revenue & Recovery Intern | NYC | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false) |
+| today | **Port Authority NY NJ** | Technology & Data Analytics Intern | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false) |
+| today | **RWE** | AI Engineer Intern | Austin, TX / Chicago, IL (+1 more) | SimplifyJobs | [apply](https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors) |
 
 ## Watched company portals
 

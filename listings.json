@@ -2374,6 +2374,18 @@
 "src": "speedy",
 "url": "https://argonne.wd1.myworkdayjobs.com/en-US/edu_pub/job/Lemont-IL-USA/Intern---Business-Information-Systems--Enterprise-Software-Solutions_423702"
 },
+"ariensco|data scientist": {
+"company": "AriensCo",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "United States",
+"posted": 20815,
+"role": "Data Scientist Intern",
+"src": "simplify",
+"url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360"
+},
 "aristanetworks|analytics data": {
 "company": "Arista Networks",
 "degrees": [],
@@ -4964,6 +4976,19 @@
 "role": "Summer Internship Program - Systematic Trading Technology Software Engineer",
 "src": "simplify",
 "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597"
+},
+"brightstarlottery|ai analyst automation": {
+"company": "Brightstar Lottery",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20815,
+"loc": "Providence, RI",
+"posted": 20815,
+"role": "AI & Automation Analyst Intern",
+"src": "simplify",
+"url": "https://careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533/?ats=successfactors"
 },
 "bristolmyerssquibb|agentic ai automation enterprise workflow": {
 "company": "Bristol Myers Squibb",
@@ -7648,6 +7673,18 @@
 "role": "Software Engineer Intern",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/courierhealth/jobs/5258913007"
+},
+"coxhealth|engineer general it software": {
+"company": "CoxHealth",
+"degrees": [
+"Bachelor's"
+],
+"found": 20815,
+"loc": "Springfield, MO",
+"posted": 20815,
+"role": "General Intern - IT Software Engineer",
+"src": "simplify",
+"url": "https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1"
 },
 "cox|ai automation": {
 "company": "Cox",
@@ -14119,6 +14156,19 @@
 "src": "simplify",
 "url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply"
 },
+"ingersollrand|ai center excellence sap": {
+"company": "Ingersoll Rand",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20815,
+"loc": "Davidson, NC",
+"posted": 20815,
+"role": "AI SAP Center of Excellence Intern",
+"src": "simplify",
+"url": "https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors"
+},
 "ingersollrand|ai engineer": {
 "company": "Ingersoll Rand",
 "degrees": [],
@@ -14476,6 +14526,16 @@
 "role": "Computer Vision Software Engineering Intern",
 "src": "ats",
 "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679"
+},
+"intuitivesurgical|engineer learning reinforcement": {
+"company": "Intuitive Surgical",
+"degrees": [],
+"found": 20815,
+"loc": "Sunnyvale, CA, United States",
+"posted": 20815,
+"role": "Reinforcement Learning Engineer Intern",
+"src": "ats",
+"url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197"
 },
 "intuitivesurgical|experience learning research": {
 "company": "Intuitive Surgical",
@@ -20331,6 +20391,26 @@
 "src": "simplify",
 "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627"
 },
+"mtsi|analysis modeling simulation": {
+"company": "MTSI",
+"degrees": [],
+"found": 20815,
+"loc": "St. Louis, MO",
+"posted": 20815,
+"role": "Modeling & Simulation Analysis Intern",
+"src": "simplify",
+"url": "https://mtsi-va.eightfold.ai/careers/job/1133916569076"
+},
+"mtsi|development software": {
+"company": "MTSI",
+"degrees": [],
+"found": 20815,
+"loc": "St. Louis, MO",
+"posted": 20815,
+"role": "Software Development Intern",
+"src": "simplify",
+"url": "https://mtsi-va.eightfold.ai/careers/job/1133916568075"
+},
 "mubit|research": {
 "company": "Mubit",
 "degrees": [],
@@ -23561,6 +23641,16 @@
 "src": "simplify",
 "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false"
 },
+"portauthoritynynj|analytics data technology": {
+"company": "Port Authority NY NJ",
+"degrees": [],
+"found": 20815,
+"loc": "NYC",
+"posted": 20815,
+"role": "Technology & Data Analytics Intern",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false"
+},
 "portauthoritynynj|bridges recovery revenue terminals tunnel": {
 "company": "Port Authority NY NJ",
 "degrees": [
@@ -23592,6 +23682,16 @@
 "role": "Summer Intern - Regional Planning",
 "src": "simplify",
 "url": "https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false"
+},
+"portauthoritynynj|recovery revenue": {
+"company": "Port Authority NY NJ",
+"degrees": [],
+"found": 20815,
+"loc": "NYC",
+"posted": 20815,
+"role": "Revenue & Recovery Intern",
+"src": "simplify",
+"url": "https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false"
 },
 "post|analytics applied": {
 "company": "Post Holdings",
@@ -25417,6 +25517,19 @@
 "role": "Robotics Software Intern Co-op",
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730908005"
+},
+"rwe|ai engineer": {
+"company": "RWE",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20815,
+"loc": "Austin, TX / Chicago, IL",
+"posted": 20815,
+"role": "AI Engineer Intern",
+"src": "simplify",
+"url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors"
 },
 "ryan|application development": {
 "company": "Ryan",
