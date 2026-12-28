@@ -1,8 +1,17 @@
 # Internship watcher — latest
 
-_Updated 2026-12-27 23:30 UTC · 0 new listings_
+_Updated 2026-12-28 00:00 UTC · 6 new listings_
 
-Nothing new this run.
+## New listings (6) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Beech-Nut Nutrition Company** | Category and Business Analytics Intern - Sales | New Jersey / Amsterdam, NY | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1) |
+| today | **Beech-Nut Nutrition Company** | Engineering Co-op | Amsterdam, NY | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8) |
+| today | **Geronimo Power** | GIS Intern | Bloomington, MN | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1) |
+| today | **Geronimo Power** | Meteorology Performance Analysis Intern | Bloomington, MN | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1) |
+| today | **OceanFirst Bank** | Data and Engineering Intern - Data and Engineering | Red Bank, NJ | SimplifyJobs | [apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200) |
+| today | **OceanFirst Bank** | Department Intern - Data and Engineering | Red Bank, NJ | SimplifyJobs | [apply](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700) |
 
 ## Watched company portals
 
