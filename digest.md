@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 18:00 UTC · 3 new listings_
+_Updated 2026-12-28 18:30 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Blackstone** | Investment Data Science Analyst Intern | New York, NY | vanshb03 | [apply](https://go.vansh.nyc/2bq) |
-| today | **Genentech** | 2027 Summer Intern - Applied AI for In Vivo Scientific Workflows | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248?utm_source=zapply) |
-| today | **VAST** | Space Food Systems Intern | Long Beach, California, United... | zapplyjobs | [apply](https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006&utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
