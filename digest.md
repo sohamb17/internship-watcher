@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 05:00 UTC · 0 new listings_
+_Updated 2026-12-28 05:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **BMO** | Analyst, Summer 2027 (Internship) - 10 Weeks | New York, NY | zapplyjobs | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031554?utm_source=zapply) |
 
 ## Watched company portals
 
