@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 07:00 UTC · 1 new listing_
+_Updated 2026-12-28 07:30 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **BMO** | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | zapplyjobs | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply) |
+| 1d ago | **Boston Children's Hospital** | Software Development Intern - Summer 2027 College COACH | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b31f686a1c613142a3b5d13?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

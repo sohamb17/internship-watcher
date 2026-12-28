@@ -517,6 +517,20 @@
 "sk": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1",
 "src": "zapply",
 "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply"
+},
+{
+"company": "Boston Children's Hospital",
+"degrees": [],
+"dk": "bostonchildrenshospital|coach college development software",
+"found": 20815,
+"loc": "Boston, MA, United States",
+"more": null,
+"night": true,
+"posted": 20814,
+"role": "Software Development Intern - Summer 2027 College COACH",
+"sk": "jobright:6b31f686a1c613142a3b5d13",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b31f686a1c613142a3b5d13?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -2244,6 +2258,7 @@
 "bose|dsp engineer research software": 20815,
 "bose|engineer software": 20802,
 "bosonai|mscac": 20759,
+"bostonchildrenshospital|coach college development software": 20815,
 "bostonconsulting|ai deployed engineer forward": 20775,
 "bostonconsulting|ai deployed forward scientist": 20775,
 "bostondynamics|ai atlas logistics ml robotics software team": 20815,
@@ -18904,7 +18919,8 @@
 "jobright:6b2f8868a1c613142a3b31ca": 20814,
 "jobright:6b30f12ca1c613142a3b4d44": 20815,
 "jobright:6b3123bea1c613142a3b4feb": 20815,
-"jobright:6b3136d076ff64cd1eb4b152": 20815
+"jobright:6b3136d076ff64cd1eb4b152": 20815,
+"jobright:6b31f686a1c613142a3b5d13": 20815
 },
 "nointernship": {
 "nointernship:50673": 20760,
