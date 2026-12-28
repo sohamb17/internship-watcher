@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 06:00 UTC · 0 new listings_
+_Updated 2026-12-28 06:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **BMO** | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | zapplyjobs | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply) |
 
 ## Watched company portals
 
