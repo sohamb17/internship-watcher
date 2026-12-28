@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 01:00 UTC · 1 new listing_
+_Updated 2026-12-28 01:30 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Milwaukee Bucks** | Business Strategy & Analytics Intern | Milwaukee, WI | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38) |
+| 1d ago | **MiTek** | Software Engineering Intern, Production | Chesterfield, MO | vanshb03 | [apply](https://go.vansh.nyc/2bj) |
 
 ## Watched company portals
 
