@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 23:00 UTC · 3 new listings_
+_Updated 2026-12-28 23:30 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Codal** | Full Stack Software Engineer Intern | Chicago, IL | vanshb03 | [apply](https://go.vansh.nyc/2c4) |
-| today | **Institute for Foundation Models** | AI Research Intern - Product | Sunnyvale, CA | zapplyjobs | [apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8?utm_source=zapply) |
-| today | **Lawrence Livermore National Laboratory (LLNL)** | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA, United States | Company portals | [apply](https://jobs.smartrecruiters.com/LLNL/3743990017639836) |
+Nothing new this run.
 
 ## Watched company portals
 
