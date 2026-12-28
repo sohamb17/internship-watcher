@@ -1,18 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 21:00 UTC · 7 new listings_
+_Updated 2026-12-28 21:30 UTC · 3 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CoxHealth** | IT Software Engineer Intern | Springfield, MO | vanshb03 | [apply](https://go.vansh.nyc/2bS) |
-| today | **GROWMARK** | MiField Agronomy Intern | Vandalia, IL | SimplifyJobs | [apply](https://jobs.growmark.com/fssystem/job/Vandalia-MiField-Agronomy-Intern-South-Central-FS,-Inc_-Bond,-Marion,-Fayette-County,-IL-IL-62471/1426331700/?ats=successfactors) |
-| today | **Herschend** | Insights & Analytics Intern | Peachtree Corners, GA (+1 more) | SimplifyJobs | [apply](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312) |
-| today | **J. Wagner** | Analytics and AI Intern | Plymouth, MN | SimplifyJobs | [apply](https://careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933/?ats=successfactors) |
-| today | **Micron** | Intern - RDA Application Engineer | Boise, ID, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/45050320) |
-| today | **WEC Energy Group** | GIS and Survey Mapping Intern | Green Bay, WI | SimplifyJobs | [apply](https://careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500/?ats=successfactors) |
-| 31d ago | **Concept** | Member of Technical Staff Intern | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/concept/d1b12245-1be0-4665-a61c-0d43db8804a6/application?embed=true) |
+| 23d ago | **KLA** | Materials Science & Data Analytics R&D Intern | Milpitas, CA | Company portals | [apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
+| 25d ago | **KLA** | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay | Ann Arbor, MI | Company portals | [apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804) |
+| 30d ago | **Great American Insurance Company** | Desktop AI Intern - Summer 2027 | Cincinnati, OH (USA) | Company portals | [apply](https://gaig.wd1.myworkdayjobs.com/en-US/GAIG_External/job/Cincinnati-OH-USA/Desktop-AI-Intern---Summer-2027_R9817) |
 
 ## Watched company portals
 
