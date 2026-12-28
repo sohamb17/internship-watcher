@@ -4217,6 +4217,16 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b0db47439539c788e6db24b?utm_campaign=1079&utm_source=git"
 },
+"blackstone|analyst data investment science": {
+"company": "Blackstone",
+"degrees": [],
+"found": 20815,
+"loc": "New York, NY",
+"posted": 20815,
+"role": "Investment Data Science Analyst Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2bq"
+},
 "blackstone|analyst data science": {
 "company": "Blackstone",
 "degrees": [
@@ -10823,6 +10833,16 @@
 "role": "2027 Summer Machine Learning Scientist Intern - AI for Drug Discovery (AIDD)",
 "src": "zapply",
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852?utm_source=zapply"
+},
+"genentech|ai applied in scientific vivo workflows": {
+"company": "Genentech",
+"degrees": [],
+"found": 20815,
+"loc": "South San Francisco",
+"posted": 20815,
+"role": "2027 Summer Intern - Applied AI for In Vivo Scientific Workflows",
+"src": "zapply",
+"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248?utm_source=zapply"
 },
 "genentech|ai bioanalytical management operations project rbio sciences": {
 "company": "Genentech",
@@ -31861,6 +31881,16 @@
 "role": "Research Intern, Computer Vision and Robotics for Interventional AI",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1L6"
+},
+"vast|food space systems": {
+"company": "VAST",
+"degrees": [],
+"found": 20815,
+"loc": "Long Beach, California, United...",
+"posted": 20815,
+"role": "Space Food Systems Intern",
+"src": "zapply",
+"url": "https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006&utm_source=zapply"
 },
 "veeamsoftware|ai learning machine": {
 "company": "Veeam Software",
