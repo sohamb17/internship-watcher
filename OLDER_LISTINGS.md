@@ -804,6 +804,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **HCSC** | Infrastructure Engineer Intern | Chicago, IL / Richardson, TX | [Apply](https://go.vansh.nyc/1R8) | 61d |
 | **Leidos** | Data Engineer Intern | Fort Belvoir, VA | [Apply](https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00195576) | 61d |
 | **Mercor** | Research Engineer Intern - Environments, Data and Post-Training | San Francisco | [Apply](https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca) | 61d |
+| **Micron** | Intern - Strategic Category Analyst | Boise, ID, US | [Apply](https://micron.eightfold.ai/careers/job/45227633) | 61d |
 | **National Laboratory of the Rockies** | Graduate Intern - Power Data Analysis for AI Data Centers | Golden, CO | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575) | 61d |
 | **Nomad GCS** | Software Engineer Intern | Columbia Falls, MT | [Apply](https://nomadgcs.bamboohr.com/careers/506/) | 61d |
 | **Paccar** | Data Engineer Intern | Chillicothe, OH | [Apply](https://jobs.paccar.com/job/Kirkland-Summer-2027-Data-Engineer-Intern-(OH) | 61d |
@@ -1460,6 +1461,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Procter & Gamble** | IT Engineering Internship - Software, Platform, Network | Cincinnati, OH | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503) | 126d |
 | **Abundant** | Member of Technical Staff Intern - Research | SF | [Apply](https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996/application?embed=true) | 129d |
 | **Auto-Owners Insurance** | Predictive Modeler Intern - Summer 2027 | Lansing, MI | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833) | 129d |
+| **Blackstone** | Data Science Summer Analyst | NYC | [Apply](https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862) | 129d |
 | **HP Inc.** | Software Intern | Austin, TX / Spring, TX / Fort Collins, CO | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1) | 129d |
 | **Marsh** | Government Health Consulting Informatics Intern - College Program | Phoenix, AZ / Minneapolis, MN | [Apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/Phoenix---E-Camelback/Government-Health-Consulting-Informatics-Summer-Intern---College-Program-2027_R_362073) | 129d |
 | **Fannie Mae** | Data Science Intern - Analytics & Modeling Program | Washington, DC | [Apply](https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815) | 130d |
