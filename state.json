@@ -503,84 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20814
 },
-"held": [
-{
-"company": "BMO",
-"degrees": [],
-"dk": "bmo|10 ai weeks",
-"found": 20815,
-"loc": "Chicago, IL, USA",
-"more": null,
-"night": true,
-"posted": 20815,
-"role": "AI Intern, Summer 2027 (Internship) - 10 weeks",
-"sk": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1",
-"src": "zapply",
-"url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply"
-},
-{
-"company": "Boston Children's Hospital",
-"degrees": [],
-"dk": "bostonchildrenshospital|coach college development software",
-"found": 20815,
-"loc": "Boston, MA, United States",
-"more": null,
-"night": true,
-"posted": 20814,
-"role": "Software Development Intern - Summer 2027 College COACH",
-"sk": "jobright:6b31f686a1c613142a3b5d13",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b31f686a1c613142a3b5d13?utm_campaign=1079&utm_source=git"
-},
-{
-"company": "Adaption Labs",
-"degrees": [
-"Bachelor's"
-],
-"dk": "adaption|modelling resident",
-"found": 20815,
-"loc": "Remote in USA",
-"more": null,
-"night": true,
-"posted": 20621,
-"role": "Modelling Resident",
-"sk": "9999c788-4faa-43a0-9300-8fef2f45873d",
-"src": "simplify",
-"url": "https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application"
-},
-{
-"company": "Ball",
-"degrees": [
-"Bachelor's"
-],
-"dk": "ball|engineer sustainability",
-"found": 20815,
-"loc": "Westminster, CO",
-"more": null,
-"night": true,
-"posted": 20815,
-"role": "Sustainability Engineer Intern",
-"sk": "fcf8c020-5064-42ee-86a2-be3fad6d027a",
-"src": "simplify",
-"url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors"
-},
-{
-"company": "Applied Technical Services",
-"degrees": [
-"Bachelor's"
-],
-"dk": "appliedtechnicalservices|agentic ai developer",
-"found": 20815,
-"loc": "Marietta, GA",
-"more": null,
-"night": true,
-"posted": 20815,
-"role": "Agentic AI Developer Intern",
-"sk": "1788c70e-16af-4360-9e60-8f2e8da3d0fc",
-"src": "simplify",
-"url": "https://www.paycomonline.net/v4/ats/web.php/portal/1821c6983d9ba3adedfe39848c720b8f/jobs/420564"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -4940,6 +4863,7 @@
 "heartlandbusiness|associate cloud engineering infrastructure": 20777,
 "heidelbergmaterials|digital growth": 20787,
 "heliux|engineer software": 20815,
+"helmai|engineer software": 20815,
 "hemlocksemiconductor|developer manufacturing software systems": 20771,
 "hendlerfamilybrewing|engineering it software": 20759,
 "hendrickmotorsports|engineer project race support": 20759,
@@ -18974,7 +18898,8 @@
 "jobright:6b3123bea1c613142a3b4feb": 20815,
 "jobright:6b3136d076ff64cd1eb4b152": 20815,
 "jobright:6b31f686a1c613142a3b5d13": 20815,
-"jobright:6b31ff47253dbcd7bb0257a9": 20815
+"jobright:6b31ff47253dbcd7bb0257a9": 20815,
+"jobright:6b32577976ff64cd1eb4c3bb": 20815
 },
 "nointernship": {
 "nointernship:50673": 20760,
