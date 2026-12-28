@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 02:30 UTC · 0 new listings_
+_Updated 2026-12-28 03:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 7d ago | **Corsair** | Industrial and Systems Engineering Intern | Atlanta, GA, United States | zapplyjobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9052?utm_source=zapply) |
+| 7d ago | **Corsair** | Process Engineering Intern | Los Angeles, CA, United States | zapplyjobs | [apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9054?utm_source=zapply) |
 
 ## Watched company portals
 
