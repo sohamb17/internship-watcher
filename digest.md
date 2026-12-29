@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 17:30 UTC · 1 new listing_
+_Updated 2026-12-29 18:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Torch Technologies** | Signal Injection Engineering Intern | Redstone Arsenal, AL (+2 more) | zapplyjobs | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Signal-Injection-Engineering-Intern_R2345?utm_source=zapply) |
+| today | **CFS Energy** | Intern - Microwave Engineer - Summer 2027 | Devens, MA | zapplyjobs | [apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77?utm_source=zapply) |
 
 ## Watched company portals
 
