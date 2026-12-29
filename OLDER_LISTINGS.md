@@ -566,6 +566,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Corning** | HPC DevOps Engineer Intern, Science & Technology | Corning, NY | [Apply](https://go.vansh.nyc/1lY) | 52d |
 | **Docusign** | Agentic AI Engineer Intern | SF | [Apply](https://careers.docusign.com/jobs/30587?icims=1&lang=en-us) | 52d |
 | **Enovation Controls** | Embedded Machine Learning Engineer Intern | Tulsa, OK | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257) | 52d |
+| **iCIMS** | Software Engineer Intern | Holmdel, NJ | [Apply](https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq) | 52d |
 | **United Wholesale Mortgage** | Technology Intern Program | Remote / United States | [Apply](https://go.vansh.nyc/1mx) | 52d |
 | **Zoox** | AI Workflows & Safety Decision Making Intern [2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | 52d |
 | ↳ | Data Science Intern [Summer 2027] | Foster City, CA | [Apply](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) | 52d |
@@ -1109,6 +1110,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Pangram Labs** | AI Research Intern 🎓 | NYC / Brooklyn, NY | [Apply](https://jobs.ashbyhq.com/pangramlabs/2d00752c-b3f2-40e1-9c50-60147c858d0b/application?embed=true) | 85d |
 | **Diversified Energy** | Information Technology Intern | Birmingham, AL | [Apply](https://careers.div.energy/jobs/2734?icims=1) | 86d |
 | **Keysight Technologies** | Data Scientist Intern | Santa Rosa, CA | [Apply](https://jobs.keysight.com/jobs/54570?icims=1) | 86d |
+| **Paylocity** | Software Engineer Intern - AI Labs | Pittsford, NY | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121) | 87d |
 | **Affirm** | Software Engineer Intern (Summer 2027) | San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) | seen 88d |
 | **Anduril** | 2027 Industrial Engineer Intern | Ashville, Ohio, United States; Costa Mesa, California, Unite | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5255593007?gh_jid=5255593007) | seen 88d |
 | **Bose** | Data Science Co-op - NLP & GenAI | Framingham, MA / Atlanta, GA | [Apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251) | 88d |

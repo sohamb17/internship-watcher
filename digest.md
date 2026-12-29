@@ -1,8 +1,34 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 02:00 UTC · 0 new listings_
+_Updated 2026-12-29 02:30 UTC · 23 new listings_
 
-Nothing new this run.
+## New listings (23) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **ALTREN AI** | AI Data Science Intern - Simulation Optimization and Reinforcement Learning<br>Master's/PhD | Santa Monica, CA | SimplifyJobs | [apply](https://apply.workable.com/altrenai/j/263B34D737/apply) |
+| today | **Archer Daniels Midland** | Audit Data Analytics Intern | Decatur, IL | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) |
+| today | **Archer Daniels Midland** | Power BI & Database Management Intern | Decatur, IL | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) |
+| today | **BAE Systems** | Software Intern 2 | Manchester, NH / Nashua, NH / Hudson, NH / Merrimack, NH | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042) |
+| today | **Bitdeer** | Research Engineer Model Efficiency Intern | Austin, TX / Singapore (+1 more) | SimplifyJobs | [apply](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) |
+| today | **Cologix** | Business Intelligence & Data Analytics Intern | Ashburn, VA / Columbus, OH / Denver, CO (+1 more) | SimplifyJobs | [apply](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
+| today | **Cologix** | Data Center AI and Software Development Intern | Columbus, OH (+1 more) | SimplifyJobs | [apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) |
+| today | **General Atomics** | Undergraduate Intern - Technical | Tyngsborough, MA (+2 more) | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) |
+| today | **Institute of Foundation Models** | AI Research Intern - Product<br>Master's/PhD | Sunnyvale, CA | SimplifyJobs | [apply](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply) |
+| today | **Oshkosh** | Digital Technology Intern, Application Development | Roy, UT | vanshb03 | [apply](https://go.vansh.nyc/2ck) |
+| today | **Port Authority NY NJ** | Summer Intern - E-ZPass Customer Service & Data Analytics | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false) |
+| today | **Progress Rail** | AI Intern 3 - Student Support | Southlake, TX (+1 more) | SimplifyJobs | [apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) |
+| today | **Progress Rail** | Intern 3 - Student Support | Southlake, TX | SimplifyJobs | [apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) |
+| today | **Progress Rail** | Software Intern 3 - Student Support | Southlake, TX | SimplifyJobs | [apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481) |
+| today | **United States Steel** | IT / Software Intern | Fairfield, AL | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
+| today | **United States Steel** | Software Engineer Intern | Pittsburgh, PA | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) |
+| 1d ago | **S&P Global** | Etss Intern - Impact | London, UK / Houston, TX / Washington, DC / Gurugram, Haryan | SimplifyJobs | [apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569) |
+| 1d ago | **S&P Global** | Fcrs Intern - Impact | Houston, TX | SimplifyJobs | [apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553) |
+| 1d ago | **S&P Global** | Summer Intern - Gpcs, Impact | Washington, DC | SimplifyJobs | [apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1) |
+| 1d ago | **S&P Global** | Upstream Intern - Impact | Houston, TX / Washington, DC / Gurugram, Haryana, India / Sp | SimplifyJobs | [apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1) |
+| 24d ago | **Paylocity** | Machine Learning Engineer Intern<br>Master's | Rochester, NY | SimplifyJobs | [apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853) |
+| 52d ago | **iCIMS** | Software Engineer Intern | Holmdel, NJ | SimplifyJobs | [apply](https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq) |
+| 87d ago | **Paylocity** | Software Engineer Intern - AI Labs | Pittsford, NY | SimplifyJobs | [apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121) |
 
 ## Watched company portals
 
