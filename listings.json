@@ -820,6 +820,18 @@
 "src": "simplify",
 "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501"
 },
+"altis|engineering software": {
+"company": "Altis",
+"degrees": [
+"Bachelor's"
+],
+"found": 20816,
+"loc": "NYC",
+"posted": 20816,
+"role": "Software Engineering Intern",
+"src": "simplify",
+"url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true"
+},
 "altrenai|ai data learning optimization reinforcement science simulation": {
 "company": "ALTREN AI",
 "degrees": [
@@ -6418,6 +6430,16 @@
 "role": "IT OT Software Engineer Intern",
 "src": "simplify",
 "url": "https://careers.cintas.com/job/Mason-IT-Intern-OT-Software-Engineer-OH-45040/1450367200/?ats=successfactors"
+},
+"cirql|developer python": {
+"company": "Cirql Labs",
+"degrees": [],
+"found": 20816,
+"loc": "USA +1",
+"posted": 20775,
+"role": "Python Developer Intern",
+"src": "speedy",
+"url": "https://app.dover.io/apply/job/f145ed7f-2a7f-4d60-8301-e3aa5be4ebcb/"
 },
 "cirruslogic|ai applied engineering": {
 "company": "Cirrus Logic",
@@ -13064,6 +13086,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1eC"
 },
+"holidayworld|engineer software unpaid": {
+"company": "Holiday World",
+"degrees": [],
+"found": 20816,
+"loc": "USA",
+"posted": 20775,
+"role": "Software Engineer Internship - UNPAID",
+"src": "speedy",
+"url": "https://app.dover.io/apply/job/3fe57939-9964-48c4-a7eb-ce2ee0bb002c/"
+},
 "honda|analytics data information technology": {
 "company": "Honda",
 "degrees": [
@@ -14852,6 +14884,16 @@
 "role": "Data Quality Analyst Co-op Intern",
 "src": "simplify",
 "url": "https://myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800"
+},
+"irixsolutions|enginner software": {
+"company": "IRIX Solutions",
+"degrees": [],
+"found": 20816,
+"loc": "USA +1",
+"posted": 20775,
+"role": "Intern Software Enginner",
+"src": "speedy",
+"url": "https://app.dover.io/apply/job/c45bfc56-9c35-4c95-91a2-7b618adb0b19/"
 },
 "isonewengland|analysis market tool": {
 "company": "ISO New England",
@@ -23550,6 +23592,18 @@
 "src": "simplify",
 "url": "https://careers-pgworks.icims.com/jobs/1990/job?in_iframe=1&mobile=true&needsRedirect=false"
 },
+"philips|ai d data devices engineer guided image ml r software therapy": {
+"company": "Philips",
+"degrees": [
+"Bachelor's"
+],
+"found": 20816,
+"loc": "Plymouth, MN",
+"posted": 20693,
+"role": "Data AI/ML Engineer Intern - Image Guided Therapy Devices - Software R&D",
+"src": "simplify",
+"url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404"
+},
 "philo|member staff technical": {
 "company": "Philo Labs",
 "degrees": [
@@ -24944,6 +24998,16 @@
 "role": "2027 Internship, Summer - Data Science",
 "src": "zapply",
 "url": "https://jobs.smartrecruiters.com/RedBull/744000167090889"
+},
+"redwire|engineer simulation software": {
+"company": "Redwire",
+"degrees": [],
+"found": 20816,
+"loc": "Denver, CO",
+"posted": 20816,
+"role": "Simulation Software Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2cz"
 },
 "redwire|engineer software": {
 "company": "Redwire",
@@ -27726,6 +27790,16 @@
 "src": "speedy",
 "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009"
 },
+"skillsecurex|developer full remote stack web": {
+"company": "SkillSecure X",
+"degrees": [],
+"found": 20816,
+"loc": "USA",
+"posted": 20775,
+"role": "Full Stack Web Developer Intern - Remote",
+"src": "speedy",
+"url": "https://app.dover.io/apply/job/6767df0a-4866-4806-aba3-2b533d3b5ad7/"
+},
 "skydio|autonomy computer deep engineer learning vision": {
 "company": "Skydio",
 "degrees": [],
@@ -27825,6 +27899,16 @@
 "role": "Systems Engineering Intern - Summer 2027",
 "src": "ats",
 "url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a"
+},
+"skylarq|ai application engineering full layer stack": {
+"company": "Skylarq",
+"degrees": [],
+"found": 20816,
+"loc": "USA",
+"posted": 20775,
+"role": "Full-Stack Engineering Intern - Application-Layer AI",
+"src": "speedy",
+"url": "https://app.dover.io/apply/job/13535740-728a-48b9-be27-a2c946442fb9/"
 },
 "skyworks|ai audio engineer": {
 "company": "Skyworks",
@@ -29646,6 +29730,16 @@
 "role": "Data Engineer Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1jn"
+},
+"tenex|engineer software": {
+"company": "Tenex",
+"degrees": [],
+"found": 20816,
+"loc": "San Jose, CA",
+"posted": 20413,
+"role": "Software Engineer Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2cA"
 },
 "tenstorrent|ai software": {
 "company": "Tenstorrent",
@@ -33261,6 +33355,16 @@
 "role": "Machine Learning Engineer Intern - MS/PhD",
 "src": "simplify",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735"
+},
+"waymo|engineer ml ms phd simulation software": {
+"company": "Waymo",
+"degrees": [],
+"found": 20816,
+"loc": "Mountain View, CA",
+"posted": 20718,
+"role": "2027 Summer Intern - MS/PhD - Software/ML Engineer - Simulation",
+"src": "speedy",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8221851"
 },
 "waymo|engineer ms phd simulation software": {
 "company": "Waymo",

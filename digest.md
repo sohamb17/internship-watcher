@@ -1,13 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 19:30 UTC · 2 new listings_
+_Updated 2026-12-29 20:00 UTC · 10 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **SAIC** | Junior Embedded Software Engineer Intern | Panama City Beach, FL, United... | zapplyjobs | [apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251?utm_source=zapply) |
-| 1d ago | **Forj Medical** | Design Software Engineering Intern - Summer 2027 | Saint Paul, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b33e9b38c97ce6de2977100?utm_campaign=1079&utm_source=git) |
+| 98d ago | ⭐ **Waymo** | 2027 Summer Intern - MS/PhD - Software/ML Engineer - Simulation | Mountain View, CA | speedyapply | [apply](https://careers.withwaymo.com/jobs?gh_jid=8221851) |
+| today | **Altis** | Software Engineering Intern | NYC (+1 more) | SimplifyJobs | [apply](https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true) |
+| today | **Redwire** | Simulation Software Engineer Intern | Denver, CO | vanshb03 | [apply](https://go.vansh.nyc/2cz) |
+| 41d ago | **Cirql Labs** | Python Developer Intern | USA +1 | speedyapply | [apply](https://app.dover.io/apply/job/f145ed7f-2a7f-4d60-8301-e3aa5be4ebcb/) |
+| 41d ago | **Holiday World** | Software Engineer Internship - UNPAID | USA | speedyapply | [apply](https://app.dover.io/apply/job/3fe57939-9964-48c4-a7eb-ce2ee0bb002c/) |
+| 41d ago | **IRIX Solutions** | Intern Software Enginner | USA +1 | speedyapply | [apply](https://app.dover.io/apply/job/c45bfc56-9c35-4c95-91a2-7b618adb0b19/) |
+| 41d ago | **SkillSecure X** | Full Stack Web Developer Intern - Remote | USA | speedyapply | [apply](https://app.dover.io/apply/job/6767df0a-4866-4806-aba3-2b533d3b5ad7/) |
+| 41d ago | **Skylarq** | Full-Stack Engineering Intern - Application-Layer AI | USA | speedyapply | [apply](https://app.dover.io/apply/job/13535740-728a-48b9-be27-a2c946442fb9/) |
+| 123d ago | **Philips** | Data AI/ML Engineer Intern - Image Guided Therapy Devices - Software R&D | Plymouth, MN | SimplifyJobs | [apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404) |
+| 403d ago | **Tenex** | Software Engineer Intern | San Jose, CA | vanshb03 | [apply](https://go.vansh.nyc/2cA) |
 
 ## Watched company portals
 
