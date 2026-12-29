@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 21:30 UTC · 1 new listing_
+_Updated 2026-12-29 22:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Genentech** | 2027 Summer Intern - Public Affairs & Access: Evidence for Access, Technical Institute | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
