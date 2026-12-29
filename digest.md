@@ -1,8 +1,19 @@
 # Internship watcher — latest
 
-_Updated 2026-12-28 23:30 UTC · 0 new listings_
+_Updated 2026-12-29 00:00 UTC · 8 new listings_
 
-Nothing new this run.
+## New listings (8) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Boston Children's Hospital** | AI + Healthcare Intern - COACH College Program | Boston, MA | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) |
+| today | **Boston Children's Hospital** | Clinical Informatics Intern | Boston, MA | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) |
+| today | **Boston Children's Hospital** | Innovation Intern - COACH College Program | Boston, MA | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055) |
+| today | **Boston Children's Hospital** | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) |
+| today | **Boston Children's Hospital** | People Analytics Intern | Boston, MA | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841) |
+| today | **Boston Children's Hospital** | Research Data Quality Intern - College COACH Program | Boston, MA | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765) |
+| today | **Boston Children's Hospital** | Software Engineer Intern | Boston, MA | SimplifyJobs | [apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762) |
+| 1d ago | **Cologix, Inc.** | Summer Internship - Billing Financial Systems | Denver, CO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b32d0f82b2cc6cccfe7e64a?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
