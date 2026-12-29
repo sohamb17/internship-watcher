@@ -1410,6 +1410,8 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **RTX** | Software Engineering Co-op | Cedar Rapids, IA | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineering-Co-op--Winter-Spring-2027-_01870191) | 118d |
 | **Universal Health Services** | Software Engineer Intern - Data Analytics | King of Prussia, PA | [Apply](https://jobs.uhsinc.com/jobs/367247?icims=1) | 118d |
 | **AeroVironment** | Software Engineer Intern | Germantown, MD / Annapolis Junction, MD / Pottstown, PA / Al | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611) | 119d |
+| **ALTREN AI** | AI Data Science Intern (MAQR) - Summer 2027 | Santa Monica, California, United States | [Apply](https://apply.workable.com/altrenai/j/AC536E5EE2/) | 119d |
+| ↳ | AI Data Science Intern (SOLT) - Summer 2027 | Santa Monica, California, United States | [Apply](https://apply.workable.com/altrenai/j/263B34D737/) | 119d |
 | **American Express** | Data Analytics Intern - US Consumer Services 🎓 | NYC | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011607) | 119d |
 | **Cvent** | Software Engineer Intern - Summer 2027 | Tysons, VA | [Apply](https://careers.cvent.com/jobs/10806?icims=1) | 119d |
 | **DraftKings** | Data Science Intern | Boston, MA | [Apply](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960) | 119d |

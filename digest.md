@@ -1,18 +1,18 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 20:30 UTC · 7 new listings_
+_Updated 2026-12-29 21:00 UTC · 7 new listings_
 
 ## New listings (7) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Forj Medical** | Software Engineer Intern - Summer 2027 | Vadnais Heights, MN | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073) |
-| today | **MKS Inc.** | Software Engineering Intern (R20747) | Beaverton, OR, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b33f5d029124bfbce9bbf34?utm_campaign=1079&utm_source=git) |
-| today | **Parsons** | Electro-Optical Systems / Computer Vision Intern | Westminster, CO (+1 more) | vanshb03 | [apply](https://go.vansh.nyc/2cB) |
-| today | **Qualcomm** | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Boulder, CO / San Diego, CA | SimplifyJobs | [apply](https://qualcomm.eightfold.ai/careers/job/446723037891) |
-| today | **Qualcomm** | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO / San Diego, CA | vanshb03 | [apply](https://go.vansh.nyc/2cC) |
-| today | **VSolvit** | Automation Trainee | Illinois | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9207766219014_26&requisitionId=9207766219014_26) |
-| 180d ago | **Lindy** | Software Engineer Intern | SF | SimplifyJobs | [apply](https://careers.lindy.ai/jobs/656963-software-engineer-internship?ats=teamtailor) |
+| today | **ACDS** | Part-Time AI Operations Intern | Lowell, AR | zshah101 | [apply](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) |
+| today | **CareSource** | 2027 Summer Internship - Quality and Performance Outcomes | Remote in USA | SimplifyJobs | [apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177) |
+| today | **Quantum Space** | Propulsion Engineering Intern | Rockville, MD or Hawthorne, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009?utm_source=zapply) |
+| today | **Sharp Electronics** | AI & Automation Intern | Montvale, NJ (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) |
+| today | **Woven** | Software Engineer, Embedded (Internship) | Ann Arbor, MI | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) |
+| 119d ago | **ALTREN AI** | AI Data Science Intern (MAQR) - Summer 2027 | Santa Monica, California, United States | zshah101 | [apply](https://apply.workable.com/altrenai/j/AC536E5EE2/) |
+| 119d ago | **ALTREN AI** | AI Data Science Intern (SOLT) - Summer 2027 | Santa Monica, California, United States | zshah101 | [apply](https://apply.workable.com/altrenai/j/263B34D737/) |
 
 ## Watched company portals
 
