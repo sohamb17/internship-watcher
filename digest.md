@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 15:00 UTC · 1 new listing_
+_Updated 2026-12-29 15:30 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Freeleaps** | Software Developer Intern | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b33a8becf95b79b8de62e9b?utm_campaign=1079&utm_source=git) |
+Nothing new this run.
 
 ## Watched company portals
 
