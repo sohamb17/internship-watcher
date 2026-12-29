@@ -1502,6 +1502,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **AMEND Consulting** | Quality Assurance Analyst Co-op Intern | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/amendconsulting/jobs/4113831009) | 173d |
 | **Odyssey** | Research Intern | Palo Alto, CA / London, UK | [Apply](https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be/application?embed=true) | 177d |
 | **CTGT** | Software Engineer Intern | SF | [Apply](https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155/application) | 178d |
+| **Lindy** | Software Engineer Intern | SF | [Apply](https://careers.lindy.ai/jobs/656963-software-engineer-internship?ats=teamtailor) | 180d |
 | **State of Michigan** | Evaluation Intern | Lansing, MI | [Apply](https://www.governmentjobs.com/careers/michigan/jobs/5392048-0) | 183d |
 | **PHI Aviation** | HSEQ Intern | Lafayette, LA | [Apply](https://phigroup.wd12.myworkdayjobs.com/PHIAviationCareers/job/Lafayette-LA/HSEQ-Intern_REQ002034-1) | 193d |
 | **Adaption Labs** | Modelling Resident | Remote in USA | [Apply](https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application) | 195d |

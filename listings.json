@@ -10597,6 +10597,18 @@
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b33e9b38c97ce6de2977100?utm_campaign=1079&utm_source=git"
 },
+"forjmedical|engineer software": {
+"company": "Forj Medical",
+"degrees": [
+"Bachelor's"
+],
+"found": 20816,
+"loc": "Vadnais Heights, MN",
+"posted": 20816,
+"role": "Software Engineer Intern - Summer 2027",
+"src": "simplify",
+"url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073"
+},
 "formfactor|ai automation design eda electrical": {
 "company": "FormFactor",
 "degrees": [],
@@ -16975,6 +16987,16 @@
 "src": "simplify",
 "url": "https://lindtspruengli.wd103.myworkdayjobs.com/lindtspruengligroupcareers/job/Stratham-New-Hampshire/Environmental-Intern_JR104131"
 },
+"lindy|engineer software": {
+"company": "Lindy",
+"degrees": [],
+"found": 20816,
+"loc": "SF",
+"posted": 20636,
+"role": "Software Engineer Intern",
+"src": "simplify",
+"url": "https://careers.lindy.ai/jobs/656963-software-engineer-internship?ats=teamtailor"
+},
 "linkedin|ai ca engineer master ml mountain s view": {
 "company": "LinkedIn",
 "degrees": [],
@@ -20402,6 +20424,16 @@
 "src": "simplify",
 "url": "https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply"
 },
+"mks|engineering r20747 software": {
+"company": "MKS Inc.",
+"degrees": [],
+"found": 20816,
+"loc": "Beaverton, OR, United States",
+"posted": 20816,
+"role": "Software Engineering Intern (R20747)",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b33f5d029124bfbce9bbf34?utm_campaign=1079&utm_source=git"
+},
 "mobiuslogic|autonomous computational research systems": {
 "company": "Mobius Logic, Inc.",
 "degrees": [],
@@ -23220,6 +23252,16 @@
 "src": "simplify",
 "url": "https://recruiting.ultipro.com/par1025pnatb/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=06b7fd8f-690d-4645-a0ff-a1900cef7bb1"
 },
+"parsons|computer electro optical systems vision": {
+"company": "Parsons",
+"degrees": [],
+"found": 20816,
+"loc": "Westminster, CO",
+"posted": 20816,
+"role": "Electro-Optical Systems / Computer Vision Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2cB"
+},
 "parsons|computer engineer": {
 "company": "Parsons",
 "degrees": [],
@@ -24536,6 +24578,28 @@
 "role": "AI/ML Research Intern - Autonomous Agents",
 "src": "nointernship",
 "url": "https://qualcomm.eightfold.ai/careers/job/446722470696"
+},
+"qualcomm|ai engineer government learning machine multiple teams technologies": {
+"company": "Qualcomm",
+"degrees": [
+"Bachelor's"
+],
+"found": 20816,
+"loc": "Boulder, CO / San Diego, CA",
+"posted": 20816,
+"role": "Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams",
+"src": "simplify",
+"url": "https://qualcomm.eightfold.ai/careers/job/446723037891"
+},
+"qualcomm|ai engineer government learning machine technologies": {
+"company": "Qualcomm",
+"degrees": [],
+"found": 20816,
+"loc": "Boulder, CO / San Diego, CA",
+"posted": 20816,
+"role": "Machine Learning / AI Engineer Intern, Government Technologies",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2cC"
 },
 "qualcomm|artificial government intelligence learning machine qgov qualcomm technologies": {
 "company": "Qualcomm",
@@ -33004,6 +33068,16 @@
 "role": "Data Management and Governance Intern",
 "src": "simplify",
 "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263"
+},
+"vsolvit|automation trainee": {
+"company": "VSolvit",
+"degrees": [],
+"found": 20816,
+"loc": "Illinois",
+"posted": 20816,
+"role": "Automation Trainee",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9207766219014_26&requisitionId=9207766219014_26"
 },
 "vtindustries|development software": {
 "company": "VT Industries",
