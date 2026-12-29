@@ -4425,6 +4425,36 @@
 "src": "zapply",
 "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply"
 },
+"bmo|10 analyst data regulatory weeks": {
+"company": "BMO",
+"degrees": [],
+"found": 20816,
+"loc": "Chicago, IL, USA",
+"posted": 20816,
+"role": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
+"src": "zapply",
+"url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply"
+},
+"bmo|10 analyst finance weeks": {
+"company": "BMO",
+"degrees": [],
+"found": 20816,
+"loc": "Chicago, IL, USA",
+"posted": 20816,
+"role": "Finance Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+"src": "zapply",
+"url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868-1?utm_source=zapply"
+},
+"bmo|10 analyst risk weeks": {
+"company": "BMO",
+"degrees": [],
+"found": 20816,
+"loc": "New York, NY, USA",
+"posted": 20816,
+"role": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+"src": "zapply",
+"url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032866-1?utm_source=zapply"
+},
 "bmo|10 analyst weeks": {
 "company": "BMO",
 "degrees": [],
@@ -11781,6 +11811,16 @@
 "src": "ats",
 "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---California---Santa-Clara/Software-Engineering-Intern--Cloud-Platform--Summer-2027-_JR-2604034"
 },
+"globalfoundries|cpu design engineer engineering ip": {
+"company": "GlobalFoundries",
+"degrees": [],
+"found": 20816,
+"loc": "USA - California - Santa Clara",
+"posted": 20816,
+"role": "Design Engineer Intern, CPU IP Engineering (Summer 2027)",
+"src": "zapply",
+"url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1?utm_source=zapply"
+},
 "globalfoundries|design engineer verification": {
 "company": "GlobalFoundries",
 "degrees": [],
@@ -14906,6 +14946,18 @@
 "role": "Software Engineer Intern (Power Electronics)",
 "src": "zapply",
 "url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637"
+},
+"jackhenry|ai engineer platform support": {
+"company": "Jack Henry",
+"degrees": [
+"Bachelor's"
+],
+"found": 20816,
+"loc": "Allen, TX / Springfield, MO",
+"posted": 20816,
+"role": "AI Platform Support Engineer Intern",
+"src": "simplify",
+"url": "https://jackhenry.avature.net/careers/JobDetail/17712"
 },
 "jainglobal|data engineer": {
 "company": "Jain Global",
@@ -33639,6 +33691,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Gj"
 },
+"wovenbytoyota|embedded engineer software": {
+"company": "Woven by Toyota",
+"degrees": [],
+"found": 20816,
+"loc": "Palo Alto, CA / Ann Arbor, MI",
+"posted": 20816,
+"role": "Software Engineer Intern, Embedded",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2cr"
+},
 "wovenbytoyota|engineer learning machine platform": {
 "company": "Woven by Toyota",
 "degrees": [],
@@ -33678,6 +33740,19 @@
 "role": "Machine Learning Platform Engineer (Internship)",
 "src": "zshah",
 "url": "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c"
+},
+"woven|engineer software tooling": {
+"company": "Woven",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20816,
+"loc": "Ann Arbor, MI",
+"posted": 20816,
+"role": "Software Engineer Intern - Tooling",
+"src": "simplify",
+"url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply"
 },
 "wpshealthsolutions|ai analyst data governance": {
 "company": "WPS Health Solutions",
