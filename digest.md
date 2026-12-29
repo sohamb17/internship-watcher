@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 18:00 UTC · 1 new listing_
+_Updated 2026-12-29 18:30 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CFS Energy** | Intern - Microwave Engineer - Summer 2027 | Devens, MA | zapplyjobs | [apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77?utm_source=zapply) |
+| today | **Symbotic** | Intern- Layout Engineering | USA Wilmington,  MA - HQ | Company portals | [apply](https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Layout-Engineering_R8861) |
 
 ## Watched company portals
 
