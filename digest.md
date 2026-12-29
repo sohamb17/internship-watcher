@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 17:00 UTC · 0 new listings_
+_Updated 2026-12-29 17:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Torch Technologies** | Signal Injection Engineering Intern | Redstone Arsenal, AL (+2 more) | zapplyjobs | [apply](https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Signal-Injection-Engineering-Intern_R2345?utm_source=zapply) |
 
 ## Watched company portals
 
