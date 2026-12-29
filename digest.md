@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 13:00 UTC · 0 new listings_
+_Updated 2026-12-29 13:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Magma Space** | Embedded Software Engineering Intern | Washington, DC | vanshb03 | [apply](https://go.vansh.nyc/2co) |
 
 ## Watched company portals
 
