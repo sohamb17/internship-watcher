@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 01:00 UTC · 1 new listing_
+_Updated 2026-12-29 01:30 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **Redwire** | Intern - Software Engineer - Summer 2027 | Centennial, CO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b32e80f76ff64cd1eb52a43?utm_campaign=1079&utm_source=git) |
+| today | 🔥 **Tesla** | Internship, Controls Engineer, Terafab (Summer 2027) | Hawthorne, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293945?utm_source=zapply) |
 
 ## Watched company portals
 
