@@ -1,13 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 19:00 UTC · 2 new listings_
+_Updated 2026-12-29 19:30 UTC · 2 new listings_
 
 ## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **City of Philadelphia** | Planning and Development - Archival Intern | Philadelphia, PA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169271349?utm_source=zapply) |
-| today | **Qualcomm** | Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence... | San Diego, CA | zapplyjobs | [apply](https://careers.qualcomm.com/careers/job/446723037891?utm_source=zapply) |
+| today | **SAIC** | Junior Embedded Software Engineer Intern | Panama City Beach, FL, United... | zapplyjobs | [apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251?utm_source=zapply) |
+| 1d ago | **Forj Medical** | Design Software Engineering Intern - Summer 2027 | Saint Paul, MN, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b33e9b38c97ce6de2977100?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
