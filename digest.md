@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 01:30 UTC · 1 new listing_
+_Updated 2026-12-29 02:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | 🔥 **Tesla** | Internship, Controls Engineer, Terafab (Summer 2027) | Hawthorne, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/293945?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
