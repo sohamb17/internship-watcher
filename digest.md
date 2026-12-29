@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 21:21 UTC · 2 new listings_
+_Updated 2026-12-29 21:30 UTC · 1 new listing_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Find Me** | Flutter Application Developer (Android & iOS) – Unpaid Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b34032729124bfbce9bc52b?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Centene Corporation** | 2027 IT Assurance Analyst Intern (Undergraduate) | Missouri, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b34084c7705faf5cbe8ca0a?utm_campaign=1079&utm_source=git) |
+| today | **Genentech** | 2027 Summer Intern - Public Affairs & Access: Evidence for Access, Technical Institute | South San Francisco | zapplyjobs | [apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036?utm_source=zapply) |
 
 ## Watched company portals
 
