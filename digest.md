@@ -1,18 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 21:00 UTC · 7 new listings_
+_Updated 2026-12-29 21:21 UTC · 2 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **ACDS** | Part-Time AI Operations Intern | Lowell, AR | zshah101 | [apply](https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59) |
-| today | **CareSource** | 2027 Summer Internship - Quality and Performance Outcomes | Remote in USA | SimplifyJobs | [apply](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177) |
-| today | **Quantum Space** | Propulsion Engineering Intern | Rockville, MD or Hawthorne, CA | zapplyjobs | [apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009?utm_source=zapply) |
-| today | **Sharp Electronics** | AI & Automation Intern | Montvale, NJ (+1 more) | SimplifyJobs | [apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) |
-| today | **Woven** | Software Engineer, Embedded (Internship) | Ann Arbor, MI | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) |
-| 119d ago | **ALTREN AI** | AI Data Science Intern (MAQR) - Summer 2027 | Santa Monica, California, United States | zshah101 | [apply](https://apply.workable.com/altrenai/j/AC536E5EE2/) |
-| 119d ago | **ALTREN AI** | AI Data Science Intern (SOLT) - Summer 2027 | Santa Monica, California, United States | zshah101 | [apply](https://apply.workable.com/altrenai/j/263B34D737/) |
+| today | **Find Me** | Flutter Application Developer (Android & iOS) – Unpaid Internship | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b34032729124bfbce9bc52b?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Centene Corporation** | 2027 IT Assurance Analyst Intern (Undergraduate) | Missouri, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b34084c7705faf5cbe8ca0a?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
