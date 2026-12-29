@@ -429,7 +429,7 @@
 "workday:https://danaher.wd1.myworkdayjobs.com/danaherjobs": 20773,
 "workday:https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career": 20815,
 "workday:https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal": 20816,
-"workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers": 20815,
+"workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers": 20816,
 "workday:https://etsy.wd5.myworkdayjobs.com/Etsy_Careers": 20816,
 "workday:https://flir.wd1.myworkdayjobs.com/flircareers": 20773,
 "workday:https://gaig.wd1.myworkdayjobs.com/GAIG_External": 20815,
@@ -503,22 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20816
 },
-"held": [
-{
-"company": "Magma Space",
-"degrees": [],
-"dk": "magmaspace|embedded engineering software",
-"found": 20816,
-"loc": "Washington, DC",
-"more": null,
-"night": true,
-"posted": 20816,
-"role": "Embedded Software Engineering Intern",
-"sk": "6aecdebb-97b2-495f-be0b-e2662ace1189",
-"src": "vansh",
-"url": "https://go.vansh.nyc/2co"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -10078,6 +10063,7 @@
 "spx|analyst business development": 20816,
 "spx|analytics procurement": 20816,
 "spx|details development job our programmer software team": 20804,
+"spx|details embedded engineer job our software team": 20816,
 "spx|development programmer software": 20804,
 "spx|embedded engineer software": 20816,
 "squarepointcapital|quant researcher": 20805,
@@ -10274,7 +10260,7 @@
 "stripe|engineer or software": 20770,
 "stripe|engineer software": 20816,
 "stripe|engineering high school software": 20816,
-"structalink|firmware software test": 20800,
+"structalink|firmware software test": 20816,
 "stryker|advanced engineering operations process tempe": 20773,
 "stryker|analytics customer data illinois one": 20773,
 "stryker|analytics data": 20778,
@@ -14534,7 +14520,7 @@
 "workday:https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal:JR15148": 20788,
 "workday:https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal:JR15464": 20816,
 "workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers:R004397": 20805,
-"workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers:R004419": 20815,
+"workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers:R004419": 20816,
 "workday:https://entrust.wd1.myworkdayjobs.com/entrustcareers:R004425": 20805,
 "workday:https://flir.wd1.myworkdayjobs.com/flircareers:REQ29119": 20770,
 "workday:https://flir.wd1.myworkdayjobs.com/flircareers:REQ36193": 20773,
@@ -18394,8 +18380,8 @@
 "jobright:6b1711aa0e5f00f17d06abd2": 20795,
 "jobright:6b171385846376c5e53c7f1b": 20795,
 "jobright:6b171a1dcdbb1ec8fa4ab94a": 20795,
-"jobright:6b171a3ade7588c096cafc63": 20795,
-"jobright:6b171abdb9f85466568f3332": 20795,
+"jobright:6b171a3ade7588c096cafc63": 20816,
+"jobright:6b171abdb9f85466568f3332": 20816,
 "jobright:6b171be6846376c5e53c86c7": 20795,
 "jobright:6b171c38cdbb1ec8fa4abaf5": 20795,
 "jobright:6b171f730e5f00f17d06b726": 20795,
@@ -18419,6 +18405,7 @@
 "jobright:6b174203d3076a5cf9a9b3a4": 20797,
 "jobright:6b174673752291562189ce12": 20795,
 "jobright:6b1746b5d3076a5cf9a9b509": 20816,
+"jobright:6b175293b9f85466568f58f3": 20816,
 "jobright:6b17547a37079c74d558674c": 20795,
 "jobright:6b17669cb9f85466568f5ffb": 20797,
 "jobright:6b176e8037079c74d5587124": 20816,
@@ -19062,7 +19049,8 @@
 "jobright:6b32e80f76ff64cd1eb52a43": 20816,
 "jobright:6b3375f1cf95b79b8de628cf": 20816,
 "jobright:6b3380d2cf95b79b8de62a2f": 20816,
-"jobright:6b3380dd7705faf5cbe8a7b2": 20816
+"jobright:6b3380dd7705faf5cbe8a7b2": 20816,
+"jobright:6b33a1cecf95b79b8de62e1a": 20816
 },
 "nointernship": {
 "nointernship:50673": 20760,

@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 13:30 UTC · 1 new listing_
+_Updated 2026-12-29 14:00 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | today | **Magma Space** | Embedded Software Engineering Intern | Washington, DC | vanshb03 | [apply](https://go.vansh.nyc/2co) |
+| today | **SPX Technologies** | Intern, Embedded Software Engineer Job Details / our team | Fremont, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b175293b9f85466568f58f3?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
