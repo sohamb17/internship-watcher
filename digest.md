@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-29 18:30 UTC · 1 new listing_
+_Updated 2026-12-29 19:00 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Symbotic** | Intern- Layout Engineering | USA Wilmington,  MA - HQ | Company portals | [apply](https://symbotic.wd504.myworkdayjobs.com/en-US/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Layout-Engineering_R8861) |
+| today | **City of Philadelphia** | Planning and Development - Archival Intern | Philadelphia, PA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169271349?utm_source=zapply) |
+| today | **Qualcomm** | Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence... | San Diego, CA | zapplyjobs | [apply](https://careers.qualcomm.com/careers/job/446723037891?utm_source=zapply) |
 
 ## Watched company portals
 
