@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 03:30 UTC · 0 new listings_
+_Updated 2026-12-30 04:00 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 1d ago | **ReFiBuy.ai** | Solutions Engineer Intern | Raleigh, NC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b346b87266ae79a6dd83add?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
