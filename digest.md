@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 17:00 UTC · 0 new listings_
+_Updated 2026-12-30 17:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| no date · seen today | **Loop** | 2027 Summer Intern \| AI Software Engineer (Chicago) | Chicago, IL | zshah101 | [apply](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) |
 
 ## Watched company portals
 
