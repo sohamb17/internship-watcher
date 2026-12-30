@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 15:30 UTC · 3 new listings_
+_Updated 2026-12-30 16:36 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **BMO** | Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks | Chicago, IL, USA | zapplyjobs | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260035185?utm_source=zapply) |
-| today | **Green Bay Packaging** | Data Analytics Intern | Green Bay, WI | vanshb03 | [apply](https://go.vansh.nyc/2d6) |
-| today | **PODS** | IT Data Analytics & Application Integration Intern | Clearwater, FL | vanshb03 | [apply](https://go.vansh.nyc/2d7) |
+Nothing new this run.
 
 ## Watched company portals
 
