@@ -1,11 +1,22 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 11:00 UTC · 1 new listing_
+_Updated 2026-12-30 11:30 UTC · 12 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (12) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
+| today | **DC Water** | Engineering and Technical Services Planning Intern | Washington, DC | vanshb03 | [apply](https://go.vansh.nyc/2cZ) |
+| today | **DC Water** | Engineering and Technical Services Planning Intern - Multiple Teams | Washington, DC | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399) |
+| today | **DC Water** | Facilities Asset Data Analytics Intern | Washington, DC | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) |
+| today | **DC Water** | GIS Intern - GIS | Washington, DC | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) |
+| today | **DC Water** | Summer Intern - Innovation | Washington, DC | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392) |
+| today | **DC Water** | Summer Intern - IT-Data and Analytics | Washington, DC (+1 more) | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) |
+| today | **DC Water** | Summer Intern - LFDC Inventory Data | Washington, DC (+1 more) | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) |
+| today | **DC Water** | Summer Intern - Operations Asset Management | Washington, DC | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) |
+| today | **DC Water** | Summer Intern - Pumping Data Analytics | Washington, DC | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
+| today | **DC Water** | Summer Intern Project Management Information Systems Analyst | Washington, DC (+1 more) | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) |
+| today | **DC Water** | Water Infrastructure Intern | Washington, DC (+4 more) | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) |
 | 1d ago | **DC Water** | 601003-090:Summer Intern, IT-Infrastructure | Washington, DC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b34a333266ae79a6dd843d8?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
