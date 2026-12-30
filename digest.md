@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 01:00 UTC · 2 new listings_
+_Updated 2026-12-30 01:30 UTC · 1 new listing_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| 1d ago | **Jack Henry** | Summer Intern 2027: IBM Z Modernization and Java Systems Integration | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b342714cf95b79b8de656f3?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Takeda** | AI/ML for Drug Discovery Intern | Cambridge, MA | vanshb03 | [apply](https://go.vansh.nyc/2cT) |
+| today | 🔥 **NVIDIA** | Developer Relations Manager Intern, CSP Team – Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048?utm_source=zapply) |
 
 ## Watched company portals
 
