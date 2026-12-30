@@ -1,15 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 00:30 UTC · 4 new listings_
+_Updated 2026-12-30 01:00 UTC · 2 new listings_
 
-## New listings (4) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Glydways** | Autonomy Software Engineering Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/2cQ) |
-| today | **Qualitest** | Enablement Intern - AI Center of Excellence | Remote in USA (+1 more) | SimplifyJobs | [apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors) |
-| today | **Qualitest** | Enablement/Center of Excellence Intern | Remote in USA | SimplifyJobs | [apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) |
-| 1d ago | **FHLBank Topeka** | Data Management and Analytics Intern | Topeka, KS (+1 more) | SimplifyJobs | [apply](https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410) |
+| 1d ago | **Jack Henry** | Summer Intern 2027: IBM Z Modernization and Java Systems Integration | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b342714cf95b79b8de656f3?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Takeda** | AI/ML for Drug Discovery Intern | Cambridge, MA | vanshb03 | [apply](https://go.vansh.nyc/2cT) |
 
 ## Watched company portals
 
