@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 05:30 UTC · 1 new listing_
+_Updated 2026-12-30 06:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Lockheed Martin** | Aerospace/Project Engineer - Intern | Stratford, CT, US (+1 more) | Company portals | [apply](https://lockheedmartin.eightfold.ai/careers/job/996477644869) |
+Nothing new this run.
 
 ## Watched company portals
 
