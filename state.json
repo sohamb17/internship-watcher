@@ -503,194 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20816
 },
-"held": [
-{
-"company": "DC Water",
-"degrees": [],
-"dk": "dcwater|090 601003 infrastructure it",
-"found": 20817,
-"loc": "Washington, DC, United States",
-"more": null,
-"night": true,
-"posted": 20816,
-"role": "601003-090:Summer Intern, IT-Infrastructure",
-"sk": "jobright:6b34a333266ae79a6dd843d8",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b34a333266ae79a6dd843d8?utm_campaign=1079&utm_source=git"
-},
-{
-"company": "DC Water",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dcwater|engineering multiple planning services teams technical",
-"found": 20817,
-"loc": "Washington, DC",
-"more": null,
-"night": true,
-"posted": 20817,
-"role": "Engineering and Technical Services Planning Intern - Multiple Teams",
-"sk": "d7ecef97-ba2c-44a0-a1f5-510f8aebcdf9",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399"
-},
-{
-"company": "DC Water",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dcwater|data inventory lfdc",
-"found": 20817,
-"loc": "Washington, DC",
-"more": 1,
-"night": true,
-"posted": 20817,
-"role": "Summer Intern - LFDC Inventory Data",
-"sk": "f7389db5-8117-42b6-bd4a-c2e7b57c2f85",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384"
-},
-{
-"company": "DC Water",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dcwater|analytics data it",
-"found": 20817,
-"loc": "Washington, DC",
-"more": 1,
-"night": true,
-"posted": 20817,
-"role": "Summer Intern - IT-Data and Analytics",
-"sk": "f72b8eb1-f835-4320-8b01-3ef8c671267c",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390"
-},
-{
-"company": "DC Water",
-"degrees": [],
-"dk": "dcwater|analyst information management project systems",
-"found": 20817,
-"loc": "Washington, DC",
-"more": 1,
-"night": true,
-"posted": 20817,
-"role": "Summer Intern Project Management Information Systems Analyst",
-"sk": "efdea02d-84a8-4ce8-b797-d95402a2a647",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412"
-},
-{
-"company": "DC Water",
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"dk": "dcwater|infrastructure water",
-"found": 20817,
-"loc": "Washington, DC",
-"more": 4,
-"night": true,
-"posted": 20817,
-"role": "Water Infrastructure Intern",
-"sk": "e76090c7-3be4-4d0d-99ec-6ce33ae26e5b",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407"
-},
-{
-"company": "DC Water",
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"dk": "dcwater|innovation",
-"found": 20817,
-"loc": "Washington, DC",
-"more": null,
-"night": true,
-"posted": 20817,
-"role": "Summer Intern - Innovation",
-"sk": "aea92f4c-4c69-49be-a96f-50e58ee457c0",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392"
-},
-{
-"company": "DC Water",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dcwater|analytics data pumping",
-"found": 20817,
-"loc": "Washington, DC",
-"more": null,
-"night": true,
-"posted": 20817,
-"role": "Summer Intern - Pumping Data Analytics",
-"sk": "750e8bc9-7be9-4d74-8242-33786ffcf37e",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402"
-},
-{
-"company": "DC Water",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dcwater|asset management operations",
-"found": 20817,
-"loc": "Washington, DC",
-"more": null,
-"night": true,
-"posted": 20817,
-"role": "Summer Intern - Operations Asset Management",
-"sk": "31577aec-b901-4276-9ac5-c2bbd6b81af3",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382"
-},
-{
-"company": "DC Water",
-"degrees": [],
-"dk": "dcwater|gis",
-"found": 20817,
-"loc": "Washington, DC",
-"more": null,
-"night": true,
-"posted": 20817,
-"role": "GIS Intern - GIS",
-"sk": "837e82aa-937b-4c69-b939-eac8bf2ab8de",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394"
-},
-{
-"company": "DC Water",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dcwater|analytics asset data facilities",
-"found": 20817,
-"loc": "Washington, DC",
-"more": null,
-"night": true,
-"posted": 20817,
-"role": "Facilities Asset Data Analytics Intern",
-"sk": "3bc85f27-175b-4124-b872-5e256d14fb12",
-"src": "simplify",
-"url": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396"
-},
-{
-"company": "DC Water",
-"degrees": [],
-"dk": "dcwater|engineering planning services technical",
-"found": 20817,
-"loc": "Washington, DC",
-"more": null,
-"night": true,
-"posted": 20817,
-"role": "Engineering and Technical Services Planning Intern",
-"sk": "c123878f-f02e-41c3-ac2b-4ece704495c2",
-"src": "vansh",
-"url": "https://go.vansh.nyc/2cZ"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -10468,6 +10281,7 @@
 "stellantis|ai design office pdo product": 20817,
 "stellantis|analytics data planning": 20817,
 "stellantis|creation value vcp": 20817,
+"stellarscience|developer paid scientific software": 20817,
 "stepstone|ai analyst quant": 20785,
 "stepstone|analyst client junior services": 20817,
 "steris|engineering software": 20801,
@@ -11394,9 +11208,10 @@
 "toolsforhumanity|engineering fellow software": 20805,
 "torch|engineering injection signal": 20817,
 "torentify|developer full remote stack": 20764,
+"toshibaamericaelectroniccomponents|5052 engineer servo": 20817,
 "toshibaamericaelectroniccomponents|5053 engineer firmware": 20781,
-"toshibaamericaelectroniccomponents|5058 engineer firmware": 20816,
-"toshibaamericaelectroniccomponents|5064 engineer firmware": 20798,
+"toshibaamericaelectroniccomponents|5058 engineer firmware": 20817,
+"toshibaamericaelectroniccomponents|5064 engineer firmware": 20817,
 "toshibaamericaelectroniccomponents|engineer firmware": 20817,
 "toshibacommercesolutions|agentic engineering software": 20759,
 "toshibacommercesolutions|ai analytics business data science": 20759,
@@ -17687,7 +17502,7 @@
 "jobright:6af90c0f1465de0d45f83a28": 20772,
 "jobright:6af957725c0a9086f3614ae7": 20780,
 "jobright:6af96881a68705504beb9d99": 20773,
-"jobright:6af9e5591465de0d45f84ef2": 20773,
+"jobright:6af9e5591465de0d45f84ef2": 20817,
 "jobright:6af9fdd61465de0d45f853f5": 20795,
 "jobright:6af9ff0b48f3528e5a730408": 20817,
 "jobright:6afa63e6a68705504bebbb5e": 20815,
@@ -31614,11 +31429,15 @@
 "https://starfish.wd501.myworkdayjobs.com/Careers/job/Redstone-Arsenal-AL/Signal-Injection-Engineering-Intern_R2349": 20817,
 "https://statestreet.wd1.myworkdayjobs.com/Global/job/BOSTON/State-Street-Investment-Management---Index-Strategy-Analyst---2027-Summer-Internship_R-800658": 20810,
 "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496": 20805,
+"https://stellarscience.applytojob.com/apply/my4AC4VXHI/Scientific-Software-Developer-Paid-CoopInternship": 20817,
 "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Tempe-Arizona/R-D-Engineering-Intern_R572842": 20817,
 "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Layout-Engineering_R8861": 20817,
 "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964": 20817,
 "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963": 20817,
 "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324": 20815,
+"https://taec.applytojob.com/apply/EDCu7Y3KW7/5064-Firmware-Engineer-Intern": 20817,
+"https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern": 20817,
+"https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern": 20817,
 "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584": 20811,
 "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248": 20805,
 "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Fremont-California-USA/Research---Development-Co-op_R-01376866": 20809,
@@ -34658,7 +34477,10 @@
 "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104265": 20798,
 "https://zapply.jobs/l/d/workday-zillow-zillow-group-external-P751630": 20786,
 "https://zapply.jobs/l/d/workday-zillow-zillow-group-external-P751642": 20776,
-"https://zapply.jobs/l/d/workday-zillow-zillow-group-external-P751677": 20787
+"https://zapply.jobs/l/d/workday-zillow-zillow-group-external-P751677": 20787,
+"https://zotecpartners.applytojob.com/apply/3FEQLtuiQk/Information-Security-Intern-Summer-2027": 20817,
+"https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern-Summer-2027": 20817,
+"https://zotecpartners.applytojob.com/apply/kZD502wRCY/Software-Engineer-Intern-RCI-Summer-2027": 20817
 },
 "zshah": {
 "zshah:amazon:amazon:10517567": 20817,

@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 13:30 UTC · 12 new listings_
+_Updated 2026-12-30 14:00 UTC · 14 new listings_
 
-## New listings (12) — FAANG+ first, then newest
+## New listings (14) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -17,6 +17,8 @@ _Updated 2026-12-30 13:30 UTC · 12 new listings_
 | today | **DC Water** | Summer Intern - Pumping Data Analytics | Washington, DC | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
 | today | **DC Water** | Summer Intern Project Management Information Systems Analyst | Washington, DC (+1 more) | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) |
 | today | **DC Water** | Water Infrastructure Intern | Washington, DC (+4 more) | SimplifyJobs | [apply](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) |
+| today | **Stellar Science** | Scientific Software Developer Paid Co-op/Internship | Albuquerque, NM | zapplyjobs | [apply](https://stellarscience.applytojob.com/apply/my4AC4VXHI/Scientific-Software-Developer-Paid-CoopInternship?utm_source=zapply) |
+| today | **Toshiba America Electronic Components, Inc** | 5052 Servo Engineer Intern | San Jose, CA | zapplyjobs | [apply](https://taec.applytojob.com/apply/urKqOo5Wno/5052-Servo-Engineer-Intern?utm_source=zapply) |
 | 1d ago | **DC Water** | 601003-090:Summer Intern, IT-Infrastructure | Washington, DC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b34a333266ae79a6dd843d8?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
