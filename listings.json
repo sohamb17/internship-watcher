@@ -1512,16 +1512,6 @@
 "src": "simplify",
 "url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors"
 },
-"analogdevices|ai analytics finance": {
-"company": "Analog Devices",
-"degrees": [],
-"found": 20804,
-"loc": "US, MA, Wilmington",
-"posted": 20804,
-"role": "Finance and Analytics AI Intern",
-"src": "zapply",
-"url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External?q=R2610082"
-},
 "analogdevices|ai ml research": {
 "company": "Analog Devices",
 "degrees": [
@@ -7988,6 +7978,16 @@
 "role": "Applied AI Intern",
 "src": "simplify",
 "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors"
+},
+"crowdstrike|information launch security": {
+"company": "CrowdStrike",
+"degrees": [],
+"found": 20817,
+"loc": "USA - Sunnyvale, CA",
+"posted": 20817,
+"role": "Information Security Launch Intern (Summer 2027)",
+"src": "zapply",
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617?utm_source=zapply"
 },
 "crowe|learning machine": {
 "company": "Crowe",
@@ -15406,16 +15406,6 @@
 "src": "zapply",
 "url": "https://www.google.com/search?q=Johnson+Controls+%22Computer+Science%2FCAD+Intern%22+WD30285046"
 },
-"johnsoncontrols|compressor design engineer": {
-"company": "Johnson Controls",
-"degrees": [],
-"found": 20801,
-"loc": "New Freedom-Pennsylvania-United...",
-"posted": 20801,
-"role": "Compressor Design Engineer Intern",
-"src": "zapply",
-"url": "https://jci.wd5.myworkdayjobs.com/en-US/jci?q=WD30287752"
-},
 "johnsoncontrols|controls engineer systems": {
 "company": "Johnson Controls",
 "degrees": [],
@@ -15425,16 +15415,6 @@
 "role": "Controls Systems Engineer Intern",
 "src": "zapply",
 "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488?utm_source=zapply"
-},
-"johnsoncontrols|engineering hardware lab": {
-"company": "Johnson Controls",
-"degrees": [],
-"found": 20803,
-"loc": "Glendale-Wisconsin-United...",
-"posted": 20803,
-"role": "Hardware Lab Engineering Intern",
-"src": "zapply",
-"url": "https://jci.wd5.myworkdayjobs.com/en-US/jci?q=WD30287969"
 },
 "johnsoncontrols|engineering software": {
 "company": "Johnson Controls",
@@ -15465,16 +15445,6 @@
 "role": "AI/ML Intern",
 "src": "nointernship",
 "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002"
-},
-"johnsonjohnson|data quality science": {
-"company": "Johnson & Johnson",
-"degrees": [],
-"found": 20803,
-"loc": "Cincinnati, Ohio, United States...",
-"posted": 20803,
-"role": "Quality Data Science Co-Op , Summer 2027",
-"src": "zapply",
-"url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cincinnati-Ohio-United-States-of-America/Quality-Data-Science-Co-Op---Summer-2027_R-103629"
 },
 "jomboymedia|business intelligence": {
 "company": "Jomboy Media",
@@ -16990,26 +16960,6 @@
 "src": "simplify",
 "url": "https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false"
 },
-"lilasciences|ai applied engineer platform": {
-"company": "Lila Sciences",
-"degrees": [],
-"found": 20767,
-"loc": "SF",
-"posted": 20767,
-"role": "Applied AI Platform Engineer Co-op",
-"src": "simplify",
-"url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009"
-},
-"lilasciences|ai applied engineer platform software": {
-"company": "Lila Sciences",
-"degrees": [],
-"found": 20766,
-"loc": "San Francisco, CA USA",
-"posted": 20766,
-"role": "Co-op, Software, Applied AI Platform Engineer",
-"src": "zapply",
-"url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009"
-},
 "lilasciences|benchmarking prediction reaction": {
 "company": "Lila Sciences",
 "degrees": [
@@ -17299,18 +17249,6 @@
 "src": "ats",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396"
 },
-"lockheedmartin|core engineer rms simulation software": {
-"company": "Lockheed Martin",
-"degrees": [
-"Bachelor's"
-],
-"found": 20812,
-"loc": "Orlando, FL",
-"posted": 20812,
-"role": "Software Engineer Intern - Simulation, RMS Core",
-"src": "simplify",
-"url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395"
-},
 "lockheedmartin|core engineer rms software": {
 "company": "Lockheed Martin",
 "degrees": [
@@ -17419,16 +17357,6 @@
 "src": "ats",
 "url": "https://lockheedmartin.eightfold.ai/careers/job/996477028575"
 },
-"lockheedmartin|engineer simulation software": {
-"company": "Lockheed Martin",
-"degrees": [],
-"found": 20797,
-"loc": "Orlando, FL",
-"posted": 20797,
-"role": "Software Engineer (Simulation) - Intern",
-"src": "zapply",
-"url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395"
-},
 "lockheedmartin|engineer software space": {
 "company": "Lockheed Martin",
 "degrees": [
@@ -17512,6 +17440,18 @@
 "role": "Software Development Co-op Intern",
 "src": "simplify",
 "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202089036254_22&requisitionId=9202089036254_22"
+},
+"loop|ai engineer software": {
+"company": "Loop",
+"degrees": [
+"Bachelor's"
+],
+"found": 20817,
+"loc": "Chicago, IL",
+"posted": 20817,
+"role": "AI Software Engineer Intern",
+"src": "simplify",
+"url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1"
 },
 "losalamosnationallaboratory|analyst data earth modeling system": {
 "company": "Los Alamos National Laboratory",
@@ -25839,16 +25779,6 @@
 "src": "simplify",
 "url": "https://job-boards.greenhouse.io/roboforce/jobs/5459229008"
 },
-"robonexis|firmware software test": {
-"company": "RoboNexis",
-"degrees": [],
-"found": 20812,
-"loc": "Mequon, WI, United States",
-"posted": 20812,
-"role": "Firmware and Software Test Intern",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b2ea1f076ff64cd1eb48255?utm_campaign=1079&utm_source=git"
-},
 "roche|america data north support": {
 "company": "Roche",
 "degrees": [
@@ -26830,16 +26760,6 @@
 "role": "Data & Analytics Intern",
 "src": "simplify",
 "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833"
-},
-"sap|application china cloud commerce cx engineer ixp sap": {
-"company": "SAP",
-"degrees": [],
-"found": 20811,
-"loc": "Shanghai, VA, United States",
-"posted": 20811,
-"role": "SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b2d108ec470f06583e47a8b?utm_campaign=1079&utm_source=git"
 },
 "sargentlundy|ai automation": {
 "company": "Sargent & Lundy",
@@ -29215,18 +29135,6 @@
 "src": "ats",
 "url": "https://stripe.com/jobs/search?gh_jid=8241260"
 },
-"studyfetch|ai assistant learning machine research": {
-"company": "StudyFetch",
-"degrees": [
-"Master's"
-],
-"found": 20804,
-"loc": "Beverly Hills, CA",
-"posted": 20685,
-"role": "AI Research Assistant - Machine Learning & AI",
-"src": "simplify",
-"url": "https://ats.rippling.com/studyfetch/jobs/ae12be8f-32a4-469f-8d71-452c8409a92a"
-},
 "subtotal|engineer software": {
 "company": "Subtotal",
 "degrees": [],
@@ -29260,16 +29168,6 @@
 "role": "Software/Application Engineer Intern",
 "src": "simplify",
 "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6"
-},
-"summitcreditunion|engineer software": {
-"company": "Summit Credit Union",
-"degrees": [],
-"found": 20811,
-"loc": "Cottage Grove, WI 53527, United States",
-"posted": 20811,
-"role": "Summer 2027 - Software Engineer Internship",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b2d38f57dc005e5d7574a62?utm_campaign=1079&utm_source=git"
 },
 "sunoco|analytics data": {
 "company": "Sunoco",
@@ -29489,18 +29387,6 @@
 "role": "Technical Engineering Intern",
 "src": "simplify",
 "url": "https://synopsys.avature.net/careers/JobDetail/19536"
-},
-"synopsys|mechanical s": {
-"company": "Synopsys",
-"degrees": [
-"Bachelor's"
-],
-"found": 20805,
-"loc": "Canonsburg, PA",
-"posted": 20805,
-"role": "S&A Mechanical Intern",
-"src": "simplify",
-"url": "https://synopsys.avature.net/careers/JobDetail/20122"
 },
 "tactilemedical|analytics data enablement": {
 "company": "Tactile Medical",
@@ -30048,16 +29934,6 @@
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/291227"
 },
-"tesla|cae design engineer mechanical optimus robotics": {
-"company": "Tesla",
-"degrees": [],
-"found": 20812,
-"loc": "Palo Alto, CA, United States",
-"posted": 20812,
-"role": "Internship, Robotics CAE Mechanical Design Engineer, Optimus (Summer 2027)",
-"src": "zapply",
-"url": "https://www.tesla.com/careers/search/job/292290?utm_source=zapply"
-},
 "tesla|cae drive engineer systems": {
 "company": "Tesla",
 "degrees": [],
@@ -30143,16 +30019,6 @@
 "role": "Physics Engine Development Engineer Intern - Optimus",
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/282147"
-},
-"tesla|drive engineering fault response systems": {
-"company": "Tesla",
-"degrees": [],
-"found": 20812,
-"loc": "Palo Alto, CA, United States",
-"posted": 20812,
-"role": "Internship, Drive Systems Engineering, Fault Response (Summer 2027)",
-"src": "zapply",
-"url": "https://www.tesla.com/careers/search/job/292191?utm_source=zapply"
 },
 "tesla|engineer engineering product service support": {
 "company": "Tesla",
@@ -30251,16 +30117,6 @@
 "role": "Software Engineer Intern - SI Reinforcement Learning",
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/289241"
-},
-"tesla|engineer ml platform si software": {
-"company": "Tesla",
-"degrees": [],
-"found": 20810,
-"loc": "Palo Alto, CA, United States",
-"posted": 20810,
-"role": "Internship, Software Engineer, SI ML Platform (Summer 2027)",
-"src": "zapply",
-"url": "https://www.tesla.com/careers/search/job/293008?utm_source=zapply"
 },
 "tesla|engineer rl si tesla": {
 "company": "Tesla",
@@ -34575,16 +34431,6 @@
 "role": "Information Security Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1W2"
-},
-"zovu|application developer mobile remote": {
-"company": "ZOVU",
-"degrees": [],
-"found": 20811,
-"loc": "New York, NY, United States",
-"posted": 20811,
-"role": "Mobile Application Developer Internship (Remote)",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b2d5e0c7dc005e5d757556f?utm_campaign=1079&utm_source=git"
 }
 },
 "version": 1
