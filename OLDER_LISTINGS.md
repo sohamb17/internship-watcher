@@ -1508,6 +1508,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Anduril** | Software Engineer Intern | Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007) | 202d |
 | **Etched** | Chip Simulation Software Intern | San Jose, CA | [Apply](https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8/application?embed=true) | 224d |
 | **Brookfield** | Artificial Intelligence Intern - Renewable Power & Transition | Toronto, ON, Canada / NYC | [Apply](https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741) | 227d |
+| **Mechanize** | Software Engineering Intern | SF | [Apply](https://www.mechanize.work/apply/software-engineer/?role=intern) | 239d |
 | **Latent Defense** | Software Engineer Intern | NYC | [Apply](https://jobs.ashbyhq.com/latent%20defense/54841e7d-d80a-4c2f-8c44-d492fe8eb487/application?embed=true) | 259d |
 | **Xterra AI** | Research Scientist Intern | SF | [Apply](https://jobs.ashbyhq.com/xterra%20ai/bc481f5a-3365-4048-8533-0c7728db512b/application?embed=true) | 260d |
 | **Odys Aviation** | Robotics & Embedded Systems Intern | Long Beach, CA | [Apply](https://go.vansh.nyc/1ev) | 279d |
