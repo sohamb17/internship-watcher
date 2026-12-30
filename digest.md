@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 21:00 UTC · 1 new listing_
+_Updated 2026-12-30 21:30 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **NREL** | Graduate Intern (year-round) – Power Data Analysis for SI Data Centers | Golden, CO | zapplyjobs | [apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575?utm_source=zapply) |
+| today | **GE Vernova** | GE Vernova Steam Service Engineering Internship - Summer 2027 | Richmond USA (+1 more) | zapplyjobs | [apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Internship---Summer-2027_R5063058-2?utm_source=zapply) |
+| today | **Granite Construction** | Strategy and Corporate Development Intern | Watsonville, California | zapplyjobs | [apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/Corporate-Development--M-A--Intern_R0000008547?utm_source=zapply) |
 
 ## Watched company portals
 
