@@ -1,17 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 20:30 UTC · 6 new listings_
+_Updated 2026-12-30 21:00 UTC · 1 new listing_
 
-## New listings (6) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Haemonetics** | DevOps Intern | Boston, MA | vanshb03 | [apply](https://go.vansh.nyc/2di) |
-| today | **Haemonetics** | Service Org Analytics Intern | Boston, MA (+1 more) | SimplifyJobs | [apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354) |
-| today | **Haemonetics** | Software Development Intern - R&D | Boston, MA (+1 more) | SimplifyJobs | [apply](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359) |
-| today | **Sandisk** | Engineering Intern – AI, Firmware & Automation | Irvine, CA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b1adb968a4d453428afd99d?utm_campaign=1079&utm_source=git) |
-| today | **Terac** | Engineering Intern | SF | SimplifyJobs | [apply](https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true) |
-| today | **United Airlines** | Digital Technology Intern | Houston, TX / Chicago, IL (+1 more) | SimplifyJobs | [apply](https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602) |
+| today | **NREL** | Graduate Intern (year-round) – Power Data Analysis for SI Data Centers | Golden, CO | zapplyjobs | [apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-Data-Analysis-for-AI-Data-Centers_R14575?utm_source=zapply) |
 
 ## Watched company portals
 
