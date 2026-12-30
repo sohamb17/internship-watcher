@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 18:30 UTC · 1 new listing_
+_Updated 2026-12-30 19:01 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **AECOM** | Roadway Engineering Intern - Hiring Event with AECOM - Coral Gables, FL | Tampa, FL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000169430784) |
+| no date · seen today | **Astera Labs** | MRP Data Analyst Intern | San Jose, CA | Company portals | [apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
+| no date · seen today | **Rocket Lab** | Information Systems Intern Summer 2027 | Albuquerque, NM | Company portals | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
+| 1d ago | **Haemonetics** | Internship - R&D Software Development (Hybrid, Boston) | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b353c6623c9935090aebafe?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
