@@ -10363,6 +10363,16 @@
 "src": "simplify",
 "url": "https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Summer-Internship---AI-Intern_R2600477"
 },
+"fhlbanktopeka|analytics data management": {
+"company": "FHLBank Topeka",
+"degrees": [],
+"found": 20817,
+"loc": "Topeka, KS",
+"posted": 20816,
+"role": "Data Management and Analytics Intern",
+"src": "simplify",
+"url": "https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410"
+},
 "fieldai|learning manipulation research robot scientist": {
 "company": "Field AI",
 "degrees": [
@@ -12033,6 +12043,16 @@
 "role": "Data Science Intern",
 "src": "simplify",
 "url": "https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284"
+},
+"glydways|autonomy engineering software": {
+"company": "Glydways",
+"degrees": [],
+"found": 20817,
+"loc": "Remote / United States",
+"posted": 20817,
+"role": "Autonomy Software Engineering Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2cQ"
 },
 "gmfinancial|automation process robotic": {
 "company": "GM Financial",
@@ -24630,6 +24650,30 @@
 "role": "Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence...",
 "src": "zapply",
 "url": "https://careers.qualcomm.com/careers/job/446723037891?utm_source=zapply"
+},
+"qualitest|ai center enablement excellence": {
+"company": "Qualitest",
+"degrees": [
+"Bachelor's"
+],
+"found": 20817,
+"loc": "Remote in USA",
+"posted": 20817,
+"role": "Enablement Intern - AI Center of Excellence",
+"src": "simplify",
+"url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors"
+},
+"qualitest|center enablement excellence": {
+"company": "Qualitest",
+"degrees": [
+"Bachelor's"
+],
+"found": 20817,
+"loc": "Remote in USA",
+"posted": 20817,
+"role": "Enablement/Center of Excellence Intern",
+"src": "simplify",
+"url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors"
 },
 "quantumspace|engineering propulsion": {
 "company": "Quantum Space",

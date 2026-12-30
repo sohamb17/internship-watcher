@@ -1,13 +1,15 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 00:00 UTC · 2 new listings_
+_Updated 2026-12-30 00:30 UTC · 4 new listings_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (4) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | ⭐ **CrowdStrike** | Information Security Launch Intern (Summer 2027) | USA - Sunnyvale, CA | zapplyjobs | [apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617?utm_source=zapply) |
-| today | **Loop** | AI Software Engineer Intern | Chicago, IL (+2 more) | SimplifyJobs | [apply](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) |
+| today | **Glydways** | Autonomy Software Engineering Intern | Remote / United States | vanshb03 | [apply](https://go.vansh.nyc/2cQ) |
+| today | **Qualitest** | Enablement Intern - AI Center of Excellence | Remote in USA (+1 more) | SimplifyJobs | [apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors) |
+| today | **Qualitest** | Enablement/Center of Excellence Intern | Remote in USA | SimplifyJobs | [apply](https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors) |
+| 1d ago | **FHLBank Topeka** | Data Management and Analytics Intern | Topeka, KS (+1 more) | SimplifyJobs | [apply](https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410) |
 
 ## Watched company portals
 
