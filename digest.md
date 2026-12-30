@@ -1,12 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 17:30 UTC · 1 new listing_
+_Updated 2026-12-30 18:00 UTC · 3 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| no date · seen today | **Loop** | 2027 Summer Intern \| AI Software Engineer (Chicago) | Chicago, IL | zshah101 | [apply](https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1) |
+| today | **CSI Leasing, Inc.** | Application Development Intern | Weldon Spring, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b352b3e23c9935090aeb3a3?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Pioneer Telephone** | Internship - System Integrator/Full Stack Developer | Kingfisher, OK, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b3530c74aff1da020ca3a35?utm_campaign=1079&utm_source=git) |
+| 1d ago | **Pioneer Telephone** | Internship-Software Engineer | Kingfisher, OK, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b3530bd23c9935090aeb545?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
