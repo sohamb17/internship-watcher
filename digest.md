@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 01:30 UTC · 1 new listing_
+_Updated 2026-12-30 02:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **NVIDIA** | Developer Relations Manager Intern, CSP Team – Summer 2027 | US, CA, Santa Clara | zapplyjobs | [apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048?utm_source=zapply) |
+| 1d ago | ⭐ **Five Rings** | QT Connect 2027 - Quantitative Trading Discovery Program | New York, NY, United States | Jobright | [apply](https://jobright.ai/jobs/info/6afb48f3484fef921e049bb1?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
