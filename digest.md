@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 21:30 UTC · 2 new listings_
+_Updated 2026-12-30 22:00 UTC · 1 new listing_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **GE Vernova** | GE Vernova Steam Service Engineering Internship - Summer 2027 | Richmond USA (+1 more) | zapplyjobs | [apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Richmond-USA/GE-Vernova-Steam-Service-Engineering-Internship---Summer-2027_R5063058-2?utm_source=zapply) |
-| today | **Granite Construction** | Strategy and Corporate Development Intern | Watsonville, California | zapplyjobs | [apply](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/Corporate-Development--M-A--Intern_R0000008547?utm_source=zapply) |
+| today | **Woven by Toyota** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | zapplyjobs | [apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd?utm_source=zapply) |
 
 ## Watched company portals
 
