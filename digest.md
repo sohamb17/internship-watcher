@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 23:01 UTC · 0 new listings_
+_Updated 2026-12-30 23:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Woven** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
 
 ## Watched company portals
 
