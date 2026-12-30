@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 19:30 UTC · 3 new listings_
+_Updated 2026-12-30 19:44 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **DC Water** | GeoAI Infrastructure Resilience Intern | Washington, DC | vanshb03 | [apply](https://go.vansh.nyc/2dc) |
-| 1d ago | **Imprivata** | Cloud Platform DevOps Co-op - January-June | Waltham, MA | speedyapply | [apply](https://jobs.jobvite.com/imprivata/job/oZMgBfwm) |
-| 2d ago | **American Homes 4 Rent** | IT Security Intern | Las Vegas, NV | vanshb03 | [apply](https://go.vansh.nyc/2da) |
+Nothing new this run.
 
 ## Watched company portals
 
