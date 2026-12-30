@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 22:30 UTC · 2 new listings_
+_Updated 2026-12-30 23:01 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **NuAxis Innovations** | Junior Full Stack & AI Developer | Washington, DC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b356d3223c9935090aece79?utm_campaign=1079&utm_source=git) |
-| 239d ago | **Mechanize** | Software Engineering Intern | SF | SimplifyJobs | [apply](https://www.mechanize.work/apply/software-engineer/?role=intern) |
+Nothing new this run.
 
 ## Watched company portals
 
