@@ -1,14 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 18:00 UTC · 3 new listings_
+_Updated 2026-12-30 18:30 UTC · 1 new listing_
 
-## New listings (3) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **CSI Leasing, Inc.** | Application Development Intern | Weldon Spring, MO, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b352b3e23c9935090aeb3a3?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Pioneer Telephone** | Internship - System Integrator/Full Stack Developer | Kingfisher, OK, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b3530c74aff1da020ca3a35?utm_campaign=1079&utm_source=git) |
-| 1d ago | **Pioneer Telephone** | Internship-Software Engineer | Kingfisher, OK, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b3530bd23c9935090aeb545?utm_campaign=1079&utm_source=git) |
+| today | **AECOM** | Roadway Engineering Intern - Hiring Event with AECOM - Coral Gables, FL | Tampa, FL, United States | Company portals | [apply](https://jobs.smartrecruiters.com/AECOM2/744000169430784) |
 
 ## Watched company portals
 
