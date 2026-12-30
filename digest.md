@@ -1,14 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 19:01 UTC · 3 new listings_
+_Updated 2026-12-30 19:30 UTC · 3 new listings_
 
 ## New listings (3) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| no date · seen today | **Astera Labs** | MRP Data Analyst Intern | San Jose, CA | Company portals | [apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) |
-| no date · seen today | **Rocket Lab** | Information Systems Intern Summer 2027 | Albuquerque, NM | Company portals | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) |
-| 1d ago | **Haemonetics** | Internship - R&D Software Development (Hybrid, Boston) | Boston, MA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b353c6623c9935090aebafe?utm_campaign=1079&utm_source=git) |
+| today | **DC Water** | GeoAI Infrastructure Resilience Intern | Washington, DC | vanshb03 | [apply](https://go.vansh.nyc/2dc) |
+| 1d ago | **Imprivata** | Cloud Platform DevOps Co-op - January-June | Waltham, MA | speedyapply | [apply](https://jobs.jobvite.com/imprivata/job/oZMgBfwm) |
+| 2d ago | **American Homes 4 Rent** | IT Security Intern | Las Vegas, NV | vanshb03 | [apply](https://go.vansh.nyc/2da) |
 
 ## Watched company portals
 
