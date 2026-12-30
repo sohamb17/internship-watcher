@@ -503,7 +503,22 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20816
 },
-"held": [],
+"held": [
+{
+"company": "DC Water",
+"degrees": [],
+"dk": "dcwater|090 601003 infrastructure it",
+"found": 20817,
+"loc": "Washington, DC, United States",
+"more": null,
+"night": true,
+"posted": 20816,
+"role": "601003-090:Summer Intern, IT-Infrastructure",
+"sk": "jobright:6b34a333266ae79a6dd843d8",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b34a333266ae79a6dd843d8?utm_campaign=1079&utm_source=git"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -3477,6 +3492,8 @@
 "daytonfreightlines|developer software": 20801,
 "daytonfreight|business intelligence": 20817,
 "daytonfreight|developer software": 20817,
+"dcwater|087 601003 infrastructure it": 20817,
+"dcwater|090 601003 infrastructure it": 20817,
 "decagon|engineering": 20796,
 "dedalus|engineer manager product systems": 20817,
 "deeplocal|creative technology": 20817,
@@ -19156,7 +19173,10 @@
 "jobright:6b342714cf95b79b8de656f3": 20817,
 "jobright:6b3431977705faf5cbe8d70e": 20817,
 "jobright:6b343dd08c97ce6de2978ef1": 20817,
-"jobright:6b346b87266ae79a6dd83add": 20817
+"jobright:6b346b87266ae79a6dd83add": 20817,
+"jobright:6b34a0587705faf5cbe8ebc6": 20817,
+"jobright:6b34a325cf95b79b8de66fdd": 20817,
+"jobright:6b34a333266ae79a6dd843d8": 20817
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -30848,8 +30868,8 @@
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Centreville-VA/Software-Engineering-Intern_8593": 20817,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Digital-Business-Technology-Infrastructure--DBT--Intern_8883": 20815,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Hypersonic-RF-Software-Engineering-Intern_8993": 20814,
-"https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Software-Engineering-Intern_8613": 20815,
-"https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586": 20815,
+"https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Software-Engineering-Intern_8613": 20817,
+"https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586": 20817,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550": 20817,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Software-Engineering-Intern_8620": 20813,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551": 20817,
@@ -30857,10 +30877,10 @@
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/San-Diego-CA/Software-Engineering-Intern_8828": 20813,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513": 20817,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/GNC---Autonomy-Engineering-Intern_9222": 20815,
-"https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815": 20815,
+"https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815": 20817,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Test-Product-Engineering-Intern_8537": 20817,
 "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/XMLNAME--Digital-Business-Technology-Infrastructure--DBT--Intern_8885": 20815,
-"https://avav.wd1.myworkdayjobs.com/AVAV/job/Sunrise-FL/Software-Engineering-Intern_8797": 20815,
+"https://avav.wd1.myworkdayjobs.com/AVAV/job/Sunrise-FL/Software-Engineering-Intern_8797": 20817,
 "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Albuquerque-NM/University---2027-Summer-Games-Software-Developer-Intern---Albuquerque--NM_R0252335": 20813,
 "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/University--2027-Summer-Games-Data-Scientist-Intern_R0248140": 20813,
 "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Software-Developer-Intern---Honolulu--HI_R0248393": 20810,
