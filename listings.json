@@ -219,6 +219,19 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Ge"
 },
+"activisionblizzard|design tech ui ux": {
+"company": "Activision-Blizzard",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20818,
+"loc": "Middleton, WI",
+"posted": 20798,
+"role": "Summer Intern UI/UX Tech Design - UI/UX Tech Design",
+"src": "simplify",
+"url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072"
+},
 "activisionblizzard|engineering game systems": {
 "company": "Activision Blizzard",
 "degrees": [],
@@ -14431,6 +14444,33 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/27x"
 },
+"idahonationallaboratory|gamma imaging neutron": {
+"company": "Idaho National Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's",
+"PhD"
+],
+"found": 20818,
+"loc": "Idaho Falls, ID",
+"posted": 20818,
+"role": "Gamma/Neutron Imaging Intern",
+"src": "simplify",
+"url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417"
+},
+"idahonationallaboratory|nric si solutions": {
+"company": "Idaho National Laboratory",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20818,
+"loc": "Idaho Falls, ID",
+"posted": 20818,
+"role": "NRIC SI Solutions Intern",
+"src": "simplify",
+"url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520"
+},
 "ideas|analytics marketing": {
 "company": "IDeaS",
 "degrees": [],
@@ -15321,6 +15361,16 @@
 "role": "GIS Intern",
 "src": "simplify",
 "url": "https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223"
+},
+"itiengineering|ai applied": {
+"company": "ITI Engineering",
+"degrees": [],
+"found": 20818,
+"loc": "Winter Springs, FL",
+"posted": 20818,
+"role": "Applied AI Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1"
 },
 "itw|consultant software": {
 "company": "ITW",
@@ -25096,6 +25146,16 @@
 "src": "simplify",
 "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors"
 },
+"qualitest|development software": {
+"company": "Qualitest",
+"degrees": [],
+"found": 20818,
+"loc": "Remote in USA",
+"posted": 20818,
+"role": "Software Development Intern",
+"src": "simplify",
+"url": "https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors"
+},
 "quantumspace|engineering propulsion": {
 "company": "Quantum Space",
 "degrees": [],
@@ -29718,6 +29778,16 @@
 "src": "simplify",
 "url": "https://careers-sig.icims.com/jobs/11675/job?mobile=true&needsRedirect=false"
 },
+"sweetwater|data products": {
+"company": "Sweetwater",
+"degrees": [],
+"found": 20818,
+"loc": "Fort Wayne, IN",
+"posted": 20818,
+"role": "Data Products Intern",
+"src": "simplify",
+"url": "https://careers.sweetwater.com/us/en/job/P-101809"
+},
 "swissre|client data management": {
 "company": "Swiss Re",
 "degrees": [],
@@ -31018,6 +31088,16 @@
 "src": "simplify",
 "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538"
 },
+"thekresgefoundation|information technology": {
+"company": "The Kresge Foundation",
+"degrees": [],
+"found": 20818,
+"loc": "Troy, MI",
+"posted": 20818,
+"role": "Information Technology Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149"
+},
 "themarzetti|ai human resources solutions": {
 "company": "The Marzetti Company",
 "degrees": [],
@@ -31123,6 +31203,30 @@
 "role": "Test Engineering Intern - Ditch Witch",
 "src": "zapply",
 "url": "https://ttc.wd1.myworkdayjobs.com/en-US/Toro_External_Careers?q=JR17320"
+},
+"thevenetianresortlasvegas|analytics enterprise": {
+"company": "The Venetian Resort Las Vegas",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Las Vegas, NV",
+"posted": 20818,
+"role": "Enterprise Analytics Intern",
+"src": "simplify",
+"url": "https://careers.venetianlasvegas.com/us/en/job/56905"
+},
+"thevenetianresortlasvegas|analytics labor wfm": {
+"company": "The Venetian Resort Las Vegas",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Las Vegas, NV",
+"posted": 20818,
+"role": "WFM & Labor Analytics Intern",
+"src": "simplify",
+"url": "https://careers.venetianlasvegas.com/us/en/job/56904"
 },
 "thewonderful|analytics csr data health wellness": {
 "company": "The Wonderful Company",
@@ -32901,6 +33005,19 @@
 "role": "Application Developer Intern",
 "src": "simplify",
 "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447"
+},
+"usventure|analytics data engineer": {
+"company": "U.S. Venture",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20818,
+"loc": "Green Bay, WI",
+"posted": 20818,
+"role": "Data Analytics Engineer Intern",
+"src": "simplify",
+"url": "https://careers.usventure.com/us/en/job/R8572"
 },
 "uta|analytics data reporting": {
 "company": "UTA",

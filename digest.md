@@ -1,24 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 00:01 UTC · 13 new listings_
+_Updated 2026-12-31 00:30 UTC · 10 new listings_
 
-## New listings (13) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Brooks Running** | AI & Data Innovation Intern | Seattle, WA (+2 more) | SimplifyJobs | [apply](https://careers.brooksrunning.com/us/en/job/P-100099) |
-| today | **Brooks Running** | Run Research Data Science Intern | Seattle, WA (+1 more) | SimplifyJobs | [apply](https://careers.brooksrunning.com/us/en/job/P-100095) |
-| today | **CAPITAL Services** | Data Scientist Intern | Sioux Falls, SD | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89) |
-| today | **Dalio Family Office** | Data Intern | Westport, CT | vanshb03 | [apply](https://go.vansh.nyc/2dr) |
-| today | **Genmab** | Clinical Biomarker Data Analytics Intern | Princeton, NJ | SimplifyJobs | [apply](https://careers.genmab.com/global/en/job/R19035) |
-| today | **Genmab** | Data Engineer and Analyst Intern - Databricks | Princeton, NJ (+1 more) | SimplifyJobs | [apply](https://careers.genmab.com/global/en/job/R18979) |
-| today | **Genmab** | US Market Data & Technology Intern | Princeton, NJ (+1 more) | SimplifyJobs | [apply](https://careers.genmab.com/global/en/job/R18523) |
-| today | **Kinetic Vision** | Engineering Applications Development Co-op | Cincinnati, OH | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1) |
-| today | **Kinetic Vision** | Interactive Applications Development Co-op | Cincinnati, OH | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1) |
-| today | **Kinetic Vision** | Machine Learning and Data Engineering Co-op | Cincinnati, OH | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1) |
-| today | **Kinetic Vision** | Web and Cloud Co-op | Cincinnati, OH (+1 more) | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1) |
-| today | **UVA Health** | Undergraduate / Graduate Research Assistant Intern - VR/AR Developer | Charlottesville, VA | SimplifyJobs | [apply](https://careers.uvahealth.org/us/en/job/R0089451) |
-| 1d ago | **Woven** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
+| today | **Idaho National Laboratory** | Gamma/Neutron Imaging Intern | Idaho Falls, ID | SimplifyJobs | [apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) |
+| today | **Idaho National Laboratory** | NRIC SI Solutions Intern | Idaho Falls, ID | SimplifyJobs | [apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) |
+| today | **ITI Engineering** | Applied AI Intern | Winter Springs, FL | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1) |
+| today | **Qualitest** | Software Development Intern | Remote in USA (+1 more) | SimplifyJobs | [apply](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) |
+| today | **Sweetwater** | Data Products Intern | Fort Wayne, IN | SimplifyJobs | [apply](https://careers.sweetwater.com/us/en/job/P-101809) |
+| today | **The Kresge Foundation** | Information Technology Intern | Troy, MI | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149) |
+| today | **The Venetian Resort Las Vegas** | Enterprise Analytics Intern | Las Vegas, NV (+1 more) | SimplifyJobs | [apply](https://careers.venetianlasvegas.com/us/en/job/56905) |
+| today | **The Venetian Resort Las Vegas** | WFM & Labor Analytics Intern | Las Vegas, NV | SimplifyJobs | [apply](https://careers.venetianlasvegas.com/us/en/job/56904) |
+| today | **U.S. Venture** | Data Analytics Engineer Intern | Green Bay, WI (+1 more) | SimplifyJobs | [apply](https://careers.usventure.com/us/en/job/R8572) |
+| 20d ago | **Activision-Blizzard** | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI | SimplifyJobs | [apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) |
 
 ## Watched company portals
 
