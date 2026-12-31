@@ -1,13 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 20:30 UTC · 2 new listings_
+_Updated 2026-12-31 21:00 UTC · 1 new listing_
 
-## New listings (2) — FAANG+ first, then newest
+## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Empower** | Data Scientist Intern | Greenwood Village, CO | SimplifyJobs | [apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
-| today | **Great West Casualty Company** | Data Science Intern | South Sioux City, NE / Sioux City, IA | SimplifyJobs | [apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
+| today | **Overwatch Imaging** | Computer Vision Intern - Computer Vision/AI | Hood River, OR (+1 more) | SimplifyJobs | [apply](https://overwatchimaging.bamboohr.com/careers/102/) |
 
 ## Watched company portals
 
