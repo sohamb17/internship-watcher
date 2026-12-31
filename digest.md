@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 04:00 UTC · 1 new listing_
+_Updated 2026-12-31 04:30 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Altera** | Network Architecture Graduate Intern | San Jose, California, United States | zapplyjobs | [apply](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Network-Architecture--Intern-_R03213?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
