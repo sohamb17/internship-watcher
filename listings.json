@@ -3529,16 +3529,6 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1IS"
 },
-"bankofmontreal|analyst data regulatory": {
-"company": "Bank of Montreal",
-"degrees": [],
-"found": 20787,
-"loc": "Chicago, IL",
-"posted": 20787,
-"role": "Regulatory Data Analyst Co-op Intern",
-"src": "simplify",
-"url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860"
-},
 "bankofmontreal|analyst global markets technical": {
 "company": "Bank of Montreal",
 "degrees": [],
@@ -3707,16 +3697,6 @@
 "src": "simplify",
 "url": "https://apply.workable.com/bask-health-1/j/9D7E69054E/apply"
 },
-"baskhealth|backend engineering": {
-"company": "Bask Health",
-"degrees": [],
-"found": 20768,
-"loc": "United States (Remote)",
-"posted": 20768,
-"role": "Backend Engineering Intern",
-"src": "zshah",
-"url": "https://apply.workable.com/bask-health-1/j/98DB106D88/"
-},
 "baskhealth|creative engineering": {
 "company": "Bask Health",
 "degrees": [],
@@ -3756,16 +3736,6 @@
 "role": "Product Engineering Intern",
 "src": "simplify",
 "url": "https://apply.workable.com/bask-health-1/j/1C108B16E2/apply"
-},
-"baskhealth|engineering software": {
-"company": "Bask Health",
-"degrees": [],
-"found": 20768,
-"loc": "United States (Remote)",
-"posted": 20768,
-"role": "Software Engineering Intern",
-"src": "zshah",
-"url": "https://apply.workable.com/bask-health-1/j/E81C7F7D3B/"
 },
 "bask|ai engineering": {
 "company": "Bask",
@@ -5246,6 +5216,30 @@
 "src": "simplify",
 "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438"
 },
+"brooksrunning|ai data innovation": {
+"company": "Brooks Running",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Seattle, WA",
+"posted": 20818,
+"role": "AI & Data Innovation Intern",
+"src": "simplify",
+"url": "https://careers.brooksrunning.com/us/en/job/P-100099"
+},
+"brooksrunning|data research run science": {
+"company": "Brooks Running",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Seattle, WA",
+"posted": 20818,
+"role": "Run Research Data Science Intern",
+"src": "simplify",
+"url": "https://careers.brooksrunning.com/us/en/job/P-100095"
+},
 "brunswick|engineer g3 software": {
 "company": "Brunswick",
 "degrees": [],
@@ -5327,16 +5321,6 @@
 "role": "Software Engineer Intern, CIS",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Nj"
-},
-"bytedance|cis engineer software start": {
-"company": "ByteDance",
-"degrees": [],
-"found": 20771,
-"loc": "Seattle, WA, United States",
-"posted": 20771,
-"role": "Software Engineer - Intern (CIS) - 2027 Start",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6adc7b03c5c64fa3d9cb3b3d?utm_campaign=1079&utm_source=git"
 },
 "bytedance|computer data engineer platform reliability site": {
 "company": "ByteDance",
@@ -5760,6 +5744,16 @@
 "role": "Master's Data Science Internship",
 "src": "simplify",
 "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1"
+},
+"capitalservices|data scientist": {
+"company": "CAPITAL Services",
+"degrees": [],
+"found": 20818,
+"loc": "Sioux Falls, SD",
+"posted": 20818,
+"role": "Data Scientist Intern",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89"
 },
 "capital|data engineering science": {
 "company": "Capital Technology Group",
@@ -8285,6 +8279,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/29x"
 },
+"daliofamilyoffice|data": {
+"company": "Dalio Family Office",
+"degrees": [],
+"found": 20818,
+"loc": "Westport, CT",
+"posted": 20818,
+"role": "Data Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2dr"
+},
 "dallasfortworthinternationalairport|": {
 "company": "Dallas Fort Worth International Airport",
 "degrees": [],
@@ -8783,26 +8787,6 @@
 "role": "AI Development Intern",
 "src": "simplify",
 "url": "https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern"
-},
-"disney|ai engineering software": {
-"company": "Disney",
-"degrees": [],
-"found": 20805,
-"loc": "Orlando, FL",
-"posted": 20805,
-"role": "AI Software Engineering Intern",
-"src": "vansh",
-"url": "https://go.vansh.nyc/24Y"
-},
-"disney|engineering reliability site": {
-"company": "Disney",
-"degrees": [],
-"found": 20806,
-"loc": "Orlando, FL",
-"posted": 20806,
-"role": "Site Reliability Engineering Intern",
-"src": "vansh",
-"url": "https://go.vansh.nyc/25T"
 },
 "divergent|business intelligence": {
 "company": "Divergent Technologies",
@@ -11469,16 +11453,6 @@
 "src": "simplify",
 "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359"
 },
-"genentech|histopathology pathology research": {
-"company": "Genentech",
-"degrees": [],
-"found": 20810,
-"loc": "South San Francisco",
-"posted": 20810,
-"role": "2027 Summer Intern: Research Pathology; Histopathology",
-"src": "zapply",
-"url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040?utm_source=zapply"
-},
 "genentech|multiple teams": {
 "company": "Genentech",
 "degrees": [
@@ -11948,6 +11922,41 @@
 "role": "Engineering Intern",
 "src": "simplify",
 "url": "https://boards.greenhouse.io/geniussports/jobs/7988854003"
+},
+"genmab|analyst data databricks engineer": {
+"company": "Genmab",
+"degrees": [],
+"found": 20818,
+"loc": "Princeton, NJ",
+"posted": 20818,
+"role": "Data Engineer and Analyst Intern - Databricks",
+"src": "simplify",
+"url": "https://careers.genmab.com/global/en/job/R18979"
+},
+"genmab|analytics biomarker clinical data": {
+"company": "Genmab",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Princeton, NJ",
+"posted": 20818,
+"role": "Clinical Biomarker Data Analytics Intern",
+"src": "simplify",
+"url": "https://careers.genmab.com/global/en/job/R19035"
+},
+"genmab|data market technology us": {
+"company": "Genmab",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"found": 20818,
+"loc": "Princeton, NJ",
+"posted": 20818,
+"role": "US Market Data & Technology Intern",
+"src": "simplify",
+"url": "https://careers.genmab.com/global/en/job/R18523"
 },
 "genmd|ai applied member staff technical": {
 "company": "GenMD",
@@ -13379,16 +13388,6 @@
 "role": "Enterprise Data Governance and Operations Intern",
 "src": "simplify",
 "url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329"
-},
-"hikmapharmaceuticals|details engineer hikma it job manufacturing ops pharmaceuticals plc software": {
-"company": "Hikma Pharmaceuticals",
-"degrees": [],
-"found": 20812,
-"loc": "Columbus, OH, United States",
-"posted": 20812,
-"role": "Intern - Software Engineer, IT Manufacturing Ops Job Details / Hikma Pharmaceuticals PLC",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b1c6330c556152b40921f37?utm_campaign=1079&utm_source=git"
 },
 "hitachi|ai industrial knowledge vlm": {
 "company": "Hitachi",
@@ -16219,6 +16218,46 @@
 "src": "simplify",
 "url": "https://careers.kindermorgan.com/jobs/6032?icims=1"
 },
+"kineticvision|applications development engineering": {
+"company": "Kinetic Vision",
+"degrees": [],
+"found": 20818,
+"loc": "Cincinnati, OH",
+"posted": 20818,
+"role": "Engineering Applications Development Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1"
+},
+"kineticvision|applications development interactive": {
+"company": "Kinetic Vision",
+"degrees": [],
+"found": 20818,
+"loc": "Cincinnati, OH",
+"posted": 20818,
+"role": "Interactive Applications Development Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1"
+},
+"kineticvision|cloud web": {
+"company": "Kinetic Vision",
+"degrees": [],
+"found": 20818,
+"loc": "Cincinnati, OH",
+"posted": 20818,
+"role": "Web and Cloud Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1"
+},
+"kineticvision|data engineering learning machine": {
+"company": "Kinetic Vision",
+"degrees": [],
+"found": 20818,
+"loc": "Cincinnati, OH",
+"posted": 20818,
+"role": "Machine Learning and Data Engineering Co-op",
+"src": "simplify",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1"
+},
 "kion|quality": {
 "company": "KION Group",
 "degrees": [
@@ -17103,16 +17142,6 @@
 "src": "zapply",
 "url": "https://leidos.wd5.myworkdayjobs.com/en-US/External/job/Huntsville-AL/Missile-Systems-Engineer-Intern_R-00198482"
 },
-"leland|ai education": {
-"company": "Leland",
-"degrees": [],
-"found": 20769,
-"loc": "Leland HQ - Lehi, UT",
-"posted": 20769,
-"role": "AI Education Intern",
-"src": "zshah",
-"url": "https://jobs.ashbyhq.com/leland/94347c0b-273b-4c17-9987-563912629633"
-},
 "lennar|ai engineer": {
 "company": "Lennar",
 "degrees": [
@@ -17433,16 +17462,6 @@
 "role": "Data Science Institute Undergraduate Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1tp"
-},
-"llnl|division engineering national nsed security": {
-"company": "LLNL",
-"degrees": [],
-"found": 20803,
-"loc": "Livermore, CA",
-"posted": 20803,
-"role": "National Security Engineering Division (NSED) Graduate Intern - Summer 2027",
-"src": "zapply",
-"url": "https://jobs.smartrecruiters.com/llnl/3743990017471956"
 },
 "lockheedmartin|aerospace engineer project": {
 "company": "Lockheed Martin",
@@ -26444,16 +26463,6 @@
 "src": "zapply",
 "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089"
 },
-"rtx|cyber electromagnetic engineer onsite research warfare": {
-"company": "RTX",
-"degrees": [],
-"found": 20808,
-"loc": "MA-CAMBRIDGE-BBN05",
-"posted": 20808,
-"role": "Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite)",
-"src": "zapply",
-"url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619?utm_source=zapply"
-},
 "rtx|engineer networking research": {
 "company": "RTX",
 "degrees": [],
@@ -32684,16 +32693,6 @@
 "src": "simplify",
 "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1"
 },
-"unisys|engineer software": {
-"company": "Unisys",
-"degrees": [],
-"found": 20768,
-"loc": "Eagan, MN",
-"posted": 20768,
-"role": "Software Engineer Intern",
-"src": "vansh",
-"url": "https://go.vansh.nyc/1uC"
-},
 "unitedairlines|digital technology": {
 "company": "United Airlines",
 "degrees": [
@@ -32914,6 +32913,16 @@
 "role": "Data Reporting and Analytics Intern",
 "src": "simplify",
 "url": "https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820"
+},
+"uvahealth|ar assistant developer research vr": {
+"company": "UVA Health",
+"degrees": [],
+"found": 20818,
+"loc": "Charlottesville, VA",
+"posted": 20818,
+"role": "Undergraduate / Graduate Research Assistant Intern - VR/AR Developer",
+"src": "simplify",
+"url": "https://careers.uvahealth.org/us/en/job/R0089451"
 },
 "v2x|ai engineering": {
 "company": "V2X",

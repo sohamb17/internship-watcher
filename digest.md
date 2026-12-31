@@ -1,12 +1,24 @@
 # Internship watcher — latest
 
-_Updated 2026-12-30 23:30 UTC · 1 new listing_
+_Updated 2026-12-31 00:01 UTC · 13 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (13) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Woven** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
+| today | **Brooks Running** | AI & Data Innovation Intern | Seattle, WA (+2 more) | SimplifyJobs | [apply](https://careers.brooksrunning.com/us/en/job/P-100099) |
+| today | **Brooks Running** | Run Research Data Science Intern | Seattle, WA (+1 more) | SimplifyJobs | [apply](https://careers.brooksrunning.com/us/en/job/P-100095) |
+| today | **CAPITAL Services** | Data Scientist Intern | Sioux Falls, SD | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201927629515_89&requisitionId=9201927629515_89) |
+| today | **Dalio Family Office** | Data Intern | Westport, CT | vanshb03 | [apply](https://go.vansh.nyc/2dr) |
+| today | **Genmab** | Clinical Biomarker Data Analytics Intern | Princeton, NJ | SimplifyJobs | [apply](https://careers.genmab.com/global/en/job/R19035) |
+| today | **Genmab** | Data Engineer and Analyst Intern - Databricks | Princeton, NJ (+1 more) | SimplifyJobs | [apply](https://careers.genmab.com/global/en/job/R18979) |
+| today | **Genmab** | US Market Data & Technology Intern | Princeton, NJ (+1 more) | SimplifyJobs | [apply](https://careers.genmab.com/global/en/job/R18523) |
+| today | **Kinetic Vision** | Engineering Applications Development Co-op | Cincinnati, OH | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1) |
+| today | **Kinetic Vision** | Interactive Applications Development Co-op | Cincinnati, OH | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321461572_1&requisitionId=9201321461572_1) |
+| today | **Kinetic Vision** | Machine Learning and Data Engineering Co-op | Cincinnati, OH | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1) |
+| today | **Kinetic Vision** | Web and Cloud Co-op | Cincinnati, OH (+1 more) | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321468788_1&requisitionId=9201321468788_1) |
+| today | **UVA Health** | Undergraduate / Graduate Research Assistant Intern - VR/AR Developer | Charlottesville, VA | SimplifyJobs | [apply](https://careers.uvahealth.org/us/en/job/R0089451) |
+| 1d ago | **Woven** | Software Engineer, Full Stack (Internship) | Ann Arbor, MI | zshah101 | [apply](https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd) |
 
 ## Watched company portals
 
