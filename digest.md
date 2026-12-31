@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 21:00 UTC · 1 new listing_
+_Updated 2026-12-31 21:30 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Overwatch Imaging** | Computer Vision Intern - Computer Vision/AI | Hood River, OR (+1 more) | SimplifyJobs | [apply](https://overwatchimaging.bamboohr.com/careers/102/) |
+Nothing new this run.
 
 ## Watched company portals
 
