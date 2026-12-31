@@ -503,22 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20818
 },
-"held": [
-{
-"company": "Boston Scientific",
-"degrees": [],
-"dk": "bostonscientific|assurance design engineer quality",
-"found": 20818,
-"loc": "United States   N/A",
-"more": null,
-"night": true,
-"posted": 20818,
-"role": "Quality Design Assurance Engineer Intern",
-"sk": "https://bostonscientific.eightfold.ai/careers/job/563602814257339",
-"src": "zapply",
-"url": "https://bostonscientific.eightfold.ai/careers/job/563602814257339?utm_source=zapply"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -31353,7 +31338,7 @@
 "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004": 20815,
 "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004": 20818,
 "https://job-boards.greenhouse.io/eulerity/jobs/4737533006": 20808,
-"https://job-boards.greenhouse.io/figureai/jobs/4736969006": 20817,
+"https://job-boards.greenhouse.io/figureai/jobs/4736969006": 20818,
 "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003": 20818,
 "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003": 20818,
 "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002": 20805,
