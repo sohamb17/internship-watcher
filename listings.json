@@ -8302,6 +8302,28 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/2dr"
 },
+"daliofamilyoffice|data it": {
+"company": "Dalio Family Office",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Westport, CT",
+"posted": 20818,
+"role": "IT Data Intern - Summer 2027",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004"
+},
+"daliofamilyoffice|engineer knowledge": {
+"company": "Dalio Family Office",
+"degrees": [],
+"found": 20818,
+"loc": "Westport, CT",
+"posted": 20818,
+"role": "Knowledge Engineer Intern",
+"src": "simplify",
+"url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004"
+},
 "dallasfortworthinternationalairport|": {
 "company": "Dallas Fort Worth International Airport",
 "degrees": [],
@@ -20170,6 +20192,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1BR"
 },
+"microsoft|foundations language large model research": {
+"company": "Microsoft",
+"degrees": [],
+"found": 20818,
+"loc": "Redmond, WA, US",
+"posted": 20818,
+"role": "Research Intern - Large Language Model Foundations",
+"src": "ats",
+"url": "https://microsoft.eightfold.ai/careers/job/1970393557168603"
+},
 "microsoft|gliders mind research": {
 "company": "Microsoft",
 "degrees": [],
@@ -29331,6 +29363,18 @@
 "src": "simplify",
 "url": "https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply"
 },
+"stateofiowa|analytics data engineering": {
+"company": "State of Iowa",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Ames, IA",
+"posted": 20818,
+"role": "Engineering Data Analytics Intern",
+"src": "simplify",
+"url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0"
+},
 "stateofiowa|analytics data visualization": {
 "company": "State of Iowa",
 "degrees": [],
@@ -30557,6 +30601,16 @@
 "src": "simplify",
 "url": "https://www.tesla.com/careers/search/job/293227"
 },
+"tesla|chain electrical embedded engineer engineering supply systems test": {
+"company": "Tesla",
+"degrees": [],
+"found": 20818,
+"loc": "PALO ALTO, CA, United States",
+"posted": 20818,
+"role": "Internship, Electrical Engineer, Embedded Systems & Test Engineering, Supply Chain (Summer 2027)",
+"src": "zapply",
+"url": "https://www.tesla.com/careers/search/job/292731?utm_source=zapply"
+},
 "tesla|controls engineer terafab": {
 "company": "Tesla",
 "degrees": [],
@@ -30941,6 +30995,16 @@
 "role": "AI / Automation Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1ig"
+},
+"thechurchofjesuschristoflatterdaysaints|analytics data facilities meetinghouse": {
+"company": "The Church of Jesus Christ of Latter-day Saints",
+"degrees": [],
+"found": 20818,
+"loc": "Salt Lake City, UT",
+"posted": 20818,
+"role": "Data Analytics Intern - Meetinghouse Facilities",
+"src": "simplify",
+"url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728"
 },
 "thechurchofjesuschristoflatterdaysaints|data scientist": {
 "company": "The Church of Jesus Christ of Latter-day Saints",
@@ -32603,6 +32667,30 @@
 "role": "Information Technology Development and Infrastructure Intern",
 "src": "simplify",
 "url": "https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155"
+},
+"tucsonelectricpower|analytics data enterprise information systems": {
+"company": "Tucson Electric Power",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Tucson, AZ",
+"posted": 20817,
+"role": "Enterprise Data & Analytics Intern - Information Systems",
+"src": "simplify",
+"url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598"
+},
+"tucsonelectricpower|analytics data enterprise is": {
+"company": "Tucson Electric Power",
+"degrees": [
+"Bachelor's"
+],
+"found": 20818,
+"loc": "Tucson, AZ",
+"posted": 20817,
+"role": "Student Intern - IS Enterprise Data & Analytics",
+"src": "simplify",
+"url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597"
 },
 "twentysixdefense|engineering software": {
 "company": "Twenty-Six Defense",
@@ -34494,6 +34582,16 @@
 "src": "vansh",
 "url": "https://go.vansh.nyc/1Zq"
 },
+"wkkellogg|analyst planning sales": {
+"company": "WK Kellogg Co",
+"degrees": [],
+"found": 20818,
+"loc": "Battle Creek, MI",
+"posted": 20818,
+"role": "Sales Planning Analyst Intern",
+"src": "simplify",
+"url": "https://jobs.wkkellogg.com/us/en/job/18385"
+},
 "woolpert|aviation modeling simulation": {
 "company": "Woolpert",
 "degrees": [],
@@ -35110,6 +35208,16 @@
 "role": "Information Security Intern",
 "src": "vansh",
 "url": "https://go.vansh.nyc/1W2"
+},
+"|solutions technology": {
+"company": "â³",
+"degrees": [],
+"found": 20818,
+"loc": "Plano, TX",
+"posted": 20818,
+"role": "Technology Solutions Intern",
+"src": "vansh",
+"url": "https://go.vansh.nyc/2dE"
 }
 },
 "version": 1

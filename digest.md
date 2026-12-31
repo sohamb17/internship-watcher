@@ -1,21 +1,21 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 00:30 UTC · 10 new listings_
+_Updated 2026-12-31 01:00 UTC · 10 new listings_
 
 ## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Idaho National Laboratory** | Gamma/Neutron Imaging Intern | Idaho Falls, ID | SimplifyJobs | [apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2417) |
-| today | **Idaho National Laboratory** | NRIC SI Solutions Intern | Idaho Falls, ID | SimplifyJobs | [apply](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) |
-| today | **ITI Engineering** | Applied AI Intern | Winter Springs, FL | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8bd854a2-487e-4cb7-8a54-aded80e03e26&jobId=9201885573435_1&requisitionId=9201885573435_1) |
-| today | **Qualitest** | Software Development Intern | Remote in USA (+1 more) | SimplifyJobs | [apply](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) |
-| today | **Sweetwater** | Data Products Intern | Fort Wayne, IN | SimplifyJobs | [apply](https://careers.sweetwater.com/us/en/job/P-101809) |
-| today | **The Kresge Foundation** | Information Technology Intern | Troy, MI | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149) |
-| today | **The Venetian Resort Las Vegas** | Enterprise Analytics Intern | Las Vegas, NV (+1 more) | SimplifyJobs | [apply](https://careers.venetianlasvegas.com/us/en/job/56905) |
-| today | **The Venetian Resort Las Vegas** | WFM & Labor Analytics Intern | Las Vegas, NV | SimplifyJobs | [apply](https://careers.venetianlasvegas.com/us/en/job/56904) |
-| today | **U.S. Venture** | Data Analytics Engineer Intern | Green Bay, WI (+1 more) | SimplifyJobs | [apply](https://careers.usventure.com/us/en/job/R8572) |
-| 20d ago | **Activision-Blizzard** | Summer Intern UI/UX Tech Design - UI/UX Tech Design | Middleton, WI | SimplifyJobs | [apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) |
+| today | 🔥 **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, WA, US | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557168603) |
+| today | 🔥 **Tesla** | Internship, Electrical Engineer, Embedded Systems & Test Engineering, Supply Chain (Summer 2027) | PALO ALTO, CA, United States | zapplyjobs | [apply](https://www.tesla.com/careers/search/job/292731?utm_source=zapply) |
+| today | **Dalio Family Office** | IT Data Intern - Summer 2027 | Westport, CT | SimplifyJobs | [apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) |
+| today | **Dalio Family Office** | Knowledge Engineer Intern | Westport, CT | SimplifyJobs | [apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004) |
+| today | **State of Iowa** | Engineering Data Analytics Intern | Ames, IA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/iowa/jobs/5593990-0) |
+| today | **The Church of Jesus Christ of Latter-day Saints** | Data Analytics Intern - Meetinghouse Facilities | Salt Lake City, UT | SimplifyJobs | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) |
+| today | **WK Kellogg Co** | Sales Planning Analyst Intern | Battle Creek, MI | SimplifyJobs | [apply](https://jobs.wkkellogg.com/us/en/job/18385) |
+| today | **â³** | Technology Solutions Intern | Plano, TX | vanshb03 | [apply](https://go.vansh.nyc/2dE) |
+| 1d ago | **Tucson Electric Power** | Enterprise Data & Analytics Intern - Information Systems | Tucson, AZ (+1 more) | SimplifyJobs | [apply](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598) |
+| 1d ago | **Tucson Electric Power** | Student Intern - IS Enterprise Data & Analytics | Tucson, AZ | SimplifyJobs | [apply](https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597) |
 
 ## Watched company portals
 
