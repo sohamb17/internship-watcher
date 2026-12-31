@@ -1027,6 +1027,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | ↳ | Power System Intern | Bellevue, WA | [Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-2) | 78d |
 | **General Dynamics Mission Systems** | Software Engineer for Crypto & Cross Domain Solutions Intern | Scottsdale, AZ | [Apply](https://careers-gdms.icims.com/jobs/75477/job?mobile=true&needsRedirect=false) | 78d |
 | **General Motors** | AI/ML Engineer Intern - Autonomous Vehicle ML Infrastructure | Sunnyvale, CA | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410) | 78d |
+| **indie** | Applications Software Development Intern | Aliso Viejo, CA | [Apply](https://www.indie.inc/careers/internships/current-internship-openings/?gh_jid=5265696007) | 78d |
 | **LSEG** | Software Engineer Intern | NYC | [Apply](https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Software-Engineer_R0124266-1) | 78d |
 | **Marsh** | Finance Innovation & Technology Intern - Master's Finance Innovation & Technology 🎓 | NYC | [Apply](https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/New-York---1166/Summer-Intern--Master-s-Finance-Innovation---Technology--FIT---New-York--2027_R_369586) | 78d |
 | **Nissan Global** | Aftersales Business Planning Intern | Franklin, TN | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Aftersales-Business-Planning-Intern---Summer-2027---Franklin--TN_R00214226) | 78d |
@@ -1172,6 +1173,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Marvell** | Firmware Engineer Intern, MS - Summer 2027 | Santa Clara, CA | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1) | 91d |
 | **Noblis** | Data Science and Innovation Intern | Springfield, VA / Reston, VA | [Apply](https://careers.noblis.org/jobs/27942?icims=1) | 91d |
 | **Peraton** | Software Engineering Co-op | San Diego, CA | [Apply](https://careers-peraton.icims.com/jobs/171547/job?mobile=true&needsRedirect=false) | 91d |
+| **Ricoh** | SW Engineer - Microservice Developer Intern | Boulder, CO | [Apply](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8580) | 91d |
 | **The Federal Reserve System** | Computer Science and Software Engineering Intern | Chicago, IL | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern-Computer-Science-and-Software-Engineering_R-0000033637) | 91d |
 | ↳ | Data Science and Business Analytics Intern | Chicago, IL | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609) | 91d |
 | ↳ | Data Science Intern | Chicago, IL | [Apply](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Summer-2027-Intern--PhD-Data-Science-or-Computer-Science_R-0000033634) | 91d |
@@ -1211,6 +1213,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Boston Scientific** | Software Engineer Intern - R&D | Arden Hills, MN | [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813542900) | 97d |
 | **Intuitive Surgical** | AI Research Intern 🎓 | Sunnyvale, CA | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000151714759) | 97d |
 | **KLA** | Applications Engineering  Intern | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/UR/job/Milpitas-CA/Applications-Engineering--Intern_2641540) | 97d |
+| **Mach Industries** | Summer 2027 Engineering Internship - Software/GNC | Huntington Beach, CA +1 | [Apply](https://job-boards.greenhouse.io/machindustries/jobs/4420626009) | 97d |
 | **Mill** | Computer Vision Intern - Multiple Teams | San Bruno, CA | [Apply](https://job-boards.greenhouse.io/mill/jobs/4737741005) | 97d |
 | **Pacific Life** | Data Engineering Intern | Newport Beach, CA | [Apply](https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Data-Engineering-Internship_R17828) | 97d |
 | ↳ | Software Engineering Intern | Newport Beach, CA | [Apply](https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Software-Engineering-Internship_R17826) | 97d |
@@ -1324,6 +1327,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **3M** | Business Analyst Intern - Consumer Business Group | Maplewood, MN | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049) | 108d |
 | **AtkinsRéalis** | Data Scientist Intern - Summer 2027 | Tempe, AZ | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/USAZTempe/Data-Scientist-Intern---Summer-2027_R-161183-1) | 108d |
 | **Awardco** | Back-End Software Engineer Intern | Lindon, UT | [Apply](https://award.co/position?gh_jid=4322220004) | 108d |
+| **C Spire** | Software Development Internship | Ridgeland, MS | [Apply](https://cspire-telapex.wd12.myworkdayjobs.com/en-US/internships/job/Ridgeland-MS/Software-Development-Internship_R0001223) | 108d |
 | **Constellation Energy** | PMO/Data Analyst Intern | Chicago, IL | [Apply](https://jobs.constellationenergy.com/jobs/138735?icims=1) | 108d |
 | **Ernst & Young** | Data Engineer Intern - Multiple Teams | Chicago, IL / NYC | [Apply](https://eyglobal.yello.co/jobs/nuM1c7MBNjknCC8oSMvZMg?job_board_id=c1riT--B2O-KySgYWsZO1Q) | 108d |
 | **Greystar Worldwide** | Data Engineering Intern | Michigan | [Apply](https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240) | 108d |
@@ -1401,6 +1405,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Motorola** | Software Engineer Intern | Chicago, IL | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-Engineering-Intern---Summer-2027_R68388) | 114d |
 | **Peraton** | Software Engineer Intern | Blacksburg, VA / Herndon, VA | [Apply](https://careers-peraton.icims.com/jobs/169665/job?mobile=true&needsRedirect=false) | 114d |
 | **Ernst & Young** | Data and Intelligence Delivery Intern - Assurance | Salt Lake City, UT / Indianapolis, IN / Houston, TX / Des Mo | [Apply](https://eyglobal.yello.co/jobs/Ps6DR65DB3hhb_XrmIxQjA?job_board_id=c1riT--B2O-KySgYWsZO1Q) | 115d |
+| **HP** | Software Product Security Engineer Intern | Spring, TX | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4740) | 115d |
 | **Powertown** | Forward Deployed Engineer Intern | Boston, MA | [Apply](https://jobs.ashbyhq.com/powertown/642bc3ac-1d1f-400a-975e-a80e745f277b/application?embed=true) | 117d |
 | ↳ | Machine Learning Engineer Intern | Boston, MA | [Apply](https://jobs.ashbyhq.com/powertown/754a7189-5505-459d-a7d3-dda2e0eaf38b/application?embed=true) | 117d |
 | **Solidigm** | 2027 Graduate Software - Firmware & AI Engineering Internships - US | Rancho Cordova, CA | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000147613769-2027-graduate-software-firmware-ai-engineering-internships-us?oga=true) | 117d |
