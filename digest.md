@@ -1,13 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 01:30 UTC · 2 new listings_
+_Updated 2026-12-31 02:00 UTC · 0 new listings_
 
-## New listings (2) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California ( | zapplyjobs | [apply](https://nuro.ai/careersitem?gh_jid=8470421&utm_source=zapply) |
-| 80d ago | **Micron** | Intern - ID1 ATE PI Engineer | Boise, ID, US | Company portals | [apply](https://micron.eightfold.ai/careers/job/44853688) |
+Nothing new this run.
 
 ## Watched company portals
 
