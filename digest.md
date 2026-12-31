@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 14:01 UTC · 1 new listing_
+_Updated 2026-12-31 14:30 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Boston Scientific** | Quality Design Assurance Engineer Intern | United States   N/A | zapplyjobs | [apply](https://bostonscientific.eightfold.ai/careers/job/563602814257339?utm_source=zapply) |
+| today | **NetJets** | Software Engineering Intern (NJUS) | Columbus, OH, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b348d9d8c97ce6de2979c5b?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
