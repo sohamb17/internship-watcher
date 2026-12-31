@@ -1,12 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 15:30 UTC · 1 new listing_
+_Updated 2026-12-31 16:00 UTC · 1 new listing_
 
 ## New listings (1) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | 🔥 **Microsoft** | Research Intern - Azure Research - Systems | Redmond, WA, US (+1 more) | Company portals | [apply](https://microsoft.eightfold.ai/careers/job/1970393557168499) |
+| today | **Shamrock Trading** | Analytics Engineer Intern | Overland Park, KS | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) |
 
 ## Watched company portals
 
