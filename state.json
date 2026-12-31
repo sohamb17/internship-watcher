@@ -503,7 +503,22 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20818
 },
-"held": [],
+"held": [
+{
+"company": "Boston Scientific",
+"degrees": [],
+"dk": "bostonscientific|assurance design engineer quality",
+"found": 20818,
+"loc": "United States   N/A",
+"more": null,
+"night": true,
+"posted": 20818,
+"role": "Quality Design Assurance Engineer Intern",
+"sk": "https://bostonscientific.eightfold.ai/careers/job/563602814257339",
+"src": "zapply",
+"url": "https://bostonscientific.eightfold.ai/careers/job/563602814257339?utm_source=zapply"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -2295,6 +2310,7 @@
 "bostonscientific|arden development hills mn process": 20793,
 "bostonscientific|assurance boston design details engineer job scientific": 20796,
 "bostonscientific|assurance design engineer": 20797,
+"bostonscientific|assurance design engineer quality": 20818,
 "bostonscientific|aug engineer jan software test": 20783,
 "bostonscientific|boston details engineering job scientific software systems testing": 20768,
 "bostonscientific|clinical insights research": 20766,
@@ -5225,7 +5241,7 @@
 "hoyoverse|generation research scientist video": 20818,
 "hoyoverse|infrastructure pretraining researcher": 20818,
 "hpe|ai efficiency": 20800,
-"hpe|analytics planning supply": 20817,
+"hpe|analytics planning supply": 20818,
 "hpe|associate computing hpe labs quantum research": 20805,
 "hpe|automation engineering": 20804,
 "hpe|cloud developer": 20800,
@@ -31133,6 +31149,7 @@
 "https://bostonscientific.eightfold.ai/careers/job/563602813568250": 20808,
 "https://bostonscientific.eightfold.ai/careers/job/563602813620654": 20810,
 "https://bostonscientific.eightfold.ai/careers/job/563602813968810": 20818,
+"https://bostonscientific.eightfold.ai/careers/job/563602814257339": 20818,
 "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303": 20818,
 "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Devens-Fall-Co-op-Program--STEM-_R1609601": 20805,
 "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417": 20818,
@@ -31290,7 +31307,7 @@
 "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1": 20818,
 "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Software-Internship-Roles---HP-Solutions--HPS-_3167906-1": 20809,
 "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730": 20805,
-"https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Supply-Planning---Analytics-Intern_1213085": 20817,
+"https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Supply-Planning---Analytics-Intern_1213085": 20818,
 "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137": 20817,
 "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2319": 20809,
 "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2365": 20818,

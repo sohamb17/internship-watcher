@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 06:00 UTC · 0 new listings_
+_Updated 2026-12-31 06:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Boston Scientific** | Quality Design Assurance Engineer Intern | United States   N/A | zapplyjobs | [apply](https://bostonscientific.eightfold.ai/careers/job/563602814257339?utm_source=zapply) |
 
 ## Watched company portals
 
