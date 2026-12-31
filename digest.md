@@ -1,21 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 20:00 UTC · 10 new listings_
+_Updated 2026-12-31 20:30 UTC · 2 new listings_
 
-## New listings (10) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
-| today | **Avary.ai** | Full-Stack Software Engineer Intern | USA | speedyapply | [apply](https://app.dover.io/apply/job/f1cf1075-41dc-413b-bf24-eee80a9a17b0/) |
-| today | **Zingage** | 🏴‍☠️ Software Engineer - Intern or Co-Op | New York City, NY | speedyapply | [apply](https://app.dover.io/apply/job/a55e79fc-1450-4b6b-966b-512c65eeaca3/) |
-| 1d ago | **Haemonetics** | Internship - DevOps - Hybrid - Boston | Boston, MA | speedyapply | [apply](https://haemonetics.wd5.myworkdayjobs.com/en-US/hae/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353) |
-| 8d ago | **TRYP Hotels** | Information Technology Intern | Orlando, FL | vanshb03 | [apply](https://go.vansh.nyc/2dT) |
-| 13d ago | **General Motors Financial Company** | Intern - Software Development Engineer | Irving, TX | speedyapply | [apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) |
-| 78d ago | **indie** | Applications Software Development Intern | Aliso Viejo, CA | speedyapply | [apply](https://www.indie.inc/careers/internships/current-internship-openings/?gh_jid=5265696007) |
-| 91d ago | **Ricoh** | SW Engineer - Microservice Developer Intern | Boulder, CO | speedyapply | [apply](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8580) |
-| 97d ago | **Mach Industries** | Summer 2027 Engineering Internship - Software/GNC | Huntington Beach, CA +1 | speedyapply | [apply](https://job-boards.greenhouse.io/machindustries/jobs/4420626009) |
-| 108d ago | **C Spire** | Software Development Internship | Ridgeland, MS | speedyapply | [apply](https://cspire-telapex.wd12.myworkdayjobs.com/en-US/internships/job/Ridgeland-MS/Software-Development-Internship_R0001223) |
-| 115d ago | **HP** | Software Product Security Engineer Intern | Spring, TX | speedyapply | [apply](https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4740) |
+| today | **Empower** | Data Scientist Intern | Greenwood Village, CO | SimplifyJobs | [apply](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) |
+| today | **Great West Casualty Company** | Data Science Intern | South Sioux City, NE / Sioux City, IA | SimplifyJobs | [apply](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) |
 
 ## Watched company portals
 
