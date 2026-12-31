@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 16:30 UTC · 0 new listings_
+_Updated 2026-12-31 17:00 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **CNH Industrial** | Firmware Software Intern | Oak Brook, IL | vanshb03 | [apply](https://go.vansh.nyc/2dQ) |
+| today | **UBS** | AI & Automation Intern | Birmingham, MI | SimplifyJobs | [apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
 
 ## Watched company portals
 
