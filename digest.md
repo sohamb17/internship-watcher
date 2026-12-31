@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2026-12-31 22:30 UTC · 0 new listings_
+_Updated 2026-12-31 23:01 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **MITRE** | Internships in Electrical or Computer Engineering | McLean, Virginia | zapplyjobs | [apply](https://careers.mitre.org/us/en/job/R117311/Internships-in-Electrical-or-Computer-Engineering?utm_source=zapply) |
 
 ## Watched company portals
 
