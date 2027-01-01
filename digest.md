@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2027-01-01 18:30 UTC · 1 new listing_
+_Updated 2027-01-01 19:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| no date · seen today | **Ebfr** | 2027 Software Engineering Intern | Hanover, MD, United States | zshah101 | [apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11988) |
+Nothing new this run.
 
 ## Watched company portals
 
