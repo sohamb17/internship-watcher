@@ -1,14 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2027-01-01 01:00 UTC · 3 new listings_
+_Updated 2027-01-01 01:30 UTC · 0 new listings_
 
-## New listings (3) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Stuller** | Design Technologist Intern | Lafayette, LA | SimplifyJobs | [apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
-| 1d ago | **Pareto Labs** | Design Engineer Intern (UI & Prototyping) | United States | Jobright | [apply](https://jobright.ai/jobs/info/6b36e3654d43cd23618cfaf7?utm_campaign=1079&utm_source=git) |
-| 9d ago | **City of Seattle** | Data Analyst Intern | Seattle, WA | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/seattle/jobs/5589660-0) |
+Nothing new this run.
 
 ## Watched company portals
 
