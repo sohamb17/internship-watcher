@@ -1,12 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2027-01-01 07:00 UTC · 1 new listing_
+_Updated 2027-01-01 07:16 UTC · 2 new listings_
 
-## New listings (1) — FAANG+ first, then newest
+## New listings (2) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
 | 1d ago | **The Church of Jesus Christ of Latter-day Saints** | 2027 QA/Soft Dev in Test Technical Intern (May & August hires) | Lehi, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b37282cd5e448a481eb9ca6?utm_campaign=1079&utm_source=git) |
+| 1d ago | **The Church of Jesus Christ of Latter-day Saints** | 2027 Software Engineer Technical Intern (May and August hires) | Riverton, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b3737a82b2a00ec06fcecd7?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 

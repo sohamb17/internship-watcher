@@ -517,6 +517,20 @@
 "sk": "jobright:6b37282cd5e448a481eb9ca6",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b37282cd5e448a481eb9ca6?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "The Church of Jesus Christ of Latter-day Saints",
+"degrees": [],
+"dk": "thechurchofjesuschristoflatterdaysaints|august engineer hires may software technical",
+"found": 20819,
+"loc": "Riverton, UT, United States",
+"more": null,
+"night": true,
+"posted": 20818,
+"role": "2027 Software Engineer Technical Intern (May and August hires)",
+"sk": "jobright:6b3737a82b2a00ec06fcecd7",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b3737a82b2a00ec06fcecd7?utm_campaign=1079&utm_source=git"
 }
 ],
 "roles": {
@@ -9529,7 +9543,7 @@
 "sambanova|cloud engineer platform": 20819,
 "sambanova|compiler engineer": 20819,
 "sambanova|design engineer physical": 20819,
-"sambanova|design engineer verification": 20812,
+"sambanova|design engineer verification": 20819,
 "sambanova|dft engineer": 20819,
 "sambanova|engineer infrastructure ml": 20819,
 "sambanova|engineer learning machine": 20819,
@@ -10932,6 +10946,7 @@
 "thecary|ai automation": 20819,
 "thechurchofjesuschristoflatterdaysaints|analytics data facilities meetinghouse": 20819,
 "thechurchofjesuschristoflatterdaysaints|august dev hires in may qa soft technical test": 20819,
+"thechurchofjesuschristoflatterdaysaints|august engineer hires may software technical": 20819,
 "thechurchofjesuschristoflatterdaysaints|data scientist": 20819,
 "thechurchofjesuschristoflatterdaysaints|developer email": 20776,
 "theclearinghouse|ai data": 20819,
@@ -18155,7 +18170,7 @@
 "jobright:6b07148cb624dcc57de773f0": 20784,
 "jobright:6b07185120135524ca729be1": 20783,
 "jobright:6b0718902c2b1d2eebe12065": 20812,
-"jobright:6b071ac72c2b1d2eebe12181": 20812,
+"jobright:6b071ac72c2b1d2eebe12181": 20819,
 "jobright:6b071cef6c5083822fdc6e4a": 20783,
 "jobright:6b071f3eb624dcc57de779d6": 20784,
 "jobright:6b071fc6b624dcc57de77a0e": 20805,
@@ -19343,7 +19358,8 @@
 "jobright:6b36b99a2b2a00ec06fcd76e": 20819,
 "jobright:6b36d65d6887318a209d1920": 20819,
 "jobright:6b36e3654d43cd23618cfaf7": 20819,
-"jobright:6b37282cd5e448a481eb9ca6": 20819
+"jobright:6b37282cd5e448a481eb9ca6": 20819,
+"jobright:6b3737a82b2a00ec06fcecd7": 20819
 },
 "nointernship": {
 "nointernship:50673": 20760,
