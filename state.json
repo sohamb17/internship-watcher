@@ -503,165 +503,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20819
 },
-"held": [
-{
-"company": "The Church of Jesus Christ of Latter-day Saints",
-"degrees": [],
-"dk": "thechurchofjesuschristoflatterdaysaints|august dev hires in may qa soft technical test",
-"found": 20819,
-"loc": "Lehi, UT, United States",
-"more": null,
-"night": true,
-"posted": 20818,
-"role": "2027 QA/Soft Dev in Test Technical Intern (May & August hires)",
-"sk": "jobright:6b37282cd5e448a481eb9ca6",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b37282cd5e448a481eb9ca6?utm_campaign=1079&utm_source=git"
-},
-{
-"company": "The Church of Jesus Christ of Latter-day Saints",
-"degrees": [],
-"dk": "thechurchofjesuschristoflatterdaysaints|august engineer hires may software technical",
-"found": 20819,
-"loc": "Riverton, UT, United States",
-"more": null,
-"night": true,
-"posted": 20818,
-"role": "2027 Software Engineer Technical Intern (May and August hires)",
-"sk": "jobright:6b3737a82b2a00ec06fcecd7",
-"src": "jobright",
-"url": "https://jobright.ai/jobs/info/6b3737a82b2a00ec06fcecd7?utm_campaign=1079&utm_source=git"
-},
-{
-"company": "Adidas",
-"degrees": [
-"Bachelor's",
-"Master's"
-],
-"dk": "adidas|ai automation engineering software",
-"found": 20819,
-"loc": "Portland, OR",
-"more": null,
-"night": true,
-"posted": 20819,
-"role": "AI & Automation Engineering Intern - Software Engineering",
-"sk": "c593c83f-767e-418e-a4c1-2099e353db44",
-"src": "simplify",
-"url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors"
-},
-{
-"company": "ASTM International",
-"degrees": [
-"Bachelor's"
-],
-"dk": "astminternational|additive analyst data manufacturing",
-"found": 20819,
-"loc": "West Conshohocken, PA / United States",
-"more": null,
-"night": true,
-"posted": 20819,
-"role": "Additive Manufacturing Data Analyst Intern",
-"sk": "be584220-517a-40f3-92df-16a573830948",
-"src": "simplify",
-"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92"
-},
-{
-"company": "ASTM International",
-"degrees": [
-"Bachelor's"
-],
-"dk": "astminternational|additive data manufacturing materials",
-"found": 20819,
-"loc": "West Conshohocken, PA / United States",
-"more": null,
-"night": true,
-"posted": 20819,
-"role": "Additive Manufacturing Materials Data Intern",
-"sk": "9601e6bf-bf1b-4efb-8ec3-006daba7d1ec",
-"src": "simplify",
-"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42"
-},
-{
-"company": "Pasco County",
-"degrees": [
-"Bachelor's"
-],
-"dk": "pascocounty|gis utilities",
-"found": 20819,
-"loc": "Land O' Lakes, FL",
-"more": null,
-"night": true,
-"posted": 20819,
-"role": "GIS Intern - GIS, Utilities",
-"sk": "91368a17-5acd-4360-9bbf-de91e15bbe18",
-"src": "simplify",
-"url": "https://www.governmentjobs.com/careers/pasco/jobs/5593927-0"
-},
-{
-"company": "ASTM International",
-"degrees": [
-"Bachelor's"
-],
-"dk": "astminternational|analyst publishing",
-"found": 20819,
-"loc": "West Conshohocken, PA / United States",
-"more": null,
-"night": true,
-"posted": 20819,
-"role": "Publishing Analyst Intern",
-"sk": "5e9666e2-df32-4457-8fe6-72e426e1720e",
-"src": "simplify",
-"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33"
-},
-{
-"company": "Dollar Tree",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dollartree|advanced analytics merchandising",
-"found": 20819,
-"loc": "Chesapeake, VA",
-"more": null,
-"night": true,
-"posted": 20819,
-"role": "Merchandising Intern Co-op - Advanced Analytics",
-"sk": "ef4dd4d9-f171-483b-9862-772ec24d1da1",
-"src": "simplify",
-"url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878"
-},
-{
-"company": "Dollar Tree",
-"degrees": [
-"Bachelor's"
-],
-"dk": "dollartree|analytics chain engineering supply",
-"found": 20819,
-"loc": "Chesapeake, VA",
-"more": null,
-"night": true,
-"posted": 20819,
-"role": "Supply Chain Intern - Engineering & Analytics",
-"sk": "140c9234-34d2-45ab-8b12-2cc3bd848150",
-"src": "simplify",
-"url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958"
-},
-{
-"company": "The Church of Jesus Christ of Latter-day Saints",
-"degrees": [
-"Bachelor's"
-],
-"dk": "thechurchofjesuschristoflatterdaysaints|engineer software technical",
-"found": 20819,
-"loc": "Riverton, UT / Lehi, UT",
-"more": null,
-"night": true,
-"posted": 20819,
-"role": "Software Engineer Technical Intern",
-"sk": "29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
-"src": "simplify",
-"url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -16124,7 +15966,7 @@
 "jobright:6a5489e68a74e077472fc23d": 20806,
 "jobright:6a550868268af95237be8c2a": 20775,
 "jobright:6a550e634119652ff3862f49": 20797,
-"jobright:6a5528b6377f983ce8a982e2": 20799,
+"jobright:6a5528b6377f983ce8a982e2": 20819,
 "jobright:6a5529bc4119652ff3863bb6": 20806,
 "jobright:6a5529e1f2c46727285f02da": 20806,
 "jobright:6a5529f32084cd792b476915": 20806,
@@ -17790,7 +17632,7 @@
 "jobright:6af9e5591465de0d45f84ef2": 20817,
 "jobright:6af9fdd61465de0d45f853f5": 20795,
 "jobright:6af9ff0b48f3528e5a730408": 20817,
-"jobright:6afa63e6a68705504bebbb5e": 20815,
+"jobright:6afa63e6a68705504bebbb5e": 20819,
 "jobright:6afa95639331e23f79cdd71f": 20813,
 "jobright:6afaabb61460f8021289cbc7": 20774,
 "jobright:6afabe46932361ec3b6e52bb": 20773,
@@ -29669,6 +29511,7 @@
 "8472c974-e9d6-4a46-9661-0b54fb3cf8d5": 20787,
 "84985e7f-304a-4e6c-8ec3-d23ea74ce6f3": 20805,
 "84b313c1-2637-4d59-b8fb-a2a1abb7788e": 20782,
+"84d8d052-f5d2-48de-99bc-604e48c0570d": 20819,
 "84da661f-12f1-4bba-9641-1503d833c086": 20819,
 "84de3594-4f7a-4bad-90ad-3f6fae443657": 20819,
 "84fa22cf-b7dd-4905-9539-70e99b3dbe06": 20759,
