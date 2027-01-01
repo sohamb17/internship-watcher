@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2027-01-01 16:30 UTC · 0 new listings_
+_Updated 2027-01-01 16:48 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 2d ago | **Micron Technology** | Systems Design Eng Fellow, Memory Innovation, Cloud Memory Business Unit | San Jose, CA | zapplyjobs | [apply](https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/Systems-Design-Eng-Fellow--Memory-Innovation--Cloud-Memory-Business-Unit_JR121166-1?utm_source=zapply) |
+| 7d ago | **Johnson & Johnson** | Forward Deployed AI Engineering Fellow (Director) | Titusville, New Jersey, United... | zapplyjobs | [apply](https://jj.wd5.myworkdayjobs.com/jj/job/Titusville-New-Jersey-United-States-of-America/Forward-Deployed-Engineering-Fellow--Director-_R-117087-1?utm_source=zapply) |
+| 14d ago | **Eurofins** | Fellow Research Scientist , Eurofins Environment Testing Northern California, Air Toxics, Folsom, CA | Folsom, CA | zapplyjobs | [apply](https://jobs.smartrecruiters.com/Eurofins/744000167534649?utm_source=zapply) |
 
 ## Watched company portals
 
