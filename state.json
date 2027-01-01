@@ -501,9 +501,24 @@
 "workday:https://walmart.wd504.myworkdayjobs.com/WalmartExternal": 20819,
 "workday:https://zendesk.wd1.myworkdayjobs.com/zendesk": 20815,
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
-"workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20818
+"workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20819
 },
-"held": [],
+"held": [
+{
+"company": "The Church of Jesus Christ of Latter-day Saints",
+"degrees": [],
+"dk": "thechurchofjesuschristoflatterdaysaints|august dev hires in may qa soft technical test",
+"found": 20819,
+"loc": "Lehi, UT, United States",
+"more": null,
+"night": true,
+"posted": 20818,
+"role": "2027 QA/Soft Dev in Test Technical Intern (May & August hires)",
+"sk": "jobright:6b37282cd5e448a481eb9ca6",
+"src": "jobright",
+"url": "https://jobright.ai/jobs/info/6b37282cd5e448a481eb9ca6?utm_campaign=1079&utm_source=git"
+}
+],
 "roles": {
 "10a|engineering fellow": 20779,
 "1password|brokering credential developer": 20759,
@@ -10916,6 +10931,7 @@
 "thebrattle|analyst economics research": 20819,
 "thecary|ai automation": 20819,
 "thechurchofjesuschristoflatterdaysaints|analytics data facilities meetinghouse": 20819,
+"thechurchofjesuschristoflatterdaysaints|august dev hires in may qa soft technical test": 20819,
 "thechurchofjesuschristoflatterdaysaints|data scientist": 20819,
 "thechurchofjesuschristoflatterdaysaints|developer email": 20776,
 "theclearinghouse|ai data": 20819,
@@ -18123,7 +18139,7 @@
 "jobright:6b06d7a8e9f77ff31f6cf1f5": 20783,
 "jobright:6b06d7ccee0b2dc8c369f748": 20783,
 "jobright:6b06de2de9f77ff31f6cf3a4": 20819,
-"jobright:6b06ffa66c5083822fdc5e3c": 20818,
+"jobright:6b06ffa66c5083822fdc5e3c": 20819,
 "jobright:6b070233fbcb892eea5df7ba": 20783,
 "jobright:6b07068f6c5083822fdc60cf": 20805,
 "jobright:6b07094520135524ca729214": 20784,
@@ -19326,7 +19342,8 @@
 "jobright:6b36b9932b2a00ec06fcd76b": 20819,
 "jobright:6b36b99a2b2a00ec06fcd76e": 20819,
 "jobright:6b36d65d6887318a209d1920": 20819,
-"jobright:6b36e3654d43cd23618cfaf7": 20819
+"jobright:6b36e3654d43cd23618cfaf7": 20819,
+"jobright:6b37282cd5e448a481eb9ca6": 20819
 },
 "nointernship": {
 "nointernship:50673": 20760,
