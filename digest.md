@@ -1,8 +1,14 @@
 # Internship watcher — latest
 
-_Updated 2027-01-01 20:30 UTC · 0 new listings_
+_Updated 2027-01-01 21:00 UTC · 3 new listings_
 
-Nothing new this run.
+## New listings (3) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Asbury Automotive Group** | Software Development Intern | Sandy Springs, GA | SimplifyJobs | [apply](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) |
+| 1d ago | **Applied Technical Services** | Cyber Security Intern | Colorado Springs, CO | vanshb03 | [apply](https://go.vansh.nyc/2e9) |
+| 1d ago | **David McDavid Automotive Group** | Software Development Intern | Sandy Springs, GA, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b37fa37d5e448a481ebc10d?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
