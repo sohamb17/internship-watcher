@@ -409,7 +409,7 @@
 "workday:https://aptiv.wd5.myworkdayjobs.com/aptiv_careers": 20773,
 "workday:https://asml.wd3.myworkdayjobs.com/asmlext1": 20787,
 "workday:https://aspentech.wd5.myworkdayjobs.com/aspentech": 20793,
-"workday:https://att.wd1.myworkdayjobs.com/ATTCollegeSpecialInvite": 20818,
+"workday:https://att.wd1.myworkdayjobs.com/ATTCollegeSpecialInvite": 20819,
 "workday:https://autodesk.wd1.myworkdayjobs.com/uni": 20819,
 "workday:https://avav.wd1.myworkdayjobs.com/avav": 20817,
 "workday:https://bah.wd1.myworkdayjobs.com/bah_jobs": 20773,
@@ -19359,7 +19359,9 @@
 "jobright:6b36d65d6887318a209d1920": 20819,
 "jobright:6b36e3654d43cd23618cfaf7": 20819,
 "jobright:6b37282cd5e448a481eb9ca6": 20819,
-"jobright:6b3737a82b2a00ec06fcecd7": 20819
+"jobright:6b3737a82b2a00ec06fcecd7": 20819,
+"jobright:6b373f0a4d43cd23618d0632": 20819,
+"jobright:6b373f4b2b2a00ec06fcedb2": 20819
 },
 "nointernship": {
 "nointernship:50673": 20760,
