@@ -531,6 +531,23 @@
 "sk": "jobright:6b3737a82b2a00ec06fcecd7",
 "src": "jobright",
 "url": "https://jobright.ai/jobs/info/6b3737a82b2a00ec06fcecd7?utm_campaign=1079&utm_source=git"
+},
+{
+"company": "Adidas",
+"degrees": [
+"Bachelor's",
+"Master's"
+],
+"dk": "adidas|ai automation engineering software",
+"found": 20819,
+"loc": "Portland, OR",
+"more": null,
+"night": true,
+"posted": 20819,
+"role": "AI & Automation Engineering Intern - Software Engineering",
+"sk": "c593c83f-767e-418e-a4c1-2099e353db44",
+"src": "simplify",
+"url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors"
 }
 ],
 "roles": {
@@ -634,6 +651,7 @@
 "addepar|data engineering": 20819,
 "addepar|engineer software": 20819,
 "addepar|engineering software": 20819,
+"adidas|ai automation engineering software": 20819,
 "adobe|advisory analyst digital strategic strategy": 20815,
 "adobe|ai architecture": 20819,
 "adobe|ai data innovation": 20819,
@@ -1650,7 +1668,7 @@
 "astrazeneca|affairs ai experience knowledge medical us": 20819,
 "astrazeneca|ai analytics data finance lift": 20791,
 "astrazeneca|ai antibody benchmarking biologics bispecific characterization design engineering guided": 20803,
-"astrazeneca|ai assistant discovery drug hematology in preclinical research": 20810,
+"astrazeneca|ai assistant discovery drug hematology in preclinical research": 20819,
 "astrazeneca|ai business capacity enabled operations portfolio": 20794,
 "astrazeneca|ai data development engineering process science": 20819,
 "astrazeneca|ai digital manufacturing": 20790,
@@ -24400,6 +24418,7 @@
 "c5774094-54c2-4d78-bb91-86ec4d8cb4a7": 20819,
 "c57ba1d3-0591-408a-a691-b05626be84f0": 20783,
 "c582b6e2-b69e-4277-a7e9-2871a23168c4": 20788,
+"c593c83f-767e-418e-a4c1-2099e353db44": 20819,
 "c59a1b99-17f3-442e-99fa-80e233cb39fb": 20759,
 "c59e33ea-a3c4-40e6-837a-f97c5ace7bd2": 20819,
 "c5bcaff5-1302-4347-b789-f3393583e183": 20819,
@@ -31249,7 +31268,7 @@
 "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360696": 20805,
 "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360922": 20817,
 "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361": 20819,
-"https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232": 20810,
+"https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232": 20819,
 "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---Novel-Hematological-Cancer-Drug-Research_R-266229": 20805,
 "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern---Multispecific-Antibody-Design-and-Characterization_R-266439": 20805,
 "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Implementation-Science---Policy-Intern--Master-s-PhD-Level_R-266967": 20809,
