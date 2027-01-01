@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2027-01-01 05:30 UTC · 1 new listing_
+_Updated 2027-01-01 06:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| today | **Vertex Pharmaceuticals** | Summer Intern 2027, Formulation Development | Boston, MA | zapplyjobs | [apply](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Formulation-Development_REQ-31427?utm_source=zapply) |
+Nothing new this run.
 
 ## Watched company portals
 
