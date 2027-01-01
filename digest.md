@@ -1,8 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2027-01-01 12:00 UTC · 7 new listings_
+_Updated 2027-01-01 12:30 UTC · 10 new listings_
 
-## New listings (7) — FAANG+ first, then newest
+## New listings (10) — FAANG+ first, then newest
 
 | Posted | Company | Role | Location | Source | Link |
 |---|---|---|---|---|---|
@@ -10,7 +10,10 @@ _Updated 2027-01-01 12:00 UTC · 7 new listings_
 | today | **ASTM International** | Additive Manufacturing Data Analyst Intern | West Conshohocken, PA / United States | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) |
 | today | **ASTM International** | Additive Manufacturing Materials Data Intern | West Conshohocken, PA / United States | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
 | today | **ASTM International** | Publishing Analyst Intern | West Conshohocken, PA / United States | SimplifyJobs | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) |
+| today | **Dollar Tree** | Merchandising Intern Co-op - Advanced Analytics | Chesapeake, VA | SimplifyJobs | [apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) |
+| today | **Dollar Tree** | Supply Chain Intern - Engineering & Analytics | Chesapeake, VA | SimplifyJobs | [apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) |
 | today | **Pasco County** | GIS Intern - GIS, Utilities | Land O' Lakes, FL | SimplifyJobs | [apply](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0) |
+| today | **The Church of Jesus Christ of Latter-day Saints** | Software Engineer Technical Intern | Riverton, UT / Lehi, UT | SimplifyJobs | [apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) |
 | 1d ago | **The Church of Jesus Christ of Latter-day Saints** | 2027 QA/Soft Dev in Test Technical Intern (May & August hires) | Lehi, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b37282cd5e448a481eb9ca6?utm_campaign=1079&utm_source=git) |
 | 1d ago | **The Church of Jesus Christ of Latter-day Saints** | 2027 Software Engineer Technical Intern (May and August hires) | Riverton, UT, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b3737a82b2a00ec06fcecd7?utm_campaign=1079&utm_source=git) |
 

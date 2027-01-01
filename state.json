@@ -612,6 +612,54 @@
 "sk": "5e9666e2-df32-4457-8fe6-72e426e1720e",
 "src": "simplify",
 "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33"
+},
+{
+"company": "Dollar Tree",
+"degrees": [
+"Bachelor's"
+],
+"dk": "dollartree|advanced analytics merchandising",
+"found": 20819,
+"loc": "Chesapeake, VA",
+"more": null,
+"night": true,
+"posted": 20819,
+"role": "Merchandising Intern Co-op - Advanced Analytics",
+"sk": "ef4dd4d9-f171-483b-9862-772ec24d1da1",
+"src": "simplify",
+"url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878"
+},
+{
+"company": "Dollar Tree",
+"degrees": [
+"Bachelor's"
+],
+"dk": "dollartree|analytics chain engineering supply",
+"found": 20819,
+"loc": "Chesapeake, VA",
+"more": null,
+"night": true,
+"posted": 20819,
+"role": "Supply Chain Intern - Engineering & Analytics",
+"sk": "140c9234-34d2-45ab-8b12-2cc3bd848150",
+"src": "simplify",
+"url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958"
+},
+{
+"company": "The Church of Jesus Christ of Latter-day Saints",
+"degrees": [
+"Bachelor's"
+],
+"dk": "thechurchofjesuschristoflatterdaysaints|engineer software technical",
+"found": 20819,
+"loc": "Riverton, UT / Lehi, UT",
+"more": null,
+"night": true,
+"posted": 20819,
+"role": "Software Engineer Technical Intern",
+"sk": "29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
+"src": "simplify",
+"url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280"
 }
 ],
 "roles": {
@@ -3712,6 +3760,8 @@
 "docusign|diagnostics directory engineering self service software": 20773,
 "docusign|engineer observability platform software": 20791,
 "docusign|engineer software": 20819,
+"dollartree|advanced analytics merchandising": 20819,
+"dollartree|analytics chain engineering supply": 20819,
 "dominionenergy|analyst asset digital electric solutions team transmission": 20768,
 "dominionenergy|analytics power series systems time": 20773,
 "dominionenergy|data engineer platform": 20819,
@@ -4607,7 +4657,7 @@
 "generaldynamicsinformation|artificial developer intelligence software": 20819,
 "generaldynamicsinformation|artificial development engineer intelligence learning machine software": 20819,
 "generaldynamicsinformation|cloud developer": 20819,
-"generaldynamicsinformation|cloud services": 20818,
+"generaldynamicsinformation|cloud services": 20819,
 "generaldynamicsinformation|developer software": 20766,
 "generaldynamicsinformation|development egg gdit harbor jersey software township": 20766,
 "generaldynamicsinformation|development gdit software": 20802,
@@ -10764,7 +10814,7 @@
 "tenet3|engineering solutions": 20759,
 "tenethealthcare|analytics dallas data hr in onsite tx": 20774,
 "tenethealthcare|analytics dallas data in onsite tx workforce": 20766,
-"tenethealthcare|cloud dallas engineer in onsite tx": 20799,
+"tenethealthcare|cloud dallas engineer in onsite tx": 20819,
 "tenethealthcare|dallas data engineer in onsite tx": 20819,
 "tenethealthcare|data engineer": 20819,
 "tenex|engineer software": 20819,
@@ -11035,6 +11085,7 @@
 "thechurchofjesuschristoflatterdaysaints|august engineer hires may software technical": 20819,
 "thechurchofjesuschristoflatterdaysaints|data scientist": 20819,
 "thechurchofjesuschristoflatterdaysaints|developer email": 20776,
+"thechurchofjesuschristoflatterdaysaints|engineer software technical": 20819,
 "theclearinghouse|ai data": 20819,
 "theclearinghouse|chips tech": 20819,
 "theclearinghouse|devops technology": 20819,
@@ -17929,7 +17980,7 @@
 "jobright:6afe5a96f3e7976cc610df2a": 20819,
 "jobright:6afe5e728cffea7c97c923c3": 20788,
 "jobright:6afe6840f170d82b39673ac5": 20776,
-"jobright:6afe999a0fe3ac852ce52908": 20799,
+"jobright:6afe999a0fe3ac852ce52908": 20819,
 "jobright:6afe9e5e959c7033f184c4b6": 20776,
 "jobright:6afea4a121364a3788bcf256": 20776,
 "jobright:6afec95baea17e3f50eaba0f": 20776,
@@ -19362,7 +19413,7 @@
 "jobright:6b2d989601d02c0be7f13141": 20812,
 "jobright:6b2da37d1ed0bb0535071d32": 20813,
 "jobright:6b2da404236dc79e96def544": 20813,
-"jobright:6b2db84b1ed0bb0535071efd": 20812,
+"jobright:6b2db84b1ed0bb0535071efd": 20819,
 "jobright:6b2e3ad72b2cc6cccfe73c7e": 20813,
 "jobright:6b2e3e202b2cc6cccfe73cb2": 20813,
 "jobright:6b2ea1f076ff64cd1eb48255": 20813,
@@ -19447,7 +19498,8 @@
 "jobright:6b37282cd5e448a481eb9ca6": 20819,
 "jobright:6b3737a82b2a00ec06fcecd7": 20819,
 "jobright:6b373f0a4d43cd23618d0632": 20819,
-"jobright:6b373f4b2b2a00ec06fcedb2": 20819
+"jobright:6b373f4b2b2a00ec06fcedb2": 20819,
+"jobright:6b3782db4d43cd23618d0e77": 20819
 },
 "nointernship": {
 "nointernship:50673": 20760,
@@ -20779,6 +20831,7 @@
 "13f8fdfe-080a-4a41-adff-6ed8dc535dcb": 20812,
 "14051ce6-a050-4a8e-851b-555583f7ba2c": 20819,
 "14085e38-d7e6-4dde-89a8-5714d59445d5": 20796,
+"140c9234-34d2-45ab-8b12-2cc3bd848150": 20819,
 "140fab22-0b1d-498c-a250-8373856250d9": 20819,
 "1413bde4-80fe-442c-b37e-eaf80c3b797e": 20819,
 "14310319-b6b8-43fb-a35c-ed6927541957": 20819,
@@ -21224,6 +21277,7 @@
 "29a143c0-c9f0-47c9-a9d7-fbce82ca89c9": 20759,
 "29c0eb17-de6c-4332-addb-c6f0732b0b09": 20819,
 "29c9c1f3-674c-4819-bb01-94f413d39a1e": 20759,
+"29d31f2c-0bd6-4ee9-9614-b0e230a67e1e": 20819,
 "29d4669a-675b-4d18-914c-50fdee2a6431": 20796,
 "29dccfec-8c43-420d-b9be-cb77d19d5499": 20774,
 "29e18478-ec42-4070-b1fd-954f81cf4bd5": 20819,
@@ -25344,6 +25398,7 @@
 "ef340463-f818-4cd0-874c-2b1574493963": 20759,
 "ef40c957-572d-4f46-9bab-b7378678804d": 20760,
 "ef469032-ac28-42a0-b8a3-09bac01d9a2b": 20819,
+"ef4dd4d9-f171-483b-9862-772ec24d1da1": 20819,
 "ef5110ac-e253-4654-896d-f186344b7c1d": 20759,
 "ef63f2cb-2deb-4e58-928e-18652d0733b3": 20819,
 "ef6779b9-6706-4217-8b3a-09ef98f4faf4": 20771,
