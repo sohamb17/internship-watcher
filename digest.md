@@ -1,8 +1,16 @@
 # Internship watcher — latest
 
-_Updated 2027-01-01 19:30 UTC · 0 new listings_
+_Updated 2027-01-01 20:00 UTC · 5 new listings_
 
-Nothing new this run.
+## New listings (5) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 14d ago | **CUBRC** | Software Engineer Intern | Buffalo, NY | speedyapply | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/456762) |
+| 45d ago | **Lanteris Space** | Flight Software Intern | Houston, TX | speedyapply | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575682) |
+| 45d ago | **Lanteris Space** | Simulation and Modeling Software Intern | Houston, TX | speedyapply | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575683) |
+| 71d ago | **FEMSA** | Software Engineer | Los Alamitos, CA | speedyapply | [apply](https://jobs.smartrecruiters.com/FEMSA/744000157194959-software-engineer?oga=true) |
+| 79d ago | **Buckle** | Software Engineering Internship - Summer 2027 | Kearney, NE | speedyapply | [apply](https://recruiting2.ultipro.com/buc1007bucc/JobBoard/7bae581a-2d4c-4084-95b1-d533dea8a3b1/OpportunityDetail?opportunityId=19c620b3-f274-464d-a1bd-3ce7bb93a4a1) |
 
 ## Watched company portals
 

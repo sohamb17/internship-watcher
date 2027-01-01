@@ -404,6 +404,8 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Integration Innovation (i3)** | Embedded Systems Reverse Engineer Intern | Washington, DC | [Apply](https://go.vansh.nyc/1AB) | 45d |
 | **Invitation Homes** | Intern. Software Engineering | Dallas, TX | [Apply](https://invitationhomes.wd503.myworkdayjobs.com/en-US/invh/job/Dallas-TX--HQ/Intern-Software-Engineering_R5984) | 45d |
 | **KLA** | Firmware Intern | Milpitas, CA | [Apply](https://www.google.com/search?q=KLA+%22Firmware+Intern%22+2642154) | 45d |
+| **Lanteris Space** | Flight Software Intern | Houston, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575682) | 45d |
+| ↳ | Simulation and Modeling Software Intern | Houston, TX | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575683) | 45d |
 | **Lumentum** | Internship - Data Science & Analytics | USA - CA - San Jose | [Apply](https://www.google.com/search?q=Lumentum+%22Internship+-+Data+Science+%26+Analytics%22+20261771) | 45d |
 | ↳ | SW Developer Support Intern - Program Management Office | San Jose, CA | [Apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729) | 45d |
 | **Nelnet** | Intern - Data Analytics | Lincoln, NE | [Apply](https://www.google.com/search?q=Nelnet+%22Intern+-+Data+Analytics%22+R23367) | 45d |
@@ -991,6 +993,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | ↳ | Innovation & Technology Software Engineering: Platform & Applications Intern 🎓 | Dallas, TX / Scottsdale, AZ / Hartford, CT / Woonsocket, RI | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Innovation---Technology-Internship-Software-Engineering--Platform---Applications--Summer-2027-Grad_R1081216) | 71d |
 | ↳ | Software Engineer Intern - Platform & Applications | Dallas, TX / Scottsdale, AZ / Hartford, CT / Woonsocket, RI | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Innovation-Technology-Internship-Software-Engineering--Platform---Applications-Summer-2027-Undergrad_R1081193) | 71d |
 | **EQT Corporation** | Midstream Services Intern | Canonsburg, PA | [Apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5459572008) | 71d |
+| **FEMSA** | Software Engineer | Los Alamitos, CA | [Apply](https://jobs.smartrecruiters.com/FEMSA/744000157194959-software-engineer?oga=true) | 71d |
 | **General Dynamics Mission Systems** | Engineer Intern | Pittsfield, MA | [Apply](https://careers-gdms.icims.com/jobs/75533/job?mobile=true&needsRedirect=false) | 71d |
 | **Insperity** | Rotational Technology Intern | Kingwood, Houston, TX | [Apply](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-Technology-Intern_JR103457) | 71d |
 | **John Deere** | Software Engineer Student Intern - Product Engineering 🎓 | Cary, NC | [Apply](https://johndeere.eightfold.ai/careers/job/137483990019) | 71d |
@@ -1078,6 +1081,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Texas Instruments** | Web Marketing Intern - Front-end Developer | Dallas, TX | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018753) | 78d |
 | **Armadin** | Frontend Engineer Intern - Member of Technical Staff | Palo Alto, CA | [Apply](https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b/application?embed=true) | 79d |
 | **Assurant** | Data Support Analyst Intern | Chicago, IL | [Apply](https://assurant.wd1.myworkdayjobs.com/en-US/Assurant_Careers/job/Illinois-Virtual/Summer-2027-Intern--Data-Support-Analyst_R-115717) | 79d |
+| **Buckle** | Software Engineering Internship - Summer 2027 | Kearney, NE | [Apply](https://recruiting2.ultipro.com/buc1007bucc/JobBoard/7bae581a-2d4c-4084-95b1-d533dea8a3b1/OpportunityDetail?opportunityId=19c620b3-f274-464d-a1bd-3ce7bb93a4a1) | 79d |
 | **Field AI** | Research Scientist Intern - Robot Learning & Manipulation 🎓 | Irvine, CA | [Apply](https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e/apply) | 79d |
 | **GE Vernova** | Grid Foundational Models Intern - AGI | Bellevue, WA | [Apply](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-3) | 79d |
 | ↳ | Power System Intern | Bellevue, WA | [Apply](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-2) | 79d |
