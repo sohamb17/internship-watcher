@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2027-01-02 09:00 UTC · 0 new listings_
+_Updated 2027-01-02 09:30 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **UPS** | Summer 2027 Industrial Engineering Co-Op | LOUISVILLE, Kentucky | zapplyjobs | [apply](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL/Summer-2027-Industrial-Engineering-Co-Op?utm_source=zapply) |
 
 ## Watched company portals
 
