@@ -490,22 +490,7 @@
 "workday:https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External": 20797,
 "workday:https://zoom.wd5.myworkdayjobs.com/zoom": 20819
 },
-"held": [
-{
-"company": "UPS",
-"degrees": [],
-"dk": "ups|engineering industrial",
-"found": 20820,
-"loc": "LOUISVILLE, Kentucky",
-"more": null,
-"night": true,
-"posted": 20820,
-"role": "Summer 2027 Industrial Engineering Co-Op",
-"sk": "https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL/Summer-2027-Industrial-Engineering-Co-Op",
-"src": "zapply",
-"url": "https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL/Summer-2027-Industrial-Engineering-Co-Op?utm_source=zapply"
-}
-],
+"held": [],
 "roles": {
 "10a|engineering fellow": 20779,
 "1stsource|information security": 20820,
