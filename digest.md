@@ -1,8 +1,13 @@
 # Internship watcher — latest
 
-_Updated 2027-01-02 18:00 UTC · 0 new listings_
+_Updated 2027-01-02 18:30 UTC · 2 new listings_
 
-Nothing new this run.
+## New listings (2) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| 30d ago | **Life Time** | AI Software Engineer - Internship | USA | speedyapply | [apply](https://lifetime.wd1.myworkdayjobs.com/en-US/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) |
+| 101d ago | **TD SYNNEX** | Summer 2027 Internship Program - Technical - Applied Innovation Track: • Information Technology • Systems and Cloud • Artificial Intelligence | Greenville, SC +1 | speedyapply | [apply](https://synnex.wd5.myworkdayjobs.com/en-US/tdsynnexcareers/job/Greenville-SC/Summer-2027-Internship-Program---Technical--Applied-Innovation-Track----Information-Technology---Supply-Chain---Systems-and-Cloud---Artificial-Intelligence_R56571) |
 
 ## Watched company portals
 

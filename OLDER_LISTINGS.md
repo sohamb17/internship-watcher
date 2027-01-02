@@ -1328,6 +1328,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Illinois Tool Works** | Software Engineer Intern | Eden Prairie, MN | [Apply](https://careers.itw.com/global/en/job/JR10261) | 101d |
 | **Pramaana Labs** | Research Intern | Palo Alto, CA / Bengaluru, Karnataka, India | [Apply](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true) | 101d |
 | **Qumulo** | Software Development Engineer Intern | Seattle, WA | [Apply](https://jobs.ashbyhq.com/qumulo/43855947-3a85-4d1c-8b8e-e0c0ddcaf183/application?embed=true) | 101d |
+| **TD SYNNEX** | Summer 2027 Internship Program - Technical - Applied Innovation Track: • Information Technology • Systems and Cloud • Artificial Intelligence | Greenville, SC +1 | [Apply](https://synnex.wd5.myworkdayjobs.com/en-US/tdsynnexcareers/job/Greenville-SC/Summer-2027-Internship-Program---Technical--Applied-Innovation-Track----Information-Technology---Supply-Chain---Systems-and-Cloud---Artificial-Intelligence_R56571) | 101d |
 | **Vital Lyfe** | Software Engineering Intern | Torrance, CA | [Apply](https://jobs.ashbyhq.com/vital-lyfe/c39b72aa-9ad5-43e7-a3fd-8ef2e152ee4b/application?embed=true) | 101d |
 | **West Bend Insurance** | Data Solution Engineer Intern | Madison, WI / West Bend, WI | [Apply](https://careers-thesilverlining.icims.com/jobs/3786/job?mobile=true&needsRedirect=false) | 101d |
 | **William Blair** | Agentic AI Development Intern | Chicago, IL | [Apply](https://www.williamblair.com/Careers/job-description?gh_jid=5242282007) | 101d |
