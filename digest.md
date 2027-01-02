@@ -1,12 +1,8 @@
 # Internship watcher — latest
 
-_Updated 2027-01-02 00:30 UTC · 1 new listing_
+_Updated 2027-01-02 01:00 UTC · 0 new listings_
 
-## New listings (1) — FAANG+ first, then newest
-
-| Posted | Company | Role | Location | Source | Link |
-|---|---|---|---|---|---|
-| 43d ago | **Greenheck Group** | Data Analyst Co-op | Schofield, WI (+1 more) | SimplifyJobs | [apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1) |
+Nothing new this run.
 
 ## Watched company portals
 
