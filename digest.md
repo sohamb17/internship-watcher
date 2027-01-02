@@ -1,8 +1,12 @@
 # Internship watcher — latest
 
-_Updated 2027-01-02 14:30 UTC · 0 new listings_
+_Updated 2027-01-02 15:00 UTC · 1 new listing_
 
-Nothing new this run.
+## New listings (1) — FAANG+ first, then newest
+
+| Posted | Company | Role | Location | Source | Link |
+|---|---|---|---|---|---|
+| today | **Magma Space** | Embedded Software Engineer (Internship or Part-time) | Washington, DC, United States | Jobright | [apply](https://jobright.ai/jobs/info/6b38f4e16887318a209d5d26?utm_campaign=1079&utm_source=git) |
 
 ## Watched company portals
 
