@@ -340,6 +340,7 @@ _Non-FAANG+ roles posted more than 30 days ago that a source still lists. Newer 
 | **Fund for Public Health in New York City** | Food Access Data Intern 🎓 | Brooklyn, NY | [Apply](https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882) | 43d |
 | **GlobalFoundries** | AI-Enabled Device Modeling Intern (Summer 2027) | USA - New York - Malta | [Apply](https://www.google.com/search?q=GlobalFoundries+%22AI-Enabled+Device+Modeling+Intern+%28Summer+2027%29%22+2604437) | 43d |
 | **Gorbel** | Front-End Web Developer Co-op | Victor, NY | [Apply](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1) | 43d |
+| **Greenheck Group** | Data Analyst Co-op | Schofield, WI | [Apply](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1) | 43d |
 | **Highmark Health** | Network Cybersecurity Engineer Undergraduate Intern | United States | [Apply](https://go.vansh.nyc/1Lg) | 43d |
 | **Honeywell Aerospace** | AI Software Engineer Intern | United States | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880) | 43d |
 | ↳ | Information Systems Data Science Intern | United States | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238) | 43d |
